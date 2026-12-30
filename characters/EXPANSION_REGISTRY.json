@@ -1,0 +1,1434 @@
+{
+  "status": "draft; no images generated; separate namespace avoids background registry conflicts",
+  "characters": [
+    {
+      "id": "EXP-001",
+      "slug": "durga",
+      "name": "Durga / Chandika / Ambika",
+      "ml": "ദുർഗ്ഗ / ചണ്ഡിക",
+      "design": "Sovereign adult goddess; warm brown skin, oval face, steady wide eyes, red woven battle sari, restrained gold, lion companion. Multiarm silhouette must be set from one approved iconographic reference.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "multiarmed warrior goddess; fixed arm/weapon reference required",
+        "Chandika battle state, same deity-family continuity",
+        "Chandika/Kaushiki sovereign goddess state",
+        "Ambika/Chandika form, calm to fierce resolve",
+        "Ambika naming/receiving role"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E01",
+        "S05E03",
+        "S05E04",
+        "S05E05",
+        "S05E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-002",
+      "slug": "mahishasura",
+      "name": "Mahishasura",
+      "ml": "മഹിഷാസുരൻ",
+      "design": "Heavy buffalo form with broad curved horns; separate adult warrior form with square face, heavy brow and bronze scale armour. Shared horn motif links forms without a grotesque skin transformation.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "buffalo form and adult warrior form as separate planned states"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E01"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-003",
+      "slug": "mahadevi",
+      "name": "Mahadevi / Mahamaya / Yoganidra",
+      "ml": "മഹാദേവി / യോഗനിദ്ര",
+      "design": "Adult cosmic goddess, deep brown skin, softly luminous gaze, midnight-blue and ivory drape. Light conveys cosmic presence; body retains natural anatomy. Relation to other Devi forms is a selected theological design decision.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "Yoganidra/Mahamaya form, luminous presence"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-004",
+      "slug": "madhu",
+      "name": "Madhu",
+      "ml": "മധു",
+      "design": "Adult broad-shouldered asura with round face, short curled beard, rust-red waistcloth and bronze wrist guards. Distinct from Kaitabha by face and silhouette, never by moralised complexion.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "distinct adult asura warrior"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-005",
+      "slug": "kaitabha",
+      "name": "Kaitabha",
+      "ml": "കൈടഭൻ",
+      "design": "Adult tall lean asura, long face, tied hair, close beard, dark teal drape and iron-edged bronze shoulder guard. Pair with Madhu while preserving separate identities.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "distinct adult asura warrior"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-006",
+      "slug": "goddess-kali",
+      "name": "Kali / Chamunda",
+      "ml": "കാളി / ചാമുണ്ഡ",
+      "design": "Sacred dark-complexioned adult goddess, intense clear eyes, loose textured hair, dignified red-black drape. Fix limb count and symbolic ornaments from selected iconography; no random body horror. Distinct from male Kali of Nala story.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "warrior manifestation; fixed anatomy and iconographic reference",
+        "associated manifestation, supporting role",
+        "manifestation from goddess’s brow; fixed iconography",
+        "same Kali identity; Chamunda epithet after the victory"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E03",
+        "S05E04",
+        "S05E05",
+        "S05E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-007",
+      "slug": "raktabija",
+      "name": "Raktabija",
+      "ml": "രക്തബീജൻ",
+      "design": "Adult asura warrior with compact muscular build, deeply lined forehead, swept-back hair, iron-and-oxide armour. Replication copies his stable identity only when the episode invokes that power.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "adult asura, identical multiplying silhouettes only for this power"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E03"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-008",
+      "slug": "shumbha",
+      "name": "Shumbha",
+      "ml": "ശുംഭൻ",
+      "design": "Adult asura sovereign with long angular face, neat pointed beard, high narrow crown and maroon formal robe over armour. Authority expressed in posture, not complexion.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "adult asura ruler, distinct crown and angular face"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-009",
+      "slug": "nishumbha",
+      "name": "Nishumbha",
+      "ml": "നിശുംഭൻ",
+      "design": "Adult broad-faced asura king, rounded beard, lower wide crown, dark green robe and distinct rounded pauldrons. Never reuse Shumbha's face or crown.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "adult brother, distinct broad face and armour"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-010",
+      "slug": "chanda",
+      "name": "Chanda",
+      "ml": "ചണ്ഡൻ",
+      "design": "Adult commander with thick brows, short cropped hair, broad jaw and ochre shoulder cloth over dark bronze armour. Rectangular shield motif distinguishes him from Munda.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "adult army commander",
+        "commander, consistent prior costume"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E05",
+        "S05E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-011",
+      "slug": "munda",
+      "name": "Munda",
+      "ml": "മുണ്ഡൻ",
+      "design": "Adult commander with long face, closely shaven scalp, narrow moustache and slate-blue sash; round shield and lighter armour contrast with Chanda.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "distinct adult commander",
+        "commander, visibly distinct from Chanda"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E05",
+        "S05E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-012",
+      "slug": "matrikas",
+      "name": "Matrikas",
+      "ml": "മാതൃകാശക്തികൾ",
+      "design": "Ensemble of distinct adult mother-goddess forms. Allocate separate face, mount and attribute references before rendering; do not create a row of identical Durga faces. Number and membership follow selected episode text.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "distinct mother-goddess ensemble, not duplicated Durga"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E03"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-013",
+      "slug": "sati",
+      "name": "Sati",
+      "ml": "സതി",
+      "design": "Adult goddess with thoughtful almond-shaped eyes, thick braided black hair, warm brown complexion and ivory-red ceremonial drape. Prior-life relation to Parvati is tracked; costume and narrative state remain distinct.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "adult goddess, distinct life-state from Parvati but related identity plan"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-014",
+      "slug": "daksha",
+      "name": "Daksha",
+      "ml": "ദക്ഷൻ",
+      "design": "Elder ritual patron with full greying beard, lined face, cream ceremonial cloth and restrained gold circlet. Human pre-ritual form only in this package; later goat-head state requires a separate reference.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "elder ritual patron, proud and dismissive"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-015",
+      "slug": "virabhadra",
+      "name": "Virabhadra",
+      "ml": "വീരഭദ്രൻ",
+      "design": "Adult fierce Shaiva manifestation, rugged strong face, matted hair, ash-marked brown skin, dark woven cloth and fixed weapon silhouette. Anger is posture and gaze, not disability or racial features.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "fierce manifestation, fixed weapons"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-016",
+      "slug": "himavan",
+      "name": "Himavan",
+      "ml": "ഹിമവാൻ",
+      "design": "Adult-to-elder mountain king in human manifestation, broad calm face, grey-black hair, wool-edged ivory garments and modest mountain-jewel crown. Not a humanoid face pasted onto every peak.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "mountain king/father, human manifestation"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-017",
+      "slug": "mena",
+      "name": "Mena / Menaka, Parvati's mother",
+      "ml": "മേന",
+      "design": "Adult mother-queen with round expressive face, dark hair silvered at temples, warm layered hill-country cloth and restrained earrings. Distinct from the apsara Menaka.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "adult mother, concerned but dignified"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-018",
+      "slug": "kama",
+      "name": "Kama",
+      "ml": "കാമദേവൻ",
+      "design": "Adult youthful deity, soft oval face, wavy hair, spring-green and rose drape, symbolic sugarcane bow reference pending. No child Cupid or European wings.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "optional earlier disturbance mentioned"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-019",
+      "slug": "rati",
+      "name": "Rati",
+      "ml": "രതി",
+      "design": "Adult goddess with long graceful face, deep thoughtful eyes, plum-and-ivory drape and delicate flowers. Grief and resolve remain dignified, not sensual spectacle.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "optional aftermath mentioned"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-020",
+      "slug": "ganesha",
+      "name": "Ganesha",
+      "ml": "ഗണേശൻ",
+      "design": "Elephant-headed deity with readable kind eyes, broad ears, natural trunk articulation, warm grey-brown skin, red-ochre dhoti and round gentle silhouette. Human-headed guardian state, tusk state and age must be planned independently.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "guardian child with human head, then elephant-headed child; separately approved states",
+        "young elephant-headed deity, steady mouse companion",
+        "elephant-headed child deity, healthy body, appetite not a body-shaming joke",
+        "elephant-headed deity, upset then composed",
+        "adult/age-neutral elephant-headed scribe state; matched tusk plan",
+        "elephant-headed brother, no smug villainy"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E01",
+        "S06E02",
+        "S06E03",
+        "S06E04",
+        "S06E05",
+        "S06E09"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-021",
+      "slug": "kartikeya",
+      "name": "Kartikeya / Skanda / Murugan",
+      "ml": "കാർത്തികേയൻ / മുരുകൻ",
+      "design": "Young adult divine commander, lean athletic build, oval face, warm brown skin, curled hair and Tamil/Sanskrit costume states. One stable vel reference. Infant, six-face and austere Palani states are separate render tasks.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "young divine warrior on peacock",
+        "infant divine child then young deity; six-face iconography optional only after reference approval",
+        "young divine commander, stable spear/vel and armour",
+        "Murugan/Tamil warrior state, one vel",
+        "Murugan from peacock traveller to austere Palani staff-bearing state"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E02",
+        "S06E06",
+        "S06E07",
+        "S06E08",
+        "S06E09"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-022",
+      "slug": "mushika",
+      "name": "Mushika",
+      "ml": "മൂഷികൻ",
+      "design": "Small natural mouse companion with charcoal-brown fur, rounded ears and readable dark eyes. Mythic riding-scale variant needs its own approval; never stretch a normal mouse under an adult body.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "one small mouse companion",
+        "small companion, not a whipping target"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E02",
+        "S06E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-023",
+      "slug": "kartikeya-peacock",
+      "name": "Kartikeya's peacock",
+      "ml": "മുരുകന്റെ മയിൽ",
+      "design": "Divine peacock with indigo neck, green-bronze train and natural avian legs. Flight, folded-tail and rider-scale references separate; no tail growing from rider.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "one divine peacock, stable anatomy",
+        "final vehicle, not already used for an unrelated backstory shot",
+        "travel state only"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E02",
+        "S06E08",
+        "S06E09"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-024",
+      "slug": "krittikas",
+      "name": "Krittikas",
+      "ml": "കൃത്തികമാർ",
+      "design": "Six distinct adult celestial mothers with varied brown complexions, different face shapes and coordinated but individual ivory/blue drapes. Plan safe infant support and hand assignments before group renders.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "six distinct celestial mothers"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-025",
+      "slug": "kubera",
+      "name": "Kubera",
+      "ml": "കുബേരൻ",
+      "design": "Adult lord of wealth, rounded face, stocky dignified build, trimmed beard, green-and-gold drape and jewel vessel. Body size is not a joke; pride and humility come through expression.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "adult lord of wealth, confident to humbled"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E03"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-026",
+      "slug": "chandra",
+      "name": "Chandra",
+      "ml": "ചന്ദ്രൻ",
+      "design": "Adult lunar deity, smooth oval face, luminous cool-brown skin, black hair with a silver crescent and pale blue drape. Pride-to-apology expressions, no bleached actor likeness.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "adult moon deity, proud to apologetic"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-027",
+      "slug": "vyasa",
+      "name": "Vyasa",
+      "ml": "വ്യാസൻ",
+      "design": "Elder sage, dark warm brown skin, long salt-and-pepper beard, deep-set attentive eyes and matted hair, coarse ochre cloth, palm-leaf writing context. Patient intellect over wizard stereotypes.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "elder sage/composer, matted hair, attentive expression"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-028",
+      "slug": "tarakasura",
+      "name": "Tarakasura",
+      "ml": "താരകാസുരൻ",
+      "design": "Adult asura commander, broad chest, stern trapezoid face, curled beard, low bronze crown and slate-and-copper armour. Distinct from Surapadman's longer silhouette.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "adult asura commander, grounded silhouette"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-029",
+      "slug": "surapadman",
+      "name": "Surapadman",
+      "ml": "സൂരപദ്മൻ",
+      "design": "Adult Tamil-tradition asura king, long regal face, elaborate but restrained crown, dark red armour and sea-green sash. Tree-form and final symbolic animal transitions use discrete references.",
+      "seasons": [
+        6
+      ],
+      "variants": [
+        "adult asura then symbolic mango-tree form"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S06E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-030",
+      "slug": "ananta-shesha",
+      "name": "Ananta Shesha",
+      "ml": "അനന്തശേഷൻ",
+      "design": "Cosmic serpent support for Vishnu with orderly hood arrangement and pearly slate scales. Not Vasuki. Exact hood count and couch composition need iconographic approval before rendering.",
+      "seasons": [
+        5
+      ],
+      "variants": [
+        "cosmic serpent support, not Vasuki"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S05E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-031",
+      "slug": "matsya",
+      "name": "Matsya",
+      "ml": "മത്സ്യം",
+      "design": "Divine fish with silvery blue scales and a clear horn in large rescue state; small natural fish state distinct. Avoid combining human torso and full-fish forms unless the chosen iconography calls for it.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "small fish to colossal horned divine fish as discrete scale states"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E01"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-032",
+      "slug": "manu-satyavrata",
+      "name": "Satyavrata / Manu in selected tradition",
+      "ml": "സത്യവ്രതൻ",
+      "design": "Adult king-ascetic with long thoughtful face, warm brown skin, greying topknot, simple rust-and-ivory cloth and water vessel. Alias is tradition-specific, not every Manu compressed into one biography.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "adult king/ascetic; Satyavrata in selected account"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E01"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-033",
+      "slug": "sages-seven",
+      "name": "Seven sages, flood ensemble",
+      "ml": "ഏഴ് മുനിമാർ",
+      "design": "Seven distinct older passengers with different faces, beard lengths and muted cloth colours. Specific named saptarishi membership needs source selection; do not silently assign names.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "seven distinct elder passengers, ensemble"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E01"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-034",
+      "slug": "kurma",
+      "name": "Kurma",
+      "ml": "കൂർമ്മൻ",
+      "design": "Colossal divine tortoise, dark slate shell with worn geometric scutes, strong natural flippers/limbs appropriate to selected depiction. Underwater scale reference required; no pet-to-monster distortion.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "colossal tortoise deity, stable shell anatomy"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-035",
+      "slug": "varaha",
+      "name": "Varaha",
+      "ml": "വരാഹൻ",
+      "design": "Divine boar with rich dark hide, strong upward tusks and wise eyes; fully animal or anthropomorphic iconography must be selected before render. Bhudevi support requires a safe separate pose study.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "divine boar form, stable tusks and anatomy"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E03"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-036",
+      "slug": "narasimha",
+      "name": "Narasimha",
+      "ml": "നരസിംഹൻ",
+      "design": "Lion-human deity with warm bronze mane, leonine muzzle, humane readable eyes and natural powerful torso. Fixed limb count, claws and crown reference; fierce and calming states separate.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "lion-human deity, fixed anatomy, fierce then calming state"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-037",
+      "slug": "hiranyakashipu",
+      "name": "Hiranyakashipu",
+      "ml": "ഹിരണ്യകശിപു",
+      "design": "Adult asura monarch, elongated face, heavy curled moustache, high crown and burgundy-bronze armour. Authority and coercion in expression, not darkened skin or disability.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "adult asura king"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-038",
+      "slug": "prahlada",
+      "name": "Prahlada",
+      "ml": "പ്രഹ്ലാദൻ",
+      "design": "Child devotee with soft round face, deep brown eyes, short tied curls and modest princely yellow cloth. Healthy proportions, courage and fear both possible; no adult body under child face.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "child devotee, fear and courage, no abuse shown"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-039",
+      "slug": "vamana",
+      "name": "Vamana / Trivikrama",
+      "ml": "വാമനൻ / ത്രിവിക്രമൻ",
+      "design": "Small-statured brahmachari deity with composed young face, earth-brown skin, tied hair, pale woven cloth, staff and palm-leaf umbrella. Cosmic Trivikrama is a separate scale/iconographic state, never a disability joke.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "small brahmachari to Trivikrama cosmic form, separate references"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-040",
+      "slug": "bali",
+      "name": "Bali / Mahabali",
+      "ml": "മഹാബലി",
+      "design": "Adult generous asura king, broad expressive face, warm brown skin, thick black moustache, cream-red royal cloth and restrained crown. Kerala festive and Bhagavata ritual states share identity without assuming identical traditions.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "adult generous asura king, dignified even when bound"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-041",
+      "slug": "shukracharya",
+      "name": "Shukracharya",
+      "ml": "ശുക്രാചാര്യർ",
+      "design": "Elder adviser with narrow lined face, long white beard, ivory ascetic cloth and plain staff. Eye iconography follows selected tradition; never use it to imply moral corruption.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "elder adviser warning of consequences"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-042",
+      "slug": "gajendra",
+      "name": "Gajendra",
+      "ml": "ഗജേന്ദ്രൻ",
+      "design": "Adult natural elephant, weathered grey-brown skin, calm expressive eyes and matched tusks. Lake struggle, lotus-offering and safe-bank poses need separate whole-body references.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "adult elephant, strong to exhausted, securely posed"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-043",
+      "slug": "crocodile-gajendra",
+      "name": "Crocodile in Gajendra story",
+      "ml": "ഗജേന്ദ്രകഥയിലെ മുതല",
+      "design": "One natural river crocodile with slate-olive scales and clear tail anatomy. Threat conveyed through distance and ripples; no exaggerated teeth or injury textures.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "one crocodile, natural animal not a racial monster"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-044",
+      "slug": "mohini",
+      "name": "Mohini",
+      "ml": "മോഹിനി",
+      "design": "Adult feminine Vishnu manifestation, brown skin, composed oval face, long dark hair, dignified blue-and-gold drape, one nectar vessel. No sexualised costume or film-dance likeness.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "adult feminine Vishnu manifestation, dignified ceremonial state"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-045",
+      "slug": "dhanvantari",
+      "name": "Dhanvantari",
+      "ml": "ധന്വന്തരി",
+      "design": "Adult divine healer figure, serene long face, warm brown skin, dark curls, ivory-blue cloth and one nectar pot. Do not borrow unverified medical equipment or promise treatments.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "nectar-bearing deity in context"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-046",
+      "slug": "dhruva",
+      "name": "Dhruva",
+      "ml": "ധ്രുവൻ",
+      "design": "Child prince with slightly long face, warm brown skin, wide earnest eyes and simple yellow-white cloth. Hurt, determination and wonder; no emaciated ascetic state.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "child prince, hurt to reflective devotee"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-047",
+      "slug": "suniti",
+      "name": "Suniti",
+      "ml": "സുനീതി",
+      "design": "Adult mother with kind broad face, low dark braid, muted indigo-and-ivory royal household cloth, small earrings. Comforting agency, no perpetual weeping pose.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "adult mother, compassionate guide"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-048",
+      "slug": "ambarisha",
+      "name": "Ambarisha",
+      "ml": "അംബരീഷൻ",
+      "design": "Adult devotee-king with greying temples, close beard, calm eyes and plain ivory observance cloth. Modest circlet set aside during fast; water cup is the key prop.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "adult devotee-king, simple observance dress"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E09"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-049",
+      "slug": "durvasa",
+      "name": "Durvasa",
+      "ml": "ദുർവാസാവ്",
+      "design": "Elder sage with thick grey matted hair, long beard, weathered face and dark ochre cloth. Anger, fear and apology need separate studies; avoid snarling caricature throughout.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "elder sage, anger to vulnerable petitioner"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E09"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-050",
+      "slug": "kalki",
+      "name": "Kalki",
+      "ml": "കൽക്കി",
+      "design": "Proposed adult mounted avatar with steady face, brown complexion, restrained ivory armour and sword lowered at rest. White horse tack must be humane and coherent; no present-day political insignia.",
+      "seasons": [
+        7
+      ],
+      "variants": [
+        "proposed adult mounted avatar, sword held down; white horse reference separate"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S07E10"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-051",
+      "slug": "nachiketas",
+      "name": "Nachiketas",
+      "ml": "നചികേതസ്",
+      "design": "Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "young seeker, dignified and curious"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E01"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-052",
+      "slug": "vajashravasa",
+      "name": "Vajashravasa",
+      "ml": "വാജശ്രവസൻ",
+      "design": "Adult ritual householder, greying beard, lined brow, cream-and-rust cloth. Impatience and later regret; no automatic demon styling.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult father, regret and impatience in context"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E01"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-053",
+      "slug": "satyakama",
+      "name": "Satyakama Jabala",
+      "ml": "സത്യകാമ ജാബാലൻ",
+      "design": "Young student with round sincere face, warm brown skin, short curls and simple earth-green cloth. Cattle-tending travel state retains same identity and healthy body.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "young student, honest and attentive"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-054",
+      "slug": "jabala",
+      "name": "Jabala",
+      "ml": "ജാബാല",
+      "design": "Adult working mother, strong oval face, warm brown skin, practical braid and faded blue cotton drape. Direct honest gaze; no shame or sexualised poverty framing.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult mother, self-possessed and truthful"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-055",
+      "slug": "gautama-haridrumata",
+      "name": "Gautama Haridrumata",
+      "ml": "ഹാരിദ്രുമത ഗൗതമൻ",
+      "design": "Elder teacher, narrow scholarly face, short grey beard, neat tied hair and pale ochre cloth. Separate identity record from Ahalya's Gautama unless later source research establishes a merger.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "elder teacher, distinct registry entry from Ahalya’s Gautama"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E02"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-056",
+      "slug": "dadhichi",
+      "name": "Dadhichi",
+      "ml": "ദധീചി",
+      "design": "Elder sage, broad compassionate face, long silver-black beard, dark brown skin, rust cloth and simple prayer beads. Healthy living reference only; no exposed skeleton variant.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "elder sage, composed, healthy body"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E03"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-057",
+      "slug": "vritra",
+      "name": "Vritra",
+      "ml": "വൃത്രൻ",
+      "design": "Vast mythic adversary with storm-associated silhouette; exact anthropomorphic/serpentine depiction must follow selected text. Not a duplicate of Vasuki, Shesha or Kaliya.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "vast adversary silhouette; separate from all serpent deities"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E03"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-058",
+      "slug": "sukanya",
+      "name": "Sukanya",
+      "ml": "സുകന്യ",
+      "design": "Adult princess with alert almond eyes, warm brown skin, practical long braid and saffron-green drape. Agency and observation lead poses; no child-marriage styling.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult princess, capable and observant"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-059",
+      "slug": "chyavana",
+      "name": "Chyavana",
+      "ml": "ച്യവനൻ",
+      "design": "Elder sage with long grey beard and lined oval face; rejuvenated adult state preserves eye shape and brow. Both references dignified; age never encoded as monstrosity.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "elder sage then rejuvenated adult, same identity markers"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-060",
+      "slug": "ashvins",
+      "name": "Ashvins",
+      "ml": "അശ്വിനീദേവന്മാർ",
+      "design": "Two adult divine healer twins with related but distinct faces, one longer jaw and one rounder brow, coordinated pale gold cloth. Separate IDs within group reference; no duplicate pasted face.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "two distinct adult divine healer twins"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-061",
+      "slug": "sharyati",
+      "name": "Sharyati",
+      "ml": "ശര്യാതി",
+      "design": "Adult king and Sukanya's father, strong grey-streaked beard, modest bronze crown, russet-and-ivory royal cloth. Concerned negotiator, no celebratory coercion pose.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "father king, contextual role"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E04"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-062",
+      "slug": "ruru",
+      "name": "Ruru",
+      "ml": "രുരു",
+      "design": "Young adult forest-dweller, long warm brown face, wavy tied hair, short beard, moss-and-ochre cloth and a plain staff. Grief to anger to attentive restraint.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "young adult seeker, grief to indiscriminate anger to restraint"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-063",
+      "slug": "pramadvara",
+      "name": "Pramadvara",
+      "ml": "പ്രമദ്വര",
+      "design": "Adult forest heroine with rounded cheeks, thoughtful eyes, black braid and pale plum-and-ivory cloth. Alive and restored states only; no corpse glamour.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult partner, alive/restored state without corpse spectacle"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-064",
+      "slug": "dundubha-sage",
+      "name": "Dundubha / Sahasrapada in selected telling",
+      "ml": "ദുന്ദുഭൻ",
+      "design": "Small nonvenomous brown snake with smooth scales; sage identity is an optional separate elder reference. Never reuse venomous Kaliya hood design. Exact alias to verify.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "nonvenomous snake form then sage identity; distinct from Karkotaka"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-065",
+      "slug": "divine-messenger",
+      "name": "Divine messenger, Ruru story",
+      "ml": "ദിവ്യദൂതൻ",
+      "design": "Adult non-specific envoy, calm and androgynous presentation, warm brown skin, unadorned ivory cloth and soft light. No invented deity name or European angel wings.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult non-specific envoy in restoration scene"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E05"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-066",
+      "slug": "astika",
+      "name": "Astika",
+      "ml": "ആസ്തീകൻ",
+      "design": "Young adult sage with composed square-oval face, short dark beard, tied hair and pale ochre drape. Open hands and clear speaking posture, no weapons.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "young adult sage, composed and articulate"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-067",
+      "slug": "janamejaya",
+      "name": "Janamejaya",
+      "ml": "ജനമേജയൻ",
+      "design": "Adult king with tired eyes, firm jaw, black beard, bronze crown and red-white ritual cloth. Grief, anger and listening states all needed.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult king, grief-driven anger to restraint"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-068",
+      "slug": "takshaka",
+      "name": "Takshaka",
+      "ml": "തക്ഷകൻ",
+      "design": "Serpent king with dark emerald-brown scales and restrained royal hood motif; selected serpent/human forms planned separately. Distinct from Kaliya, Vasuki and harmless Dundubha.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "serpent king, threatened state"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-069",
+      "slug": "parikshit",
+      "name": "Parikshit",
+      "ml": "പരീക്ഷിത്ത്",
+      "design": "Provisional adult king with youthful long face, brown skin, modest gold crown and blue-white cloth. Narration-only in current E06; unborn/child references require separate briefs if added.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "father mentioned only; new design only if later flashback needed"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E06"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-070",
+      "slug": "naranath-bhranthan",
+      "name": "Naranath Bhranthan",
+      "ml": "നാറാണത്തുഭ്രാന്തൻ",
+      "design": "Adult Kerala wandering thinker, lean healthy build, dark brown skin, unruly but natural hair and beard, worn unbleached cotton mundu and shoulder cloth. Thoughtful humour, no clinical caricature.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult wandering thinker, practical worn cotton, healthy anatomy, no mental-illness caricature"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-071",
+      "slug": "kerala-villagers",
+      "name": "Kerala village observers",
+      "ml": "കേരളത്തിലെ ഗ്രാമവാസികൾ",
+      "design": "Diverse adult local observers with varied ages and face shapes, practical unbleached cotton and restrained period jewellery. Curiosity rather than a mocking mob; regional-era choices remain proposed.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "diverse adults as observers, not mocking mob"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E07"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-072",
+      "slug": "kannappa",
+      "name": "Kannappa Nayanar",
+      "ml": "കണ്ണപ്പനായനാർ",
+      "design": "Adult hunter devotee, strong warm brown face, tied coarse curls, practical brown-green forest cloth, water vessel and simple flowers. Both eyes intact in every planned image.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult hunter/devotee, practical forest clothing, dignity and warmth"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E08"
+      ],
+      "namespace": "writing-expansion"
+    },
+    {
+      "id": "EXP-073",
+      "slug": "temple-priest-kannappa",
+      "name": "Priest in Kannappa tradition",
+      "ml": "കണ്ണപ്പകഥയിലെ പുരോഹിതൻ",
+      "design": "Adult temple priest, calm long face, tied dark hair, simple ivory dhoti and modest ritual marks. Puzzlement to respect, never a sneering institutional villain.",
+      "seasons": [
+        8
+      ],
+      "variants": [
+        "adult priest witness, puzzled to respectful; not a villain"
+      ],
+      "approval": "pending",
+      "review_sheet_files": [],
+      "episode_codes": [
+        "S08E08"
+      ],
+      "namespace": "writing-expansion"
+    }
+  ]
+}

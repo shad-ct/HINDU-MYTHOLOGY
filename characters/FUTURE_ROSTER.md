@@ -1,3 +1,9 @@
+# Expanded writing roster now available
+
+The user has now requested full Seasons 5–8 writing. See [all 227 written identities](ALL_CHARACTERS.md), [added design briefs](SEASONS_05_08.md) and [exact episode appearances](EPISODE_APPEARANCES.md). The earlier provisional list below is historical and is not the active episode-cast specification. New EXP entries remain separate from the background render registry and are not claimed rendered.
+
+---
+
 # Provisional Seasons 5–8 roster
 
 Preserved planning scope; these are not completed designs or verified episode casts. Shared identities already in the current library must be reused. No Season 8 roster exists yet.

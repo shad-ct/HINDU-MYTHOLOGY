@@ -1,19 +1,38 @@
-# S01E10 — backlog
+# S01E10 — work log and production backlog
 
-Created: 2026-12-30T19:09:53+05:30. Current phase: character-first preparation. No episode script or media produced.
+Written package v0.1 recorded at 2026-12-31T01:39:08+05:30. No elapsed authoring duration measured.
 
-| Task | Status | Why / completion evidence |
+| Task | Current state | Why / how / evidence |
 | --- | --- | --- |
-| Preserve release topic and position | Done | അംബയും ശിഖണ്ഡിയും; position 10/12 |
-| Verify source passage and tradition | Pending | Reliable passage references and variant notes |
-| Audit necessary on-screen cast | Pending | Reuse master IDs; supporting names need not all appear |
-| Review required character states | Pending | Reviewed design, age, costume, prop references |
-| Write complete Malayalam script | Pending | Hook, context, decision, payoff and truthful next connection |
-| Prepare directed and clean Google TTS inputs | Pending | Pronunciation test and measured delivery |
-| Plan shot images and animation | Pending | Portrait composition plus economical loop option |
-| Create audio / image / animation assets | Pending | Actual saved files and exact prompts |
-| Write title, description, hashtags and cover prompt | Pending | Malayalam audience copy, no misleading claim |
-| Review and export | Pending | Actual duration, continuity, subtitles and audio balance |
-| Publish in order | Pending | User launch plan and final approved video |
+| Preserve or propose topic | Written | അംബയും ശിഖണ്ഡിയും; position 10 in season 1 |
+| Define story, world, consequence | Written draft | STORY.md; original editorial staging |
+| Write complete Malayalam narration | Written draft | SCRIPT.md; six linked scenes, one narrator |
+| Prepare AI Studio copy text and expressions | Written draft | AUDIO.md plus clean block in AUDIO_CLEAN.md |
+| Map scene cast and states | Written draft | CAST.md; stable CH/EXP IDs and per-shot links |
+| Specify stills, motion, cover and metadata | Written draft | VISUALS, ANIMATION, SHOT_LIST, CAPTIONS and PUBLISHING |
+| Verify named source passages | Partial / pending | SOURCES.md states exactly what was opened; no inferred verification |
+| Review Malayalam idiom and performance | Pending | Native read-through and name audition |
+| Review existing identities; render missing states | Pending | Parallel character process; no new render triggered here |
+| Audition and generate narration | Pending | User’s AI Studio workflow; record actual voice/settings and duration |
+| Retime storyboard and captions | Pending | Depends on real narration, no fabricated timings |
+| Generate and inspect episode stills/animation | Pending | Approved references plus prompts, anatomy/continuity pass |
+| Assemble and quality-check final video | Pending | Phone readability, audio mix, source consistency |
+| Approve and publish | Pending | No date, upload or approval inferred |
 
-Work entry: created this scope/backlog with local Python and the preserved roadmap to keep the whole series visible while developing characters. No elapsed duration measured. Next work depends on character review and research. No upload or publication was attempted.
+## Work and decision log
+
+1. Latest user instruction opened writing in parallel with ongoing image generation; earlier character-first writing hold superseded.
+2. Authored the six narrative beats and English production staging; preserved original episode order for Seasons 1–5 and proposed later lists visibly.
+3. Generated linked Markdown from authored data using local Python 3; generation means document rendering only.
+4. Sources were mapped with actual read/search/failed-fetch states; source-dependent revisions stay open.
+5. Structural links, six-shot coverage, cast IDs and source archive integrity are checked in the writing validation report. This is not a claim of native-language or theological approval.
+
+## Next action and dependency
+
+Self-immolation is not depicted. Shikhandi is a man in the war period. Do not suggest his body or identity is a moral failing. Parashurama and Sthuna subplots stay outside this short’s on-screen scope.
+
+First resolve this source issue and the read-aloud review. Then select the earliest missing state reference, test narration and make a pilot. Do not book publication before pilot throughput is known.
+
+## Tools and timeline
+
+Original writing; rg and filesystem reads for supplied drafts; web search/open for source leads; Python 3 for repeatable Markdown rendering and structural validation; Git for local checkpoints. No audio/image/video model called by this workflow. Estimates are relative planning only; elapsed work and future dates are not fabricated.

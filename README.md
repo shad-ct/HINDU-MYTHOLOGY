@@ -1,61 +1,36 @@
 # കഥാനേരം — Hindu mythology production library
 
-**Current phase: character design and visual review.** The full series rewrite and episode scripts are queued after character review, following the user's latest instruction. No episode is marked production-ready.
+**Current phase: complete series writing alongside background character rendering. Eight seasons, 80 episode draft packages.** No script is finalised or marked production-ready.
 
-## Open these first
+- [Series story and production bible](planning/SERIES_BIBLE.md) — how the whole series flows and what each season does.
+- [All 80 episode packages](planning/WRITING_DASHBOARD.md) — scripts, cast, source questions and production documents.
+- [AI Studio audio copy index](planning/AUDIO_INDEX.md) — Malayalam narration with expressions, plus clean copy blocks.
+- [Combined character master](characters/ALL_CHARACTERS.md) — all 227 current written identity records and preview links.
+- [Characters by season and episode](characters/EPISODE_APPEARANCES.md) — exact planned on-screen roles versus contextual mentions.
+- [Project backlog and work log](BACKLOG.md) — completed writing, ongoing work, reasons, tools and next tasks.
+- [Research and revision queue](planning/WRITING_RESEARCH.md) — actual checking level and unresolved traditions.
 
-- [Searchable offline character gallery](characters/REVIEW.html) — filter by name, season and rendered status; opens full-size saved sheets.
-- [Live render progress](planning/CHARACTER_RENDER_PROGRESS.md) — the full 154-subject image-generation queue and per-subject execution history.
-
-- [Character review gallery](characters/REVIEW.md) — actual images as they become available.
-- [Complete character library](characters/README.md) — 154 unique Seasons 1–4 subjects, each with an individual proposed look, state plan, angles, emotions and generation prompts.
-- [Project backlog and work log](BACKLOG.md) — completed work, open tasks, tools and timing.
-- [Theme and production decisions](planning/DECISIONS.md) — realistic cinematic direction, palette, language and review gates.
-- [Research and correction ledger](planning/RESEARCH.md) — checked claims, source limits and unresolved traditions.
-- [Google AI Studio and release plan](planning/AUDIO_AND_RELEASE.md) — voice audition and relative schedule.
-
-## Season navigation
-
-| Season | Subject | Episodes | Current state |
+| Season | Subject | Episodes | Writing status |
 | --- | --- | --- | --- |
-| [01](seasons/season-01/README.md) | മഹാഭാരതം | 12 | Character preparation; scripts pending |
-| [02](seasons/season-02/README.md) | ശിവകഥകൾ | 8 | Roadmap recovered from 02.md; scripts pending |
-| [03](seasons/season-03/README.md) | കൃഷ്ണകഥകൾ | 8 | Character preparation; scripts pending |
-| [04](seasons/season-04/README.md) | രാമായണം | 17 | Character preparation; scripts pending |
+| [01](seasons/season-01/README.md) | മഹാഭാരതം | 12 | Complete draft packages; review open |
+| [02](seasons/season-02/README.md) | ശിവകഥകൾ | 8 | Complete draft packages; review open |
+| [03](seasons/season-03/README.md) | കൃഷ്ണകഥകൾ | 8 | Complete draft packages; review open |
+| [04](seasons/season-04/README.md) | രാമായണം | 17 | Complete draft packages; review open |
+| [05](seasons/season-05/README.md) | ദേവീകഥകൾ | 8 | Supplied topic list expanded into drafts |
+| [06](seasons/season-06/README.md) | ഗണേശനും കാർത്തികേയനും | 9 | Newly proposed episode list and drafts |
+| [07](seasons/season-07/README.md) | വിഷ്ണുകഥകൾ | 10 | Newly proposed episode list and drafts |
+| [08](seasons/season-08/README.md) | ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും | 8 | Newly proposed episode list and drafts |
 
-The episode release sequence is preserved. It is an anthology sequence where applicable, not a continuous historical chronology. The original notes remain at the root for comparison and are also preserved in [archive/originals](archive/originals/MANIFEST.json), with SHA-256 checksums. These older notes are not the newly rewritten production canon.
+Every episode has a story/world treatment, complete Malayalam script, AI Studio expression sheet, clean narration, scene cast and states, shot list, image prompts, animation directions, caption text, thumbnail/publishing copy, source record and backlog. Open an episode README for navigation. Audio and shot timings are estimates until an actual voice is recorded.
 
-## Reading the statuses
+## Character images continue separately
 
-**Written specification** means a document exists. **Generated draft** means an actual rendered image exists. **Inspected** records visible strengths and defects. **Approved** requires an explicit user decision. Missing images and missing state variants stay pending; no prompt or empty folder is passed off as an asset.
+[Offline review gallery](characters/REVIEW.html) · [Live render progress](planning/CHARACTER_RENDER_PROGRESS.md) · [Original 154-subject master](characters/README.md) · [Additional written cast](characters/SEASONS_05_08.md)
 
-Character production documents are English, with Malayalam display names. Audience-facing episode scripts, dialogue, titles and descriptions will be Malayalam. The intended audience is primarily Malayalam-speaking adults/general viewers in the Middle East. All episodes are designed for vertical 9:16 delivery.
+The existing render workflow keeps its own registry and logs. Seventy-three additional writing records use separate EXP IDs; they have written specifications and no images generated by this task. Existing image sheets do not imply approval of every age, outfit, pose or divine form required by a script.
 
-## Structure
+The user’s latest instruction supersedes the earlier hold on writing until character review. Writing now proceeds in parallel. Source, language, visual and voice review remain necessary before final production. The original notes remain intact at the root and in [archive/originals](archive/originals/MANIFEST.json); older prose is reference material, not automatically the revised canon.
 
-```text
-characters/
-  README.md                 complete master descriptions and links
-  REVIEW.md                 rendered-image review gallery
-  registry.json             stable IDs, aliases, scope and image paths
-  FUTURE_ROSTER.md           provisional later-season names
-  <character>/
-    DESIGN.md               individual look, continuity and asset status
-    TURNAROUND.md           six-view specification
-    EXPRESSIONS.md          eight core + four optional studies
-    PROMPTS.md              portrait, sheet, states, props and motion prompts
-    BACKLOG.md              task status, rationale, tools and work log
-    SOURCE_DRAFT.md          original design appendix where available
-    previews/               actual versioned renders, prompts and generation logs
-seasons/season-01..04/
-  README.md                 ordered season plan and character links
-  BACKLOG.md                season tasks and work log
-  episodes/episode-XX/       episode scope and backlog; scripts pending review
-planning/                   decisions, research, audio and schedule
-archive/originals/          preserved source files and checksums
-tools/                      repeatable document builder and validation
-```
+English production directions; Malayalam audience copy and expression notes; portrait 9:16 videos for a general/adult audience. The original 45–55 second aim may be extended below two minutes where needed. No episode audio, video, thumbnail or publishing action is claimed complete.
 
-## Review method
-
-Start with rendered character sheets. Give changes as: **character → feature → desired change**. Feedback can approve a visual direction without approving every face or state. Revisions receive new filenames; an older image is retained. Full angle, expression, prop and age-state coverage follows the identity review. Episode writing then uses the reviewed library.
+[Writing validation](planning/WRITING_VALIDATION.md) · [Production decisions](planning/DECISIONS.md) · [Audio/release plan](planning/AUDIO_AND_RELEASE.md) · [Document tools](tools/README.md)

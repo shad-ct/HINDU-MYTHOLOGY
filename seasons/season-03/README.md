@@ -1,66 +1,30 @@
-# Season 03 — കൃഷ്ണന്റെ അറിയാത്ത കഥകൾ
+# Season 03 — കൃഷ്ണകഥകൾ
 
-**Phase:** character preparation; narrative rewrite pending review. **Episodes:** 8.
+**8 complete written episode packages, editorial draft v0.1.** Source checking, native Malayalam review, asset approval, audio and video production remain open.
 
-[Series](../../README.md) · [Season backlog](BACKLOG.md) · [Character gallery](../../characters/REVIEW.md)
+[Series bible](../../planning/SERIES_BIBLE.md) · [Backlog](BACKLOG.md) · [Story bible](STORY_BIBLE.md) · [Season cast](CAST.md) · [Audio index](AUDIO_INDEX.md)
 
-Childhood wonder and protection develop into separation, kingship and friendship. Infant, pastoral and adult Krishna require linked yet distinct age-state references.
+## Narrative flow
 
-## Preserved release order
+Infant protection → pastoral rescue → communal shelter → departure → sustained longing → a later adult rescue mission → public conflict → private friendship. Mark infant, boy, adolescent, Mathura and Dwaraka states separately.
 
-| Episode | Topic | State |
-| --- | --- | --- |
-| 01 | [പൂതനാവധം](episodes/episode-01/README.md) | Planning only; script pending |
-| 02 | [കാലിയമർദ്ദനം](episodes/episode-02/README.md) | Planning only; script pending |
-| 03 | [ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ](episodes/episode-03/README.md) | Planning only; script pending |
-| 04 | [അക്രൂരന്റെ യാത്ര](episodes/episode-04/README.md) | Planning only; script pending |
-| 05 | [ഉദ്ധവനും ഗോപികമാരും](episodes/episode-05/README.md) | Planning only; script pending |
-| 06 | [നരകാസുരവധം](episodes/episode-06/README.md) | Planning only; script pending |
-| 07 | [ശിശുപാലവധം](episodes/episode-07/README.md) | Planning only; script pending |
-| 08 | [കുചേലനും കൃഷ്ണനും](episodes/episode-08/README.md) | Planning only; script pending |
+## Episode packages
 
-## Planned source-roster character library
+| Episode | Topic | Main story / production choice | Script | Audio |
+| --- | --- | --- | --- | --- |
+| S03E01 | [പൂതനാവധം](episodes/episode-01/README.md) | A threatening disguise fails against infant Krishna; retain the Bhagavata’s surprising grace ending without implying harmful intent is harmless. | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
+| S03E02 | [കാലിയമർദ്ദനം](episodes/episode-02/README.md) | The confrontation ends in mercy and departure, not a serpent kill. Put the river and frightened community alongside the iconic dance. | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
+| S03E03 | [ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ](episodes/episode-03/README.md) | Krishna redirects a ritual, Indra retaliates, and shelter defeats coercive pride. Families and cattle remain the emotional centre of the spectacle. | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
+| S03E04 | [അക്രൂരന്റെ യാത്ര](episodes/episode-04/README.md) | Akrura’s devotion coexists with the village’s grief and Kamsa’s hostile summons. His river vision reveals identity without resolving the separation. | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
+| S03E05 | [ഉദ്ധവനും ഗോപികമാരും](episodes/episode-05/README.md) | The messenger discovers the depth of the community’s devotion. Do not claim his message instantly cures the grief or import every later Radha-centred retelling. | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
+| S03E06 | [നരകാസുരവധം](episodes/episode-06/README.md) | The battle’s payoff is liberation of captives. Use Bhagavata 10.59, where Krishna delivers the fatal blow while Satyabhama accompanies him. | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
+| S03E07 | [ശിശുപാലവധം](episodes/episode-07/README.md) | A public honouring at the Rajasuya triggers the final confrontation. The promise to Shishupala’s mother gives context; do not fabricate an audible hundred-offence tally. | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
+| S03E08 | [കുചേലനും കൃഷ്ണനും](episodes/episode-08/README.md) | Friendship survives unequal circumstances; Sudama does not ask directly for wealth. End with gratitude and affection rather than a promise that devotion always brings riches. | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
 
-This is the source inventory, not a final on-screen cast. Resolve required scenes and background/flashback roles during the episode rewrite. Characters shared with another season reuse the same ID and face.
+## Character scope
 
-- [ഇന്ദ്രൻ — Indra](../../characters/indra/DESIGN.md) · CH-007
-- [യുധിഷ്ഠിരൻ — Yudhishthira](../../characters/yudhishthira/DESIGN.md) · CH-017
-- [ഭീഷ്മർ — Bhishma](../../characters/bhishma/DESIGN.md) · CH-026
-- [കൃഷ്ണൻ — Krishna](../../characters/krishna/DESIGN.md) · CH-079
-- [ബലരാമൻ — Balarama](../../characters/balarama/DESIGN.md) · CH-080
-- [നന്ദഗോപൻ — Nanda](../../characters/nanda/DESIGN.md) · CH-081
-- [യശോദ — Yashoda](../../characters/yashoda/DESIGN.md) · CH-082
-- [കംസൻ — Kamsa](../../characters/kamsa/DESIGN.md) · CH-083
-- [ദേവകി — Devaki](../../characters/devaki/DESIGN.md) · CH-084
-- [വസുദേവൻ — Vasudeva](../../characters/vasudeva/DESIGN.md) · CH-085
-- [പൂതന — Putana](../../characters/putana/DESIGN.md) · CH-086
-- [കാളിയൻ — Kaliya](../../characters/kaliya/DESIGN.md) · CH-087
-- [നാഗപത്നിമാർ — Kaliya's wives (Naga queens)](../../characters/kaliya-s-wives-naga-queens/DESIGN.md) · CH-088
-- [ഗരുഡൻ — Garuda](../../characters/garuda/DESIGN.md) · CH-089
-- [വൃന്ദാവനത്തിലെ ഗോപബാലന്മാർ — Cowherd boys of Vrindavan](../../characters/cowherd-boys-of-vrindavan/DESIGN.md) · CH-090
-- [അക്രൂരൻ — Akrura](../../characters/akrura/DESIGN.md) · CH-091
-- [ഉദ്ധവൻ — Uddhava](../../characters/uddhava/DESIGN.md) · CH-092
-- [രാധ — ഭക്തിപാരമ്പര്യം — Radha (devotional tradition)](../../characters/radha-devotional-tradition/DESIGN.md) · CH-093
-- [വൃന്ദാവനത്തിലെ ഗോപികമാർ — Gopis of Vrindavan](../../characters/gopis-of-vrindavan/DESIGN.md) · CH-094
-- [രോഹിണി — Rohini](../../characters/rohini/DESIGN.md) · CH-095
-- [നരകാസുരൻ — Narakasura](../../characters/narakasura/DESIGN.md) · CH-096
-- [സത്യഭാമ — Satyabhama](../../characters/satyabhama/DESIGN.md) · CH-097
-- [ഭൂദേവി — Bhudevi](../../characters/bhudevi/DESIGN.md) · CH-098
-- [മുരൻ — Mura](../../characters/mura/DESIGN.md) · CH-099
-- [അദിതി — Aditi](../../characters/aditi/DESIGN.md) · CH-100
-- [തടവിലായ രാജകുമാരിമാർ — The imprisoned princesses (collective character group)](../../characters/the-imprisoned-princesses-collective-character-group/DESIGN.md) · CH-101
-- [ശിശുപാലൻ — Shishupala](../../characters/shishupala/DESIGN.md) · CH-102
-- [ശ്രുതശ്രവസ് — Shrutashrava](../../characters/shrutashrava/DESIGN.md) · CH-103
-- [ദമഘോഷൻ — King Damaghosha](../../characters/king-damaghosha/DESIGN.md) · CH-104
-- [കുചേലൻ / സുദാമാവ് — Sudama](../../characters/sudama/DESIGN.md) · CH-105
-- [കുചേലന്റെ ഭാര്യ — Sudama's wife](../../characters/sudama-s-wife/DESIGN.md) · CH-106
-- [സാന്ദീപനിമുനി — Sage Sandipani](../../characters/sage-sandipani/DESIGN.md) · CH-107
-- [രുക്മിണി — Rukmini](../../characters/rukmini/DESIGN.md) · CH-108
+27 cast records including optional/context mentions; [CAST.md](CAST.md) distinguishes exact episode roles. Reuse existing CH identities across seasons; added EXP identities are separately tracked without changing the background render queue.
 
-## Production and release
+## Release proposal
 
-English production directions; Malayalam audience copy; realistic cinematic portrait videos. Season 1 proposal: three episodes/week for four weeks, with daily release available once all twelve are completed. Later-season cadence follows pilot throughput. See the [series schedule](../../planning/AUDIO_AND_RELEASE.md). No dates or upload slots booked.
-
-## Source and correction status
-
-Original input: [season3.md](../../archive/originals/season3.md). Season 2's dedicated original file is empty; its order was recovered from 02.md. Read the [research ledger](../../planning/RESEARCH.md). Earlier claims and popular retellings are not silently adopted as verified fact.
+At three releases/week, this season occupies about 3 weeks. This is a scheduling proposal, not booked publication. Script/voice/source and media approvals must precede any launch. No exact dates selected.

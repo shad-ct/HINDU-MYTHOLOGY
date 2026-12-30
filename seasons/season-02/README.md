@@ -1,62 +1,30 @@
 # Season 02 — ശിവന്റെ അത്ഭുതകഥകൾ
 
-**Phase:** character preparation; narrative rewrite pending review. **Episodes:** 8.
+**8 complete written episode packages, editorial draft v0.1.** Source checking, native Malayalam review, asset approval, audio and video production remain open.
 
-[Series](../../README.md) · [Season backlog](BACKLOG.md) · [Character gallery](../../characters/REVIEW.md)
+[Series bible](../../planning/SERIES_BIBLE.md) · [Backlog](BACKLOG.md) · [Story bible](STORY_BIBLE.md) · [Season cast](CAST.md) · [Audio index](AUDIO_INDEX.md)
 
-A Shaiva collection about devotion, dangerous boons, cosmic intervention and moral consequences. Verify the version of each Puranic story before scripting.
+## Narrative flow
 
-## Preserved release order
+Devotion before death → misuse of a boon → accepting cosmic danger → moderating a river → humility in combat → pride at Kailasa → repentance → the cost of deception. Stories are an anthology of different textual traditions.
 
-| Episode | Topic | State |
-| --- | --- | --- |
-| 01 | [മാർക്കണ്ഡേയൻ](episodes/episode-01/README.md) | Planning only; script pending |
-| 02 | [വൃകാസുരൻ](episodes/episode-02/README.md) | Planning only; script pending |
-| 03 | [നീലകണ്ഠൻ](episodes/episode-03/README.md) | Planning only; script pending |
-| 04 | [ഗംഗാവതരണം](episodes/episode-04/README.md) | Planning only; script pending |
-| 05 | [കിരാതാർജുനീയം](episodes/episode-05/README.md) | Planning only; script pending |
-| 06 | [രാവണനും കൈലാസവും](episodes/episode-06/README.md) | Planning only; script pending |
-| 07 | [അന്ധകാസുരൻ](episodes/episode-07/README.md) | Planning only; script pending |
-| 08 | [ജലന്ധരൻ](episodes/episode-08/README.md) | Planning only; script pending |
+## Episode packages
 
-## Planned source-roster character library
+| Episode | Topic | Main story / production choice | Script | Audio |
+| --- | --- | --- | --- | --- |
+| S02E01 | [മാർക്കണ്ഡേയൻ](episodes/episode-01/README.md) | An explicitly labelled Shaiva devotional account centres a young devotee confronting the foretold end of his life. Divine protection is a narrative event, not a guarantee about real illness or death. | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
+| S02E02 | [വൃകാസുരൻ](episodes/episode-02/README.md) | Use Bhagavata 10.88: Vishnu appears as a young brahmachari and provokes a self-test. This is not the Mohini dance story. | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
+| S02E03 | [നീലകണ്ഠൻ](episodes/episode-03/README.md) | The churning first yields danger rather than reward; Shiva accepts the poison for others’ sake. Use Bhagavata 8.7 and avoid silently importing the throat-grasping variant. | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
+| S02E04 | [ഗംഗാവതരണം](episodes/episode-04/README.md) | Bhagiratha’s sustained effort brings the river, but its force must be moderated. Use a selected Ramayana descent account rather than a collage of every Jahnu and Sagara variant. | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
+| S02E05 | [കിരാതാർജുനീയം](episodes/episode-05/README.md) | Arjuna’s pursuit of an exceptional weapon leads to an encounter with Shiva as a hunter. Show recognition and restraint rather than the suggestion that any weapon can be casually used. | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
+| S02E06 | [രാവണനും കൈലാസവും](episodes/episode-06/README.md) | Ravana’s attempt to move the mountain turns pride into helplessness and supplication. Do not quote or reconstruct a musical Shiva Tandava performance. | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
+| S02E07 | [അന്ധകാസുരൻ](episodes/episode-07/README.md) | Select Shiva Purana’s repentance and gana-status ending. Do not merge in an unverified blood-replication choreography or portray blindness as evil. | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
+| S02E08 | [ജലന്ധരൻ](episodes/episode-08/README.md) | Acknowledge the ethical cost of Vishnu’s deception of Vrinda while recounting Jalandhara’s defeat. Avoid treating a woman’s violated trust as a clever celebratory trick. | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
 
-This is the source inventory, not a final on-screen cast. Resolve required scenes and background/flashback roles during the episode rewrite. Characters shared with another season reuse the same ID and face.
+## Character scope
 
-- [അർജുനൻ — Arjuna](../../characters/arjuna/DESIGN.md) · CH-003
-- [ഗംഗാദേവി — Ganga](../../characters/ganga/DESIGN.md) · CH-028
-- [യമധർമ്മൻ — Yama](../../characters/yama/DESIGN.md) · CH-044
-- [നാരദമുനി — Narada](../../characters/narada/DESIGN.md) · CH-047
-- [മൂകാസുരൻ — Muka](../../characters/muka/DESIGN.md) · CH-054
-- [ശിവൻ — Shiva](../../characters/shiva/DESIGN.md) · CH-055
-- [പാർവതി — Parvati](../../characters/parvati/DESIGN.md) · CH-056
-- [മാർക്കണ്ഡേയൻ — Markandeya](../../characters/markandeya/DESIGN.md) · CH-057
-- [മൃകണ്ഡുമുനി — Sage Mrikandu](../../characters/sage-mrikandu/DESIGN.md) · CH-058
-- [മരുദ്വതി — Marudvati](../../characters/marudvati/DESIGN.md) · CH-059
-- [വൃകാസുരൻ — Vrikasura](../../characters/vrikasura/DESIGN.md) · CH-060
-- [വിഷ്ണു — Vishnu](../../characters/vishnu/DESIGN.md) · CH-061
-- [ദേവഗണം — Devas](../../characters/devas/DESIGN.md) · CH-062
-- [അസുരഗണം — Asuras](../../characters/asuras/DESIGN.md) · CH-063
-- [വാസുകി — Vasuki](../../characters/vasuki/DESIGN.md) · CH-064
-- [മന്ദരപർവ്വതം — Mandara Mountain](../../characters/mandara-mountain/DESIGN.md) · CH-065
-- [ഭഗീരഥൻ — Bhagiratha](../../characters/bhagiratha/DESIGN.md) · CH-066
-- [സഗരൻ — King Sagara](../../characters/king-sagara/DESIGN.md) · CH-067
-- [സഗരപുത്രന്മാർ — Sagara's sons](../../characters/sagara-s-sons/DESIGN.md) · CH-068
-- [കപിലമുനി — Sage Kapila](../../characters/sage-kapila/DESIGN.md) · CH-069
-- [രാവണൻ — Ravana](../../characters/ravana/DESIGN.md) · CH-070
-- [നന്ദി — Nandi](../../characters/nandi/DESIGN.md) · CH-071
-- [അന്ധകാസുരൻ — Andhakasura](../../characters/andhakasura/DESIGN.md) · CH-072
-- [ഹിരണ്യാക്ഷൻ — Hiranyaksha](../../characters/hiranyaksha/DESIGN.md) · CH-073
-- [ബ്രഹ്മാവ് — Brahma](../../characters/brahma/DESIGN.md) · CH-074
-- [ജലന്ധരൻ — Jalandhara](../../characters/jalandhara/DESIGN.md) · CH-075
-- [വൃന്ദ — Vrinda](../../characters/vrinda/DESIGN.md) · CH-076
-- [കാലനേമി — Kalanemi](../../characters/kalanemi/DESIGN.md) · CH-077
-- [സമുദ്രദേവൻ — Samudra Deva](../../characters/samudra-deva/DESIGN.md) · CH-078
+24 cast records including optional/context mentions; [CAST.md](CAST.md) distinguishes exact episode roles. Reuse existing CH identities across seasons; added EXP identities are separately tracked without changing the background render queue.
 
-## Production and release
+## Release proposal
 
-English production directions; Malayalam audience copy; realistic cinematic portrait videos. Season 1 proposal: three episodes/week for four weeks, with daily release available once all twelve are completed. Later-season cadence follows pilot throughput. See the [series schedule](../../planning/AUDIO_AND_RELEASE.md). No dates or upload slots booked.
-
-## Source and correction status
-
-Original input: [02.md](../../archive/originals/02.md). Season 2's dedicated original file is empty; its order was recovered from 02.md. Read the [research ledger](../../planning/RESEARCH.md). Earlier claims and popular retellings are not silently adopted as verified fact.
+At three releases/week, this season occupies about 3 weeks. This is a scheduling proposal, not booked publication. Script/voice/source and media approvals must precede any launch. No exact dates selected.

@@ -1,71 +1,63 @@
 # Series work log and backlog
 
-## Active correction — render the whole roster
+**Active scope: eight seasons, 80 complete written draft packages, while character images continue in the background.** The latest user instruction explicitly expanded beyond Seasons 1–4 and requested Malayalam AI Studio text with expressions for every episode. The older character-first writing hold is superseded; no final source, language, asset or publication approval is inferred.
 
-The user explicitly rejected stopping at eight previews. The current task is to generate actual previews for the other 146 subjects and reach 154/154 rendered coverage without another approval checkpoint. Each gets an independent built-in imagegen call, saved image, exact prompt, generation event and updated asset status. Existing eight images remain intact. Live coverage and execution timestamps: [render progress](planning/CHARACTER_RENDER_PROGRESS.md). Written briefs alone do not count as rendered characters.
+[Writing dashboard](planning/WRITING_DASHBOARD.md) · [Audio copy index](planning/AUDIO_INDEX.md) · [Source queue](planning/WRITING_RESEARCH.md) · [Image progress](planning/CHARACTER_RENDER_PROGRESS.md) · [Earlier project log](planning/history/BACKLOG_PRE_WRITING.md)
 
-## Status
+## What has been written
 
-Character-first preparation is active. All 154 current-roster subjects have draft written design packages. Actual render counts are reported in [characters/REVIEW.md](characters/REVIEW.md); the complete image set, all variants and user approvals remain open. Scripts and final videos have not been produced.
+| Area | Current state | Evidence |
+| --- | --- | --- |
+| Whole series identity and flow | Drafted for all eight roadmap seasons | planning/SERIES_BIBLE.md |
+| Season folders, story bibles and cast indexes | Eight complete draft sets | seasons/season-01 through season-08 |
+| Episode story, world and script | 80 original six-scene editorial drafts | Per-episode STORY.md and SCRIPT.md |
+| Malayalam audio copy and expressions | 80 expressive sheets plus 80 clean narration copies | Per-episode AUDIO.md / AUDIO_CLEAN.md |
+| Scene casts and state variants | 480 shot assignments, plus optional/context roles | CAST.md, SHOT_LIST.md, all-series appearances |
+| Episode still/motion directions | Six linked image and motion specifications per episode | VISUALS.md and ANIMATION.md |
+| Captions, title, description, hashtags, cover | Drafted for every episode | CAPTIONS.md and PUBLISHING.md |
+| Additional characters | 73 individual/group written profiles and prompt/state plans | Separate EXPANSION_REGISTRY.json and SEASONS_05_08.md |
+| Source and review tracking | Actual retrieval levels and specific unresolved issue per episode | SOURCES.md and WRITING_RESEARCH.md |
+| Structural verification | Recorded separately with limits | planning/WRITING_VALIDATION.md |
+| Local version tracking | Baseline exists; writing checkpoint committed after checks | Git log; background render changes kept out of writing commit |
 
-## Decisions to carry forward
+“Written” means a concrete reviewable draft exists. It does not mean every verse is checked, every Malayalam phrase is performance-approved, or the video/audio/media exists.
 
-Preserve the four seasons and existing episode order; rewrite and correct rather than treating earlier prose as verified. Realistic cinematic Indian mythology; portrait 9:16. English production directions, Malayalam audience copy. Google AI Studio TTS. General/adult audience primarily in the Middle East. Character review comes before new scripts. Original files stay intact.
+## Work log and rationale
 
-## Work log — 2026-12-30
-
-| Step | What / why | How / tools | Result |
+| Work | Why | How / tools | Result |
 | --- | --- | --- | --- |
-| Inspect | Understand source scope before asking preferences | Shell, rg, local Markdown reads | Eight source files; Season 2 file empty; roadmap in 02.md |
-| Clarify | Resolve duration, audience, style, assets and sequencing | User conversation | Character-first scope, realistic direction, TTS preference and portrait output established |
-| Preserve | Keep original material recoverable | Python 3, shutil, SHA-256 | archive/originals plus byte manifest; originals untouched |
-| Research | Identify visual and narrative risks before locking designs | Web search and source reads | Museum iconography, selected Ekalavya/Vrikasura/Ahalya checks, Google TTS docs; research ledger created |
-| Reconcile | Avoid repeated faces and name collisions | Explicit alias map and registry parse | 154 unique current subjects; provisional later roster preserved separately |
-| Draft | Create reviewable briefs for the whole current cast | Character-specific design seeds, Python document builder | Design, angles, expressions, prompts and backlog per subject; imported old designs clearly marked |
-| Generate | Establish a concrete realism proposal for review | Built-in imagegen, one subject per sheet | Actual outputs saved in their own preview folders; incomplete subjects explicitly pending |
-| Organise | Preserve season order without prematurely writing scripts | Local linked Markdown | Four season indexes and 45 episode planning/backlog folders |
-| Verify | Check completeness, links, archive integrity and honest asset status | Local validation script | Results recorded in planning/VALIDATION.md |
+| Inspect existing folders and original notes | Recover actual order and avoid destroying ongoing render work | rg, shell reads, registry inspection | 45 planning-only episode folders and four original season references identified; Season 2 recovered from 02.md |
+| Open narrative writing | Latest instruction requested scripts now, parallel to images | Explicit user scope change recorded in decisions | Earlier waiting dependency removed for writing only |
+| Extend to all roadmap seasons | User clarified that Seasons 1–4 were references, not the full requested scope | Original eight-season roadmap; supplied Season 5 topics; new editorial selection for 6–8 | 80 episodes across 8 seasons |
+| Author narrative beats and Malayalam voice-over | Replace empty scope pages with usable material | Authored per-season Python data, six unique narration/staging beats each | 480 concrete scenes with outcomes and next-story invitations |
+| Research source-sensitive distinctions | Avoid unlabelled tradition mixtures | Web search/open and existing ledger | Vrikasura, Andhaka, Vrinda, Sahadeva proposer and regional provenance decisions; failed frame fetches kept pending |
+| Add expanded cast without queue collision | Background images still write original registry | Separate EXP namespace, individual look seeds, per-episode references | 73 new written entries; zero new media generation from writing task |
+| Render Markdown and indexes | Keep script, clean audio, prompts and cast links consistent | tools/build_episode_packages.py, Python 3, UTF-8 Markdown | Twelve specialist files plus README per episode, season and series navigation |
+| Validate and checkpoint | Make the change inspectable and recoverable | tools/validate_episode_packages.py, archive hashes, Git path-scoped staging | Validation report and separate writing commit |
 
-The initial archive command used an unavailable `python` executable and made no copies. It was immediately rerun successfully with `python3`; no source content changed.
+The writing session began on 2026-12-30 local time and continued into 2026-12-31. Package timestamps are actual document-render times in WRITING_MANIFEST.json. No active writing duration was measured; the date span is not a claim of continuous work hours. Original draft and archive bytes remain preserved.
 
-## Task backlog
+## Open work, in production order
 
-| ID | Task | Status | Dependency / completion evidence |
+| ID | Task | State | Dependency / exit evidence |
 | --- | --- | --- | --- |
-| SERIES-001 | Preserve original sources and checksums | Done | Manifest integrity check |
-| SERIES-002 | Define theme, language and production rules | Drafted | User may revise with character feedback |
-| CHAR-001 | Reconcile Seasons 1–4 roster | Done as source inventory | Episode on-screen audit still needed |
-| CHAR-002 | Write all current-roster design packages | Drafted | 154 individual entries and linked files |
-| CHAR-003 | Render base character review sheets | In progress | Actual files only count; see gallery |
-| CHAR-004 | Inspect anatomy and identity consistency | In progress | Per-render generation logs |
-| CHAR-005 | Record user design decisions | Pending | Explicit feedback, never inferred |
-| CHAR-006 | Finish all missing turns, expressions, props and variants | Pending | Reviewed base identity; per-character asset checks |
-| STORY-001 | Verify selected tradition for every story | Partial | Research ledger; many passage checks remain |
-| STORY-002 | Rewrite series and season narrative guides | Pending | Character review and research |
-| EP-001 | Write 45 full Malayalam scripts and audience metadata | Pending | Character review; episode tasks already tracked |
-| AUDIO-001 | Audition Google AI Studio voices | Pending | Native Malayalam listening test and measured sample |
-| PILOT-001 | Produce one complete vertical episode | Pending | Reviewed characters, script, voice and shot prompts |
-| RELEASE-001 | Select launch date and release time | Pending | Pilot throughput and target audience timezone / analytics |
-| RELEASE-002 | Release Season 1 in preserved order | Proposed 3/week | Four-week season; no uploads scheduled |
+| STORY-001 | Verify every selected source passage and version | Partial/open | Episode SOURCES.md exact claims, edition and checked verses |
+| STORY-002 | Review all eight season selections and transitions | Written draft/open review | S06–S08 lists explicitly proposed; chronology/source shifts checked |
+| LANG-001 | Fluent/native Malayalam read-through and idiom pass | Pending | Corrections logged per episode; no implied approval |
+| LANG-002 | Pronunciation and expression audition | Pending | Actual AI Studio sample with consistent voice |
+| CHAR-003 | Continue original 154-subject image queue | Separate ongoing workflow | Live render progress, actual file provenance |
+| CHAR-005 | Record visual feedback and approvals | Pending | Explicit review, never inferred from generation |
+| CHAR-006 | Missing angles, emotions and episode-specific states | Pending | Each on-screen CAST.md requirement has an inspected reference |
+| CHAR-007 | Verify and merge new EXP cast when ready | Written drafts only | Reviewed iconography, permanent ID reconciliation; do not reset image queue |
+| AUDIO-001 | Select actual narrator and generate pilot audio | Pending | Voice/model/settings recorded; measured duration and listening pass |
+| PILOT-001 | Produce S01E01 pilot | Pending | Source, Malayalam, references, voice, images, movement and phone QA |
+| EP-002 | Retime scenes/captions to real speech | Pending | Approved audio; no invented SRT timestamps |
+| EP-003 | Create and inspect final episode media | Pending | Unique stills/motion, identity/anatomy and source continuity |
+| RELEASE-001 | Choose launch dates/time and build buffer | Pending | Pilot throughput and actual audience timezone/analytics |
+| RELEASE-002 | Publish in preserved/proposed reviewed order | Pending | Final approvals and platform-ready exports; nothing uploaded |
 
-## Timeline and provenance
+## Timeline and next action
 
-Work session date is 2026-12-30; local system timezone observed at +05:30. This does not establish the audience's timezone. Per-character creation timestamps are recorded in their backlogs; actual generation events are logged under previews. No work durations were measured, and planning estimates are not reported as elapsed work. Relative production estimates are in [AUDIO_AND_RELEASE.md](planning/AUDIO_AND_RELEASE.md).
+The next concrete production step is a source-and-language pass on S01E01, followed by a name/voice audition and measured pilot. Research can continue on uncertain later traditions while images render. Three releases/week remains a proposal: roughly 27 continuous calendar weeks for 80 releases, or 29 weeks if every season starts in a fresh week. No dates or publishing jobs are booked.
 
-No browser sign-in, channel edit, upload, external message, paid API runner, audio generation or video rendering was performed. Public-channel search did not establish the user's exact channel identity, so no existing channel brand was assumed.
-
-## Next action
-
-Review rendered identities and material realism; complete outstanding character renders and incorporate revisions before moving into the series rewrite. The backlog deliberately keeps the full scope visible after the first review batch.
-
-## First review-batch inspection priorities
-
-The eight lead sheets are an initial review batch, not the full 154-subject render delivery. Several male faces converge too closely, so facial differentiation is a known open task. Karna's rigid shoulder armour and the blue-brown complexion treatment of Krishna/Rama require review. The complete image library and all variants remain pending; exact prompts and individual observations are saved with each output.
-
-## Review handoff — 2026-12-30
-
-Eight actual sheets are saved: Ekalavya, Karna, Shiva, Krishna, Rama, Sita, Hanuman and Ravana. Each contains four initial body angles and eight expression studies. The remaining 146 current-roster subjects have written briefs and prompt packs but no generated previews. This handoff is a concrete first review batch; it does not close CHAR-003 or CHAR-006. Full opposite-side turns, age/costume states, portrait exports and prop details remain pending. Hanuman's tail attachment needs a dedicated anatomy reference before animation.
-
-Structural verification and asset provenance are in [planning/VALIDATION.md](planning/VALIDATION.md) and [characters/ASSETS.json](characters/ASSETS.json). The reviewed image files, exact prompts and observed limitations are now available together in the project; none depends on a temporary-only image path.
-
-Final validation caught an indexing bug: the initial image glob also matched `.prompt.txt` provenance files. The builder now admits image extensions only; indexes were rebuilt and validation passed. All eight PNG headers, dimensions, prompt files and inspection logs were checked, and 2,951 local Markdown links resolved. The first asset-manifest link was also checked again after manifest creation. This verifies structure and provenance, not artistic approval or complete source accuracy.
+Every season has its own BACKLOG.md; every episode has its own task state, reasons, tools, source issue and next dependency. Older season logs are preserved as BACKLOG_PRE_WRITING.md. Authored data is the repeatable source of the generated Markdown; preserve manual edits before any --refresh run.

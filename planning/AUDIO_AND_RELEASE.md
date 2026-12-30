@@ -1,3 +1,11 @@
+# Active audio-writing update
+
+All 80 episodes now have complete Malayalam AUDIO.md expression sheets and AUDIO_CLEAN.md narration blocks. [Open the all-season audio index](AUDIO_INDEX.md). These are texts to use in the user's AI Studio workflow; no voice/model has been selected, no sound has been generated, and no duration has been measured.
+
+The earlier character-first timetable below is historical: writing now proceeds in parallel by the user's explicit instruction. Next steps are source/Malayalam review, a voice audition, measured pilot, required image-state review and media production. The three/week release cadence is still only a proposal. Eight seasons total 80 episodes; no launch calendar is booked.
+
+---
+
 # Audio and release preparation
 
 ## Google AI Studio

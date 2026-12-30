@@ -1,3 +1,11 @@
+# Active scope update — writing all eight seasons
+
+The latest user instruction supersedes the earlier character-first writing hold below. Write complete detailed packages now while background image generation continues. Scope is the existing eight-season roadmap, expanded into 80 draft episodes. Every episode includes Malayalam AI Studio narration and expression directions. Keep all source-dependent decisions open; no finalisation or approval is inferred. See [series bible](SERIES_BIBLE.md), [dashboard](WRITING_DASHBOARD.md) and [project backlog](../BACKLOG.md).
+
+The earlier direction, preserved below, is historical where it conflicts with this update. Visual identity, language, format and review requirements remain applicable; character review gates final media production, not drafting.
+
+---
+
 # Character-first production decisions
 
 Status: design proposals for user review. No character has been approved.

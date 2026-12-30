@@ -1,0 +1,43 @@
+# S06E08 — Malayalam publishing and cover draft
+
+**Copy draft; no channel update or upload performed.**
+
+## Primary video title
+
+സൂരപദ്മന്റെ അവസാനവും മയിലിന്റെ അടയാളവും
+
+## Alternate title
+
+സൂരപദ്മൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+
+## Copyable description
+
+```text
+മുരുകന്റെ മയിലും കോഴിക്കൊടിയും ഒരു യുദ്ധകഥയുമായി ബന്ധിപ്പിക്കപ്പെടുന്നു. തമിഴ് കന്ദപുരാണപാരമ്പര്യത്തിലെ സൂരപദ്മന്റെ അവസാനമാണ് ആ കഥ.
+
+അവസാനത്തിൽ മയിലും കോഴിയും മുരുകന്റെ വാഹനവും കൊടിയടയാളവുമായി മാറുന്നു. എതിരാളിയുടെ ശക്തി പുതിയൊരു ബന്ധത്തിലേക്ക് സ്വീകരിക്കപ്പെടുന്ന രൂപത്തിലാണ് ഈ പതിപ്പ് അവസാനിക്കുന്നത്.
+
+കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+```
+
+## Hashtags
+
+#കഥാനേരം #മലയാളംകഥകൾ #ഹിന്ദുപുരാണം #സൂരപദ്മൻ
+
+## Pinned discussion prompt
+
+സൂരപദ്മൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+
+## Cover / thumbnail copy
+
+**മയിലും കൊടിയും**
+
+## Cover generation specification
+
+```text
+Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Murugan with vel beside a peacock and rooster flag, a split tree silhouette distant; calm aftermath. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+```
+
+## Layout and release checks
+
+Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.

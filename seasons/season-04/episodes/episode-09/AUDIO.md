@@ -1,0 +1,61 @@
+# S04E09 — AI Studio audio copy sheet
+
+**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+
+## 1. Copy into the voice direction/instruction field
+
+```text
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+```
+
+## 2. Complete Malayalam narration with expression cues
+
+```text
+[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
+മുന്നിൽ സമുദ്രം. അപ്പുറം സീത ഉണ്ടാകാമെന്ന പ്രതീക്ഷ. ഹനുമാന്റെ വലിയ ചാട്ടത്തിന് പിന്നിൽ ശക്തിപ്രകടനമല്ല, ഒരാളെ കണ്ടെത്താനുള്ള ഉത്തരവാദിത്തമായിരുന്നു.
+
+[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
+ജാംബവാൻ അവന്റെ കഴിവ് ഓർമ്മിപ്പിച്ചു. ഹനുമാൻ തയ്യാറായി, പർവതത്തിൽനിന്ന് കുതിച്ചു. കടലിന് മുകളിലൂടെ ലങ്കയിലേക്കുള്ള ദൗത്യം തുടങ്ങി.
+
+[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
+മൈനാകം വിശ്രമം നൽകി സഹായിക്കാൻ ഉയർന്നു. ഹനുമാൻ ആദരവോടെ മുന്നോട്ടുപോയി. സമയം കളയാതെ ലക്ഷ്യത്തിലെത്തണമെന്നായിരുന്നു തീരുമാനം.
+
+[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
+സുരസയുടെ പരീക്ഷയെ ബുദ്ധിയോടെ മറികടന്നു. പക്ഷേ നിഴൽ പിടിച്ച സിംഹികയുടെ ആക്രമണത്തെ നേരിടേണ്ടിവന്നു. യാത്രയിലെ ഓരോ തടസ്സവും ഒരേ സ്വഭാവമുള്ളതായിരുന്നില്ല.
+
+[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
+ഒടുവിൽ ലങ്ക ദൂരത്ത് തെളിഞ്ഞു. ഹനുമാൻ രൂപം ചെറുതാക്കി നഗരത്തിലേക്ക് കടക്കാൻ തയ്യാറായി. സമുദ്രം കടന്നെങ്കിലും സീതയെ കണ്ടെത്താനുണ്ടായിരുന്നു.
+
+[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
+ആദ്യ ദൗത്യം പൂർത്തിയായി: അവൻ ലങ്കയിലെത്തി. അടുത്തത്, അശോകവനത്തിൽ സീതയെ കണ്ടെത്തുമ്പോൾ അവൾക്ക് വിശ്വാസം നൽകുന്ന രാമന്റെ മോതിരം.
+
+```
+
+## 3. Clean copy and segment workflow
+
+[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+
+## Pronunciation audition list
+
+- ഹനുമാൻ — Hanuman; test the name in the actual sentence, not in isolation.
+- ജാംബവാൻ — Jambavan; test the name in the actual sentence, not in isolation.
+- മൈനാകം — Mainaka; test the name in the actual sentence, not in isolation.
+- സുരസ — Surasa; test the name in the actual sentence, not in isolation.
+- സിംഹിക — Simhika; test the name in the actual sentence, not in isolation.
+
+## Scene sound and delivery plan
+
+| Shot | Narration delivery | Planned ambience/effects |
+| --- | --- | --- |
+| S04E09-SH01 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| S04E09-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S04E09-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S04E09-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| S04E09-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S04E09-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+
+## Mix and validation
+
+Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+
+Word count: 82 (whitespace heuristic). Planning speech range: 36–47 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
