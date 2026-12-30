@@ -1,0 +1,56 @@
+# വൃന്ദാവനത്തിലെ ഗോപികമാർ
+
+**Production name:** Gopis of Vrindavan · **ID:** CH-094 · **Type:** ensemble
+
+**Status:** Draft v1; not user-approved. **Seasons:** S03.
+
+[Master registry](../README.md) · [Turnaround](TURNAROUND.md) · [Expressions](EXPRESSIONS.md) · [Generation prompts](PROMPTS.md) · [Backlog](BACKLOG.md)
+
+Executed image prompts and inspections, when present, are recorded separately in `previews/GENERATION_LOG.md` so rebuilding this draft library cannot erase them.
+
+## Design intention
+
+Ensemble of adult pastoral women with distinct brown faces and varied builds, indigo, ochre, madder and cream cotton. Affection, longing, curiosity and resolve. Assign foreground member IDs; no identical beauty-pageant faces or sexualised camera framing.
+
+## Identity locks
+
+Create member-01 through member-05 as initial distinct foreground IDs; this is a production sample, not the total population. Each needs its own face/age/costume record before close-ups. Do not make five copies of one face. Group approval cannot stand in for individual identity approval.
+
+Props are separately tracked assets. No weapon is welded to the hand or used in every scene merely because it is iconic. Keep neutral studio lighting for identity review; narrative lighting comes later. Supernatural scale must be tested beside a human-height marker in a separate scale sheet, not inferred from a portrait.
+
+## State and continuity plan
+
+- `base-scene-appropriate-costume`: separate named state; review face continuity, costume, props and anatomy before using in scenes.
+
+The variant names are a production plan. They do not imply that an image exists. Use a reviewed base image as the identity reference for subsequent renders. A text seed or a random numeric seed alone is insufficient evidence of visual continuity.
+
+## Behaviour and performance
+
+Use the individual emotional cues above with the [expression sheet](EXPRESSIONS.md). For non-speaking appearances, prioritise gaze, breath, hand tension and posture. Malayalam dialogue will be written in the episode phase; no invented line here is presented as scripture. The narrator remains the same series voice rather than changing voice for every figure.
+
+## Portrait and mobile framing
+
+Create a 9:16 full-body portrait with face readable at phone size, then a chest-up crop as a separate approved composition. Keep visual information away from the bottom caption area and right-side platform controls. Test the final episode layout in the actual player; safe areas are editorial guides, not universal platform specifications. Model sheets may be landscape for readable comparison; videos stay portrait.
+
+## Preview
+
+No rendered preview yet. Generation is tracked in the series render backlog.
+
+## Asset inventory
+
+| Asset | State | File |
+| --- | --- | --- |
+| review-sheet | Planned; no image generated | — |
+| portrait | Planned; no image generated | — |
+| turnaround | Planned; no image generated | — |
+| expressions | Planned; no image generated | — |
+| props | Planned; no image generated | — |
+| variants | Planned; no image generated | — |
+
+## Source status
+
+Aliases from local registry: Gopis of Vrindavan. Narrative starting point: [Bhagavata](https://vedabase.net/sb/10/). Read [research ledger](../../planning/RESEARCH.md) for checked claims and remaining uncertainties. Source-draft appearance listings are planned appearances, not evidence that every character needs an on-screen shot.
+
+## Review record
+
+No user approval recorded. Review face, age, complexion, hair, costume, iconography, scale, props and dignity. Record requested changes in BACKLOG.md with the affected state and version. Do not overwrite v1 when generating v2.

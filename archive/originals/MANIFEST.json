@@ -1,0 +1,45 @@
+{
+  "archived_at": "2026-12-30T18:59:35.400600+05:30",
+  "files": [
+    {
+      "file": "01.md",
+      "sha256": "45398f4e553339208e7f1570b33bc64fdf0a772680bdc5d4cb5a59a4e502bfe0",
+      "bytes": 9530
+    },
+    {
+      "file": "02.md",
+      "sha256": "aafd00ded9b89199ebccaae93a18b7e04a59d9132bace02e64982465daf6f0de",
+      "bytes": 24115
+    },
+    {
+      "file": "characters.md",
+      "sha256": "178a4331f39cf88d02dd7981ca3422324422bcc13007f928fa1d7ae9e7205cd0",
+      "bytes": 112851
+    },
+    {
+      "file": "characters2.md",
+      "sha256": "ce39535ff94cbcf0b6f6b55f86205b99a486189b98fcea6705c913d59e0d8bec",
+      "bytes": 9353
+    },
+    {
+      "file": "season1.md",
+      "sha256": "a06c660f83a837b2680c5ddcee9b1a4e1f4584c8792fbe61bf9748df6eeccb07",
+      "bytes": 50883
+    },
+    {
+      "file": "season2.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "season3.md",
+      "sha256": "d5c7a0a338dee0536a104c16fc204f72ab603b6aabeceb720c4818c1ed996cdd",
+      "bytes": 42246
+    },
+    {
+      "file": "season4.md",
+      "sha256": "e7596cc79a38093c89d28469ce86baf00b389e781d2c91e66ad23c5ad6ee2224",
+      "bytes": 67216
+    }
+  ]
+}

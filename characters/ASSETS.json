@@ -1,0 +1,98 @@
+[
+  {
+    "character_id": "CH-001",
+    "image": "characters/ekalavya/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2588236,
+    "sha256": "6135980b1e8563d349b222664a23e724cb40793f8ada2d08303445c715a8ebab",
+    "prompt": "characters/ekalavya/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/ekalavya/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  },
+  {
+    "character_id": "CH-004",
+    "image": "characters/karna/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2634047,
+    "sha256": "673b5846da0b78cda50933abe550ab9c3dbe94349399c8b8b24be082b4411869",
+    "prompt": "characters/karna/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/karna/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  },
+  {
+    "character_id": "CH-055",
+    "image": "characters/shiva/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2610501,
+    "sha256": "9ba4bf491b303e918e1c918aef7fb84c74e47911a88814891830e9ea2a898814",
+    "prompt": "characters/shiva/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/shiva/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  },
+  {
+    "character_id": "CH-070",
+    "image": "characters/ravana/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2589196,
+    "sha256": "f050e34ae335421bee13f368ccf6541c652bbca0e29f1007bb9ee30de8f18517",
+    "prompt": "characters/ravana/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/ravana/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  },
+  {
+    "character_id": "CH-079",
+    "image": "characters/krishna/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2457465,
+    "sha256": "030b01a248713b6182adf590d477c0a017f3554c35e5054dab45b4e5d8ad58c9",
+    "prompt": "characters/krishna/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/krishna/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  },
+  {
+    "character_id": "CH-109",
+    "image": "characters/rama/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2551433,
+    "sha256": "61373da5683127efd1e7655f2ed43e9d7e4a1dba5eeccd96d0ae919ecdfe7716",
+    "prompt": "characters/rama/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/rama/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  },
+  {
+    "character_id": "CH-110",
+    "image": "characters/sita/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2484791,
+    "sha256": "1c2fabadbf7ab36155ca800dbd3cc8b09aac5100a8f9f1681c836e6f74e83950",
+    "prompt": "characters/sita/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/sita/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  },
+  {
+    "character_id": "CH-130",
+    "image": "characters/hanuman/previews/review-sheet-v1.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2624670,
+    "sha256": "5fc8b2e6684b080559bec857282ff28f1d142d33b3b83dc28f8998a97756d307",
+    "prompt": "characters/hanuman/previews/review-sheet-v1.prompt.txt",
+    "inspection_log": "characters/hanuman/previews/GENERATION_LOG.md",
+    "tool": "built-in imagegen",
+    "status": "generated draft; user approval pending"
+  }
+]
