@@ -1,41 +1,119 @@
-# GitHub Releases Media Storage Manifest
+# GitHub Releases Media Storage & Recovery Guide
 
 Updated: `2026-12-31T20:05:47+05:30`  
 Repository: `https://github.com/shad-ct/HINDU-MYTHOLOGY`  
 
-Heavy media files (`.mp4`, `.wav`, `.mp3`, `.zip`, `.dat`, episode/demo/trailer images, and `finish/` copies) are **not** stored in Git history (`.git/`). They are stored as **GitHub Release assets** so the repository stays small, pushes never hit the 100 MiB Git file limit, and local episode media can be safely pruned after verification.
+Heavy media files (`.mp4`, `.wav`, `.mp3`, `.zip`, `.dat`, episode/demo/trailer images, and `finish/` copies) are **not** stored in Git history (`.git/`). They are stored as **GitHub Release assets** so the repository stays small, pushes never hit GitHub's `100 MiB` per-file Git limit, and deleting older local episode media actually frees disk space.
 
-Character reference PNGs (`characters/`), scripts, docs, captions (`.srt`/`.vtt`/`.ass`), manifests, build scripts, and `finish/README.md` remain tracked directly in Git `main`.
+## What Stays on Disk vs. on GitHub
+
+| Category | Git `main` | GitHub Releases | Local Disk |
+| --- | --- | --- | --- |
+| Scripts, docs, prompts, manifests, build tools, `.srt`/`.vtt`/`.ass`, `finish/README.md` | Tracked | — | Always kept |
+| Character reference PNGs & specs (`characters/`) | Tracked | — | Always kept |
+| Latest completed episode + WIP unrecorded episodes | Metadata only | Backed up | Kept until superseded |
+| Older completed episodes (MP4, WAV, ZIP, stills, review frames, `finish/` copies) | Ignored | Backed up (SHA-256 verified) | Pruned (restorable anytime) |
 
 ## Releases
 
-| Release Tag | Title | Assets | Total Media Size | Source Files Backed Up | Release Link |
-| --- | --- | ---: | ---: | ---: | --- |
-| `s01-wip-ep06-ep12` | S01E06–E12 WIP Batch Assets Backup | 1 | 247.2 MiB | 94 | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01-wip-ep06-ep12) |
-| `s01ep01` | S01E01 — ഏകലവ്യൻ | 4 | 255.9 MiB | 44 | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep01) |
-| `s01ep02` | S01E02 — കർണ്ണൻ | 3 | 133.5 MiB | 23 | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep02) |
-| `s01ep03` | S01E03 — അഭിമന്യു | 3 | 255.7 MiB | 42 | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep03) |
-| `s01ep04` | S01E04 — ഘടോൽക്കചൻ | 3 | 577.2 MiB | 61 | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep04) |
-| `s01ep05` | S01E05 — ദ്രോണാചാര്യർ | 3 | 763.2 MiB | 63 | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep05) |
-| `trailer-series-launch` | Series Launch Trailer — കഥാനേരം | 4 | 208.3 MiB | 89 | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/trailer-series-launch) |
+| Release Tag | Title | Assets | Total Media Size | Source Files | Local Status | Release Link |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `s01-wip-ep06-ep12` | S01E06–E12 WIP Batch Assets Backup | 1 | 247.2 MiB | 94 | Kept locally | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01-wip-ep06-ep12) |
+| `s01ep01` | S01E01 — ഏകലവ്യൻ | 4 | 255.9 MiB | 44 | Pruned (restorable) | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep01) |
+| `s01ep02` | S01E02 — കർണ്ണൻ | 3 | 133.5 MiB | 23 | Pruned (restorable) | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep02) |
+| `s01ep03` | S01E03 — അഭിമന്യു | 3 | 255.7 MiB | 42 | Pruned (restorable) | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep03) |
+| `s01ep04` | S01E04 — ഘടോൽക്കചൻ | 3 | 577.2 MiB | 61 | Pruned (restorable) | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep04) |
+| `s01ep05` | S01E05 — ദ്രോണാചാര്യർ | 3 | 763.2 MiB | 63 | Kept locally | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep05) |
+| `trailer-series-launch` | Series Launch Trailer — കഥാനേരം | 4 | 208.3 MiB | 89 | Pruned (restorable) | [Open release](https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/trailer-series-launch) |
 
 **Total archived on GitHub Releases:** 7 releases, 21 assets, 2.4 GiB (exact byte sizes + SHA-256 digests in [`GITHUB_STORAGE_MANIFEST.json`](GITHUB_STORAGE_MANIFEST.json)).
 
-## Restore & Prune Commands
+## How to Recover Archived Media
+
+All commands assume you are inside the repo root and signed in to GitHub CLI (`gh auth status`).
+
+### 1. Restore a full episode back to its original folders (recommended)
 
 ```bash
-# Check every file on disk is either tracked in Git or verified in a Release
+# Preview what will be downloaded without changing any files
+python3 tools/archive_to_github.py restore --tag s01ep03 --dry-run
+
+# Download, verify SHA-256 checksums, and extract all episode media + finish/ copies
+python3 tools/archive_to_github.py restore --tag s01ep03
+```
+
+### 2. Grab only the final video or cover thumbnail (no `.tar` extraction)
+
+- **Browser:** Open the release link in the table above and click `<tag>.mp4` or `<tag>-cover.jpg`.
+- **CLI (`gh`):**
+  ```bash
+  gh release download s01ep03 -p 's01ep03.mp4' -p 's01ep03-cover.jpg' -D finish/
+  ```
+
+### 3. Recover without Python (manual `gh` + `tar`)
+
+```bash
+gh release download s01ep03 -p 's01ep03-media.tar' -D /tmp/
+sha256sum /tmp/s01ep03-media.tar   # Compare against the digest listed below
+tar -xf /tmp/s01ep03-media.tar -C .
+rm /tmp/s01ep03-media.tar
+```
+
+### 4. Extract a single file from an episode archive
+
+```bash
+gh release download s01ep04 -p 's01ep04-media.tar' -D /tmp/
+tar -tf /tmp/s01ep04-media.tar | grep -i 'wav'   # Find exact path inside the archive
+tar -xf /tmp/s01ep04-media.tar -C . 'seasons/season-01/episodes/episode-04/Generated Audio December 31, 2026 - 11_20AM.wav'
+rm /tmp/s01ep04-media.tar
+```
+
+### 5. Set up on a new computer
+
+```bash
+git clone https://github.com/shad-ct/HINDU-MYTHOLOGY.git
+cd HINDU-MYTHOLOGY
+# Scripts, docs, captions, and all 155 character reference PNGs are already present.
+# Restore only the specific episode media you need:
+python3 tools/archive_to_github.py restore --tag s01ep05
+```
+
+### 6. Re-free space after you finish using a restored episode
+
+```bash
+# Always preview first (dry-run by default)
+python3 tools/archive_to_github.py prune --tag s01ep03 --mode all-media
+
+# Re-verifies remote Release size & SHA-256 before deleting local copies
+python3 tools/archive_to_github.py prune --tag s01ep03 --mode all-media --confirm-delete
+```
+
+Available `--mode` options: `final-only` (only exported + `finish/` MP4s), `exports-only` (exports + `finish/`), or `all-media` (all MP4/WAV/ZIP/stills/review frames/`finish/` copies). `prune` never touches `characters/`, scripts, docs, captions, or Git-tracked files.
+
+## After Finishing Every New Episode
+
+```bash
+# 1. Stage final MP4 + cover in finish/ and update finish/README.md
+# 2. Upload & SHA-256 verify the full episode media + finish/ copies
+python3 tools/archive_to_github.py upload --tag s01ep06 --title "S01E06 — അശ്വത്ഥാമാവ്"
+
+# 3. Verify 0 unprotected files across the workspace
 python3 tools/archive_to_github.py audit
 
-# Restore an archived episode's full media back into its original paths
-python3 tools/archive_to_github.py restore --tag s01ep03
+# 4. Commit and push updated docs, captions, finish/README.md, and GITHUB_STORAGE*
+git add -A && git commit -m "Archive S01E06" && git push origin main
 
-# Preview what deleting an episode's local media would free (dry-run by default)
-python3 tools/archive_to_github.py prune --tag s01ep01 --mode all-media
-
-# Actually delete after verifying remote checksums
-python3 tools/archive_to_github.py prune --tag s01ep01 --mode all-media --confirm-delete
+# 5. Prune the superseded older completed episode locally (keep latest + WIP + characters/)
+python3 tools/archive_to_github.py prune --tag s01ep05 --mode all-media
+python3 tools/archive_to_github.py prune --tag s01ep05 --mode all-media --confirm-delete
 ```
+
+## Storage & Privacy Notes
+
+- **Repo visibility:** Check `gh repo view --json isPrivate` — while the repository is **public**, commits and Release assets are publicly downloadable. If you switch the repo to **Private** in GitHub Settings, downloads require `gh auth login` (or a signed-in browser session).
+- **Limits & scaling:** GitHub Releases allows up to `2 GiB` per individual asset (`1,000` assets per release) with no hard total release quota, so current usage is well within limits. Because the full planned series spans 80 episodes / 236 parts, avoid archiving redundant multi-hundred-MB uncompressed `picture-master.mp4` files unnecessarily, or consider external object storage (e.g., Cloudflare R2 or Backblaze B2) if the total archive grows into tens of GB.
+- **Safety guarantee:** `upload` never deletes local files. `prune` is dry-run by default, refuses to delete anything not present and SHA-256 matched on GitHub Releases, and skips any local file that changed after archiving (`[SKIP-CHANGED]`).
+- **Special filenames:** Python `tarfile` preserves Malayalam Unicode filenames and unusual characters (such as newlines in raw WAV downloads) accurately; always extract with `restore` or `tar -xf` rather than shell word-splitting loops.
 
 ## Per-Release Asset Summary
 

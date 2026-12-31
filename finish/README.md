@@ -2,7 +2,7 @@
 
 > **Agent instruction (mandatory for every future completed episode):** Whenever a new narrated episode is completed and verified, **copy** (do not move/delete originals) its final branded, captioned video as `sXXepYY.mp4` and its cover image as `sXXepYY-cover.jpg` (plus `sXXepYY-thumbnail-landscape.jpg` if produced) into this folder, then append/update its entry below with file specs, title, description, hashtags, pinned comment, and source path. **Do not** stage silent previews (e.g. provisional `S01E06`–`S01E12` silent renders) here.
 
-All files in `finish/` are copies; original exports, masters, stems, and recordings remain preserved in their episode/demo/trailer folders.
+All files in `finish/` are copies; original exports, masters, stems, and recordings remain preserved in their episode/demo/trailer folders or archived in **GitHub Releases**. To save local disk space, completed older episodes (`trailer-series-launch`, `s01ep01`–`s01ep04`) are pruned locally after SHA-256 verification and remain directly downloadable or restorable anytime — see [`planning/GITHUB_STORAGE.md`](../planning/GITHUB_STORAGE.md) (`python3 tools/archive_to_github.py restore --tag <tag>` or `gh release download <tag> -p '<tag>.mp4' -D finish/`). Only the latest completed episode (`s01ep05`) is currently kept locally in `finish/`.
 
 ---
 

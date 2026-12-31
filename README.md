@@ -2,7 +2,7 @@
 
 **Series trailer:** [Watch the narrated Shorts trailer](trailers/series-launch/exports/Kathaneram-series-trailer-narrated.mp4) · [Review and download assets](trailers/series-launch/REVIEW.html) · [Expression-tagged trailer narration](trailers/series-launch/source/AUDIO_TAGGED.txt). Includes the user’s supplied narration; not published.
 
-**Finished releases (`finish/`):** [Open consolidated catalog](finish/README.md) — copies of all completed narrated videos and cover thumbnails (`s01ep01`–`s01ep05`, plus series trailer). Every future completed episode must be added there.
+**Finished releases (`finish/`):** [Open consolidated catalog](finish/README.md) — completed narrated videos and cover thumbnails (`s01ep01`–`s01ep05`, plus series trailer). Older episode media is archived on GitHub Releases and pruned locally to save disk space; see [GitHub storage & recovery guide](planning/GITHUB_STORAGE.md) for restore commands (`python3 tools/archive_to_github.py restore --tag <tag>`).
 
 **S01E01 demo is now available:** [Watch the narrated Ekalavya demo](demos/S01E01/exports/S01E01-narrated.mp4) · [Review page](demos/S01E01/REVIEW.html) · [AI Studio narration handoff](demos/S01E01/source/AI_STUDIO_HANDOFF.md). The updated cinematic animatic includes the supplied AI Studio narration, edited pauses, 1.10× speech speed, retimed Malayalam captions and original music.
 
