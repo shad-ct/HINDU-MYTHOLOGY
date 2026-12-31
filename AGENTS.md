@@ -38,6 +38,26 @@ After finishing **every** new narrated episode (or completed trailer), always up
 2. **Update the single consolidated catalog `finish/README.md`** with an entry containing: video filename, thumbnail filename(s), resolution/fps/duration/file size/audio codec/channels/sample rate/LUFS/peak, source export path, episode title, copy-ready description, hashtags, and pinned discussion prompt.
 3. **Do not** add silent previews (such as the provisional `S01E06`–`S01E12` silent renders) to `finish/` until they are recorded, animated, captioned, mixed, and verified.
 
+## GitHub storage & local space-saving workflow — mandatory after every completed episode
+
+To keep local disk usage small without sacrificing assets or bloating `.git/` (and to stay below GitHub's 100 MiB per-file Git push limit):
+
+1. **Keep in Git `main`:** scripts, docs, captions (`.srt`/`.vtt`/`.ass`), manifests, build tools, `finish/README.md`, `planning/GITHUB_STORAGE.md`, `planning/GITHUB_STORAGE_MANIFEST.json`, and `characters/` reference PNGs (needed for visual consistency). Do **not** commit `.mp4`, `.wav`, `.mp3`, `.zip`, `.dat`, or episode/demo/trailer images to Git (`.gitignore` excludes them).
+2. **Upload heavy media to GitHub Releases:** After finishing and verifying each episode (and staging it in `finish/`), run:
+   ```bash
+   python3 tools/archive_to_github.py upload --tag sXXepYY --title "SXXEYY — <title>"
+   python3 tools/archive_to_github.py audit
+   ```
+   This uploads the complete episode media archive (`sXXepYY-media.tar`) plus standalone `finish/` copies (`sXXepYY.mp4`, `sXXepYY-cover.jpg`, etc.) to a GitHub Release and verifies remote byte size and SHA-256 digest before recording them in `planning/GITHUB_STORAGE_MANIFEST.json`.
+3. **Commit & push `main`:** Commit and push updated scripts, docs, `finish/README.md`, and `planning/GITHUB_STORAGE*` files to `origin/main`.
+4. **Local cleanup (to save disk space):** Only **after** remote Release verification passes, prune older completed episodes locally using `tools/archive_to_github.py prune --tag <old-tag> --mode <final-only|exports-only|all-media> --confirm-delete` (default dry-run without `--confirm-delete`). **Always keep locally:**
+   - `characters/` reference assets and specs
+   - all scripts, docs, captions, build scripts, and manifests
+   - the latest completed episode (and any in-progress/unrecorded WIP episodes)
+   - `finish/README.md` catalog
+
+Restore any pruned episode later with `python3 tools/archive_to_github.py restore --tag <tag>`. See `planning/GITHUB_STORAGE.md`.
+
 ## Batch preparation exception — Season 1 Episodes 6–12
 
 The user explicitly requests recording-ready audio MD files for Episodes 6–12 and generation of their images, videos and image-order/usage documentation now. Prepare per-episode assets and provisional silent picture previews before the future recordings as an explicit exception to the normal audio-first media order. Preserve Malayalam narration with English expression tags in each MD. Use supplied recordings for final narrated versions and caption timing; do not present silent previews as completed narrated episodes. Keep media, prompts, ordering and status in each episode folder. Episode 5 uses the newly supplied 2_47PM WAV, preserving the older build separately.

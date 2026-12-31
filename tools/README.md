@@ -6,6 +6,10 @@
 
 Run `python3 tools/validate_episode_packages.py` after edits. (The obsolete `build_season_indexes.py` constructor has been removed.)
 
+## Media archival & storage tool
+
+- `archive_to_github.py` — archives heavy generated media (`.mp4`, `.wav`, `.mp3`, `.zip`, `.dat`, episode/demo/trailer images, and `finish/` copies) to **GitHub Releases** (2 GiB max per asset, zero `.git/` bloat) with SHA-256 + remote size verification recorded in `planning/GITHUB_STORAGE_MANIFEST.json` and `planning/GITHUB_STORAGE.md`. Subcommands: `list`, `upload`, `audit`, `restore`, `prune` (dry-run by default; requires `--confirm-delete` and re-verifies remote assets before deleting). Never touches `characters/`, scripts, docs, captions, or tracked metadata.
+
 ---
 
 ## Earlier character tooling notes

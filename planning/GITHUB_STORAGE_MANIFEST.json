@@ -1,0 +1,3227 @@
+{
+  "schema_version": 1,
+  "repo": "shad-ct/HINDU-MYTHOLOGY",
+  "updated_at": "2026-12-31T20:05:47+05:30",
+  "releases": {
+    "trailer-series-launch": {
+      "title": "Series Launch Trailer — കഥാനേരം",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/trailer-series-launch",
+      "commit": "7252d12659023ea0857bf73426d5df1856150f41",
+      "verified_at": "2026-12-31T19:46:39+05:30",
+      "dirs": [
+        "trailers"
+      ],
+      "finish_glob": [
+        "trailer-series-launch*"
+      ],
+      "assets": [
+        {
+          "name": "trailer-series-launch-cover.jpg",
+          "size": 549285,
+          "sha256": "e41f8406ca86d8c85141730a881d3563b3917ba4fb51964569f18389e6774ba5",
+          "remote_digest": "sha256:e41f8406ca86d8c85141730a881d3563b3917ba4fb51964569f18389e6774ba5",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/trailer-series-launch/trailer-series-launch-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/trailer-series-launch-cover.jpg"
+        },
+        {
+          "name": "trailer-series-launch-media.tar",
+          "size": 201082880,
+          "sha256": "3c3072ed455abf79051d22baea83aee878f6741357f58076b968596a948bf6f2",
+          "remote_digest": "sha256:3c3072ed455abf79051d22baea83aee878f6741357f58076b968596a948bf6f2",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/trailer-series-launch/trailer-series-launch-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "trailer-series-launch-thumbnail-landscape.jpg",
+          "size": 516374,
+          "sha256": "513dd7504a2b4214bc2491275c32354bd31ff2a1142231a4fdcba17a0f688155",
+          "remote_digest": "sha256:513dd7504a2b4214bc2491275c32354bd31ff2a1142231a4fdcba17a0f688155",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/trailer-series-launch/trailer-series-launch-thumbnail-landscape.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/trailer-series-launch-thumbnail-landscape.jpg"
+        },
+        {
+          "name": "trailer-series-launch.mp4",
+          "size": 16251012,
+          "sha256": "fc15e608123563824d1c030152580c9f8152c21375cee0948b8d83a0dc61966a",
+          "remote_digest": "sha256:fc15e608123563824d1c030152580c9f8152c21375cee0948b8d83a0dc61966a",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/trailer-series-launch/trailer-series-launch.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/trailer-series-launch.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "trailers/Generated Audio December 31, 2026 - 10_04AM.wav",
+          "size": 1594124,
+          "sha256": "056e3dce2f649c3889067e6bb2daff40eedac72fc9a3b6e9415bc727bbaa8473",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/Kathaneram-trailer-package.zip",
+          "size": 76297923,
+          "sha256": "3ca80f0489f32dee79cb748644af1ac821be03afe6b7aad2ce1501a573ff037c",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/end-card-narrated.jpg",
+          "size": 532007,
+          "sha256": "688f035b2a93242fb89bc6f6a1df7eddc11b64d04e95f085375f06ff7022289d",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/end-card.jpg",
+          "size": 558492,
+          "sha256": "ec3df9efb890b85e7b4a4a85c026f25a0b04c8bb6c6336a48f2de64b1761e6e8",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/intro-1.png",
+          "size": 43174,
+          "sha256": "403cf59ca9bd616264de49e18b8d018712f34e6258f7280c47fb1374e8b0cc00",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/intro-2.png",
+          "size": 41362,
+          "sha256": "2fff32dce5d3f99f03205040fabcd8e827bf01b708ac9b25f8e368f3e5e0bb8a",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/intro-3.png",
+          "size": 40868,
+          "sha256": "68cbf85d01538cdcee9efc06b20272d56d07b1b965f766f8a0a6c2c45c32dd82",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/narration-branding.png",
+          "size": 17209,
+          "sha256": "7000b48b24fba344a1519c4dec27baa6f4fa04e00e9ff4637d04a1657c4628c7",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/opening-ekalavya.png",
+          "size": 2598800,
+          "sha256": "fbc5711da3164586628e9750a91794ee14d0e27963076e067dec0034da171574",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/recap-a.png",
+          "size": 35160,
+          "sha256": "c124f13a1c2074b240278ac26b137e6df304f701a150c090f6cc608e099a4c73",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/recap-b.png",
+          "size": 46805,
+          "sha256": "051d00f483b19e0951a931930df715dc78836902d97dbade67459388834198ee",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-01.png",
+          "size": 2282987,
+          "sha256": "1bb4f86480522cc0c997212c4c2c8c2bcdde609d9390bdeea866d1005bc9cc18",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-02.png",
+          "size": 2376418,
+          "sha256": "cd81afc9d7cd06c2eb227547c2a2e49c41d647f4ba0b5c294893af317f3d0d7e",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-03.png",
+          "size": 2398946,
+          "sha256": "90b90538a22efcf9ec3adddeacc9ee072903b0480c7d527416738b9692a96f5e",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-04.png",
+          "size": 2526413,
+          "sha256": "192f7aba69640bd510fea79fc792df3d2d537c7a644c188c6c8a0f3a4568ddca",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-05.png",
+          "size": 2661482,
+          "sha256": "893052cfe4db335cb88ac02907839b8cb59847cc0689ff522247d2cea60504d6",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-06.png",
+          "size": 2389174,
+          "sha256": "a2af7e440b0fe26a00777537db369183780df2f7edf56462e7b0bc5c1a8fbee2",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-07.png",
+          "size": 2597285,
+          "sha256": "c053ca36259a3b64a5b7f5704a6ae8f6be7928a2fd18bd5f9adc305347499a34",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/season-08.png",
+          "size": 2394713,
+          "sha256": "b3e073ac8e4ff493b97754290d4ea90244c93f8b3c045f5db37274521d8dad64",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-01.png",
+          "size": 40338,
+          "sha256": "c1ff7d5034feaf9931734706309f0f27643c1356a38682d982ac2a09d15fd59e",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-02.png",
+          "size": 37639,
+          "sha256": "ff2c7dfdc8961c398511f3a224c62b8eea98cfa18544997dae6367d0cbfc2fe2",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-03.png",
+          "size": 44329,
+          "sha256": "155f92fa19582162b4e14a8a4b65ea5f832a2bf80081c99907d09d4c5b15df95",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-04.png",
+          "size": 38501,
+          "sha256": "c9cbd197e9f3c5de31ea6394d9cd0b10e784cd5d497e6c2c4f14fee673dd66d9",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-05.png",
+          "size": 39627,
+          "sha256": "af49a898cfe6d25b8dc869c8db86fd13c5d8770e6bc0afe791390e30266da490",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-06.png",
+          "size": 51691,
+          "sha256": "a148e7a184a3ac6e52224f8100fdc3e0bb46c94d4c52f464f850ef3d37baed0a",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-07.png",
+          "size": 47495,
+          "sha256": "4fff2112b6ca62d179923e6ec811267b56b3cd4bc0b20710d525b19909d2911f",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/assets/title-08.png",
+          "size": 54270,
+          "sha256": "ecbfa655d529361009674cb6bced534d8905353f175bfb76a646b758f1f3237f",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/audio/music-45s-3af2ca85d0e8.dat",
+          "size": 614730,
+          "sha256": "5c35d5a08af37d3e83654688f3ced7fd7ac2bfe5d9015435369fa2a74b807095",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/audio/music-45s-3af2ca85d0e8.wav",
+          "size": 8640044,
+          "sha256": "130d63da349a84d3bfc688f56b594a838ba9a3e9656d5cb1bbcf41eef2bc92bd",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/audio/recordings/trailer-narration-original.wav",
+          "size": 1594124,
+          "sha256": "056e3dce2f649c3889067e6bb2daff40eedac72fc9a3b6e9415bc727bbaa8473",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/exports/Kathaneram-series-trailer-narrated.mp4",
+          "size": 16251012,
+          "sha256": "fc15e608123563824d1c030152580c9f8152c21375cee0948b8d83a0dc61966a",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/exports/Kathaneram-series-trailer.mp4",
+          "size": 27851617,
+          "sha256": "5b58c91b5c9dd34eed8588a28a933a07d6a003717945117f0f3d964c7d3ef137",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/exports/cover-portrait.jpg",
+          "size": 549285,
+          "sha256": "e41f8406ca86d8c85141730a881d3563b3917ba4fb51964569f18389e6774ba5",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/exports/thumbnail-landscape.jpg",
+          "size": 516374,
+          "sha256": "513dd7504a2b4214bc2491275c32354bd31ff2a1142231a4fdcba17a0f688155",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/artwork-board.jpg",
+          "size": 217528,
+          "sha256": "cd3c57e05e58bc21bd892ee4962445e554ba8dce5f0101d236357468ae09c56a",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-00.mp4",
+          "size": 691358,
+          "sha256": "54bc1420f06942796ca27823c746cbf45a136c43a3f4cdb5f5964cdadd9bac64",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-01.mp4",
+          "size": 688604,
+          "sha256": "18208e2b2dc5a42519f7105e5d35f33054563fcfd4b6ca7f271a1d634b6a3284",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-02.mp4",
+          "size": 689259,
+          "sha256": "27a41eed72e41483c6111df57242f68f0dbe6e88115c12d498dc1095c9c42250",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-03.mp4",
+          "size": 2352259,
+          "sha256": "49acd74780ebc268bbb1640efcbdf23561e1054abfa7882210a5942698d0727e",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-04.mp4",
+          "size": 1870446,
+          "sha256": "1b4d086a4aa055d9e5f625894e5bcdb2215f345ab522368aa948cfb9fa0bf8fe",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-05.mp4",
+          "size": 2176395,
+          "sha256": "096995b2293fe4c6515b26c1d1eba419a48d072eba367a7941d6017ec97fee64",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-06.mp4",
+          "size": 2368954,
+          "sha256": "8768cf95ccc907a154d7bb7be4520fb1367d15517e71600f2714ddb97b1981a6",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-07.mp4",
+          "size": 2433588,
+          "sha256": "d320b5cb146ac8ceeba6eac61aaa4b7717c1140bbdffa6a98bd41c62cc93b089",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-08.mp4",
+          "size": 1886355,
+          "sha256": "a2eddae244900dd2dcb0cc8193460318f631bafe17823ab648f470a8aab0043c",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-09.mp4",
+          "size": 2359752,
+          "sha256": "815f1efdee6928fc4f82167c277944aab29e36a533987c86ff9338cc761aacb8",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-10.mp4",
+          "size": 2130829,
+          "sha256": "47dcaeb34ed2bcb52461943257a61612772fcb0b14e4d9481ad2923e30818dd8",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-11.mp4",
+          "size": 546265,
+          "sha256": "509d3f47b297fa818a134b081a4900b2b92b7ee88e4677789130ced5f102fcdd",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-12.mp4",
+          "size": 522494,
+          "sha256": "d9ff865734451488c603d775709c22a30e2573cab107c1f88b27f0d7495d8826",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-13.mp4",
+          "size": 574893,
+          "sha256": "5a6b8905419c0d4d70262abeb180aee684184f6d3903e4e60c9f0a81b0dba625",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-14.mp4",
+          "size": 629045,
+          "sha256": "21de934db94258a11053809de996076510d898a02cebc8da74e07095d0c31815",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-15.mp4",
+          "size": 641647,
+          "sha256": "aa0ff9c39b5d083790bf0041031c09ec901f50eabd2945e0198a0c91770c775d",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-16.mp4",
+          "size": 523280,
+          "sha256": "405d9370a55a141bc125ad3e21b5c6413db1b4e9c72d279cdfe0fba0b4156ef7",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-17.mp4",
+          "size": 633560,
+          "sha256": "804cc3692f292157e5701cc87ecd51447b2c212734f6e67753a9116cdbdc0469",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-18.mp4",
+          "size": 575903,
+          "sha256": "7376b4ecdfc2f08126c0bd9f6ab50bd58e6a52cda07974fdac0220d1f0b2164a",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/clip-19.mp4",
+          "size": 2462604,
+          "sha256": "e08753b3f701a6759aa96213b24ea653e2060f347e2ff2f62a84dde3f915bde3",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/final-contact-sheet.jpg",
+          "size": 152724,
+          "sha256": "cefd89987aa16342d8ae7a2f541a078289b957a696e210a464e5afc72346ddc7",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-00.jpg",
+          "size": 13034,
+          "sha256": "d6b21eac89d3dbe4175d9f4d6421196811fcc786d827c9a6911cacb618fda0f5",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-01.jpg",
+          "size": 13646,
+          "sha256": "cf526f3b0d53cb12fcf210360163bac5cc10c244a2deffc687232bd76587885f",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-02.jpg",
+          "size": 15170,
+          "sha256": "cca084980e25ee06d14010b1d16a5bd5be7b34a4256dcd5099004e6de66e21bd",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-03.jpg",
+          "size": 15498,
+          "sha256": "dd739202b5eb3173f815a69bbcdaa5a7b08b689bcb4da22c8478b0c058f2c5f8",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-04.jpg",
+          "size": 15207,
+          "sha256": "1379c9bdfb799212ce5c4700c37b7e365c59c7a747d623b85184090019d4661a",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-05.jpg",
+          "size": 13017,
+          "sha256": "dccee360da389a1cec82707e489e797a27b4ccc2f49d4e84ecdf8887cefcc551",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-06.jpg",
+          "size": 14184,
+          "sha256": "6cb2a37b5d0dacc64f7c2359611f8c1467f60256ae766864fb18bb18a6ce2c84",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-07.jpg",
+          "size": 16283,
+          "sha256": "8a893373f558cad3f8643da3d5d881a35d5824e9aa1c9936b28d342dae6abf48",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-08.jpg",
+          "size": 11332,
+          "sha256": "836f1eed548c6f0ba849ddff209e3c55720f8eb1b383b7252858c84cbea1d0cc",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-09.jpg",
+          "size": 15707,
+          "sha256": "a2a98d8343aa5cb117a629e5608f0bc0ec1447840e17195a44ccaedddbccea63",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-10.jpg",
+          "size": 16469,
+          "sha256": "d2b1a12d769eab9f1b21ca19b2a8e0506abcba79e9116ecc1b11c532f9e8c152",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/frame-11.jpg",
+          "size": 12332,
+          "sha256": "1f0386e4c9584e18cd47171c0cc8019ba436fd1e04074c479bc4e10e525155e7",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-00.mp4",
+          "size": 1340610,
+          "sha256": "062224e05bc3a0f33fddbd56a6fbf5d144e50e23b909582e03120fc75bf61a0e",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-01.mp4",
+          "size": 1196077,
+          "sha256": "a93cd0fef6a12836cfe08e1929d662f3358d3b8ceefbd94bbd975bda6bef2161",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-02.mp4",
+          "size": 876981,
+          "sha256": "ae61c803780ba8f820af16825c8e79adee911b725d72e1cac512ab7576ff9cf3",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-03.mp4",
+          "size": 1066984,
+          "sha256": "74661d75010ac8ea4a9bfc36402a786f2da26d00cc86f0082f77d1ecdaffa3d4",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-04.mp4",
+          "size": 921692,
+          "sha256": "c7ae35222ae4e02d717dfb54563e929bd6331c24b24283e126278d72a197f7c8",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-05.mp4",
+          "size": 913525,
+          "sha256": "da48ed9c5fc4908dc04e1a1fb816a572684fc66b395e204f5bd220a68eec3680",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-06.mp4",
+          "size": 673576,
+          "sha256": "1b7ee9b8f49f01d52644f4410981034a41d894d860c4f3b77b1c3cfa89a1caf0",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-07.mp4",
+          "size": 712175,
+          "sha256": "aa924b97e1578eac530aa47c912995a97a156a6608c16c7ae261d537ddca68ea",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-08.mp4",
+          "size": 1391618,
+          "sha256": "ace282a99432cc5c733cfd63c68c7905618aba41c2ba4554cde16d14c842f56a",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-09.mp4",
+          "size": 1192101,
+          "sha256": "e57c4f8f2ebb96852e3234d0128cf8f088ac6f6c1513c85181ab1cb43ffd8394",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-10.mp4",
+          "size": 1197768,
+          "sha256": "2a8619e217f61d7d960da40634e7111e03ef6a948d67e34846810188901e77cc",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-11.mp4",
+          "size": 1198129,
+          "sha256": "2841de4fe03d6413a4d6342bca2c673d8ab10d07c2ee8b6a4b46e2686524fdbe",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narrated-clip-12.mp4",
+          "size": 2824410,
+          "sha256": "7ce865a5ba1ea1c35948679e2d83b1fe6f69be9b05ff2c17ab85285f0c03f2c5",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narration-check-0.jpg",
+          "size": 28814,
+          "sha256": "30239f00ef2da1b50ab5b11e022e98ad2917bdc68651430a471ddc3fe1a4df10",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narration-check-1.jpg",
+          "size": 34054,
+          "sha256": "31df5c3c10e64e321c89a021d9d53cdcf2f02de9db3ba9643edf61b5f9f3caa6",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narration-check-2.jpg",
+          "size": 24664,
+          "sha256": "8105e34f7dd9f89cffdd42fcd4e1cd0ceff8574f54655c130e73db708590c194",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/narration-check.jpg",
+          "size": 92061,
+          "sha256": "574c2eae8332a0af72a7e9a156147d1f373f02d0738c79bcbc79cb05416996bd",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "trailers/series-launch/review/title-check.jpg",
+          "size": 135663,
+          "sha256": "fcaa9354476aeeff9f136ee153a0862f9b843149acdeb9d6f452e138c1271879",
+          "stored_in": "trailer-series-launch-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/trailer-series-launch-cover.jpg",
+          "size": 549285,
+          "sha256": "e41f8406ca86d8c85141730a881d3563b3917ba4fb51964569f18389e6774ba5",
+          "stored_in": "trailer-series-launch-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/trailer-series-launch-thumbnail-landscape.jpg",
+          "size": 516374,
+          "sha256": "513dd7504a2b4214bc2491275c32354bd31ff2a1142231a4fdcba17a0f688155",
+          "stored_in": "trailer-series-launch-thumbnail-landscape.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/trailer-series-launch.mp4",
+          "size": 16251012,
+          "sha256": "fc15e608123563824d1c030152580c9f8152c21375cee0948b8d83a0dc61966a",
+          "stored_in": "trailer-series-launch.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s01ep01": {
+      "title": "S01E01 — ഏകലവ്യൻ",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep01",
+      "commit": "7252d12659023ea0857bf73426d5df1856150f41",
+      "verified_at": "2026-12-31T19:48:44+05:30",
+      "dirs": [
+        "demos/S01E01",
+        "seasons/season-01/episodes/episode-01"
+      ],
+      "finish_glob": [
+        "s01ep01*"
+      ],
+      "assets": [
+        {
+          "name": "s01ep01-cover.jpg",
+          "size": 560889,
+          "sha256": "7f7ca7244d428f4cdb9cf1aaf8f06e51af73308bbd62a380a946977436283704",
+          "remote_digest": "sha256:7f7ca7244d428f4cdb9cf1aaf8f06e51af73308bbd62a380a946977436283704",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep01/s01ep01-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep01-cover.jpg"
+        },
+        {
+          "name": "s01ep01-media.tar",
+          "size": 238981120,
+          "sha256": "805f55631a3043120e1b17090cc9e6d1cbe4a8f74d6dc570f9eefa6f67c2c3dc",
+          "remote_digest": "sha256:805f55631a3043120e1b17090cc9e6d1cbe4a8f74d6dc570f9eefa6f67c2c3dc",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep01/s01ep01-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s01ep01-thumbnail-landscape.jpg",
+          "size": 409637,
+          "sha256": "0f299bcb37dbb9028368564b13316e909fc6c3be9fb229cad94dae5f74b292ac",
+          "remote_digest": "sha256:0f299bcb37dbb9028368564b13316e909fc6c3be9fb229cad94dae5f74b292ac",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep01/s01ep01-thumbnail-landscape.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep01-thumbnail-landscape.jpg"
+        },
+        {
+          "name": "s01ep01.mp4",
+          "size": 28407295,
+          "sha256": "6b5e5e0990b52fc83e417506b8934a30e4cde4cc83be029d998f0e5f86b3b81f",
+          "remote_digest": "sha256:6b5e5e0990b52fc83e417506b8934a30e4cde4cc83be029d998f0e5f86b3b81f",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep01/s01ep01.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep01.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "demos/S01E01/S01E01-demo-package.zip",
+          "size": 104380118,
+          "sha256": "fd85e26791f9f4c1678e24d3c1d41d22aa4c3c0b94fe36c386b842b0ea169463",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/assets/branding-overlay.png",
+          "size": 30679,
+          "sha256": "d5fc9db041fa9671f866e038f393e6ef17048624e702686c8f4b70ad4d71500f",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/assets/shot-01.png",
+          "size": 2598800,
+          "sha256": "fbc5711da3164586628e9750a91794ee14d0e27963076e067dec0034da171574",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/assets/shot-02.png",
+          "size": 2561765,
+          "sha256": "8558039bef6737ed0d32e4c2ee591c42734b844558d49735031859f9aabe3806",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/assets/shot-03.png",
+          "size": 2577033,
+          "sha256": "58e76be608d4345086d80dd6b77f88637752281ac4a6e3205b87577c8d573cd2",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/assets/shot-04.png",
+          "size": 2875485,
+          "sha256": "562004edd83169e1a21dcf4df2e5b28b6f321e8c58516031c7e36bebf2e6b3b0",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/assets/shot-05.png",
+          "size": 2541844,
+          "sha256": "f3aff8acf762563c19f5c4f4ee39b543d11638239f06fd8c9303d1fa04ea81ef",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/assets/shot-06.png",
+          "size": 2227552,
+          "sha256": "e923ec6afba892e0cf456d2e5a9930b93639f0af1253a9f61667b71857d08f18",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/audio/edited/S01E01-narration-edited.mp3",
+          "size": 623972,
+          "sha256": "b639f270d1311e2aff8524da40498ecd81fd46991c51726571c0efbd438c075b",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/audio/edited/S01E01-narration-edited.wav",
+          "size": 3213820,
+          "sha256": "b7daf610628401e41fe26e8bafba5dae75141f15e58c3bdf877d9bab36087567",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/audio/edited/S01E01-narration-pauses-trimmed.wav",
+          "size": 3535238,
+          "sha256": "acab7be19c52a1e6c43f7a3e67aa228b0297d2ddbd9e571ca927d9dff09d0f8d",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/audio/music-60s-6fc3be8dc30c.dat",
+          "size": 819531,
+          "sha256": "d2641da33dad60b91607e4fd4f63f3bf2b06eb3ccd89460e1f87f730bf422c0f",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/audio/music-60s-6fc3be8dc30c.wav",
+          "size": 11520044,
+          "sha256": "eb3e576f51b2240bbf26a2e067c09f89c612774a2ecb097a7d4ca5a505e2b23f",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/exports/S01E01-demo.mp4",
+          "size": 24376789,
+          "sha256": "f99e918288ea600b5afd1996ebb1e005437f7f48b0b2a53ae43d7a49daed3b99",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/exports/S01E01-narrated.mp4",
+          "size": 28407295,
+          "sha256": "6b5e5e0990b52fc83e417506b8934a30e4cde4cc83be029d998f0e5f86b3b81f",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/exports/S01E01-picture-master.mp4",
+          "size": 20254247,
+          "sha256": "e14e2d189101ca979e7d7255f7cc08bdadb1bbf7b94bfd0f2d8924ec87cf157a",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/exports/cover-portrait.jpg",
+          "size": 560889,
+          "sha256": "7f7ca7244d428f4cdb9cf1aaf8f06e51af73308bbd62a380a946977436283704",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/exports/thumbnail-landscape.jpg",
+          "size": 409637,
+          "sha256": "0f299bcb37dbb9028368564b13316e909fc6c3be9fb229cad94dae5f74b292ac",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/caption-check.jpg",
+          "size": 121266,
+          "sha256": "25a11cfd30629c919b6cfb9ba9f97c5d88ec8b51d9ef20ffe0e711d6632745d8",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/encoded-contact-sheet.jpg",
+          "size": 220083,
+          "sha256": "65dbfa50d34e90c965c8f32fb13ede74e1aa4b19f0b4e13bd5f14fecf028d710",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/encoded-frame-1.jpg",
+          "size": 30430,
+          "sha256": "4df18ec3676271ad07367a95ed229cda425ddce506ec8a8602b0a029c17ac0da",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/encoded-frame-2.jpg",
+          "size": 36780,
+          "sha256": "a0ca7a611f7488ea2467e5deabcf9d870e2b721df92519a17fcea9c59a451646",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/encoded-frame-3.jpg",
+          "size": 37716,
+          "sha256": "9f33915c47ac8c82b0cd7d5a8d6d73d7dba446284ddefbf24164d9846546ba82",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/encoded-frame-4.jpg",
+          "size": 41961,
+          "sha256": "21027216822426649b8e2e7445b57cbb261a35d1ada4a2f5bd2493f7fde17015",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/encoded-frame-5.jpg",
+          "size": 32244,
+          "sha256": "32508a14e9715880a3556ea241d9f93a7afead1f13bbec0d8b616bdc0df9fd3e",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/encoded-frame-6.jpg",
+          "size": 24310,
+          "sha256": "bddba32c14ed5f1abbb1869899fb1bfe04106a9856025932da6d24cf32d3dfaf",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/narrated-contact-sheet.jpg",
+          "size": 210019,
+          "sha256": "22f89078a556f999dd7ddb8a544d9ae4c4d0e32b1ee4e375c0c7ced38e7788bc",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/narrated-frame-1.jpg",
+          "size": 30487,
+          "sha256": "6d2433cd91eeb58c89bf6f2fa59ca732ec8dadd3e65dba3409724870aff5bbbc",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/narrated-frame-2.jpg",
+          "size": 34505,
+          "sha256": "80e83b9f0d9228122ce4e7e7ff9e9699dd2ec27b39e5411f0d22d517146afcb2",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/narrated-frame-3.jpg",
+          "size": 38088,
+          "sha256": "70a5c7d490f356510a7ae9a2533a79074e8047686c1d864239f79979d1a45e19",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/narrated-frame-4.jpg",
+          "size": 40934,
+          "sha256": "5b26887eacd8d07248ec999b3eb9c38f286c956350d9b25f3b73b09c63c9ff87",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/narrated-frame-5.jpg",
+          "size": 30215,
+          "sha256": "203764def67bcf9b979bdfb4eeaf6f097f1470abb5323a3ee17d2f955365312c",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/narrated-frame-6.jpg",
+          "size": 23462,
+          "sha256": "a5f636233c8d730820331225c050d78175d22cd82421d56914522d5efac5c8eb",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/scene-01.mp4",
+          "size": 3198681,
+          "sha256": "5f45c78242ec7e31fc8bca3efa331bde3f82c8c2422e772697872a1fd217cccb",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/scene-02.mp4",
+          "size": 3175589,
+          "sha256": "c00660615ba5ab647241f4ea99c9869f89c264beee0c6a9216d88cf1fdc3501e",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/scene-03.mp4",
+          "size": 4042693,
+          "sha256": "44d892a1b1389aafd346fd183609ff3545b342a46d339a4c56f906e711acde4a",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/scene-04.mp4",
+          "size": 3667960,
+          "sha256": "9ae55efc1f8db1280d6bd75e5275a1689bb6ebaf5445babe0affccaa8f8416d7",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/scene-05.mp4",
+          "size": 3227169,
+          "sha256": "e137bfc040e2c182357165f4bde646db8fdbea4ac590a645ec609cfdfc1e2657",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/scene-06.mp4",
+          "size": 2946212,
+          "sha256": "484bdbda0c044aea29a0e25f7439608aed68ac81b462244ea637a323e479b742",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E01/review/storyboard.jpg",
+          "size": 223872,
+          "sha256": "7ebe646178734ad2da44658d4a84123bf3a94346ed83b669ea8ec48148104d79",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-01/Generated Audio December 31, 2026 - 2_18AM.wav",
+          "size": 3956684,
+          "sha256": "efae1810d14fca724e506425590208e3ca3bb459cbb83f4c4bb20b9ae9acf23a",
+          "stored_in": "s01ep01-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s01ep01-cover.jpg",
+          "size": 560889,
+          "sha256": "7f7ca7244d428f4cdb9cf1aaf8f06e51af73308bbd62a380a946977436283704",
+          "stored_in": "s01ep01-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s01ep01-thumbnail-landscape.jpg",
+          "size": 409637,
+          "sha256": "0f299bcb37dbb9028368564b13316e909fc6c3be9fb229cad94dae5f74b292ac",
+          "stored_in": "s01ep01-thumbnail-landscape.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s01ep01.mp4",
+          "size": 28407295,
+          "sha256": "6b5e5e0990b52fc83e417506b8934a30e4cde4cc83be029d998f0e5f86b3b81f",
+          "stored_in": "s01ep01.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s01ep02": {
+      "title": "S01E02 — കർണ്ണൻ",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep02",
+      "commit": "7252d12659023ea0857bf73426d5df1856150f41",
+      "verified_at": "2026-12-31T19:50:10+05:30",
+      "dirs": [
+        "demos/S01E02",
+        "seasons/season-01/episodes/episode-02"
+      ],
+      "finish_glob": [
+        "s01ep02*"
+      ],
+      "assets": [
+        {
+          "name": "s01ep02-cover.jpg",
+          "size": 580684,
+          "sha256": "d645e0b0fde7ea0ac3cc81bf6deaf8b87f633690388f605606f725b666a14546",
+          "remote_digest": "sha256:d645e0b0fde7ea0ac3cc81bf6deaf8b87f633690388f605606f725b666a14546",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep02/s01ep02-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep02-cover.jpg"
+        },
+        {
+          "name": "s01ep02-media.tar",
+          "size": 118425600,
+          "sha256": "24e3b9762e1fddd8d70c5e3596b96eba93cd5e49434b44483a9d184650abcab6",
+          "remote_digest": "sha256:24e3b9762e1fddd8d70c5e3596b96eba93cd5e49434b44483a9d184650abcab6",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep02/s01ep02-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s01ep02.mp4",
+          "size": 21016206,
+          "sha256": "c34ced6b4e60532b8eabd9af2257d7857cb4d68e5eade1cd8c428e5c73b56b25",
+          "remote_digest": "sha256:c34ced6b4e60532b8eabd9af2257d7857cb4d68e5eade1cd8c428e5c73b56b25",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep02/s01ep02.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep02.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "demos/S01E02/assets/branding-overlay.png",
+          "size": 25938,
+          "sha256": "7435407ce8cc98a96b71007c3facadc04c180450fc99b6d22446a5d9ba171347",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/assets/shot-01.png",
+          "size": 2364627,
+          "sha256": "1b615e78d8d4cb33f31116babf031e61e573b9f989e2e782c1d8241b7bd0b3a6",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/assets/shot-02.png",
+          "size": 2404674,
+          "sha256": "3c33fd4ab12213c1d71d0528c81b574f8488e37d90e3eac7d59507e19f75e104",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/assets/shot-03.png",
+          "size": 2591242,
+          "sha256": "aba961b6548c5687ad7ee0556607546deabf7f281fa4d2f00a00c85dd4645a68",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/assets/shot-04.png",
+          "size": 2688142,
+          "sha256": "acaa9e73f41b6059b9673016bdfe014571278ff4ab526768aea1f8a2b0e4cac7",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/assets/shot-05.png",
+          "size": 2803077,
+          "sha256": "a452bc1099cedf5fd030762b8f93e32a9fd69bf122837c6f455f6e39d2c1cd92",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/assets/shot-06.png",
+          "size": 2346666,
+          "sha256": "0d29c542728b3e2190f67ea4f4f032b86cbfda3750e6425d55c3d20a1b942e7f",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/audio/recordings/S01E02-narration-original.wav",
+          "size": 3465644,
+          "sha256": "dee253e2601a00f655bd8488171bff5779a3a89cdc0f30a07a21115a37266c92",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/exports/S01E02-captioned.mp4",
+          "size": 21016206,
+          "sha256": "c34ced6b4e60532b8eabd9af2257d7857cb4d68e5eade1cd8c428e5c73b56b25",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/exports/S01E02-clean.mp4",
+          "size": 25191734,
+          "sha256": "ff7800cef4d2b74a0a5fe2c37471f0c082a76d12d844ee335f1b31c289c68bd1",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/exports/S01E02-cover.jpg",
+          "size": 580684,
+          "sha256": "d645e0b0fde7ea0ac3cc81bf6deaf8b87f633690388f605606f725b666a14546",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/exports/S01E02-picture-master.mp4",
+          "size": 23649438,
+          "sha256": "42e3b7531998df66762a9c2eb04b8bccc4fa1fec18ddaa1fedb0fb7aefeb2017",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/caption-check.png",
+          "size": 2043080,
+          "sha256": "c3a3a5a3f895f35738320821fc44be2d96bb9e8736b2695e935856bc68abd2d1",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/contact-sheet.jpg",
+          "size": 95185,
+          "sha256": "4e272b0ed7d8c8607407541c2508050482c5b8672f61abc2381effe6715182d6",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/scene-01.mp4",
+          "size": 3551019,
+          "sha256": "fd2db99cbb21d79efe42bc921a3613825d1d30a9ab769c6f429600ba42d6414b",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/scene-02.mp4",
+          "size": 4261798,
+          "sha256": "162b02f221ce9d38ab4a4fe2ad88bc3413e2116d9226dfd9c05e99d58578d51e",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/scene-03.mp4",
+          "size": 3480662,
+          "sha256": "bfa45dbd4b3605aeb0e0e154d1f8b7ee10c6b0fe393172b162a397f6e833fa64",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/scene-04.mp4",
+          "size": 3682749,
+          "sha256": "9c667d48ad2f27ed3b4ff8d560447d1f13f31aa2e7971922a3a39f5628903a0a",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/scene-05.mp4",
+          "size": 4882667,
+          "sha256": "29f400297f88d6f3700823ee22c14c274254f29f6db236f88b4cfb606f24f413",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E02/review/scene-06.mp4",
+          "size": 3794388,
+          "sha256": "22c756b1ea6fc0337b8c1815d094c49debc0f27420f376a083e8ecfbe12dd4f3",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-02/Generated Audio December 31, 2026 - 10_26AM.wav",
+          "size": 3465644,
+          "sha256": "dee253e2601a00f655bd8488171bff5779a3a89cdc0f30a07a21115a37266c92",
+          "stored_in": "s01ep02-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s01ep02-cover.jpg",
+          "size": 580684,
+          "sha256": "d645e0b0fde7ea0ac3cc81bf6deaf8b87f633690388f605606f725b666a14546",
+          "stored_in": "s01ep02-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s01ep02.mp4",
+          "size": 21016206,
+          "sha256": "c34ced6b4e60532b8eabd9af2257d7857cb4d68e5eade1cd8c428e5c73b56b25",
+          "stored_in": "s01ep02.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s01ep03": {
+      "title": "S01E03 — അഭിമന്യു",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep03",
+      "commit": "7252d12659023ea0857bf73426d5df1856150f41",
+      "verified_at": "2026-12-31T19:52:35+05:30",
+      "dirs": [
+        "demos/S01E03",
+        "seasons/season-01/episodes/episode-03"
+      ],
+      "finish_glob": [
+        "s01ep03*"
+      ],
+      "assets": [
+        {
+          "name": "s01ep03-cover.jpg",
+          "size": 573861,
+          "sha256": "35a04e095eaec81082376860a78546522f5e7c4596c7440556217bb5354b742a",
+          "remote_digest": "sha256:35a04e095eaec81082376860a78546522f5e7c4596c7440556217bb5354b742a",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep03/s01ep03-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep03-cover.jpg"
+        },
+        {
+          "name": "s01ep03-media.tar",
+          "size": 245903360,
+          "sha256": "a51b665ac93374e13401d2be2c132c01a90d5af28cfaa7deb1a91e48f6867a32",
+          "remote_digest": "sha256:a51b665ac93374e13401d2be2c132c01a90d5af28cfaa7deb1a91e48f6867a32",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep03/s01ep03-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s01ep03.mp4",
+          "size": 21596509,
+          "sha256": "30d7c0b4e1a917a0c6f21f399426e29d4676947b7eb12adab1ed3a734d53ff9f",
+          "remote_digest": "sha256:30d7c0b4e1a917a0c6f21f399426e29d4676947b7eb12adab1ed3a734d53ff9f",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep03/s01ep03.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep03.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "demos/S01E03/assets/branding-overlay.png",
+          "size": 26090,
+          "sha256": "50fa1df72bc3275b0ab64df958407c539ab10de8647e8c318e7bcb2d75a982a2",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/assets/shot-01.png",
+          "size": 2490379,
+          "sha256": "9f2b7a6626c689b1147d26d901a41318e4817950b60f4f737bf1db45f1471fd4",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/assets/shot-02.png",
+          "size": 2974121,
+          "sha256": "c4d8f3fb4ae4445b85938493231970e741f2f513cc5e365553a32c305a0dfb51",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/assets/shot-03.png",
+          "size": 2586183,
+          "sha256": "3e69e21fab8442394c5b3f6f75786743e4a36c853cf496a5eab3a94b0b99a75a",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/assets/shot-04-v01.png",
+          "size": 2762169,
+          "sha256": "e9b4987e3e316e748c4da9ff12b7f4019bdd435d858d5ec8cb39dbe5926dffcf",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/assets/shot-04.png",
+          "size": 2770684,
+          "sha256": "e3de394000393e3974a181b3495eddf157ae86c68f292e5c69ddcde0eac5f5a4",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/assets/shot-05.png",
+          "size": 2659149,
+          "sha256": "35204c4853806601cd5c48c053787a642373f80b5273e6fccd5b73eaa1188501",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/assets/shot-06.png",
+          "size": 2461840,
+          "sha256": "7ef8e321c10b155dd3b979129a2886981eff8c35dd5dbdd53b256bc7aabe8acc",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/audio/S01E03-effects-mix.wav",
+          "size": 5936078,
+          "sha256": "72582240aaaf7102c29ff9e135956a46f5a34c5ca723b79c7befe212d015c5c9",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.dat",
+          "size": 844107,
+          "sha256": "278bc9f4cf1add79207fb5b87614bc3d006a663a8ceb96045224c62a0caecfe5",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.wav",
+          "size": 11865644,
+          "sha256": "57bbecd9bc33ff916758a1e1d6ef6731e219550d79214a88ebd4af217842fabe",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/audio/recordings/S01E03-narration-original.wav",
+          "size": 2966924,
+          "sha256": "05de162de8dd0d13677d554721a3bbf090f5b37eb4ced6079858e57351f9e6f8",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/exports/S01E03-captioned.mp4",
+          "size": 18426307,
+          "sha256": "0929b1b5230ee51f4b2287c9de8ae2d15f08434e8b22cc29cbbb259ac3c972ae",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/exports/S01E03-clean.mp4",
+          "size": 15883080,
+          "sha256": "443337cf02288aa77579b978613fc52ae116ce337029fc5e3781fea3e32d0792",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/exports/S01E03-cover.jpg",
+          "size": 573861,
+          "sha256": "35a04e095eaec81082376860a78546522f5e7c4596c7440556217bb5354b742a",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/exports/S01E03-effects-captioned.mp4",
+          "size": 21596509,
+          "sha256": "30d7c0b4e1a917a0c6f21f399426e29d4676947b7eb12adab1ed3a734d53ff9f",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/exports/S01E03-effects-clean.mp4",
+          "size": 20261562,
+          "sha256": "7869659528e9d7d2246cd803fb4ba7945ee164c9ef21b6e1a9a751466e5928b3",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/exports/S01E03-effects-picture-master.mp4",
+          "size": 18810832,
+          "sha256": "e936e080675465cf313a8c45e6e1124202a606ab97b8d4de6f2a94c9246cf070",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/exports/S01E03-picture-master.mp4",
+          "size": 14611418,
+          "sha256": "80f419e01a725d7ccd9c3abc86d43b11914038f1ca1f3e9d769bd6c326523fef",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/caption-check.png",
+          "size": 2132807,
+          "sha256": "1be4a2885b8cc8a5e86b7332b803c180607dc804bcf86f470e0e871d98957f0c",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects-color-check.png",
+          "size": 1803327,
+          "sha256": "11013c75c7cf7aacace69b66c90b458d0d42818a1837fb613e169863dbb34566",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects-contact-sheet.jpg",
+          "size": 86968,
+          "sha256": "56acfb620c561b4e8164adfc3f66fd66ea4625f28665fef043473948c661e7e4",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects-preview.png",
+          "size": 677919,
+          "sha256": "966fe67972572c3c73c012839ccf877fc48089559cf724860e6a3ab306b85245",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/atmosphere.mp4",
+          "size": 557682,
+          "sha256": "24967ed1559323d867ed5e88acfc6c909a50f4a4bed0208e4feff3fd3a37ba54",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/color-test-S01E03-effects-captioned.mp4",
+          "size": 18680578,
+          "sha256": "65a8d38488b2accb4f4a5c8880b600cccd896e700d914f0636db803311f39c0d",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/color-test-S01E03-effects-clean.mp4",
+          "size": 19094354,
+          "sha256": "af81185b6d9c6773387a23559b70c11aea27957adea7d345568a66e228427be0",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/picture-color-test-v01.mp4",
+          "size": 17643632,
+          "sha256": "33c259c7244547ad02ed68e1342341fff4e3268d842f45b246dcca03b6a36005",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/scene-01.mp4",
+          "size": 2730154,
+          "sha256": "7ee3eb14d1741e1861f8a82cd8f33759c6d2a5da52a77cd7fab7fb14f6cc75f2",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/scene-02.mp4",
+          "size": 3511756,
+          "sha256": "654615e6fdfad502ee3acebbc4d59a4b83061954e8a1bb0cd4b78733987c0c4c",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/scene-03.mp4",
+          "size": 2299855,
+          "sha256": "3499a4e3d564a65fce2e3c634bc1374d2d8b61bff8afe1c55aa01082f4b14cc4",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/scene-04.mp4",
+          "size": 2377942,
+          "sha256": "ec7dae7d197e5c41830616db2a33d2833af6926ce47433eab948635c1e282358",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/scene-05.mp4",
+          "size": 3105882,
+          "sha256": "2c775bc67b9dab9b472cbb922966365c9ec21cd201c2e22415c449e64f510919",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/effects/scene-06.mp4",
+          "size": 3030297,
+          "sha256": "c6e5278018feaa02cbc7c03876a7bef1b7c90e6e2aa5be17ca6939e372348ae6",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/scene-01.mp4",
+          "size": 2173708,
+          "sha256": "a3bf6070026f349e0b2dff2a5269983dceb009aabcfd9a41aab734248c066434",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/scene-02.mp4",
+          "size": 2983563,
+          "sha256": "c9db68a9240e6f473e0a20489c4045675af869d97cf44a80429e214cd7b5fbf1",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/scene-03.mp4",
+          "size": 2012767,
+          "sha256": "7b428b58d994866184f2d1064be6cae2db06a99a9c4e9420c53bab0d46703a81",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/scene-04.mp4",
+          "size": 2149118,
+          "sha256": "ffa586e308f7ac3ddea96d1c40376240092f3230a3f87c993c233a2165236283",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/scene-05.mp4",
+          "size": 2386921,
+          "sha256": "93661d02bec4defe703c3428ff1c5ba14e4781435e345e12fbc9065c7969edf4",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "demos/S01E03/review/scene-06.mp4",
+          "size": 2909328,
+          "sha256": "06a1c7720137bcf6c9e8c1d7a81d360d007a6353282cce53d064f6ccb62f80b6",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-03/Generated Audio December 31, 2026 - 10_44AM.wav",
+          "size": 2966924,
+          "sha256": "05de162de8dd0d13677d554721a3bbf090f5b37eb4ced6079858e57351f9e6f8",
+          "stored_in": "s01ep03-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s01ep03-cover.jpg",
+          "size": 573861,
+          "sha256": "35a04e095eaec81082376860a78546522f5e7c4596c7440556217bb5354b742a",
+          "stored_in": "s01ep03-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s01ep03.mp4",
+          "size": 21596509,
+          "sha256": "30d7c0b4e1a917a0c6f21f399426e29d4676947b7eb12adab1ed3a734d53ff9f",
+          "stored_in": "s01ep03.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s01ep04": {
+      "title": "S01E04 — ഘടോൽക്കചൻ",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep04",
+      "commit": "7252d12659023ea0857bf73426d5df1856150f41",
+      "verified_at": "2026-12-31T19:58:42+05:30",
+      "dirs": [
+        "seasons/season-01/episodes/episode-04"
+      ],
+      "finish_glob": [
+        "s01ep04*"
+      ],
+      "assets": [
+        {
+          "name": "s01ep04-cover.jpg",
+          "size": 522195,
+          "sha256": "5b6b9cbf9d8070734131cd57c8aced6c3dc663a8c1044e22b4e42bbc1de353a6",
+          "remote_digest": "sha256:5b6b9cbf9d8070734131cd57c8aced6c3dc663a8c1044e22b4e42bbc1de353a6",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep04/s01ep04-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep04-cover.jpg"
+        },
+        {
+          "name": "s01ep04-media.tar",
+          "size": 564316160,
+          "sha256": "5cf09cd0e78b3895fc2beb6bf65777da3da5ceac9541f2af3af11d63f0121200",
+          "remote_digest": "sha256:5cf09cd0e78b3895fc2beb6bf65777da3da5ceac9541f2af3af11d63f0121200",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep04/s01ep04-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s01ep04.mp4",
+          "size": 40374676,
+          "sha256": "e8f81ae040731a802c87e7e561edbb06c77b28ffc47432d278ed536591ab9369",
+          "remote_digest": "sha256:e8f81ae040731a802c87e7e561edbb06c77b28ffc47432d278ed536591ab9369",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep04/s01ep04.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep04.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-01/episodes/episode-04/Generated Audio December 31, 2026 - 11_20AM.wav",
+          "size": 3644204,
+          "sha256": "63868e1487bb04856a5ca720ef1a19e5e0059a0eebf3f8e9e7b7e1025be8ed07",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/branding-overlay.png",
+          "size": 27763,
+          "sha256": "e8b01c82fe568cf3e70f38cdfecd9e12bddb225fcfd3ce26f7c6dc36d1b72d10",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-01.png",
+          "size": 1456794,
+          "sha256": "b0df7f15de366392e5de3e8f3a2ed50f941b8ece15b104fb47051005a2b7486a",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-02.png",
+          "size": 1475347,
+          "sha256": "dd51d820a233c1670f05c4a27b176b4159b127e2520659d66d022ec88212482e",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-03.png",
+          "size": 1288340,
+          "sha256": "4b2a2e3e3d76c62319bf592a019b420833d59d0e4dd610f0b1934ac56a4ce525",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-04a.png",
+          "size": 1392310,
+          "sha256": "e2f88a6c875effc5b41bb786ac36e47f11a071683ead27296fce192acf59f9a0",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-04b.png",
+          "size": 1503878,
+          "sha256": "bfc316640b9fff1865d858865cf3c56f8028d8ab09791bef764a0c643e1fc8a1",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-05a.png",
+          "size": 1474062,
+          "sha256": "7ae6a5ce02a63e1af40a6a13654c890b502d327b35ba736d04f9cf7f45d68931",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-05b.png",
+          "size": 1354115,
+          "sha256": "9e5b3a3b51dfaeeab7514c8d6802a61667e3413b1922f8dc99cfdd707fb13115",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/assets/shot-06.png",
+          "size": 1234520,
+          "sha256": "4bcdd5ea13aea76ced54ea55f3e4cd2295ae12da3ad558902bb859b1f1008608",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/audio/S01E04-enhanced-mix.wav",
+          "size": 14584078,
+          "sha256": "c9d0d73eb33d1bb53826f58a66a1f2bc31e8512e88a0faf405e6104880f4e4d3",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/audio/S01E04-sfx-stem.wav",
+          "size": 14584044,
+          "sha256": "4162acd4fa4a3a32865e917723e21e49312a5c45a4dd9e9c773ea1f36804b22c",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/audio/S01E04-wind-bed.wav",
+          "size": 14584044,
+          "sha256": "e242a0722b5764ec452725b0aab2b2eb2b742c677a1df19d95f19b627503fd27",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-captioned.mp4",
+          "size": 8576499,
+          "sha256": "c39d4d8ca29fd584f6363ecda32e8244564f14156c2a90bdd23409ec662551f5",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-clean.mp4",
+          "size": 7748935,
+          "sha256": "1611d9908eea4577fd78855d56a3cbe6e7d38286ca1dfe4598321d96f33de14a",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-cover.jpg",
+          "size": 488127,
+          "sha256": "e40bec8067755ff03e4164dafe1b6e8cab2dd4207c2d836cb592a99c35264335",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-enhanced-captioned.mp4",
+          "size": 40374676,
+          "sha256": "e8f81ae040731a802c87e7e561edbb06c77b28ffc47432d278ed536591ab9369",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-enhanced-clean.mp4",
+          "size": 39852410,
+          "sha256": "da70d9c9cf29579065559c72ed12a3f8ef87436815a31996fadfe147710b527d",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-enhanced-cover.jpg",
+          "size": 522195,
+          "sha256": "5b6b9cbf9d8070734131cd57c8aced6c3dc663a8c1044e22b4e42bbc1de353a6",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-enhanced-picture-master.mp4",
+          "size": 342630464,
+          "sha256": "6e46f0abbab00e0d85b1c5181746bfe72e684dc83dc4c245b064aef73a8710da",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/exports/S01E04-picture-master.mp4",
+          "size": 6178108,
+          "sha256": "2ff8b08fda721675a3edd86077059145188ac584acde2f1d0957b22928561aca",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/branded-clean-qa-03.png",
+          "size": 1950111,
+          "sha256": "d7d41d4b5d94bed689d46aa46507adceac4790368621c25e63fb51e0474366f2",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/branded-qa-02.png",
+          "size": 2233295,
+          "sha256": "9ce27e42ee15eaf4402003c4cfc3c7489350a0bf54325512ccec1d4850d274a3",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/branded-qa-03.png",
+          "size": 1985268,
+          "sha256": "974fb2007f290d1becfeadc6ea64f21f7ddc503818946665003454a1ad842f08",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/branded-qa-05a.png",
+          "size": 1945143,
+          "sha256": "8f3c6ec68c07245217e20040118e2de34adce620504e0b4a9010a2167cd0f795",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/branded-qa-05b.png",
+          "size": 1838522,
+          "sha256": "7410aca94e59c3ff5e26ec6da5272dea3accf272e163c704c66b10b5910b4827",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/branded-qa-06.png",
+          "size": 1633092,
+          "sha256": "28fa90eb8fdc0042fd71a2bb97eb65e8ad1769cd824eb8affabec6c355a0ef48",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-final-check-46.8.png",
+          "size": 2204258,
+          "sha256": "356646455c562ae8a4050b3fa41898362aeae623d8cd79decdc7a0bd7b798e3d",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-final-check-60.0.png",
+          "size": 1991444,
+          "sha256": "fec65bb2fe3f8217a980ddcd244cbec37027b3e47b71c896f61dbef6cecf9167",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-01_hook.png",
+          "size": 2410059,
+          "sha256": "108cb38616b4ac315c5d5ee0c42ee9eb33e990192e1f8c112b1e5fb75963af13",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-02_giant.png",
+          "size": 2556956,
+          "sha256": "96cbb1ab28ea9689545bb724db580c37e58f40259c75985ac50fd5caca35e551",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-03_plea.png",
+          "size": 2432316,
+          "sha256": "13714be029684f4fee47daeef3edd1dad6bbbb2bccad4a8e148cda207ebf7e77",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-04a_charge.png",
+          "size": 2442931,
+          "sha256": "e836705767705bca743882b24e4c67f525ba64dd834ca08dc3dee68c548b735b",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-04b_flash.png",
+          "size": 1008991,
+          "sha256": "4b5b88902ab9fb9f28d1684647586eafae0ac19f083d83925d59f04a2b9f024f",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-04b_streak.png",
+          "size": 2491030,
+          "sha256": "f7ec939058c2fe19c80dff5cb0bb973d57dae924ad6b6e9d0145a65127f61567",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-05a_grief.png",
+          "size": 2423083,
+          "sha256": "a8247cc1091e6491da3e82776fcbd62a27bc34b9191a0b099ccf9bc4db8b414d",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-05b_krishna.png",
+          "size": 2349884,
+          "sha256": "57f0989b3d2be02b382b7e31d0d498335a7a3d572c4da6cc0cec1b7c2da7537d",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/enhanced-qa-06_bow.png",
+          "size": 1986031,
+          "sha256": "8629a68e91db454aa5c9be9139e86047be5595265d23467dcb08b94a48da3077",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-01.png",
+          "size": 2210558,
+          "sha256": "33221468b26c9592d48df35c1448b245e0ed6d03cb3891689d0e494a83773f11",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-02.png",
+          "size": 2250789,
+          "sha256": "f116141aa6f7190991367c76de8d296f0039d0590b2c44c82e6726a67c23a9e0",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-03.png",
+          "size": 1987101,
+          "sha256": "34dbf946d337bd5ab570f6f4a41925ea3c1144be1c1ea3b4cd2bcc08212bb71d",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-04a.png",
+          "size": 2148827,
+          "sha256": "a3705304fb8ce588dd15cddc5b80ce77b64eb98ac044a557ff8027bdfae7f5ca",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-04b.png",
+          "size": 2265656,
+          "sha256": "1d2f9dcfc5a4b8598fb48b9b7bc4000be120a979d347960c39a396f5bf84817f",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-05a.png",
+          "size": 2229150,
+          "sha256": "901939ec3618d46b43fd17c50254b9b9d7029d688cb97b3c9b678b118f6e5e2c",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-05b.png",
+          "size": 2034245,
+          "sha256": "ca1f2fb815c10c03e1b979989fa28143776321ed1882bf5fd2488d7cc298d556",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/qa-06.png",
+          "size": 1965032,
+          "sha256": "4ceb0338780655c6527bbac8fc624244863e6f727fc0bb05f956893e1910c221",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-01.mp4",
+          "size": 934668,
+          "sha256": "3d5c95ac3c9385e96d64c72a6f88aa06994e3bcfd9b4a955ccfd625f0cba4165",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-02.mp4",
+          "size": 1196661,
+          "sha256": "258f4231bc9dc635b1a3d3501ec38e3fc541e6ea89c4ba07a1d656e6179ffdb4",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-03.mp4",
+          "size": 1039689,
+          "sha256": "5f285bac65ac960a0700a6e2749267c4d2f7db57e32d4bc7af9c4e10d30146cc",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-04.mp4",
+          "size": 487973,
+          "sha256": "fb78ff84e01126cc31e306ce9e65fff776219de0afa767dd6af7ef43229aced4",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-05.mp4",
+          "size": 487688,
+          "sha256": "f8e95e6ad3a6d27bf820b44b89d4037a01b2719f022a863c4be8c8cd3226b9cb",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-06.mp4",
+          "size": 490748,
+          "sha256": "7df5de3817f451bbdda87af660dcd0d35a4ecf726083aed5e86c016d02aec988",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-07.mp4",
+          "size": 474271,
+          "sha256": "5a470d6bb419f920c07c623b0eb5528f70f5cf200273c9359601f2a2649c8324",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/scene-08.mp4",
+          "size": 1071966,
+          "sha256": "fc344aa204b3b177bd35e58328471903badeb8908b5d1681c2439c98b585ad2e",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/sfx-proof/01_opening_hit.png",
+          "size": 13925,
+          "sha256": "38be180678b5c244b7fb3fbe2a54492d6d005fe13ff9f62d2a94dc1b6bb32a93",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/sfx-proof/02_giant_reveal.png",
+          "size": 14080,
+          "sha256": "5ec10f07adae01117375927de22111c6602c8cf2d501ac23da7c5440420843ed",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/sfx-proof/03_spear_release.png",
+          "size": 13800,
+          "sha256": "e1883af6124ff4cece88313e37d3815118dd491ec570c51163c900c4d9773a86",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/sfx-proof/04_climax_impact.png",
+          "size": 12942,
+          "sha256": "54379f573caf336f3c33798522945c05e221a558a1930800d4a1191bfe2cb496",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-04/ep4-antigrvity/review/sfx-proof/05_epilogue_bow.png",
+          "size": 13173,
+          "sha256": "6625f8df097e9386f4457b86734b99d4570482eaccc84b13cc746b68860f9af5",
+          "stored_in": "s01ep04-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s01ep04-cover.jpg",
+          "size": 522195,
+          "sha256": "5b6b9cbf9d8070734131cd57c8aced6c3dc663a8c1044e22b4e42bbc1de353a6",
+          "stored_in": "s01ep04-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s01ep04.mp4",
+          "size": 40374676,
+          "sha256": "e8f81ae040731a802c87e7e561edbb06c77b28ffc47432d278ed536591ab9369",
+          "stored_in": "s01ep04.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s01ep05": {
+      "title": "S01E05 — ദ്രോണാചാര്യർ",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01ep05",
+      "commit": "7252d12659023ea0857bf73426d5df1856150f41",
+      "verified_at": "2026-12-31T20:03:57+05:30",
+      "dirs": [
+        "seasons/season-01/episodes/episode-05"
+      ],
+      "finish_glob": [
+        "s01ep05*"
+      ],
+      "assets": [
+        {
+          "name": "s01ep05-cover.jpg",
+          "size": 575035,
+          "sha256": "80b21f21f3179e9ab5077d075a10c4012e4fd2fe0a9804898d8439909f726d7a",
+          "remote_digest": "sha256:80b21f21f3179e9ab5077d075a10c4012e4fd2fe0a9804898d8439909f726d7a",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep05/s01ep05-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep05-cover.jpg"
+        },
+        {
+          "name": "s01ep05-media.tar",
+          "size": 675092480,
+          "sha256": "d69e541f6073ea250ff1295327b90699208d8ea62b7b0f55ccdb8a549fb175fd",
+          "remote_digest": "sha256:d69e541f6073ea250ff1295327b90699208d8ea62b7b0f55ccdb8a549fb175fd",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep05/s01ep05-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s01ep05.mp4",
+          "size": 124608752,
+          "sha256": "27f642a6b1b128fe82bd508a25ff4d12085b3f0fac0b822cf117059e00ef4408",
+          "remote_digest": "sha256:27f642a6b1b128fe82bd508a25ff4d12085b3f0fac0b822cf117059e00ef4408",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01ep05/s01ep05.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s01ep05.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-01/episodes/episode-05/Generated Audio December 31, 2026 - 2_47PM.wav",
+          "size": 3165644,
+          "sha256": "44467e7bf5b15b8316b18b690b76f31e774877cce81191136fa2053d8788135d",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/assets/branding-overlay.png",
+          "size": 38183,
+          "sha256": "902841124794dbaa5a3ad855852bfd6691500d8a6fe55bf09e5df1f041407539",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/audio/S01E05-v2-mix.wav",
+          "size": 12832078,
+          "sha256": "9289f4a44992bf455d4085cd6bdf723aa82f8be7d5226700ec3587c26858b8b2",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/audio/S01E05-v2-sfx-stem.wav",
+          "size": 12832044,
+          "sha256": "b5441b77d773d0604067faedb78e1a5f3b8bbd366c849286d0ff9a1e2d4725db",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/audio/S01E05-v2-wind-bed.wav",
+          "size": 12832044,
+          "sha256": "ef11e06b911411b9bcf5caa835366b7d32790e866a521cd4d5c8d3f8a91e6cc5",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/audio/recordings/S01E05-narration-2_47PM-original.wav",
+          "size": 3165644,
+          "sha256": "44467e7bf5b15b8316b18b690b76f31e774877cce81191136fa2053d8788135d",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/exports/S01E05-v2-captioned.mp4",
+          "size": 124608752,
+          "sha256": "27f642a6b1b128fe82bd508a25ff4d12085b3f0fac0b822cf117059e00ef4408",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/exports/S01E05-v2-clean.mp4",
+          "size": 124490982,
+          "sha256": "778a049586bf7dd24dacf4c1fd0d8555f758c3c561be28f6d87f620019cafe1c",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/exports/S01E05-v2-cover.jpg",
+          "size": 575035,
+          "sha256": "80b21f21f3179e9ab5077d075a10c4012e4fd2fe0a9804898d8439909f726d7a",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/exports/S01E05-v2-picture-master.mp4",
+          "size": 240078001,
+          "sha256": "cf97fdc98a10b8819748f0cf127688d1e784b68b8fe78e02c95954c163cbe8c6",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/anchor-grid.jpg",
+          "size": 618045,
+          "sha256": "efc375e739a4e4554fad27120c1bb130a98c4a2eab387c828f60ee8017d6d73a",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-01_sh01.png",
+          "size": 2255819,
+          "sha256": "38a7c4bca2cc1ba79a77f7b6c73378253eaadb4e28dea6cfbd4f933004f93584",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-02_sh02.png",
+          "size": 2429691,
+          "sha256": "badb28122339908bea2e3bada992deb7b14d5b2ab49feb9c0eae53b96105aa49",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-03_sh03.png",
+          "size": 2416314,
+          "sha256": "ee72013600fd2fa5c927d637c88b395c519ebcc07aa38ccd1415990b5bbb38c7",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-04_sh04a.png",
+          "size": 2154550,
+          "sha256": "741da891ea26f0421edb97e0a380a0c5d88668670ae59c876ce8baa29ba9d182",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-05_sh04b.png",
+          "size": 2124872,
+          "sha256": "bf1be9b989ebdb3b435827916efbe82e1d74757863e178003cb3caf851cb2fdc",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-06_sh05a.png",
+          "size": 2114863,
+          "sha256": "cdaf6ca8c778261c0aed6ee1bccbe90a5fb045b7c0b497f190bc80fd708d6e21",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-07_sh05b.png",
+          "size": 1982484,
+          "sha256": "5b7a7b1b9f8dec88208a1e597ec0bc56a620c6eee5fb935137dc96892e4912dc",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-08_sh06.png",
+          "size": 1868785,
+          "sha256": "bcb18cb9c91e7e60bb9e3382cb2a31964ea354277902dd4450e6f4c9c6bcd6ee",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-tr_fade_sh05b_06.png",
+          "size": 1426039,
+          "sha256": "b5f8ce74d9221a73d482a67ed33795b2f99a84d9cc7b14dbff8d7805b1d8bec0",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/qa-tr_whip_sh02_03.png",
+          "size": 1129438,
+          "sha256": "bd6f1b4f352303a35792a25a1d35892f7f019abb2d03b6c0619a83d59c9d2912",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/sfx-proof/01_opening_shock.png",
+          "size": 13854,
+          "sha256": "b21ced072b02bdf45e56d35996d389d17d600748db3c07ab0689bc358588b047",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/sfx-proof/02_sh02_dust_sweep.png",
+          "size": 12947,
+          "sha256": "5328b1130a9a873111bea8a55137826888996903339292fa2d22d1f0b8bb5f83",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/sfx-proof/03_sh03_bhima_thud.png",
+          "size": 14001,
+          "sha256": "3dd3bd005457331b5e56f6b1e72f456883ad90b215b47be9ccbc6bea59f09fa9",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/sfx-proof/04_sh04b_heartbreak_hit.png",
+          "size": 14940,
+          "sha256": "41bda2eca9c2907b605ef7ec3cfbe9d4dc1dbdbeb2715135b93c621de62c8039",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/sfx-proof/05_sh06_epilogue_resonance.png",
+          "size": 14011,
+          "sha256": "852911f1c30ca0f9b2cdedef80c20efbbb4336be5c730e0062cab5558108a744",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/ep5-v2/review/v2-contact-sheet.jpg",
+          "size": 601728,
+          "sha256": "5fa159099562acb0777b3c853c89d7e68bd926deb81e5c6aa7066e40a1817e81",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH01-v01.png",
+          "size": 2470636,
+          "sha256": "74e15d70036161a4556b6637c8fdf35a6ddf8e9e3d3334db3039ee0803ff05c4",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH02-v01.png",
+          "size": 2565248,
+          "sha256": "0e48a20d6b0b10c591dd29ecebbeea55d2e1fe628cb817184785566d71e47b02",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH03-v01.png",
+          "size": 2597960,
+          "sha256": "ae77ca5bec1a6e6122177930672d08f2e0902c7d39b3bcf5f0c50b5ebe965bcd",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH04a-v01.png",
+          "size": 2331669,
+          "sha256": "11f4a839ac0385fc0dfed0948d32806d508f5740d5c3c21f5bbc55007ab8d339",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH04b-v01.png",
+          "size": 2434091,
+          "sha256": "869480efa164a5f64cc452b4d0849178d4f170a2aeb47ee725b4605d1e59bc76",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH05a-v01.png",
+          "size": 2520568,
+          "sha256": "31653cf2c51126a428110f8b31a0ee4b03e3f84ff1e1359fe3975836bc491eae",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH05b-v01.png",
+          "size": 2201025,
+          "sha256": "7c57b397fcd655f4ab7d040ec6baffd93f08e6bd0ab035f3d119339cfc098184",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/S01E05-SH06-v01.png",
+          "size": 2322668,
+          "sha256": "4a6ab67bca85b88b057f449b01b4f1d5671eb9620d060762bc93367019694c30",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/assets/branding-overlay.png",
+          "size": 20729,
+          "sha256": "b45e8feb82102148c67524769067d3e1b60686d88f04be27e5ce1304a48a1f89",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/audio/S01E05-effects-mix.wav",
+          "size": 6404078,
+          "sha256": "b5dfae83883f2a99da0805a964d3343a6f433552f39a542f229a8010ceec82ca",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/audio/effects/S01E05-designed-effects.wav",
+          "size": 6404044,
+          "sha256": "799df06b0769a79745085345a06775da5d7f327ef6931ba62858b931d46970f8",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/audio/recordings/S01E05-narration-2_47PM-original.wav",
+          "size": 3165644,
+          "sha256": "44467e7bf5b15b8316b18b690b76f31e774877cce81191136fa2053d8788135d",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/exports/S01E05-effects-captioned.mp4",
+          "size": 22625684,
+          "sha256": "854b0633492702b3b7c5600c649fc2817776e7d5accceaeaec9bda2a68bba0c9",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/exports/S01E05-effects-clean.mp4",
+          "size": 22448973,
+          "sha256": "530c200a51f1ad8f9b71836b2d0c6588c4d841054188e08dc090b25b793b9e82",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/exports/S01E05-effects-picture-master.mp4",
+          "size": 20859730,
+          "sha256": "3db70104c2ccbc8b70e062220a726a105d117fd1ce0f2e34305c7909b91599c1",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/atmosphere.mp4",
+          "size": 611053,
+          "sha256": "5a34df7cfa1715e2cf1124a42e9f0268f7ae8f69c801f719eb25cfb818afa549",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-01.mp4",
+          "size": 2696551,
+          "sha256": "a1523885a9707dfff7833f98408d02a7c5d5cbca211b7fd62e5f6dc387905f6b",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-02.mp4",
+          "size": 2916969,
+          "sha256": "12dba534705d81e83a06d7a261c3fb3fa8729f7a5a2193b41b584579817f1e95",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-03.mp4",
+          "size": 2533959,
+          "sha256": "a926090af9c6ce463de277d3e4a179a8c2bbfa4cdba3f2d56b13fcd3db1f224e",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-04.mp4",
+          "size": 1522222,
+          "sha256": "84bc3ed07d9324200dcad2d20ea23f9594ffb9d24c3c267e2ca57b1033db480f",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-05.mp4",
+          "size": 1341122,
+          "sha256": "9d2fc38c9ebe40e390d5c661c0294514c40b64d11399cbb100cdb231a3b14162",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-06.mp4",
+          "size": 978661,
+          "sha256": "d3de1a177b652e41001147a19acb05d3fa10d036e51cafb3fb5b8f7b3721ae9b",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-07.mp4",
+          "size": 1719652,
+          "sha256": "bff868b8cac8fffe1a716c561a09b1aeada433276ff5c230cbb22cd5ec775549",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/effects/scene-08.mp4",
+          "size": 2875031,
+          "sha256": "973c8b494c4beec43b91448a7de179b7455556ee3ae4723a1cb57d89d6eca1dd",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-00.jpg",
+          "size": 20773,
+          "sha256": "40a80f3f4ddfd336bd878e26b43d5798a61f32c2e318e9777649c68009233d54",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-01.jpg",
+          "size": 20743,
+          "sha256": "aa307b2aa8ca4b74382b0baebd11990a32bfcc5a08f6b698fd71525a75ad4649",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-02.jpg",
+          "size": 20765,
+          "sha256": "eff223a59a47beb38b5f205f744af7fa1d766b6ce6df102cc6fe7d8d34bd8397",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-03.jpg",
+          "size": 16817,
+          "sha256": "2d3f69731c7439851d1d8742e217bdc57de65c5d70b131f188b5e262eb8750a5",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-04.jpg",
+          "size": 16585,
+          "sha256": "0018bce00562621cff325c9d2609ee83a7f5d0a635a40be27606db3e601cb9e6",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-05.jpg",
+          "size": 20818,
+          "sha256": "05a9a618fc4789054407e27711c707aaa574f0621319524e96479c32cb8e1309",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-06.jpg",
+          "size": 17732,
+          "sha256": "659805eb1d10b1e4d2ea2e6a21dd4f2156a1d3cbfcffebccabf1fa921df5578c",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/frame-07.jpg",
+          "size": 16516,
+          "sha256": "a8daa25558694672d56f36dc02ec7c38b22492ddd5fe94c4c8db3c8892e23ce5",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/image-contact-sheet.jpg",
+          "size": 334358,
+          "sha256": "77d142f0c72bca8353d8f809ac9daa29158e10e51797f6d1106b1c69a62f633d",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-05/production/review/render-contact-sheet.jpg",
+          "size": 108168,
+          "sha256": "4f7924f5ba528213c8cee79f148fc9c0df0d6e019ecbc3573324b81812fa6fb9",
+          "stored_in": "s01ep05-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s01ep05-cover.jpg",
+          "size": 575035,
+          "sha256": "80b21f21f3179e9ab5077d075a10c4012e4fd2fe0a9804898d8439909f726d7a",
+          "stored_in": "s01ep05-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s01ep05.mp4",
+          "size": 124608752,
+          "sha256": "27f642a6b1b128fe82bd508a25ff4d12085b3f0fac0b822cf117059e00ef4408",
+          "stored_in": "s01ep05.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s01-wip-ep06-ep12": {
+      "title": "S01E06–E12 WIP Batch Assets Backup",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s01-wip-ep06-ep12",
+      "commit": "7252d12659023ea0857bf73426d5df1856150f41",
+      "verified_at": "2026-12-31T20:05:47+05:30",
+      "dirs": [
+        "seasons/season-01/episodes/episode-06",
+        "seasons/season-01/episodes/episode-07",
+        "seasons/season-01/episodes/episode-08",
+        "seasons/season-01/episodes/episode-09",
+        "seasons/season-01/episodes/episode-10",
+        "seasons/season-01/episodes/episode-11",
+        "seasons/season-01/episodes/episode-12"
+      ],
+      "finish_glob": [],
+      "assets": [
+        {
+          "name": "s01-wip-ep06-ep12-media.tar",
+          "size": 259174400,
+          "sha256": "2ac0c052ac2ef3ec7ce1e7b712d3b1efec1a626d1a360085a38b490f5a76a5db",
+          "remote_digest": "sha256:2ac0c052ac2ef3ec7ce1e7b712d3b1efec1a626d1a360085a38b490f5a76a5db",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s01-wip-ep06-ep12/s01-wip-ep06-ep12-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-01/episodes/episode-06/S01E06 — അശ്വത്ഥാമാവ്\n.wav",
+          "size": 3279884,
+          "sha256": "49c9633943af0aadba2d1c01cb901f5b0334ddc5aa0e41c92276d0aef60b29bf",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/S01E06-SH01-v01.png",
+          "size": 2213975,
+          "sha256": "69defee2d05628eb91c7d4735d05c9fc6f1008fabcff3a91d36944d8410dcd8c",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/S01E06-SH02-v01.png",
+          "size": 2281059,
+          "sha256": "0f2ef6f77a8db71efc9b3ea73289e90f52b26b73a876d6fe9f7c823469b28096",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/S01E06-SH03-v01.png",
+          "size": 2228337,
+          "sha256": "d555f11d4667735a0c30ed59b9120e5df038ec9c11d8a8482f0886996ed19575",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/S01E06-SH04-v01.png",
+          "size": 2318311,
+          "sha256": "7d142fa7f423f7d3686e2b95e20dbe996d5ac56cde490d4d5b84a9cd5462d049",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/S01E06-SH05-v01.png",
+          "size": 1995883,
+          "sha256": "a7b7d06afb0d41bf20f4eda8e18539ac91c18ec808b53cd4de7e159074ad4c36",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/S01E06-SH06-v01.png",
+          "size": 2166825,
+          "sha256": "d9df80b3bd721e55f2033e85a6996b6ddacfb2dff1949d35ea427ee5af9896cc",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/S01E06-SH06-v02.png",
+          "size": 2043057,
+          "sha256": "83c6dd89116c44f27859961a96a7a486c3573dc384a8aac39fb9faf63583ac01",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/assets/branding-overlay.png",
+          "size": 39637,
+          "sha256": "2f5688e390f98a9f5a859df3f9895846eb5c80a3a1558b45de1ec5c02ed99456",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/exports/S01E06-silent-picture-preview.mp4",
+          "size": 12438273,
+          "sha256": "8ae9b3a37e275f618869ed784a6abb7570117628bdbdaf4fec3c1bd1fbfaaa80",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/image-contact-sheet.jpg",
+          "size": 243874,
+          "sha256": "b67efe49ade32cef07e16693139d111b8f98347ebedde2cb85d94af7c7d2f008",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/interim-contact.jpg",
+          "size": 240560,
+          "sha256": "30746e14a04b9abaa136a866fad52aa2875e199b8925a84c59149e662bbf12b5",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/preview-shot-01.mp4",
+          "size": 2185064,
+          "sha256": "fcbac521d93c4a5729a362ef5deaf14f1aa49f474eba2a9e91fd7aad849e7341",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/preview-shot-02.mp4",
+          "size": 1862520,
+          "sha256": "5db9479b356c69a15ad6389c4e5ae22a89cf881145266f4382508bf5d955c723",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/preview-shot-03.mp4",
+          "size": 2331779,
+          "sha256": "710f840d12169158551157b7a48ca1f4b3ad2e228ca0631e0da20f1f862a7fc8",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/preview-shot-04.mp4",
+          "size": 1972586,
+          "sha256": "a717d1995fc72440ae642fec4d7c4a59c58c17a73d327310d00a3dfc323ca319",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/preview-shot-05.mp4",
+          "size": 1324021,
+          "sha256": "bd71e805ae97e8f2de086d6220ffbe86f40dd386e7ca7085ae4eaaa1c058f56d",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-06/production/review/preview-shot-06.mp4",
+          "size": 1494882,
+          "sha256": "c6e408b383bd970613a2e642577c63166516cede0c27ac40df16c5d15a4d76af",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/S01E07 — യക്ഷപ്രശ്ന.wav",
+          "size": 3122924,
+          "sha256": "43fa25fd284fee23dad911d75b6bea2f45d5d1c58e1198d5a91dd31b20a71590",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/S01E07-SH01-v01.png",
+          "size": 2817549,
+          "sha256": "a12c257b2b787d1d7c25425fb9a5bc0742a82809a49649ccc9aa2df528904890",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/S01E07-SH01-v02.png",
+          "size": 2866378,
+          "sha256": "42e05b7f10b010d8b1469eb82571cf216a529aff71ebaa13f4df02be8f90894f",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/S01E07-SH02-v01.png",
+          "size": 2451917,
+          "sha256": "38ee5704f4c7e71884d84d1d3158118675cfedd48426b7fba8141640ee8b2694",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/S01E07-SH03-v01.png",
+          "size": 2546010,
+          "sha256": "67480e5d3ca4837c47ccbe92a8b8f0662e91057192b29523e352649e50f30a7c",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/S01E07-SH04-v01.png",
+          "size": 2428419,
+          "sha256": "df461a1cd227496aecf7209be8675ae62de4e72ba078ee648f9a967aea2a3e24",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/S01E07-SH05-v01.png",
+          "size": 2477351,
+          "sha256": "5f6ee58b6867898e77f7a2f2608668b88d2c0618708998226cd86833c4bc07fb",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/S01E07-SH06-v01.png",
+          "size": 2995498,
+          "sha256": "84febbe0f68a5a56f7489b8605476ad05446d0f799aa6e052349228e9f1b6372",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/assets/branding-overlay.png",
+          "size": 39209,
+          "sha256": "ce7f11c6d2f39e9b4f31bb9a1e91b809f66c719b55a06867b552df77952efc83",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/exports/S01E07-silent-picture-preview.mp4",
+          "size": 14313756,
+          "sha256": "4ff037ab725ff8186185bbcc2c0b2b69f0f819f65b651e51b23c4ffa1d802ded",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/review/image-contact-sheet.jpg",
+          "size": 338055,
+          "sha256": "cb07d39dd6da76304c6dccf79d570c0f74ee8a9e26b7c1d55e72baa70318f417",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/review/preview-shot-01.mp4",
+          "size": 2753445,
+          "sha256": "bdefb3673ae13fe91fbb7727e573a8730193ed9e0a97dadebfd409e1b84f91fa",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/review/preview-shot-02.mp4",
+          "size": 1850039,
+          "sha256": "97e09afc2c84149069bdf7fe23ef8f09d600a5b40e8042e92d94966244001868",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/review/preview-shot-03.mp4",
+          "size": 2137378,
+          "sha256": "9c642b9f1a3ca683bc86aef1b96ab7a340287d8de935baabc5aae3cfe5f8d65d",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/review/preview-shot-04.mp4",
+          "size": 2029118,
+          "sha256": "dff17a73bea4fd54ac2e4a022be45dd580ef21e817bdec520ae06d14f037406b",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/review/preview-shot-05.mp4",
+          "size": 1860551,
+          "sha256": "faa131141e56b690282241f2a1962024c26344b336932eed46e77055b146358e",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-07/production/review/preview-shot-06.mp4",
+          "size": 2605419,
+          "sha256": "8492b5e2d98774e2cd765e0e77ddae569fb111df96ba236a751481473316c0e3",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/S01E08 — നളനും ദമയന്തിയു.wav",
+          "size": 3257804,
+          "sha256": "bf0103578a583ce35e4cd8ffbc3f972cdce96bb4c3b0ae6dbdd018f6e04e58bd",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/assets/S01E08-SH01-v01.png",
+          "size": 2510584,
+          "sha256": "e3c003878ced18833437325dbcd91874666a5c4d1249d14de02ab96f2db5114a",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/assets/S01E08-SH02-v01.png",
+          "size": 2458405,
+          "sha256": "f0057f0a58f1946af0e97bbda96020d4732ac805ecce79e6a4174e9c4fa1a05a",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/assets/S01E08-SH03-v01.png",
+          "size": 2571496,
+          "sha256": "ac4de14f4a34743f21a2cdf9edae27e9c7de0a1255985bde75b896762b677d66",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/assets/S01E08-SH04-v01.png",
+          "size": 2649463,
+          "sha256": "66bec7541a8d7994dc1bc8e2af8f12a95b59c166da2d75f17528388ff1d74a50",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/assets/S01E08-SH05-v01.png",
+          "size": 2593411,
+          "sha256": "ecb2370778cc380566538ac25bc23b0797a544a44dc23d09172fa1d77ba4a04c",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/assets/S01E08-SH06-v01.png",
+          "size": 2653781,
+          "sha256": "eccce7f70aeab5c6026711251100a9a8efff63c7fb79d8422d9877b64e4895d5",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/assets/branding-overlay.png",
+          "size": 39733,
+          "sha256": "8ff78f6f06073a9d7f68550671a399e1634a44eec9aa1fdc7e721662a66e1957",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/exports/S01E08-silent-picture-preview.mp4",
+          "size": 12885362,
+          "sha256": "5abbb9b4c466db8ea305546bbe50c3060404e2a75351c97a30be6f3bb9d8127e",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/review/image-contact-sheet.jpg",
+          "size": 332602,
+          "sha256": "72dbc1450bd5a704b6697f6fa49b2e4ffc1eb5f8958364fc5a866aa713278a6d",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/review/preview-shot-01.mp4",
+          "size": 1690641,
+          "sha256": "76c66bef7deca1dc0eab55f8e856d16a2ab0bfd75ca8f2dab448f286c0d3deb6",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/review/preview-shot-02.mp4",
+          "size": 2137586,
+          "sha256": "45bab0456d4c04950c1c2eb6fdf28c11ad917097ed9e6cb5613d3cd19f7564ab",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/review/preview-shot-03.mp4",
+          "size": 1916006,
+          "sha256": "82c30a22c2b52dd38caf3038e9049be7c9049943d1903f3ddcd104bc88bf095c",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/review/preview-shot-04.mp4",
+          "size": 2014630,
+          "sha256": "1f452fbdb64c71140b1e9f5e1d1dbe93c6dbbd1863907855a1e27e7505f793ec",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/review/preview-shot-05.mp4",
+          "size": 1852598,
+          "sha256": "0f2da3c45687e175d2c6cd73e9a882ad1e96e5446a2ea252cd7a2539c85198a7",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-08/production/review/preview-shot-06.mp4",
+          "size": 2095638,
+          "sha256": "c94e42b7d98e3cb0a0792015f742cefc56d0f9d19612b2cf0ade60940d896ef3",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/S01E09 — സാവിത്രിയും സത്യവാനും.wav",
+          "size": 3256844,
+          "sha256": "9231ee5f8561d8e6a12b3b6c613a2a77d070c327add448dd40daf3b621b1d40a",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/assets/S01E09-SH01-v01.png",
+          "size": 2587976,
+          "sha256": "79e77e1b0bc451528aea305f09a611d4404034eda285a35a7916f8854aac3b1c",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/assets/S01E09-SH02-v01.png",
+          "size": 2528063,
+          "sha256": "b7e323ac8dcc093438e99ba8d1064e87545e1c748b88b37e3761b5d2f9edeb04",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/assets/S01E09-SH03-v01.png",
+          "size": 2569304,
+          "sha256": "97bce56c3883595014a9a24255581bae7eb77a8dc351f23dc0f0ba4e72d1201e",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/assets/S01E09-SH04-v01.png",
+          "size": 2723262,
+          "sha256": "2949dbdd8c2ada933969ff4a2f2481af5e9d48839f48235b1dcd88bbe73761e8",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/assets/S01E09-SH05-v01.png",
+          "size": 2618332,
+          "sha256": "1c498293423994f428bce6888684590d7f294fa217e248758d5b83152972fa9f",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/assets/S01E09-SH06-v01.png",
+          "size": 2680741,
+          "sha256": "7b947318d9fae1e84f38c9e4f7903f4f10ad0bfb66f723edd0397e4876929874",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/assets/branding-overlay.png",
+          "size": 39650,
+          "sha256": "7a0d3b5e83c4d843817e72ae4b20d597a33fd74296f490d43f4faa2817cd0369",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/exports/S01E09-silent-picture-preview.mp4",
+          "size": 14796005,
+          "sha256": "2c567975efda98434ba10d9d8100673aa52a62f60893d5f94bfdab724111e4a2",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/review/image-contact-sheet.jpg",
+          "size": 342885,
+          "sha256": "5fc928370dd068589cfd935613e4ecba5d71a93c7934108e8d156200cdd66b80",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/review/preview-shot-01.mp4",
+          "size": 2655253,
+          "sha256": "0d56f6de43ed4eee73e9a5d6bea91e3ba697d0fe11f48c83d6f1f928056808b5",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/review/preview-shot-02.mp4",
+          "size": 1914431,
+          "sha256": "87b77cb2ef43f0ff79bf592d718410fce5f8177b10e11dc3ef3ba0c8f41adfcf",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/review/preview-shot-03.mp4",
+          "size": 1960085,
+          "sha256": "fcc19b8e0e32130e2d58f42ac789e56300eb222ce72a8ee776235a5774a72ce7",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/review/preview-shot-04.mp4",
+          "size": 2719916,
+          "sha256": "33aa81d9ce64d5ed569fdf8b260ece6b044ba4faa0d140cabab095d477138dd7",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/review/preview-shot-05.mp4",
+          "size": 2421377,
+          "sha256": "95a58612e2012b02675d5a6cf74cf9f9c52267f785ed43fe08f8e68f6d7e8211",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-09/production/review/preview-shot-06.mp4",
+          "size": 2039711,
+          "sha256": "ae0f95eeadadee0acad4ba0ec9f7d7e58f72cf4dae317eb9227ec8654fce264f",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/S01E10 — അംബയും ശിഖണ്ഡിയും.wav",
+          "size": 3153644,
+          "sha256": "6398e61c8e4836033d2f7f1e07da3d2d0722f4c6e6d073664719eb76e26a9b1a",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/assets/S01E10-SH01-v01.png",
+          "size": 2593678,
+          "sha256": "3d2a019b521127fc74c578f9bbea9cec4b0b516090585197725085379a349e39",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/assets/S01E10-SH02-v01.png",
+          "size": 2468413,
+          "sha256": "a82c09492896296ba03bc18b0df275005129bc629e7a65540c6359e2e4cadfe7",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/assets/S01E10-SH03-v01.png",
+          "size": 2394866,
+          "sha256": "e3227d76c874e87b70dabd863bdc4fe519e51fb90163e87583a8412325d2aa34",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/assets/S01E10-SH04-v01.png",
+          "size": 2502179,
+          "sha256": "88729159eae7cdfd96cbe7c6d851c36ccfc7fa10bf63055e27a9c9f1aa529849",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/assets/S01E10-SH05-v01.png",
+          "size": 2684056,
+          "sha256": "d5cc8ee2f4535c1769d44bb763b9e059cc8ea567bb33dba3a205412787d77a97",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/assets/S01E10-SH06-v01.png",
+          "size": 2186488,
+          "sha256": "8699ecbad550c334411e735dd7b305d0ee883a4b41d812855e5ac1a998a3c281",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/assets/branding-overlay.png",
+          "size": 38742,
+          "sha256": "5af92f02d31261f33f5e9d159cf7e37d3fa0bccc58693fe8a4adcbf72895f41c",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/exports/S01E10-silent-picture-preview.mp4",
+          "size": 13244705,
+          "sha256": "c6cf83fc7b7d45e2bfc9f4cfb35ccabda78e0eb6f84ee41ecc1b0a8b12f1ee0d",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/review/image-contact-sheet.jpg",
+          "size": 308525,
+          "sha256": "1742b8f28c124ba3625b29e6c1e7330e698ff1466dde84e8e9340137d81cb5c1",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/review/preview-shot-01.mp4",
+          "size": 2176332,
+          "sha256": "210240712f0a5740cd64381964998c92d280147308e9658b9a2debcf21033ead",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/review/preview-shot-02.mp4",
+          "size": 2121369,
+          "sha256": "0b3d6ba679846864f8b246b9cf8052afb3d3d6f9e61ffabaf316af8d4d8d01e9",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/review/preview-shot-03.mp4",
+          "size": 1868659,
+          "sha256": "b9ecc5caa28a35cd51874c069d4da2df94262661160a58938e6f47409a39d709",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/review/preview-shot-04.mp4",
+          "size": 1790335,
+          "sha256": "9eb1e1d689eabc3ac03e0be2f4fdcc304c73e03a47f4b750f47c88bd7bc05e9e",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/review/preview-shot-05.mp4",
+          "size": 2554271,
+          "sha256": "7f8b3dc46c19e0b1ba171f9aa3c96e335ae702e1247e660318e5cff9702e12a8",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-10/production/review/preview-shot-06.mp4",
+          "size": 1718850,
+          "sha256": "a99d4f2ae2f5118775816aa49c3c70b15ff797611a4fe08287bc83b02e7d11e7",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-11/S01E11 — ഭീഷ്മർ.wav",
+          "size": 3293804,
+          "sha256": "693bd8d4ff5c66a4aedc0d5685b9d4c57c0a51ebb3893d3ae39d49f162b7ad8a",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-11/production/assets/S01E11-SH01-v01.png",
+          "size": 2651852,
+          "sha256": "4f197555fde339db4962d892db2e8fa9d5b6eb848a54e4d2fa05981c755d49c7",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-11/production/assets/S01E11-SH02-v01.png",
+          "size": 2885938,
+          "sha256": "95aec6db1fc5fecddef8e469b7bf26e1571e6c32fc5e3be073a9a0c4ea05e3ae",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-11/production/assets/S01E11-SH03-v01.png",
+          "size": 2964190,
+          "sha256": "325e30fe428ec548fd6ce510056dfbe657739b3d46aca04e20348b77e84b75c0",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-11/production/assets/S01E11-SH04-v01.png",
+          "size": 2695789,
+          "sha256": "d971f7656c7680265dbb6da432960ab77205f5a8565731f08d92cee6b78b4f56",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-11/production/assets/S01E11-SH05-v01.png",
+          "size": 2637983,
+          "sha256": "c6e1eb2138959d5c1d9b21f3c3e0373e4a065eddc307325e0c3ce25292f82d1f",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-11/production/assets/S01E11-SH06-v01.png",
+          "size": 2707364,
+          "sha256": "b35e7191bcabebfa461e20b7b9ea2c30cd42cc706558dfda27535cb1b3a6876c",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-12/S01E12 — ബർബരീകൻ.wav",
+          "size": 3363884,
+          "sha256": "fdaff76ba313f761d12e3e2109423343d17b44db2935bda4c4564c647f2dcbea",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-12/production/assets/S01E12-SH01-v01.png",
+          "size": 2817306,
+          "sha256": "861305c59768f2e23cd16f06b05895243cdccdee16755f1be07ecc3af8ccc60d",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-12/production/assets/S01E12-SH02-v01.png",
+          "size": 2881677,
+          "sha256": "8a54c0ce39435246f28814ec39aa028ae7886d9f6fa26e7cb1d8c16b4934194d",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-01/episodes/episode-12/production/assets/S01E12-SH03-v01.png",
+          "size": 2487554,
+          "sha256": "b770cd415890df483251b1dfa970caf61d1e4bb639af4ca7b177c45989b94720",
+          "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        }
+      ]
+    }
+  }
+}
