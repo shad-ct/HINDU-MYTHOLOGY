@@ -1,0 +1,62 @@
+[
+  {
+    "shot": "shot-01",
+    "prompt": "Use case: historical-scene. Asset: one cinematic photorealistic portrait 9:16 still for a Malayalam mythology demo. Ancient forest archery clearing, natural brown earth, warm filtered sunlight, deep teal shadows, weathered wood and handwoven fabric. Character reference images are identity and costume anchors only, do not reproduce the sheet, panels, labels or studio background. Ekalavya matches the first reference: young adult South Asian man, warm deep brown skin, oval face and broad cheekbones, black low tied hair, forest green shoulder cloth and brown dhoti, bronze earrings, leather quiver. Drona matches second reference: elderly grey-haired teacher, angular face, tied hair and white beard, ivory cotton and ochre wrap, beads, no crown. Arjuna where required matches third reference: young adult, black high-tied hair, indigo clothes and pale sash. Realistic film lighting and quiet emotion, not a painting. Keep faces above middle, reserve bottom 28 percent for caption overlay. No text, watermark, gore, dogs, European armor or celebrity likeness. Tight intimate portrait of Ekalavya holding a wooden bow vertically at his side, his intact right hand relaxed, looking thoughtfully just past camera. Clay teacher bust softly visible behind at left, forest dawn. Medium closeup with face very readable, dignified rather than angry.",
+    "tool": "built-in image_gen",
+    "references": [
+      "characters/ekalavya/previews/review-sheet-v1.png",
+      "characters/dronacharya/previews/review-sheet-v1.png",
+      "characters/arjuna/previews/review-sheet-v1.png"
+    ]
+  },
+  {
+    "shot": "shot-02",
+    "prompt": "Use case: historical-scene. Asset: one cinematic photorealistic portrait 9:16 still for a Malayalam mythology demo. Ancient forest archery clearing, natural brown earth, warm filtered sunlight, deep teal shadows, weathered wood and handwoven fabric. Character reference images are identity and costume anchors only, do not reproduce the sheet, panels, labels or studio background. Ekalavya matches the first reference: young adult South Asian man, warm deep brown skin, oval face and broad cheekbones, black low tied hair, forest green shoulder cloth and brown dhoti, bronze earrings, leather quiver. Drona matches second reference: elderly grey-haired teacher, angular face, tied hair and white beard, ivory cotton and ochre wrap, beads, no crown. Arjuna where required matches third reference: young adult, black high-tied hair, indigo clothes and pale sash. Realistic film lighting and quiet emotion, not a painting. Keep faces above middle, reserve bottom 28 percent for caption overlay. No text, watermark, gore, dogs, European armor or celebrity likeness. Ekalavya waits outside a timber training-ground threshold at left foreground, Drona stands just inside at right, quiet firm refusal with lowered relaxed hands. Equal eye height, no aggression or humiliation gestures. Two people only, waist-up scene.",
+    "tool": "built-in image_gen",
+    "references": [
+      "characters/ekalavya/previews/review-sheet-v1.png",
+      "characters/dronacharya/previews/review-sheet-v1.png",
+      "characters/arjuna/previews/review-sheet-v1.png"
+    ]
+  },
+  {
+    "shot": "shot-03",
+    "prompt": "Use case: historical-scene. Asset: one cinematic photorealistic portrait 9:16 still for a Malayalam mythology demo. Ancient forest archery clearing, natural brown earth, warm filtered sunlight, deep teal shadows, weathered wood and handwoven fabric. Character reference images are identity and costume anchors only, do not reproduce the sheet, panels, labels or studio background. Ekalavya matches the first reference: young adult South Asian man, warm deep brown skin, oval face and broad cheekbones, black low tied hair, forest green shoulder cloth and brown dhoti, bronze earrings, leather quiver. Drona matches second reference: elderly grey-haired teacher, angular face, tied hair and white beard, ivory cotton and ochre wrap, beads, no crown. Arjuna where required matches third reference: young adult, black high-tied hair, indigo clothes and pale sash. Realistic film lighting and quiet emotion, not a painting. Keep faces above middle, reserve bottom 28 percent for caption overlay. No text, watermark, gore, dogs, European armor or celebrity likeness. Ekalavya practices in the forest beside a rough handmade clay bust of Drona on an earth pedestal. Three-quarter medium view, Ekalavya holds a lowered bow in left hand, studies a straw target with three arrows in its center; right thumb intact. Morning light. A quiet pause after disciplined practice, not an action release.",
+    "tool": "built-in image_gen",
+    "references": [
+      "characters/ekalavya/previews/review-sheet-v1.png",
+      "characters/dronacharya/previews/review-sheet-v1.png",
+      "characters/arjuna/previews/review-sheet-v1.png"
+    ]
+  },
+  {
+    "shot": "shot-04",
+    "prompt": "Use case: historical-scene. Asset: one cinematic photorealistic portrait 9:16 still for a Malayalam mythology demo. Ancient forest archery clearing, natural brown earth, warm filtered sunlight, deep teal shadows, weathered wood and handwoven fabric. Character reference images are identity and costume anchors only, do not reproduce the sheet, panels, labels or studio background. Ekalavya matches the first reference: young adult South Asian man, warm deep brown skin, oval face and broad cheekbones, black low tied hair, forest green shoulder cloth and brown dhoti, bronze earrings, leather quiver. Drona matches second reference: elderly grey-haired teacher, angular face, tied hair and white beard, ivory cotton and ochre wrap, beads, no crown. Arjuna where required matches third reference: young adult, black high-tied hair, indigo clothes and pale sash. Realistic film lighting and quiet emotion, not a painting. Keep faces above middle, reserve bottom 28 percent for caption overlay. No text, watermark, gore, dogs, European armor or celebrity likeness. Ekalavya in green gestures with intact open right hand toward the clay teacher bust in the foreground. Drona in ivory and ochre and young student Arjuna in indigo observe him in a forest clearing. Exactly three living people, and one plainly clay bust; respectful eye-level medium group portrait, unease in expressions.",
+    "tool": "built-in image_gen",
+    "references": [
+      "characters/ekalavya/previews/review-sheet-v1.png",
+      "characters/dronacharya/previews/review-sheet-v1.png",
+      "characters/arjuna/previews/review-sheet-v1.png"
+    ]
+  },
+  {
+    "shot": "shot-05",
+    "prompt": "Use case: historical-scene. Asset: one cinematic photorealistic portrait 9:16 still for a Malayalam mythology demo. Ancient forest archery clearing, natural brown earth, warm filtered sunlight, deep teal shadows, weathered wood and handwoven fabric. Character reference images are identity and costume anchors only, do not reproduce the sheet, panels, labels or studio background. Ekalavya matches the first reference: young adult South Asian man, warm deep brown skin, oval face and broad cheekbones, black low tied hair, forest green shoulder cloth and brown dhoti, bronze earrings, leather quiver. Drona matches second reference: elderly grey-haired teacher, angular face, tied hair and white beard, ivory cotton and ochre wrap, beads, no crown. Arjuna where required matches third reference: young adult, black high-tied hair, indigo clothes and pale sash. Realistic film lighting and quiet emotion, not a painting. Keep faces above middle, reserve bottom 28 percent for caption overlay. No text, watermark, gore, dogs, European armor or celebrity likeness. After the offscreen sacrifice: solemn close view of Ekalavya seated at the forest edge, his right wrist and thumb stump completely enclosed in clean ivory cloth, four fingertips visible resting on knee. The bandage has no thumb projection and no protruding thumb. Bow lies on the ground beside him. No injury shown, no blood, no severed body part. Sad but dignified face.",
+    "tool": "built-in image_gen",
+    "references": [
+      "characters/ekalavya/previews/review-sheet-v1.png",
+      "characters/dronacharya/previews/review-sheet-v1.png",
+      "characters/arjuna/previews/review-sheet-v1.png"
+    ]
+  },
+  {
+    "shot": "shot-06",
+    "prompt": "Use case: historical-scene. Asset: one cinematic photorealistic portrait 9:16 still for a Malayalam mythology demo. Ancient forest archery clearing, natural brown earth, warm filtered sunlight, deep teal shadows, weathered wood and handwoven fabric. Character reference images are identity and costume anchors only, do not reproduce the sheet, panels, labels or studio background. Ekalavya matches the first reference: young adult South Asian man, warm deep brown skin, oval face and broad cheekbones, black low tied hair, forest green shoulder cloth and brown dhoti, bronze earrings, leather quiver. Drona matches second reference: elderly grey-haired teacher, angular face, tied hair and white beard, ivory cotton and ochre wrap, beads, no crown. Arjuna where required matches third reference: young adult, black high-tied hair, indigo clothes and pale sash. Realistic film lighting and quiet emotion, not a painting. Keep faces above middle, reserve bottom 28 percent for caption overlay. No text, watermark, gore, dogs, European armor or celebrity likeness. Reflective final portrait of Ekalavya at dusk, face and shoulders in sharp focus, dark forest and distant straw target behind him. Bow held low in left hand; right hand and bandaged thumb stump entirely below the frame. Bittersweet resilience and a quiet questioning look, soft golden rim light, ample dark lower caption area.",
+    "tool": "built-in image_gen",
+    "references": [
+      "characters/ekalavya/previews/review-sheet-v1.png",
+      "characters/dronacharya/previews/review-sheet-v1.png",
+      "characters/arjuna/previews/review-sheet-v1.png"
+    ]
+  }
+]

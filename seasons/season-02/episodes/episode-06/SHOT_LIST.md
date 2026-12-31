@@ -1,18 +1,16 @@
-# S02E06 — six-scene shot board
+# S02E06 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~223s (3.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S02E06-SH01 | 0–10s | Close / 65mm equivalent | CH-070, CH-055 | Ravana strains beneath mountain base; Shiva sits far above with one foot grounded. |
-| S02E06-SH02 | 10–17s | Wide / 28mm equivalent | CH-070, CH-071 | Ravana approaches rocky Kailasa; Nandi watches at the path without comic expression. |
-| S02E06-SH03 | 17–25s | Medium / 40mm equivalent | CH-055, CH-056 | Summit two-shot; Parvati reacts to vibration, Shiva remains composed and lowers toe. |
-| S02E06-SH04 | 25–33s | Medium close / 50mm equivalent | CH-070 | Ravana’s face and braced shoulders beneath rock; hands hidden safely behind ledge. |
-| S02E06-SH05 | 33–43s | Close reaction / 65mm equivalent | CH-070, CH-055 | Ravana bows at foothill after release; no broken limbs, no musical performance. |
-| S02E06-SH06 | 43–51s | Closing wide / 35mm equivalent | CH-070 | Still Kailasa under evening light; Ravana leaves in silhouette. |
+| S02E06-A | 0–71s (est.) | 137w | പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E06-B | 71–145s (est.) | 143w | വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E06-C | 145–223s (est.) | 153w | സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-06/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-06/SHOT_LIST.md).

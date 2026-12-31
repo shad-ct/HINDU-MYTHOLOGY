@@ -1,149 +1,187 @@
-# Season 04 — narrative and production bible
+# Season 04 — narrative and production bible (v0.3 deep storytelling)
 
-Recognition and marriage → exile and delegated rule → loss and hospitality → alliance and a disputed killing → ocean mission and discovery → war preparations → battle → Sita’s painful testimony → a qualified return and coronation.
+Deep v0.3 multipart narrative (17 episodes, 59 parts). Full Valmiki Ramayana arc plus separately framed Uttara Kanda: Ayodhya/Vishvamitra/Ahalya → Janaka/four weddings/Parashurama → Manthara/exile/Dasharatha’s curse → Bharata’s refusal & paduka rule → Dandaka/Shurpanakha/Maricha/Jatayu → Kabandha/Shabari/Pampa → Rishyamuka/Sugriva/cave misunderstanding → Vali’s challenge & monsoon delay → Sampati/Mainaka/Surasa/Simhika/Lankini → Trijata/Ashokavana/proofs → Akshakumara/Indrajit/Vibhishana → Lanka council & refuge → sea/Nala’s bridge/Angada → Kumbhakarna/Indrajit/Nikumbhila/medicine mountain → Ravana’s final battle & Mandodari → Agni testimony → Pushpaka/coronation & Uttara Kanda (Lava-Kusha, earth refuge, Lakshmana & Sarayu).
 
-## Episode-by-episode purpose and continuity
+## Episode-by-episode expanded structure
 
-### [S04E01 — അഹല്യ](episodes/episode-01/STORY.md)
+### [S04E01 — അഹല്യ](episodes/episode-01/STORY.md) (4 parts, 738w)
 
 Choose Valmiki’s invisible ascetic Ahalya, not the stone-transformation variant; restoration is return to recognition and welcome.
 
-World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor.
+- **S04E01-A**: അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും (189w, ~82–111s)
+- **S04E01-B**: വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും (189w, ~81–110s)
+- **S04E01-C**: ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും (186w, ~80–108s)
+- **S04E01-D**: മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും (174w, ~76–102s)
 
 Research/continuity issue: No stone body in selected version. Indra/Gautama backstory is condensed without victim-blaming or voyeurism; exact deception/recognition differences need source review.
 
-### [S04E02 — ശിവധനുസ്സും സീതാസ്വയംവരവും](episodes/episode-02/STORY.md)
+### [S04E02 — ശിവധനുസ്സും സീതാസ്വയംവരവും](episodes/episode-02/STORY.md) (3 parts, 543w)
 
 Rama’s handling of the bow fulfils Janaka’s stated condition; Sita’s future matters, so do not turn her into a prize object.
 
-World: Mithila royal assembly; enormous bow arrives in a wheeled chest, raised platform, warm stone and cloth canopies.
+- **S04E02-A**: ഭൂമിപുത്രിയായ സീതയും ശിവധനുസ്സും (184w, ~80–108s)
+- **S04E02-B**: വില്ല് ഒടിഞ്ഞ നിമിഷവും മിഥിലയിലെ ദൂതന്മാരും (174w, ~76–102s)
+- **S04E02-C**: നാല് വിവാഹങ്ങളും പരശുരാമന്റെ വെല്ലുവിളിയും (185w, ~80–108s)
 
 Research/continuity issue: No Ravana appearance in the Valmiki bow assembly without source support. Avoid inventing a last-second divine strengthening spell.
 
-### [S04E03 — കൈകേയിയുടെ രണ്ട് വരങ്ങൾ](episodes/episode-03/STORY.md)
+### [S04E03 — കൈകേയിയുടെ രണ്ട് വരങ്ങൾ](episodes/episode-03/STORY.md) (4 parts, 680w)
 
 Show a political and family crisis, with Kaikeyi responsible for her demand without reducing her or Manthara to a misogynistic caricature.
 
-World: Ayodhya on the eve of coronation: decorated streets outside, dark private chamber inside, dawn departure gate.
+- **S04E03-A**: ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം (192w, ~83–112s)
+- **S04E03-B**: തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും (167w, ~72–97s)
+- **S04E03-C**: ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും (164w, ~71–96s)
+- **S04E03-D**: ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും (157w, ~68–93s)
 
 Research/continuity issue: Fourteen years of exile; Bharata’s absence and lack of consent made clear. Manthara’s body must not be used as visual proof of evil.
 
-### [S04E04 — ഭരതന്റെ ത്യാഗം](episodes/episode-04/STORY.md)
+### [S04E04 — ഭരതന്റെ ത്യാഗം](episodes/episode-04/STORY.md) (3 parts, 509w)
 
 Bharata refuses the benefit of an injustice and governs as a trustee; he does not simply abandon the people or stop administration.
 
-World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations.
+- **S04E04-A**: ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും (178w, ~77–104s)
+- **S04E04-B**: മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും (178w, ~77–105s)
+- **S04E04-C**: പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും (153w, ~67–90s)
 
 Research/continuity issue: Dasharatha has died by this point. Do not imply Bharata actively planned the boons. Padas are symbolic stewardship, not a claim the realm had no administrator.
 
-### [S04E05 — ജടായുവിന്റെ പോരാട്ടം](episodes/episode-05/STORY.md)
+### [S04E05 — ജടായുവിന്റെ പോരാട്ടം](episodes/episode-05/STORY.md) (4 parts, 647w)
 
 An elder defender intervenes despite unequal strength; Sita resists and calls out, rather than being a silent object.
 
-World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu.
+- **S04E05-A**: ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും (169w, ~73–99s)
+- **S04E05-B**: ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും (157w, ~68–92s)
+- **S04E05-C**: മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും (172w, ~74–100s)
+- **S04E05-D**: ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും (149w, ~65–88s)
 
 Research/continuity issue: No Lakshmana Rekha inserted. Do not show exposed severed wings. Ravana’s vehicle must follow selected design and not become a modern aircraft.
 
-### [S04E06 — ശബരിയുടെ കാത്തിരിപ്പ്](episodes/episode-06/STORY.md)
+### [S04E06 — ശബരിയുടെ കാത്തിരിപ്പ്](episodes/episode-06/STORY.md) (3 parts, 434w)
 
 Choose Valmiki’s hospitable ascetic Shabari and explicitly leave the tasted-berries motif to other traditions.
 
-World: Matanga’s forest hermitage near Pampa, swept path and modest fruit offering; the environment shows patient care, not exotic poverty.
+- **S04E06-A**: കബന്ധന്റെ മോചനവും മതംഗാശ്രമത്തിലേക്കുള്ള വഴിയും (150w, ~65–88s)
+- **S04E06-B**: ശബരിയുടെ ശാന്തമായ ആതിഥ്യം (144w, ~62–84s)
+- **S04E06-C**: പമ്പാതീരത്തെ വേദനയും ഹനുമാന്റെ വരവും (140w, ~60–82s)
 
 Research/continuity issue: No tasted-berries sequence in this selected draft. Do not describe Shabari’s community as impure or hospitality as surprising because of birth. Final ascetic departure is omitted for focus.
 
-### [S04E07 — ഹനുമാനും രാമനും](episodes/episode-07/STORY.md)
+### [S04E07 — ഹനുമാനും രാമനും](episodes/episode-07/STORY.md) (3 parts, 451w)
 
 The alliance starts with careful speech and mutual recognition; Hanuman first approaches as Sugriva’s envoy, not a random follower who has always travelled with Rama.
 
-World: Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva.
+- **S04E07-A**: ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും (153w, ~66–89s)
+- **S04E07-B**: ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും (148w, ~64–87s)
+- **S04E07-C**: മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും (150w, ~65–88s)
 
 Research/continuity issue: No automatic mace-wielding greeting during the disguised envoy scene. Keep vanara anatomy consistent after reveal; tail not clipped through costume.
 
-### [S04E08 — വാലിവധം](episodes/episode-08/STORY.md)
+### [S04E08 — വാലിവധം](episodes/episode-08/STORY.md) (4 parts, 596w)
 
 Let Vali’s objection and Rama’s justification both be heard. Do not pretend the ethical controversy disappears after a single sentence.
 
-World: Kishkindha forest combat clearing; first duel and second duel separated by a garland marker; Rama behind tree line, Tara and Angada in aftermath.
+- **S04E08-A**: ശക്തിപരീക്ഷണവും ആദ്യ ദ്വന്ദ്വയുദ്ധവും (168w, ~72–98s)
+- **S04E08-B**: മറവിൽനിന്ന അമ്പും വാലിയുടെ ചോദ്യവും (147w, ~63–86s)
+- **S04E08-C**: മഴക്കാലത്തെ കാത്തിരിപ്പും താരയുടെ നയതന്ത്രവും (142w, ~61–83s)
+- **S04E08-D**: നാലു ദിക്കുകളിലേക്കുള്ള തിരച്ചിലും മുദ്രമോതിരവും (139w, ~60–81s)
 
 Research/continuity issue: Do not merge the two duels. Garland belongs to the second. Do not declare all interpretations agree; Tara and Angada’s grief is not erased by the succession.
 
-### [S04E09 — ഹനുമാന്റെ ലങ്കായാത്ര](episodes/episode-09/STORY.md)
+### [S04E09 — ഹനുമാന്റെ ലങ്കായാത്ര](episodes/episode-09/STORY.md) (4 parts, 613w)
 
 The leap is a search mission, not a random display of strength. Compress the obstacles but distinguish assistance, a test and an actual attack.
 
-World: Southern shore, vast sea, Mainaka resting point, Surasa encounter, Simhika’s shadow trap and distant Lanka; travel direction left to right.
+- **S04E09-A**: സ്വയംപ്രഭയുടെ ഗുഹയും സമ്പാതിയുടെ വാക്കുകളും (148w, ~64–87s)
+- **S04E09-B**: ജാംബവാന്റെ പ്രേരണയും കടൽച്ചാട്ടവും (166w, ~72–97s)
+- **S04E09-C**: രാത്രിയിലെ ലങ്കയും ലങ്കിനിയുടെ തോൽവിയും (141w, ~61–84s)
+- **S04E09-D**: മണ്ഡോദരിയെ കണ്ട തെറ്റും അശോകവനത്തിലെ സീതയും (158w, ~69–93s)
 
 Research/continuity issue: Hanuman does not kill Surasa or reject Mainaka with contempt. Scale changes need planned keyframes; no continuous anatomy morph attempted in a single four-second loop.
 
-### [S04E10 — അശോകവനത്തിലെ സീത](episodes/episode-10/STORY.md)
+### [S04E10 — അശോകവനത്തിലെ സീത](episodes/episode-10/STORY.md) (3 parts, 658w)
 
 Sita assesses the messenger and chooses how to respond. Her refusal of an immediate carry-back is considered agency, not passive helplessness.
 
-World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references.
+- **S04E10-A**: ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും (231w, ~100–136s)
+- **S04E10-B**: മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും (225w, ~97–132s)
+- **S04E10-C**: സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും (202w, ~88–118s)
 
 Research/continuity issue: Rama does not physically appear in the grove. Ring inscription must be added in edit if used, not generated as gibberish. Do not imply Sita lacked agency because she did not leave with Hanuman.
 
-### [S04E11 — ലങ്കാദഹനം](episodes/episode-11/STORY.md)
+### [S04E11 — ലങ്കാദഹനം](episodes/episode-11/STORY.md) (3 parts, 585w)
 
 Ravana’s humiliating punishment becomes a reversal, while fire in a populated city remains serious. Finish by checking Sita’s safety and returning with information.
 
-World: Lanka court, street procession and roofline at night, then grove edge and shore departure; flames shown in controlled wide compositions.
+- **S04E11-A**: ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും (191w, ~83–112s)
+- **S04E11-B**: വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും (194w, ~84–114s)
+- **S04E11-C**: അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും (200w, ~87–117s)
 
 Research/continuity issue: No invitation to imitate fire. Avoid comic civilian suffering. Do not claim all of Lanka including Sita’s grove burns. Indrajit binding mechanism needs verse check.
 
-### [S04E12 — വിഭീഷണന്റെ ശരണാഗതി](episodes/episode-12/STORY.md)
+### [S04E12 — വിഭീഷണന്റെ ശരണാഗതി](episodes/episode-12/STORY.md) (3 parts, 564w)
 
 Rama hears counsel and grants refuge. Vibhishana’s conscience and the camp’s reasonable security concern both receive space.
 
-World: Lanka council followed by mainland coastal camp; Vibhishana and four companions wait outside a visible boundary while advisers discuss.
+- **S04E12-A**: രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം (191w, ~83–112s)
+- **S04E12-B**: തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും (190w, ~82–112s)
+- **S04E12-C**: ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും (183w, ~79–108s)
 
 Research/continuity issue: Four unnamed companions are background supporting roles, not duplicated Vibhishana faces. No invented secret deal implying he betrays Sita for wealth.
 
-### [S04E13 — രാമസേതു](episodes/episode-13/STORY.md)
+### [S04E13 — രാമസേതു](episodes/episode-13/STORY.md) (3 parts, 537w)
 
 The bridge is coordinated collective work under Nala’s expertise; distinguish the chosen Valmiki account from name-bearing floating-stone retellings.
 
-World: Mainland shore to Lanka, work gangs hauling timber and rocks, marked construction front; mythic geography without modern engineering claims.
+- **S04E13-A**: മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും (182w, ~79–107s)
+- **S04E13-B**: നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും (181w, ~79–106s)
+- **S04E13-C**: അങ്കദന്റെ അവസാന സമാധാനദൂത് (174w, ~76–102s)
 
 Research/continuity issue: No Rama-name inscriptions making stones float in this selected account. Do not claim archaeological proof or a modern civil-engineering calculation. Distinguish Vanara Nala from S01E08 King Nala.
 
-### [S04E14 — കുംഭകർണ്ണൻ](episodes/episode-14/STORY.md)
+### [S04E14 — കുംഭകർണ്ണൻ](episodes/episode-14/STORY.md) (4 parts, 729w)
 
 A warrior criticises his brother’s conduct yet chooses family loyalty and dies fighting; do not simplify him into a hungry comic monster.
 
-World: Lanka sleeping chamber, private council with Ravana, open battlefield; scale made legible through architecture and ordinary soldiers.
+- **S04E14-A**: ആദ്യപോരുകളും നാഗപാശവും ഗരുഡന്റെ വരവും (180w, ~78–106s)
+- **S04E14-B**: കുംഭകർണ്ണന്റെ ഉണർവ്വും ധർമവും ബന്ധുത്വവും (186w, ~81–109s)
+- **S04E14-C**: രാവണന്റെ തകർച്ചയും അതികായന്റെ യുദ്ധവും (176w, ~76–104s)
+- **S04E14-D**: ഇന്ദ്രജിത്തിന്റെ മായായുദ്ധവും ദ്രോണഗിരിയും നികുംഭിലയും (187w, ~81–110s)
 
 Research/continuity issue: No mockery of body size, sleep or appetite. Do not erase his criticism of Ravana. Fatal injuries implied rather than dismemberment shown.
 
-### [S04E15 — രാവണവധം](episodes/episode-15/STORY.md)
+### [S04E15 — രാവണവധം](episodes/episode-15/STORY.md) (3 parts, 527w)
 
 An extended war culminates in Rama’s victory and Ravana’s death; allow Mandodari’s grief and the dignity of funerary treatment before moving to Sita.
 
-World: Lanka plain at the final duel, celestial chariot and battlefield aftermath; Matali’s arrival is context, not an unseeded modern vehicle.
+- **S04E15-A**: മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും (172w, ~75–101s)
+- **S04E15-B**: അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും (176w, ~76–104s)
+- **S04E15-C**: മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും (179w, ~78–105s)
 
 Research/continuity issue: Do not add navel nectar or a secret weak point from another telling. Death is not license to mock Ravana’s bereaved family. Heads and arms cannot randomly multiply between frames.
 
-### [S04E16 — അഗ്നിപരീക്ഷ](episodes/episode-16/STORY.md)
+### [S04E16 — അഗ്നിപരീക്ഷ](episodes/episode-16/STORY.md) (3 parts, 516w)
 
 Centre Sita’s testimony and pain. Explain the chosen Valmiki episode without presenting a fire ordeal as a moral demand on real people.
 
-World: Post-war Lanka public assembly, bare ground and solemn witnesses, then symbolic fire/light composition; no realistic step-by-step pyre construction.
+- **S04E16-A**: പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും (178w, ~77–105s)
+- **S04E16-B**: അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും (174w, ~76–102s)
+- **S04E16-C**: തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും (164w, ~71–97s)
 
 Research/continuity issue: No instructional self-harm imagery. Fire entry is narrated and symbolised through light, not acted in detail. No Maya-Sita addition; no claim survivors must prove purity.
 
-### [S04E17 — രാമപട്ടാഭിഷേകം](episodes/episode-17/STORY.md)
+### [S04E17 — രാമപട്ടാഭിഷേകം](episodes/episode-17/STORY.md) (5 parts, 880w)
 
 Conclude the selected exile-and-return arc with reunion and coronation. Do not claim this erases earlier suffering or covers every later Ramayana episode.
 
-World: Lanka departure, aerial return montage, Bharata’s waiting place and Ayodhya coronation hall; royal states return only after reunion/preparation.
+- **S04E17-A**: പുഷ്പകയാത്രയും ഭരദ്വാജന്റെ ആശ്രമവും (185w, ~80–109s)
+- **S04E17-B**: നന്ദിഗ്രാമത്തിലെ സംഗമവും പട്ടാഭിഷേകവും (176w, ~76–104s)
+- **S04E17-C**: ഉത്തരകാണ്ഡത്തിന്റെ തുടക്കവും വാല്മീകിയുടെ ആശ്രമവും (173w, ~75–102s)
+- **S04E17-D**: അശ്വമേധവേദിയിലെ ഗാനവും ഭൂമിമാതാവിന്റെ വിളിയും (176w, ~76–104s)
+- **S04E17-E**: കാലദൂതനും ദുർവാസാവും സരയുവിലെ അവസാനയാത്രയും (170w, ~74–100s)
 
 Research/continuity issue: This closes the chosen Yuddha Kanda return arc, not every Uttara Kanda controversy. No historical calendar claim about a particular festival date.
 
-## Production identity
+## Production & post-production standard
 
-One warm Malayalam narrator; English staging instructions; realistic cinematic portrait imagery; optional quiet ambience-only mix. Resolve each scene’s faces, age, form and props before motion. All narration and scene imagery in this bible are proposals until reviewed.
-
-## Source method
-
-Episode SOURCES.md files carry actual retrieval states. Opening an index is not verification of every chapter. Newly authored scenes, camera positions and original paraphrases must remain distinguishable from textual assertions.
+Audio-first workflow (`<expression>`-tagged Malayalam script → AI Studio recording → measured picture/caption timing). Apply scene-appropriate animation, cinematic grading, atmospheric effects, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../planning/POST_PRODUCTION_STANDARD.md). No short-runtime ceiling applies from Season 2 onward.

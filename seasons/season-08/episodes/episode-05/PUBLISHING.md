@@ -1,23 +1,29 @@
-# S08E05 — Malayalam publishing and cover draft
+# S08E05 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 രുരുവിന്റെ ദുഃഖം എല്ലാവരോടുമുള്ള കോപമായപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-രുരുവും പ്രമദ്വരയും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E05-A**: രുരുവും പ്രമദ്വരയും — ഭാഗം A: സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും
+- **S08E05-B**: രുരുവും പ്രമദ്വരയും — ഭാഗം B: പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും
+- **S08E05-C**: രുരുവും പ്രമദ്വരയും — ഭാഗം C: ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും
 
 ## Copyable description
 
 ```text
-പ്രമദ്വരയെ നഷ്ടപ്പെട്ട ദുഃഖത്തിൽ രുരു എല്ലാ പാമ്പുകളെയും ശത്രുവായി കണ്ടു. പക്ഷേ അവന്റെ മുന്നിൽ വന്ന ഒരു പാമ്പ് ആ തീരുമാനം ചോദ്യംചെയ്തു.
+രുരുവിന്റെ ദുഃഖം എല്ലാവരോടുമുള്ള കോപമായപ്പോൾ — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ദുന്ദുഭൻ എന്ന നിരുപദ്രവിയായ സർപ്പം അവനോട് സംസാരിച്ചു. എല്ലാവരും ഒരുപോലെയല്ലെന്ന് ഓർമ്മിപ്പിച്ചു. രുരു കേട്ടു; കോപത്തിന് പകരം വിവേചനത്തിന് വഴിതുറന്നു.
+മഹാഭാരതത്തിലെ ആദിപർവത്തിലുള്ള പൗലോമപർവത്തിലെ ഈ കഥ നേരിട്ട് കഴിഞ്ഞ ച്യവനന്റെയും സുകന്യയുടെയും കുടുംബവുമായി കണ്ണിചേരുന്നതാണ്! ച്യവനനും സുകന്യയ്ക്കും പിറന്ന മകനായ പ്രമതിക്ക്, ഘൃതാചി എന്ന അപ്സരസ്സിൽ ജനിച്ച തേജസ്വിയായ മകനാണ് രുരു. അതായത് സുകന്യയുടെയും ച്യവനന്റെയും സ്വന്തം പൗത്രൻ. ഇളംവെയിൽ വീണ ആശ്രമമുറ്റത്ത് വേദപഠനവും ലളിതജീവിതവും കണ്ട് വളർന്ന ശാന്തനും സ്നേഹസമ്പന്നനുമായ യുവാവ്. മറുവശത്ത് കാടിന്റെ മറ്റൊരു കോണിൽ, അപ്സരസ്സായ മേനകയ്ക്കും ഗന്ധർവനായ വിശ്വാവസുവിനും ജനിച്ച ഒരു പിഞ്ചുകുഞ്ഞ് വള്ളിപ്പടർപ്പുകൾക്കിടയിൽ ഉപേക്ഷിക്കപ്പെട്ടു. ആ കുഞ്ഞിന്റെ കരച്ചിൽ കേട്ട് ഓടിയെത്തിയ സ്ഥൂലകേശമഹർഷി, കരളലിയുന്ന വാത്സല്യത്തോടെ അവളെ എടുത്തുവളർത്തി; വസന്തകാലത്തെ പുലരിപോലെ പ്രകാശവും സന്തോഷവും വിതറുന്ന അവളായിരുന്നു പ്രമദ്വര.
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+യുവത്വത്തിലേക്കു കടന്ന രുരുവും പ്രമദ്വരയും പരസ്പരം സ്നേഹിച്ചു; സ്ഥൂലകേശമഹർഷി കണ്ണീരണിഞ്ഞ സന്തോഷത്തോടെ അവരുടെ വിവാഹം ഉറപ്പിച്ചു. ആശ്രമമുറ്റം ചാണകം മെഴുകി വൃത്തിയാക്കി, കുരുത്തോലകളും മുല്ലമാലകളും തൂക്കി ആഹ്ലാദത്തോടെ ഒരുങ്ങുകയാണ്. കാട്ടിലെ പക്ഷികളും പൂക്കളുംപോലും ആ സന്തോഷത്തിൽ പങ്കുചേരുന്നതുപോലെ തോന്നി; എല്ലാവരുടെയും മുഖത്ത് പ്രസന്നതയും പ്രതീക്ഷയും നിറഞ്ഞിരുന്നു. എന്നാൽ സന്തോഷം ഏറ്റവും ഉയർന്നുനിന്ന നിമിഷത്തിലാണ് കാറ്റിന്റെ ഗതി പെട്ടെന്ന് മാറിയത്.
+
+വിവാഹത്തിന് വെറും ഏതാനും ദിവസങ്ങൾ മാത്രം ബാക്കിനിൽക്കെ, പച്ചപ്പുൽമേട്ടിലൂടെ കൂട്ടുകാരുമൊത്ത് ചിരിച്ചുകൊണ്ട് ഓടിക്കളിച്ച പ്രമദ്വര അറിയാതെ പുല്ലിൽ ചുരുണ്ടുകിടന്ന ഒരു വിഷപ്പാമ്പിനെ ചവിട്ടി! പെട്ടെന്നൊരു നടുക്കം; അവളുടെ പൊട്ടിച്ചിരി വായുവിൽ മുറിഞ്ഞുവീണു. ഒരു നിമിഷത്തെ വേദനയും ചലനമില്ലായ്മയും; ഭീകരദൃശ്യങ്ങളുടെ വിവരണം നമുക്കവിടെ ആവശ്യമില്ല. എന്നാൽ ആ ശുഭകരമായ പ്രഭാതത്തിൽ ആശ്രമത്തിലെ മംഗളവിളക്കുകളെല്ലാം നിശ്ശബ്ദമായി കരിഞ്ഞുപോയതും, പൂമാലകൾ നിലത്ത് വാടിവീണതും, രുരുവിന്റെ ലോകമാകെ ഒറ്റനിമിഷംകൊണ്ട് ഇരുട്ടിലാണ്ടതും ആഴത്തിൽ നമ്മൾ അറിയുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-രുരുവും പ്രമദ്വരയും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+രുരുവും പ്രമദ്വരയും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **കോപം എല്ലാവരിലേക്കും?**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Ruru lowers a staff before a harmless snake, Pramadvara safe behind him; grief gives way to listening. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E05 (രുരുവും പ്രമദ്വരയും). Ruru lowers a staff before a harmless snake, Pramadvara safe behind him; grief gives way to listening. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/PUBLISHING.md).

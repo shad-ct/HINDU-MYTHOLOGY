@@ -30,3 +30,14 @@ No graphic armour removal. Surya warning is reported in narration; his appearanc
 ## Lock record
 
 Edition/version chosen: provisional above. Exact verses checked: see actual checking level, otherwise pending. Reviewer/date: pending. Approved script version: none. Researcher must update this record before production lock.
+
+## Episode 2 audio handoff — passage check
+
+Read Kisari Mohan Ganguli's Mahabharata translation, Vana Parva, [Section CCC](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc7583.html) and [Section CCCVIII](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc7591.html) for the current audio handoff.
+
+- Section CCC supports Surya's warning and advice to obtain a weapon in exchange.
+- Section CCCVIII supports Indra's Brahmana disguise, Karna's recognition, the negotiated exchange, and the weapon's single-enemy limit before returning to Indra.
+- The short narration compresses the negotiation. The weapon is an agreed exchange, not an unsolicited reward after an unconditional donation. Preserve that distinction in staging; do not show the weapon as a surprise reward.
+- Other weapon conditions (imminent peril and remaining weapons) and the assurance of healing are outside this short's scope. No graphic removal is planned.
+
+The existing tagged narration is being supplied for the user's Google AI Studio recording. Actual recording duration, performance review and final picture timing remain pending; this check does not approve character designs or final media.

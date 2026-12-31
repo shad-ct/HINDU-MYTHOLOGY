@@ -1,23 +1,29 @@
-# S04E04 — Malayalam publishing and cover draft
+# S04E04 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 സിംഹാസനത്തിൽ രാമന്റെ പാദുകകൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-ഭരതന്റെ ത്യാഗം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E04-A**: ഭരതന്റെ ത്യാഗം — ഭാഗം A: ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും
+- **S04E04-B**: ഭരതന്റെ ത്യാഗം — ഭാഗം B: മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും
+- **S04E04-C**: ഭരതന്റെ ത്യാഗം — ഭാഗം C: പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും
 
 ## Copyable description
 
 ```text
-രാജ്യം കിട്ടിയിട്ടും ഭരതൻ സന്തോഷിച്ചില്ല. രാമനുവേണ്ടി തയ്യാറായ സിംഹാസനത്തിൽ അവൻ വച്ചത് സ്വന്തം അവകാശമല്ല, സഹോദരന്റെ പാദുകകളായിരുന്നു.
+സിംഹാസനത്തിൽ രാമന്റെ പാദുകകൾ — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഭരതൻ പാദുകകൾ സ്വീകരിച്ചു. രാമന്റെ പ്രതിനിധിയായി രാജ്യം നോക്കി; സ്വയം ആഡംബരജീവിതം തിരഞ്ഞെടുത്തില്ല. അധികാരം ഒരു കാവൽചുമതലയാക്കി മാറ്റി.
+ദുഃസ്വപ്നങ്ങൾ കണ്ട് അസ്വസ്ഥനായ ഭരതൻ ദൂതന്മാരുടെ ക്ഷണം കിട്ടിയ ഉടനെ ശത്രുഘ്നനൊപ്പം കേകയം വിട്ടു. ഏഴുരാത്രി നീണ്ട അതിവേഗക്കുതിരയാത്രയ്ക്കൊടുവിൽ അവർ അയോധ്യയുടെ വാതിൽക്കലെത്തിയപ്പോൾ, നഗരം ഒരു ശ്മശാനംപോലെ നിശ്ശബ്ദമായിരുന്നു. സംഗീതമില്ല, കൊടിതോരണങ്ങളില്ല, ജനങ്ങളുടെ മുഖത്ത് പുഞ്ചിരിയില്ല. അമ്മ കൈകേയിയുടെ അറയിൽ എത്തിയപ്പോഴാണ് ഇടിമുഴക്കംപോലെ ആ സത്യം വീണത് — പിതാവ് മരിച്ചു; തനിക്കുവേണ്ടി അമ്മ രാമനെ പതിനാലുവർഷം കാട്ടിലേക്കയച്ചു! ആ വാർത്ത കേട്ട നിമിഷം ഭരതൻ കോപത്തിലും ലജ്ജയിലും പൊട്ടിത്തെറിച്ചു: ഈ ചതിയിലൂടെ കിട്ടിയ രാക്ഷസരാജ്യത്തിന്റെ ഭാരം എനിക്കു വേണ്ട, ജ്യേഷ്ഠൻ തന്നെയാണ് അയോധ്യയുടെ രാജാവ്!
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ദുഃഖിതയായ കൗസല്യ ആദ്യം ഭരതനെയും സംശയിച്ചു; എന്നാൽ രാമനെ കാട്ടിലയച്ചതിൽ തനിക്കു പങ്കുണ്ടെങ്കിൽ മഹാപാപങ്ങൾ എന്നെ ബാധിക്കട്ടെയെന്ന് കരഞ്ഞുകൊണ്ട് ശപഥം ചെയ്ത ഭരതനെ ഒടുവിൽ മാതാവു നെഞ്ചോടുചേർത്തു. പിതാവിന്റെ അന്ത്യകർമ്മങ്ങൾ പൂർത്തിയാക്കിയശേഷം, സിംഹാസനം ഏറ്റെടുക്കാൻ മന്ത്രിമാർ നിർബന്ധിച്ചപ്പോഴും ഭരതൻ നിരസിച്ചു. രാമനെ തിരികെ കൊണ്ടുവരാൻ ശത്രുഘ്നനും രാജ്ഞിമാരും വസിഷ്ഠനും സൈന്യവും പൗരന്മാരുമടങ്ങുന്ന ഒരു മഹാസംഗവുമായി ഭരതൻ കാട്ടിലേക്കു പുറപ്പെട്ടു.
+
+ഗംഗാതീരത്ത് പൊടിപടലമുയർത്തി വരുന്ന ഈ വലിയ സേനയെ കണ്ട ഗുഹന്റെ ആൾക്കാർ അമ്പുകുലച്ച് കുന്നിൻചരിവിൽ കാവൽ നിന്നു — രാമനെ വധിച്ച് ഭരണം ഉറപ്പിക്കാൻ ഭരതൻ വരികയാണോ? പക്ഷേ മരവുരിയും കണ്ണീരുമായി നടന്നെത്തിയ ഭരതന്റെ സത്യസന്ധത തിരിച്ചറിഞ്ഞപ്പോൾ, ഗുഹൻ മാപ്പുചോദിച്ച് അഞ്ഞൂറു തോണികളിൽ ആ സംഘത്തെ ഗംഗ കടത്തിവിട്ടു. ഭരദ്വാജന്റെ ആശ്രമവും പിന്നിട്ട് അവർ ചിത്രകൂടത്തിലെത്തി. അകലെ സൈന്യത്തിന്റെ ആരവം കേട്ട് കുന്നുകയറിയ ലക്ഷ്മണൻ കോപത്തോടെ വില്ലെടുത്തു; രാമനെ അപായപ്പെടുത്താൻ വരുന്നവരോട് പൊരുതാൻ അവനൊരുങ്ങി. എന്നാൽ രാമൻ ശാന്തമായി ചിരിച്ചു: സ്വന്തം ജീവൻ പോയാലും ഭരതൻ എന്നെ വഞ്ചിക്കില്ല ലക്ഷ്മണാ! സ്നേഹം പോലും സംശയത്തിന്റെ നിഴലിൽ പെട്ടുപോയ ആ രണ്ട് നിമിഷങ്ങളും വലിയൊരു സംഭാഷണത്തിന് വഴിതുറക്കുകയായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ഭരതന്റെ ത്യാഗം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഭരതന്റെ ത്യാഗം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അധികാരം വേണ്ടെന്ന സഹോദരൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Bharata holds Rama’s wooden sandals with both hands before an empty throne; grief and commitment in face. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E04 (ഭരതന്റെ ത്യാഗം). Bharata holds Rama’s wooden sandals with both hands before an empty throne; grief and commitment in face. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/PUBLISHING.md).

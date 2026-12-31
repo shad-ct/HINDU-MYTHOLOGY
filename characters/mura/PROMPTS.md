@@ -6,7 +6,7 @@
 
 Original realistic cinematic Indian mythology design; natural skin/fur/scales, consistent anatomy and age, tactile handwoven cloth, restrained aged metal, soft neutral studio lighting, warm-grey backdrop. No actor or television-character likeness, modern objects, European plate armour, plastic CGI surface, caricature, gore, beauty-filter skin or random sacred symbols. Full body fully inside frame. All face, complexion, body, clothing, fasteners and props must remain identical across views of the same state. Physical dimensions, facial design and palette are creative proposals, not historical claims.
 
-**Subject:** Mura. Adult formidable defender; brown skin, powerful build, long dark hair, bronze and dark blue protective clothing. Multi-headed account requires a separately specified effects sheet, not arbitrary heads on the base costume reference. Vigilance, rage and surprise.
+**Subject:** Mura. Adult male formidable defender; brown skin, powerful build, long dark hair, bronze and dark blue protective clothing. Multi-headed account requires a separately specified effects sheet, not arbitrary heads on the base costume reference. Vigilance, rage and surprise.
 
 ## A. Initial review contact sheet
 

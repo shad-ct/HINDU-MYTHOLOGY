@@ -1,23 +1,32 @@
-# S03E01 — Malayalam publishing and cover draft
+# S03E01 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 പൂതനയുടെ കൈകളിലെ കുഞ്ഞുകൃഷ്ണൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-പൂതനാവധം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E01-A**: പൂതനാവധം — ഭാഗം A: മഥുരയിലെ തടവിൽനിന്ന് ഗോകുലത്തിലേക്ക്
+- **S03E01-B**: പൂതനാവധം — ഭാഗം B: പൂതനയ്ക്ക് തുറന്ന വീടിന്റെ വാതിൽ
+- **S03E01-C**: പൂതനാവധം — ഭാഗം C: ഭയത്തിനുള്ളിൽ വളർന്ന ബാല്യം
+- **S03E01-D**: പൂതനാവധം — ഭാഗം D: മണ്ണുതിന്ന പ്രപഞ്ചവും വൃന്ദാവനയാത്രയും
 
 ## Copyable description
 
 ```text
-ഒരു കുഞ്ഞിനെ കൊല്ലാനെത്തിയ പൂതന, അവനെ കൈകളിലെടുത്തു. പക്ഷേ ആ കുഞ്ഞ് കൃഷ്ണനായിരുന്നു. അവൾ ഒരുക്കിയ അപകടം അവളിലേക്കുതന്നെ തിരിഞ്ഞു.
+പൂതനയുടെ കൈകളിലെ കുഞ്ഞുകൃഷ്ണൻ — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-കഥയുടെ അവസാനം മറ്റൊരു അത്ഭുതമുണ്ട്. കൊല്ലാനെത്തിയെങ്കിലും അമ്മയുടെ നിലയിൽ മുലയൂട്ടിയ പൂതനയ്ക്കും മോക്ഷം ലഭിച്ചതായി ഭാഗവതം പറയുന്നു. കരുണയുടെ അസാധാരണമായൊരു വിവരണം.
+മഥുരയിലെ പൊൻപൂശിയ രാജവീഥിയിൽ അന്നു മുഴങ്ങിയത് ഉത്സവകാഹളങ്ങളും മംഗളവാദ്യങ്ങളുമായിരുന്നു. സഹോദരി ദേവകിയുടെ വിവാഹഘോഷയാത്രയിൽ തേർ തെളിക്കുകയായിരുന്നു രാജകുമാരനായ കംസൻ. കുമിഞ്ഞുകൂടിയ പൂവിതളുകൾക്കും ആരവങ്ങൾക്കും നടുവിൽ പെട്ടെന്ന് ആകാശം നിശ്ശബ്ദമായി. ഇടിമുഴക്കംപോലൊരു അശരീരി വായുവിൽ പ്രകമ്പനം കൊണ്ടു. അഹങ്കാരിയായ കംസാ, നീ സ്നേഹത്തോടെ കൂട്ടിക്കൊണ്ടുപോകുന്ന ഈ ദേവകിയുടെ എട്ടാമത്തെ പുത്രൻ നിന്റെ മരണകാരണമാകും!
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഒരൊറ്റ നിമിഷത്തിൽ ആഘോഷത്തിന്റെ ചിരി മരവിച്ചു. സഹോദരിയോടുള്ള വാത്സല്യം അന്ധമായ ഭയമായി മാറി. ഉറയിൽനിന്ന് വാളൂരിയ കംസന്റെ മുന്നിലേക്ക് വസുദേവൻ ശാന്തമായി കൈകൂപ്പി നിന്നു; ഭാര്യയെ ഉപദ്രവിക്കരുതെന്നും പിറക്കുന്ന ഓരോ കുഞ്ഞിനെയും സ്വയം ഏൽപ്പിച്ചുകൊള്ളാമെന്നും അദ്ദേഹം വാക്കുകൊടുത്തു. എന്നിട്ടും മനസ്സിൽനിന്ന് സംശയം മായാത്ത കംസൻ ഇരുവരെയും മഥുരയിലെ ഇരുണ്ട കൽത്തുറുങ്കിലടച്ചു. എണ്ണവിളക്കുകളുടെ വിറയ്ക്കുന്ന വെളിച്ചത്തിൽ, ചങ്ങലക്കിലുക്കങ്ങൾക്കിടയിൽ, ദേവകി പ്രസവിച്ച ആറു പിഞ്ചുകുഞ്ഞുങ്ങളുടെ ജീവിതം കംസന്റെ ക്രൂരമായ ഭീതിക്ക് ഇരയായി.
+
+ഏഴാമത്തെ ഗർഭം എത്തിയപ്പോൾ യോഗമായയുടെ അദൃശ്യമായ ഇടപെടലിലൂടെ ആ ശിശു ഗോകുലത്തിൽ വസിക്കുന്ന രോഹിണിയുടെ ഉദരത്തിലേക്കു മാറ്റപ്പെട്ടു; അവിടെയാണ് കരുത്തനായ ജ്യേഷ്ഠൻ ബലരാമൻ പിറന്നത്. പിന്നീടൊരു കർക്കടകസന്ധ്യപോലെ കറുത്തിരുണ്ട മഴരാത്രി, അഷ്ടമിയിലെ അർദ്ധരാത്രിയിൽ, തടവറയുടെ തണുത്ത നിലത്ത് എട്ടാമത്തെ കുഞ്ഞ് — കൃഷ്ണൻ — പിറന്നു. അതേ നിമിഷം വസുദേവന്റെ ഇരുമ്പുവിലങ്ങുകൾ താനെ അഴിഞ്ഞു; കാവൽക്കാർ ഗാഢനിദ്രയിലാണ്ടു; ഭാരമേറിയ വാതിലുകൾ ഒച്ചയില്ലാതെ തുറന്നു.
+
+ചൂരൽക്കൂടയിൽ കുഞ്ഞിനെ കിടത്തി വസുദേവൻ പെരുമഴയിലേക്ക് ഇറങ്ങി. കരകവിഞ്ഞ് ഇരമ്പിയൊഴുകിയ യമുന മെല്ലെ വഴിമാറിക്കൊടുത്തുവെന്നാണ് ഭാഗവതം പറയുന്നത്. ഗോകുലത്തിൽ ഉറങ്ങിക്കിടന്ന നന്ദന്റെയും യശോദയുടെയും വീട്ടിലെത്തി കൃഷ്ണനെ മെല്ലെ തൊട്ടിലിൽ കിടത്തി, അവിടെ അപ്പോൾ പിറന്ന പെൺകുഞ്ഞിനെ മാറോട് ചേർത്ത് വസുദേവൻ തടവറയിലേക്കു മടങ്ങി. വിവരമറിഞ്ഞ് പാഞ്ഞെത്തിയ കംസന്റെ പിടിയിൽനിന്ന് ആ പെൺകുഞ്ഞ് വഴുതി ആകാശത്തിലേക്ക് ഉയർന്ന് യോഗമായയായി പ്രകാശിച്ചു: നിന്നെ വധിക്കാനുള്ളവൻ ഇതിനകം മറ്റൊരിടത്തു വളരുന്നുണ്ടെന്ന് അവൾ മുഴക്കി. അങ്ങനെ ജന്മമാതാവായ ദേവകിയുടെ വേദനയും വളർത്തമ്മയായ യശോദയുടെ ആനന്ദവും ഒരേ കുഞ്ഞിന്റെ പേരിൽ എന്നേക്കുമായി ഇണചേർന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-പൂതനാവധം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+പൂതനാവധം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അവൾ അറിഞ്ഞില്ല...**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Infant Krishna safely cradled in the disguised Putana’s arms, her smile slightly tense; Yashoda in doorway; no poison bottle. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E01 (പൂതനാവധം). Infant Krishna safely cradled in the disguised Putana’s arms, her smile slightly tense; Yashoda in doorway; no poison bottle. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-01/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-01/PUBLISHING.md).

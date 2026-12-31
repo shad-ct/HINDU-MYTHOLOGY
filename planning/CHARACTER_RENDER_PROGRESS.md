@@ -1,8 +1,8 @@
 # Character render progress
 
-Updated: 2026-12-30T19:36:37+05:30
+Updated: 2026-12-31T01:52:02+05:30
 
-**36/154 subjects have actual generated preview files; 118 remain.**
+**154/154 subjects have actual generated preview files; 0 remain.**
 
 Requested correction: render the entire 154-subject roster, not just written briefs or a small sample. Tool: built-in imagegen, one independent generation per subject. Exact prompts and results are saved per folder. No API/CLI fallback is used.
 
@@ -37,133 +37,133 @@ Requested correction: render the entire 154-subject roster, not just written bri
 | CH-025 | Shikhandi | [View](../characters/shikhandi/previews/review-sheet-v1.png) |
 | CH-026 | Bhishma | [View](../characters/bhishma/previews/review-sheet-v1.png) |
 | CH-027 | Shantanu | [View](../characters/shantanu/previews/review-sheet-v1.png) |
-| CH-028 | Ganga | Pending |
+| CH-028 | Ganga | [View](../characters/ganga/previews/review-sheet-v1.png) |
 | CH-029 | Amba | [View](../characters/amba/previews/review-sheet-v1.png) |
-| CH-030 | Ambika | Pending |
-| CH-031 | Ambalika | Pending |
-| CH-032 | King Shalva | Pending |
+| CH-030 | Ambika | [View](../characters/ambika/previews/review-sheet-v1.png) |
+| CH-031 | Ambalika | [View](../characters/ambalika/previews/review-sheet-v1.png) |
+| CH-032 | King Shalva | [View](../characters/king-shalva/previews/review-sheet-v1.png) |
 | CH-033 | Parashurama | [View](../characters/parashurama/previews/review-sheet-v1.png) |
 | CH-034 | King Drupada | [View](../characters/king-drupada/previews/review-sheet-v1.png) |
-| CH-035 | King Nala | Pending |
-| CH-036 | Damayanti | Pending |
-| CH-037 | Kali | Pending |
-| CH-038 | Pushkara | Pending |
-| CH-039 | Karkotaka | Pending |
-| CH-040 | King Rituparna | Pending |
-| CH-041 | Divine Golden Swan | Pending |
-| CH-042 | Savitri | Pending |
-| CH-043 | Satyavan | Pending |
-| CH-044 | Yama | Pending |
-| CH-045 | King Ashwapati | Pending |
-| CH-046 | Dyumatsena | Pending |
-| CH-047 | Narada | Pending |
-| CH-048 | Barbarika | Pending |
-| CH-049 | Morvi | Pending |
-| CH-050 | Yaksha / Dharma | Pending |
-| CH-051 | Yaksha Sthuna | Pending |
-| CH-052 | Elephant named Ashwatthama | Pending |
-| CH-053 | The five Upapandavas | Pending |
-| CH-054 | Muka | Pending |
+| CH-035 | King Nala | [View](../characters/king-nala/previews/review-sheet-v1.png) |
+| CH-036 | Damayanti | [View](../characters/damayanti/previews/review-sheet-v1.png) |
+| CH-037 | Kali | [View](../characters/kali/previews/review-sheet-v1.png) |
+| CH-038 | Pushkara | [View](../characters/pushkara/previews/review-sheet-v1.png) |
+| CH-039 | Karkotaka | [View](../characters/karkotaka/previews/review-sheet-v1.png) |
+| CH-040 | King Rituparna | [View](../characters/king-rituparna/previews/review-sheet-v1.png) |
+| CH-041 | Divine Golden Swan | [View](../characters/divine-golden-swan/previews/review-sheet-v1.png) |
+| CH-042 | Savitri | [View](../characters/savitri/previews/review-sheet-v1.png) |
+| CH-043 | Satyavan | [View](../characters/satyavan/previews/review-sheet-v1.png) |
+| CH-044 | Yama | [View](../characters/yama/previews/review-sheet-v1.png) |
+| CH-045 | King Ashwapati | [View](../characters/king-ashwapati/previews/review-sheet-v1.png) |
+| CH-046 | Dyumatsena | [View](../characters/dyumatsena/previews/review-sheet-v1.png) |
+| CH-047 | Narada | [View](../characters/narada/previews/review-sheet-v1.png) |
+| CH-048 | Barbarika | [View](../characters/barbarika/previews/review-sheet-v1.png) |
+| CH-049 | Morvi | [View](../characters/morvi/previews/review-sheet-v1.png) |
+| CH-050 | Yaksha / Dharma | [View](../characters/yaksha-dharma/previews/review-sheet-v1.png) |
+| CH-051 | Yaksha Sthuna | [View](../characters/yaksha-sthuna/previews/review-sheet-v1.png) |
+| CH-052 | Elephant named Ashwatthama | [View](../characters/elephant-named-ashwatthama/previews/review-sheet-v1.png) |
+| CH-053 | The five Upapandavas | [View](../characters/the-five-upapandavas/previews/review-sheet-v1.png) |
+| CH-054 | Muka | [View](../characters/muka/previews/review-sheet-v1.png) |
 | CH-055 | Shiva | [View](../characters/shiva/previews/review-sheet-v1.png) |
-| CH-056 | Parvati | Pending |
-| CH-057 | Markandeya | Pending |
-| CH-058 | Sage Mrikandu | Pending |
-| CH-059 | Marudvati | Pending |
-| CH-060 | Vrikasura | Pending |
-| CH-061 | Vishnu | Pending |
-| CH-062 | Devas | Pending |
-| CH-063 | Asuras | Pending |
-| CH-064 | Vasuki | Pending |
-| CH-065 | Mandara Mountain | Pending |
-| CH-066 | Bhagiratha | Pending |
-| CH-067 | King Sagara | Pending |
-| CH-068 | Sagara's sons | Pending |
-| CH-069 | Sage Kapila | Pending |
+| CH-056 | Parvati | [View](../characters/parvati/previews/review-sheet-v1.png) |
+| CH-057 | Markandeya | [View](../characters/markandeya/previews/review-sheet-v1.png) |
+| CH-058 | Sage Mrikandu | [View](../characters/sage-mrikandu/previews/review-sheet-v1.png) |
+| CH-059 | Marudvati | [View](../characters/marudvati/previews/review-sheet-v1.png) |
+| CH-060 | Vrikasura | [View](../characters/vrikasura/previews/review-sheet-v1.png) |
+| CH-061 | Vishnu | [View](../characters/vishnu/previews/review-sheet-v1.png) |
+| CH-062 | Devas | [View](../characters/devas/previews/review-sheet-v1.png) |
+| CH-063 | Asuras | [View](../characters/asuras/previews/review-sheet-v1.png) |
+| CH-064 | Vasuki | [View](../characters/vasuki/previews/review-sheet-v1.png) |
+| CH-065 | Mandara Mountain | [View](../characters/mandara-mountain/previews/review-sheet-v1.png) |
+| CH-066 | Bhagiratha | [View](../characters/bhagiratha/previews/review-sheet-v1.png) |
+| CH-067 | King Sagara | [View](../characters/king-sagara/previews/review-sheet-v1.png) |
+| CH-068 | Sagara's sons | [View](../characters/sagara-s-sons/previews/review-sheet-v1.png) |
+| CH-069 | Sage Kapila | [View](../characters/sage-kapila/previews/review-sheet-v1.png) |
 | CH-070 | Ravana | [View](../characters/ravana/previews/review-sheet-v1.png) |
-| CH-071 | Nandi | Pending |
-| CH-072 | Andhakasura | Pending |
-| CH-073 | Hiranyaksha | Pending |
-| CH-074 | Brahma | Pending |
-| CH-075 | Jalandhara | Pending |
-| CH-076 | Vrinda | Pending |
-| CH-077 | Kalanemi | Pending |
-| CH-078 | Samudra Deva | Pending |
+| CH-071 | Nandi | [View](../characters/nandi/previews/review-sheet-v1.png) |
+| CH-072 | Andhakasura | [View](../characters/andhakasura/previews/review-sheet-v1.png) |
+| CH-073 | Hiranyaksha | [View](../characters/hiranyaksha/previews/review-sheet-v1.png) |
+| CH-074 | Brahma | [View](../characters/brahma/previews/review-sheet-v1.png) |
+| CH-075 | Jalandhara | [View](../characters/jalandhara/previews/review-sheet-v1.png) |
+| CH-076 | Vrinda | [View](../characters/vrinda/previews/review-sheet-v1.png) |
+| CH-077 | Kalanemi | [View](../characters/kalanemi/previews/review-sheet-v1.png) |
+| CH-078 | Samudra Deva | [View](../characters/samudra-deva/previews/review-sheet-v1.png) |
 | CH-079 | Krishna | [View](../characters/krishna/previews/review-sheet-v1.png) |
-| CH-080 | Balarama | Pending |
-| CH-081 | Nanda | Pending |
-| CH-082 | Yashoda | Pending |
-| CH-083 | Kamsa | Pending |
-| CH-084 | Devaki | Pending |
-| CH-085 | Vasudeva | Pending |
-| CH-086 | Putana | Pending |
-| CH-087 | Kaliya | Pending |
-| CH-088 | Kaliya's wives (Naga queens) | Pending |
-| CH-089 | Garuda | Pending |
-| CH-090 | Cowherd boys of Vrindavan | Pending |
-| CH-091 | Akrura | Pending |
-| CH-092 | Uddhava | Pending |
-| CH-093 | Radha (devotional tradition) | Pending |
-| CH-094 | Gopis of Vrindavan | Pending |
-| CH-095 | Rohini | Pending |
-| CH-096 | Narakasura | Pending |
-| CH-097 | Satyabhama | Pending |
-| CH-098 | Bhudevi | Pending |
-| CH-099 | Mura | Pending |
-| CH-100 | Aditi | Pending |
-| CH-101 | The imprisoned princesses (collective character group) | Pending |
-| CH-102 | Shishupala | Pending |
-| CH-103 | Shrutashrava | Pending |
-| CH-104 | King Damaghosha | Pending |
-| CH-105 | Sudama | Pending |
-| CH-106 | Sudama's wife | Pending |
-| CH-107 | Sage Sandipani | Pending |
-| CH-108 | Rukmini | Pending |
+| CH-080 | Balarama | [View](../characters/balarama/previews/review-sheet-v1.png) |
+| CH-081 | Nanda | [View](../characters/nanda/previews/review-sheet-v1.png) |
+| CH-082 | Yashoda | [View](../characters/yashoda/previews/review-sheet-v1.png) |
+| CH-083 | Kamsa | [View](../characters/kamsa/previews/review-sheet-v1.png) |
+| CH-084 | Devaki | [View](../characters/devaki/previews/review-sheet-v1.png) |
+| CH-085 | Vasudeva | [View](../characters/vasudeva/previews/review-sheet-v1.png) |
+| CH-086 | Putana | [View](../characters/putana/previews/review-sheet-v1.png) |
+| CH-087 | Kaliya | [View](../characters/kaliya/previews/review-sheet-v1.png) |
+| CH-088 | Kaliya's wives (Naga queens) | [View](../characters/kaliya-s-wives-naga-queens/previews/review-sheet-v1.png) |
+| CH-089 | Garuda | [View](../characters/garuda/previews/review-sheet-v1.png) |
+| CH-090 | Cowherd boys of Vrindavan | [View](../characters/cowherd-boys-of-vrindavan/previews/review-sheet-v1.png) |
+| CH-091 | Akrura | [View](../characters/akrura/previews/review-sheet-v1.png) |
+| CH-092 | Uddhava | [View](../characters/uddhava/previews/review-sheet-v1.png) |
+| CH-093 | Radha (devotional tradition) | [View](../characters/radha-devotional-tradition/previews/review-sheet-v1.png) |
+| CH-094 | Gopis of Vrindavan | [View](../characters/gopis-of-vrindavan/previews/review-sheet-v1.png) |
+| CH-095 | Rohini | [View](../characters/rohini/previews/review-sheet-v1.png) |
+| CH-096 | Narakasura | [View](../characters/narakasura/previews/review-sheet-v1.png) |
+| CH-097 | Satyabhama | [View](../characters/satyabhama/previews/review-sheet-v1.png) |
+| CH-098 | Bhudevi | [View](../characters/bhudevi/previews/review-sheet-v1.png) |
+| CH-099 | Mura | [View](../characters/mura/previews/review-sheet-v2.png) |
+| CH-100 | Aditi | [View](../characters/aditi/previews/review-sheet-v1.png) |
+| CH-101 | The imprisoned princesses (collective character group) | [View](../characters/the-imprisoned-princesses-collective-character-group/previews/review-sheet-v1.png) |
+| CH-102 | Shishupala | [View](../characters/shishupala/previews/review-sheet-v1.png) |
+| CH-103 | Shrutashrava | [View](../characters/shrutashrava/previews/review-sheet-v1.png) |
+| CH-104 | King Damaghosha | [View](../characters/king-damaghosha/previews/review-sheet-v1.png) |
+| CH-105 | Sudama | [View](../characters/sudama/previews/review-sheet-v1.png) |
+| CH-106 | Sudama's wife | [View](../characters/sudama-s-wife/previews/review-sheet-v1.png) |
+| CH-107 | Sage Sandipani | [View](../characters/sage-sandipani/previews/review-sheet-v1.png) |
+| CH-108 | Rukmini | [View](../characters/rukmini/previews/review-sheet-v1.png) |
 | CH-109 | Rama | [View](../characters/rama/previews/review-sheet-v1.png) |
 | CH-110 | Sita | [View](../characters/sita/previews/review-sheet-v1.png) |
-| CH-111 | Lakshmana | Pending |
-| CH-112 | Bharata | Pending |
-| CH-113 | Shatrughna | Pending |
-| CH-114 | King Dasharatha | Pending |
-| CH-115 | Kaikeyi | Pending |
-| CH-116 | Kausalya | Pending |
-| CH-117 | Sumitra | Pending |
-| CH-118 | Manthara | Pending |
-| CH-119 | Urmila | Pending |
-| CH-120 | Mandavi | Pending |
-| CH-121 | Shrutakirti | Pending |
-| CH-122 | Vishwamitra | Pending |
-| CH-123 | Ahalya | Pending |
-| CH-124 | Gautama | Pending |
-| CH-125 | King Janaka | Pending |
-| CH-126 | Jatayu | Pending |
-| CH-127 | Shabari | Pending |
-| CH-128 | Sage Matanga | Pending |
-| CH-129 | Guha | Pending |
+| CH-111 | Lakshmana | [View](../characters/lakshmana/previews/review-sheet-v1.png) |
+| CH-112 | Bharata | [View](../characters/bharata/previews/review-sheet-v1.png) |
+| CH-113 | Shatrughna | [View](../characters/shatrughna/previews/review-sheet-v1.png) |
+| CH-114 | King Dasharatha | [View](../characters/king-dasharatha/previews/review-sheet-v1.png) |
+| CH-115 | Kaikeyi | [View](../characters/kaikeyi/previews/review-sheet-v1.png) |
+| CH-116 | Kausalya | [View](../characters/kausalya/previews/review-sheet-v1.png) |
+| CH-117 | Sumitra | [View](../characters/sumitra/previews/review-sheet-v1.png) |
+| CH-118 | Manthara | [View](../characters/manthara/previews/review-sheet-v1.png) |
+| CH-119 | Urmila | [View](../characters/urmila/previews/review-sheet-v1.png) |
+| CH-120 | Mandavi | [View](../characters/mandavi/previews/review-sheet-v1.png) |
+| CH-121 | Shrutakirti | [View](../characters/shrutakirti/previews/review-sheet-v1.png) |
+| CH-122 | Vishwamitra | [View](../characters/vishwamitra/previews/review-sheet-v1.png) |
+| CH-123 | Ahalya | [View](../characters/ahalya/previews/review-sheet-v1.png) |
+| CH-124 | Gautama | [View](../characters/gautama/previews/review-sheet-v1.png) |
+| CH-125 | King Janaka | [View](../characters/king-janaka/previews/review-sheet-v1.png) |
+| CH-126 | Jatayu | [View](../characters/jatayu/previews/review-sheet-v1.png) |
+| CH-127 | Shabari | [View](../characters/shabari/previews/review-sheet-v1.png) |
+| CH-128 | Sage Matanga | [View](../characters/sage-matanga/previews/review-sheet-v1.png) |
+| CH-129 | Guha | [View](../characters/guha/previews/review-sheet-v1.png) |
 | CH-130 | Hanuman | [View](../characters/hanuman/previews/review-sheet-v1.png) |
-| CH-131 | Sugriva | Pending |
-| CH-132 | Vali | Pending |
-| CH-133 | Tara | Pending |
-| CH-134 | Angada | Pending |
-| CH-135 | Jambavan | Pending |
-| CH-136 | Nala (Vanara engineer) | Pending |
-| CH-137 | Nila | Pending |
-| CH-138 | Mandodari | Pending |
-| CH-139 | Vibhishana | Pending |
-| CH-140 | Kumbhakarna | Pending |
-| CH-141 | Indrajit | Pending |
-| CH-142 | Trijata | Pending |
-| CH-143 | Akshayakumara | Pending |
-| CH-144 | Prahasta | Pending |
-| CH-145 | Shurpanakha | Pending |
-| CH-146 | Khara | Pending |
-| CH-147 | Dushana | Pending |
-| CH-148 | Maricha | Pending |
-| CH-149 | Tataka | Pending |
-| CH-150 | Simhika | Pending |
-| CH-151 | Surasa | Pending |
-| CH-152 | Mainaka | Pending |
-| CH-153 | Agni Deva | Pending |
-| CH-154 | Matali | Pending |
+| CH-131 | Sugriva | [View](../characters/sugriva/previews/review-sheet-v1.png) |
+| CH-132 | Vali | [View](../characters/vali/previews/review-sheet-v1.png) |
+| CH-133 | Tara | [View](../characters/tara/previews/review-sheet-v1.png) |
+| CH-134 | Angada | [View](../characters/angada/previews/review-sheet-v1.png) |
+| CH-135 | Jambavan | [View](../characters/jambavan/previews/review-sheet-v1.png) |
+| CH-136 | Nala (Vanara engineer) | [View](../characters/nala-vanara-engineer/previews/review-sheet-v1.png) |
+| CH-137 | Nila | [View](../characters/nila/previews/review-sheet-v1.png) |
+| CH-138 | Mandodari | [View](../characters/mandodari/previews/review-sheet-v1.png) |
+| CH-139 | Vibhishana | [View](../characters/vibhishana/previews/review-sheet-v1.png) |
+| CH-140 | Kumbhakarna | [View](../characters/kumbhakarna/previews/review-sheet-v1.png) |
+| CH-141 | Indrajit | [View](../characters/indrajit/previews/review-sheet-v1.png) |
+| CH-142 | Trijata | [View](../characters/trijata/previews/review-sheet-v1.png) |
+| CH-143 | Akshayakumara | [View](../characters/akshayakumara/previews/review-sheet-v1.png) |
+| CH-144 | Prahasta | [View](../characters/prahasta/previews/review-sheet-v1.png) |
+| CH-145 | Shurpanakha | [View](../characters/shurpanakha/previews/review-sheet-v1.png) |
+| CH-146 | Khara | [View](../characters/khara/previews/review-sheet-v1.png) |
+| CH-147 | Dushana | [View](../characters/dushana/previews/review-sheet-v1.png) |
+| CH-148 | Maricha | [View](../characters/maricha/previews/review-sheet-v1.png) |
+| CH-149 | Tataka | [View](../characters/tataka/previews/review-sheet-v1.png) |
+| CH-150 | Simhika | [View](../characters/simhika/previews/review-sheet-v1.png) |
+| CH-151 | Surasa | [View](../characters/surasa/previews/review-sheet-v1.png) |
+| CH-152 | Mainaka | [View](../characters/mainaka/previews/review-sheet-v1.png) |
+| CH-153 | Agni Deva | [View](../characters/agni-deva/previews/review-sheet-v1.png) |
+| CH-154 | Matali | [View](../characters/matali/previews/review-sheet-v1.png) |
 
 ## Execution history
 
@@ -230,5 +230,241 @@ Requested correction: render the entire 154-subject roster, not just written bri
 | 2026-12-30T19:36:33+05:30 | CH-035 | started |
 | 2026-12-30T19:36:33+05:30 | CH-032 | started |
 | 2026-12-30T19:36:33+05:30 | CH-034 | saved |
+| 2026-12-30T19:38:05+05:30 | CH-028 | saved |
+| 2026-12-30T19:38:05+05:30 | CH-037 | started |
+| 2026-12-30T19:39:12+05:30 | CH-031 | saved |
+| 2026-12-30T19:39:13+05:30 | CH-038 | started |
+| 2026-12-30T19:39:13+05:30 | CH-037 | saved |
+| 2026-12-30T19:40:43+05:30 | CH-039 | started |
+| 2026-12-30T19:40:43+05:30 | CH-035 | saved |
+| 2026-12-30T19:40:45+05:30 | CH-030 | saved |
+| 2026-12-30T19:41:42+05:30 | CH-038 | saved |
+| 2026-12-30T19:41:42+05:30 | CH-040 | started |
+| 2026-12-30T19:41:43+05:30 | CH-036 | started |
+| 2026-12-30T19:41:43+05:30 | CH-032 | saved |
+| 2026-12-30T19:42:45+05:30 | CH-042 | started |
+| 2026-12-30T19:42:45+05:30 | CH-039 | saved |
+| 2026-12-30T19:42:45+05:30 | CH-041 | started |
+| 2026-12-30T19:42:45+05:30 | CH-040 | saved |
+| 2026-12-30T19:43:43+05:30 | CH-044 | started |
+| 2026-12-30T19:44:43+05:30 | CH-042 | saved |
+| 2026-12-30T19:44:43+05:30 | CH-043 | started |
+| 2026-12-30T19:44:43+05:30 | CH-044 | saved |
+| 2026-12-30T19:44:43+05:30 | CH-045 | started |
+| 2026-12-30T19:45:44+05:30 | CH-036 | saved |
+| 2026-12-30T19:45:44+05:30 | CH-043 | saved |
+| 2026-12-30T19:45:45+05:30 | CH-046 | started |
+| 2026-12-30T19:45:45+05:30 | CH-047 | started |
+| 2026-12-30T19:45:45+05:30 | CH-048 | started |
+| 2026-12-30T19:46:55+05:30 | CH-046 | saved |
+| 2026-12-30T19:46:55+05:30 | CH-050 | started |
+| 2026-12-30T19:47:04+05:30 | CH-041 | saved |
+| 2026-12-30T19:47:56+05:30 | CH-049 | started |
+| 2026-12-30T19:47:56+05:30 | CH-047 | saved |
+| 2026-12-30T19:48:00+05:30 | CH-051 | started |
+| 2026-12-30T19:48:00+05:30 | CH-045 | saved |
+| 2026-12-30T19:49:02+05:30 | CH-052 | started |
+| 2026-12-30T19:49:09+05:30 | CH-050 | saved |
+| 2026-12-30T19:49:48+05:30 | CH-053 | started |
+| 2026-12-30T19:49:48+05:30 | CH-049 | saved |
+| 2026-12-30T19:49:48+05:30 | CH-052 | saved |
+| 2026-12-30T19:51:47+05:30 | CH-054 | started |
+| 2026-12-30T19:51:47+05:30 | CH-056 | started |
+| 2026-12-30T19:51:47+05:30 | CH-051 | saved |
+| 2026-12-30T19:51:48+05:30 | CH-048 | saved |
+| 2026-12-30T19:51:48+05:30 | CH-057 | started |
+| 2026-12-30T19:51:48+05:30 | CH-053 | saved |
+| 2026-12-30T19:53:34+05:30 | CH-059 | started |
+| 2026-12-30T19:53:34+05:30 | CH-060 | started |
+| 2026-12-30T19:54:37+05:30 | CH-060 | saved |
+| 2026-12-30T19:54:37+05:30 | CH-061 | started |
+| 2026-12-30T19:55:35+05:30 | CH-057 | saved |
+| 2026-12-30T19:55:35+05:30 | CH-059 | saved |
+| 2026-12-30T19:55:35+05:30 | CH-058 | started |
+| 2026-12-30T19:55:35+05:30 | CH-062 | started |
+| 2026-12-30T19:55:35+05:30 | CH-063 | started |
+| 2026-12-30T19:55:35+05:30 | CH-056 | saved |
+| 2026-12-30T19:57:31+05:30 | CH-054 | saved |
+| 2026-12-30T19:57:31+05:30 | CH-058 | saved |
+| 2026-12-30T19:57:31+05:30 | CH-066 | started |
+| 2026-12-30T19:57:31+05:30 | CH-065 | started |
+| 2026-12-30T19:58:36+05:30 | CH-066 | saved |
+| 2026-12-30T19:58:36+05:30 | CH-067 | started |
+| 2026-12-30T19:59:37+05:30 | CH-062 | saved |
+| 2026-12-30T19:59:37+05:30 | CH-065 | saved |
+| 2026-12-30T19:59:38+05:30 | CH-067 | saved |
+| 2026-12-30T19:59:38+05:30 | CH-069 | started |
+| 2026-12-30T19:59:38+05:30 | CH-068 | started |
+| 2026-12-30T20:00:47+05:30 | CH-071 | started |
+| 2026-12-30T20:01:30+05:30 | CH-069 | saved |
+| 2026-12-30T20:01:30+05:30 | CH-071 | saved |
+| 2026-12-30T20:01:31+05:30 | CH-073 | started |
+| 2026-12-30T20:01:31+05:30 | CH-072 | started |
+| 2026-12-30T20:01:56+05:30 | CH-064 | started |
+| 2026-12-30T20:01:56+05:30 | CH-061 | saved |
+| 2026-12-30T20:01:56+05:30 | CH-068 | saved |
+| 2026-12-30T20:02:57+05:30 | CH-063 | saved |
+| 2026-12-30T20:02:57+05:30 | CH-074 | started |
+| 2026-12-30T20:02:57+05:30 | CH-075 | started |
+| 2026-12-30T20:02:57+05:30 | CH-073 | saved |
+| 2026-12-30T20:03:38+05:30 | CH-072 | saved |
+| 2026-12-30T20:03:38+05:30 | CH-078 | started |
+| 2026-12-30T20:03:41+05:30 | CH-076 | started |
+| 2026-12-30T20:03:41+05:30 | CH-064 | saved |
+| 2026-12-30T20:04:40+05:30 | CH-074 | saved |
+| 2026-12-30T20:04:40+05:30 | CH-081 | started |
+| 2026-12-30T20:04:40+05:30 | CH-078 | saved |
+| 2026-12-30T20:04:45+05:30 | CH-077 | started |
+| 2026-12-30T20:05:37+05:30 | CH-082 | started |
+| 2026-12-30T20:05:38+05:30 | CH-081 | saved |
+| 2026-12-30T20:05:38+05:30 | CH-083 | started |
+| 2026-12-30T20:05:38+05:30 | CH-082 | failed |
+| 2026-12-30T20:05:50+05:30 | CH-075 | saved |
+| 2026-12-31T01:16:16+05:30 | CH-077 | started |
+| 2026-12-31T01:16:16+05:30 | CH-084 | started |
+| 2026-12-31T01:16:16+05:30 | CH-080 | started |
+| 2026-12-31T01:16:16+05:30 | CH-083 | started |
+| 2026-12-31T01:16:16+05:30 | CH-076 | started |
+| 2026-12-31T01:16:16+05:30 | CH-082 | started |
+| 2026-12-31T01:16:58+05:30 | CH-077 | saved |
+| 2026-12-31T01:16:58+05:30 | CH-085 | started |
+| 2026-12-31T01:17:39+05:30 | CH-084 | saved |
+| 2026-12-31T01:17:39+05:30 | CH-086 | started |
+| 2026-12-31T01:18:22+05:30 | CH-085 | saved |
+| 2026-12-31T01:18:22+05:30 | CH-080 | saved |
+| 2026-12-31T01:18:22+05:30 | CH-087 | started |
+| 2026-12-31T01:18:22+05:30 | CH-086 | saved |
+| 2026-12-31T01:19:06+05:30 | CH-088 | started |
+| 2026-12-31T01:19:06+05:30 | CH-083 | saved |
+| 2026-12-31T01:19:06+05:30 | CH-089 | started |
+| 2026-12-31T01:19:39+05:30 | CH-076 | saved |
+| 2026-12-31T01:19:40+05:30 | CH-091 | started |
+| 2026-12-31T01:20:21+05:30 | CH-090 | started |
+| 2026-12-31T01:20:21+05:30 | CH-088 | saved |
+| 2026-12-31T01:20:21+05:30 | CH-082 | saved |
+| 2026-12-31T01:20:21+05:30 | CH-091 | saved |
+| 2026-12-31T01:20:21+05:30 | CH-092 | started |
+| 2026-12-31T01:20:21+05:30 | CH-093 | started |
+| 2026-12-31T01:20:21+05:30 | CH-094 | started |
+| 2026-12-31T01:20:23+05:30 | CH-087 | saved |
+| 2026-12-31T01:21:04+05:30 | CH-092 | saved |
+| 2026-12-31T01:21:04+05:30 | CH-096 | started |
+| 2026-12-31T01:21:47+05:30 | CH-093 | saved |
+| 2026-12-31T01:21:47+05:30 | CH-090 | saved |
+| 2026-12-31T01:21:47+05:30 | CH-098 | started |
+| 2026-12-31T01:21:47+05:30 | CH-097 | started |
+| 2026-12-31T01:21:47+05:30 | CH-096 | saved |
+| 2026-12-31T01:22:27+05:30 | CH-098 | saved |
+| 2026-12-31T01:22:27+05:30 | CH-100 | started |
+| 2026-12-31T01:23:07+05:30 | CH-095 | started |
+| 2026-12-31T01:23:07+05:30 | CH-089 | saved |
+| 2026-12-31T01:23:07+05:30 | CH-100 | saved |
+| 2026-12-31T01:23:07+05:30 | CH-102 | started |
+| 2026-12-31T01:23:46+05:30 | CH-094 | saved |
+| 2026-12-31T01:23:48+05:30 | CH-099 | started |
+| 2026-12-31T01:23:48+05:30 | CH-101 | started |
+| 2026-12-31T01:23:48+05:30 | CH-103 | started |
+| 2026-12-31T01:23:48+05:30 | CH-095 | saved |
+| 2026-12-31T01:23:48+05:30 | CH-102 | saved |
+| 2026-12-31T01:24:27+05:30 | CH-097 | saved |
+| 2026-12-31T01:24:27+05:30 | CH-099 | saved |
+| 2026-12-31T01:24:28+05:30 | CH-106 | started |
+| 2026-12-31T01:24:28+05:30 | CH-107 | started |
+| 2026-12-31T01:24:31+05:30 | CH-104 | started |
+| 2026-12-31T01:24:31+05:30 | CH-105 | started |
+| 2026-12-31T01:25:50+05:30 | CH-107 | saved |
+| 2026-12-31T01:25:50+05:30 | CH-108 | started |
+| 2026-12-31T01:25:55+05:30 | CH-103 | saved |
+| 2026-12-31T01:26:36+05:30 | CH-105 | saved |
+| 2026-12-31T01:26:36+05:30 | CH-106 | saved |
+| 2026-12-31T01:26:36+05:30 | CH-111 | started |
+| 2026-12-31T01:26:36+05:30 | CH-101 | saved |
+| 2026-12-31T01:26:36+05:30 | CH-104 | saved |
+| 2026-12-31T01:27:19+05:30 | CH-108 | saved |
+| 2026-12-31T01:27:20+05:30 | CH-113 | started |
+| 2026-12-31T01:27:20+05:30 | CH-114 | started |
+| 2026-12-31T01:27:20+05:30 | CH-112 | started |
+| 2026-12-31T01:27:20+05:30 | CH-115 | started |
+| 2026-12-31T01:28:01+05:30 | CH-113 | saved |
+| 2026-12-31T01:28:01+05:30 | CH-117 | started |
+| 2026-12-31T01:28:46+05:30 | CH-117 | saved |
+| 2026-12-31T01:28:46+05:30 | CH-118 | started |
+| 2026-12-31T01:29:33+05:30 | CH-114 | saved |
+| 2026-12-31T01:29:33+05:30 | CH-111 | saved |
+| 2026-12-31T01:29:34+05:30 | CH-116 | started |
+| 2026-12-31T01:29:34+05:30 | CH-119 | started |
+| 2026-12-31T01:29:34+05:30 | CH-118 | saved |
+| 2026-12-31T01:30:20+05:30 | CH-116 | saved |
+| 2026-12-31T01:30:20+05:30 | CH-122 | started |
+| 2026-12-31T01:31:02+05:30 | CH-112 | saved |
+| 2026-12-31T01:31:02+05:30 | CH-121 | started |
+| 2026-12-31T01:31:02+05:30 | CH-120 | started |
+| 2026-12-31T01:31:02+05:30 | CH-123 | started |
+| 2026-12-31T01:31:02+05:30 | CH-119 | saved |
+| 2026-12-31T01:32:19+05:30 | CH-115 | saved |
+| 2026-12-31T01:32:19+05:30 | CH-124 | started |
+| 2026-12-31T01:32:20+05:30 | CH-120 | saved |
+| 2026-12-31T01:32:20+05:30 | CH-122 | saved |
+| 2026-12-31T01:33:03+05:30 | CH-125 | started |
+| 2026-12-31T01:33:03+05:30 | CH-121 | saved |
+| 2026-12-31T01:33:03+05:30 | CH-123 | saved |
+| 2026-12-31T01:33:03+05:30 | CH-124 | saved |
+| 2026-12-31T01:33:46+05:30 | CH-126 | started |
+| 2026-12-31T01:33:46+05:30 | CH-129 | started |
+| 2026-12-31T01:33:46+05:30 | CH-127 | started |
+| 2026-12-31T01:33:46+05:30 | CH-128 | started |
+| 2026-12-31T01:35:10+05:30 | CH-126 | saved |
+| 2026-12-31T01:35:11+05:30 | CH-132 | started |
+| 2026-12-31T01:35:53+05:30 | CH-131 | started |
+| 2026-12-31T01:36:38+05:30 | CH-125 | saved |
+| 2026-12-31T01:36:38+05:30 | CH-128 | saved |
+| 2026-12-31T01:36:38+05:30 | CH-127 | saved |
+| 2026-12-31T01:36:38+05:30 | CH-129 | saved |
+| 2026-12-31T01:36:38+05:30 | CH-133 | started |
+| 2026-12-31T01:36:39+05:30 | CH-134 | started |
+| 2026-12-31T01:36:39+05:30 | CH-132 | saved |
+| 2026-12-31T01:37:23+05:30 | CH-136 | started |
+| 2026-12-31T01:37:23+05:30 | CH-135 | started |
+| 2026-12-31T01:37:23+05:30 | CH-131 | saved |
+| 2026-12-31T01:37:23+05:30 | CH-133 | saved |
+| 2026-12-31T01:38:05+05:30 | CH-137 | started |
+| 2026-12-31T01:38:47+05:30 | CH-134 | saved |
+| 2026-12-31T01:38:47+05:30 | CH-138 | started |
+| 2026-12-31T01:38:47+05:30 | CH-139 | started |
+| 2026-12-31T01:38:48+05:30 | CH-136 | saved |
+| 2026-12-31T01:39:30+05:30 | CH-138 | saved |
+| 2026-12-31T01:39:30+05:30 | CH-142 | started |
+| 2026-12-31T01:40:13+05:30 | CH-140 | started |
+| 2026-12-31T01:40:13+05:30 | CH-135 | saved |
+| 2026-12-31T01:40:13+05:30 | CH-137 | saved |
+| 2026-12-31T01:40:13+05:30 | CH-139 | saved |
+| 2026-12-31T01:40:14+05:30 | CH-145 | started |
+| 2026-12-31T01:40:56+05:30 | CH-141 | started |
+| 2026-12-31T01:40:56+05:30 | CH-142 | saved |
+| 2026-12-31T01:40:56+05:30 | CH-143 | started |
+| 2026-12-31T01:40:56+05:30 | CH-144 | started |
+| 2026-12-31T01:40:56+05:30 | CH-140 | saved |
+| 2026-12-31T01:40:56+05:30 | CH-147 | started |
+| 2026-12-31T01:41:39+05:30 | CH-145 | saved |
+| 2026-12-31T01:41:40+05:30 | CH-148 | started |
+| 2026-12-31T01:41:40+05:30 | CH-147 | saved |
+| 2026-12-31T01:42:28+05:30 | CH-146 | started |
+| 2026-12-31T01:43:12+05:30 | CH-149 | started |
+| 2026-12-31T01:43:12+05:30 | CH-141 | saved |
+| 2026-12-31T01:43:12+05:30 | CH-143 | saved |
+| 2026-12-31T01:43:13+05:30 | CH-146 | saved |
+| 2026-12-31T01:43:13+05:30 | CH-148 | saved |
+| 2026-12-31T01:43:13+05:30 | CH-153 | started |
+| 2026-12-31T01:43:13+05:30 | CH-152 | started |
+| 2026-12-31T01:44:22+05:30 | CH-151 | started |
+| 2026-12-31T01:44:22+05:30 | CH-150 | started |
+| 2026-12-31T01:44:22+05:30 | CH-152 | saved |
+| 2026-12-31T01:44:22+05:30 | CH-144 | saved |
+| 2026-12-31T01:45:04+05:30 | CH-151 | saved |
+| 2026-12-31T01:45:45+05:30 | CH-149 | saved |
+| 2026-12-31T01:45:45+05:30 | CH-150 | saved |
+| 2026-12-31T01:45:46+05:30 | CH-153 | saved |
+| 2026-12-31T01:45:46+05:30 | CH-154 | started |
+| 2026-12-31T01:46:31+05:30 | CH-154 | saved |
 
 Generated images have structural file checks; anatomy, iconographic accuracy and every expression require visual review. Passing a file check never sets approval. Existing known issues in the first eight sheets remain in their logs. Alternate states, opposite-side angles, extra emotions, props and final 9:16 scene assets remain separate work.

@@ -1,18 +1,16 @@
-# S06E01 — six-scene shot board
+# S06E01 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 54s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~303s (5.0 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S06E01-SH01 | 0–10s | Close / 65mm equivalent | EXP-020, CH-055 | Human-headed guardian child at doorway, Shiva outside; no weapon contact. |
-| S06E01-SH02 | 10–19s | Wide / 28mm equivalent | CH-056, EXP-020 | Parvati gives clear instruction to child at the threshold. |
-| S06E01-SH03 | 19–28s | Medium / 40mm equivalent | CH-056, CH-055 | Cut to fallen staff and Parvati’s shocked expression, child violence entirely off screen. |
-| S06E01-SH04 | 28–38s | Medium close / 50mm equivalent | EXP-020, CH-056, CH-055 | Separate restored elephant-headed child reference, no surgical transformation. |
-| S06E01-SH05 | 38–46s | Close reaction / 65mm equivalent | EXP-020, CH-056, CH-055, CH-071 | Family circle with Ganesha upright, Nandi at a respectful distance. |
-| S06E01-SH06 | 46–54s | Closing wide / 35mm equivalent | EXP-020 | Child Ganesha beside a small globe-like horizon motif, no literal modern globe. |
+| S06E01-A | 0–103s (est.) | 199w | പാർവതി തീർത്ത കാവൽക്കാരൻ | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E01-B | 103–207s (est.) | 200w | വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E01-C | 207–303s (est.) | 186w | ആനത്തലയും പ്രഥമപൂജ്യസ്ഥാനവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-01/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-01/SHOT_LIST.md).

@@ -1,0 +1,35 @@
+{
+  "S01E03-effects-captioned.mp4": {
+    "video_duration": 61.833333,
+    "frames": 1484,
+    "size_bytes": 21596509,
+    "full_decode": "passed",
+    "audio_duration": 61.833
+  },
+  "S01E03-effects-clean.mp4": {
+    "video_duration": 61.833333,
+    "frames": 1484,
+    "size_bytes": 20261562,
+    "full_decode": "passed",
+    "audio_duration": 61.833
+  },
+  "S01E03-effects-picture-master.mp4": {
+    "video_duration": 61.833333,
+    "frames": 1484,
+    "size_bytes": 18810832,
+    "full_decode": "passed"
+  },
+  "narration": {
+    "original_seconds": 61.81,
+    "mixed_audio_correlation": 0.9965356627874304,
+    "complete_recording_retained": true,
+    "mix": "Generated wind/cloth/equipment ambience mixed under the narration; original WAV unchanged."
+  },
+  "captions": {
+    "cues": 24,
+    "ordered_nonoverlapping": true,
+    "text_check": "All supplied script words preserved (asserted during build).",
+    "alignment": "Phrase-level waveform mapping; recognition assistance was unreliable, not a certified word alignment."
+  },
+  "source_sha256": "05de162de8dd0d13677d554721a3bbf090f5b37eb4ced6079858e57351f9e6f8"
+}

@@ -1,61 +1,69 @@
-# S04E16 — AI Studio audio copy sheet
+# S04E16 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-രാവണൻ വീണു. സീത മോചിതയായി. പക്ഷേ രാമനെ കണ്ട നിമിഷം അവളുടെ ദുരിതം അവസാനിച്ചില്ല. പൊതുസഭയിൽ അവൾക്ക് വീണ്ടും സ്വന്തം നിലപാട് പറയേണ്ടിവന്നു.
+### S04E16-A — പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വാല്മീകിയുടെ ഈ വിവരണത്തിൽ രാമൻ കടുത്ത വാക്കുകൾ പറഞ്ഞു. തടവിലായിരുന്ന കാലത്തെക്കുറിച്ചുള്ള പൊതുസംശയം മുന്നോട്ടുവന്നു. സീത അതിൽ ആഴത്തിൽ വേദനിച്ചു.
+<softly> നീണ്ട കാത്തിരിപ്പിനും കഠിനയുദ്ധത്തിനും ഒടുവിൽ, കുളിച്ചു ലളിതമായി അണിഞ്ഞൊരുങ്ങി, വിഭീഷണൻ ഒരുക്കിയ യാത്രാസംവിധാനത്തിൽ സീത പൊതുസഭയിലേക്ക് നടന്നെത്തി. ഒരിക്കൽക്കൂടി രാമന്റെ കണ്ണുകളിൽ നോക്കി പുഞ്ചിരിക്കാമെന്നും, മാസങ്ങളുടെ ഏകാന്തവേദന ആ സ്നേഹത്തിൽ അലിഞ്ഞില്ലാതാകുമെന്നുമാണ് അവൾ ഹൃദയത്തിൽ കരുതിയത്. <pause> പക്ഷേ സൈന്യങ്ങളും പ്രമുഖരും ചുറ്റും നോക്കിനിൽക്കെ, രാമന്റെ മുഖത്തു വിരിഞ്ഞത് ഊഷ്മളതയായിരുന്നില്ല; ഭയപ്പെടുത്തുന്ന ഗൗരവവും തണുത്ത അകലവുമായിരുന്നു.
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-തന്റെ മനസ്സും വിശ്വസ്തതയും ചോദ്യംചെയ്യപ്പെടുന്നതിനെ അവൾ എതിർത്തു. മറ്റൊരാളുടെ ബലപ്രയോഗത്തിന് ഇരയായതുകൊണ്ട് തന്റെ സത്യം മാറിയിട്ടില്ലെന്ന് ഉറച്ചുനിന്നു.
+<solemn> പൊതുവേദിയുടെ മധ്യത്തിൽവച്ച് രാമൻ ഉച്ചരിച്ച വാക്കുകൾ യുദ്ധത്തിലെ ഏത് അസ്ത്രത്തേക്കാളും മൂർച്ചയുള്ളതായിരുന്നു. രാവണന്റെ ഭവനത്തിൽ മാസങ്ങൾ കഴിഞ്ഞ അവളെ എങ്ങനെ പൊതുസമൂഹത്തിന് മുന്നിൽ സ്വീകരിക്കാനാകുമെന്ന് അവൻ ചോദിച്ചു; വേണമെങ്കിൽ മറ്റേതെങ്കിലും സുരക്ഷിതസ്ഥാനത്തേക്ക് പോകാമെന്നുപോലുമുള്ള ആ തണുത്ത വാക്കുകൾ കാറ്റിനെ നിശ്ചലമാക്കി. മറ്റൊരാളുടെ ബലപ്രയോഗത്തിന് ഇരയായതിന്റെ മുറിവ് അവളുടെ തന്നെ സ്വഭാവത്തിന് നേരെയുള്ള സംശയമായി മാറുന്ന കാഴ്ച സഭയെ സ്തംഭിപ്പിച്ചു. ലക്ഷ്മണനും ഹനുമാനും സുഗ്രീവനും നടുക്കത്തോടെ, നിശ്ശബ്ദമായി തലകുനിച്ചുനിന്നു; ആരും ആ വേദനയെ നോക്കാൻ ധൈര്യപ്പെട്ടില്ല.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-അവൾ അഗ്നിയെ സാക്ഷിയാക്കി. കഥയിൽ അഗ്നിപ്രവേശം നടക്കുന്നു. അതിനെ ആഘോഷമോ മറ്റുള്ളവർ പിന്തുടരേണ്ട മാതൃകയോ ആയി കാണേണ്ടതില്ല; സീതയുടെ വേദനയാണ് ഇവിടെ കേൾക്കേണ്ടത്.
+<firm> എന്നാൽ ആ പരസ്യഅപമാനത്തിന് മുന്നിൽ സീത തളർന്നുവീണില്ല; അവളുടെ ശബ്ദം തീക്ഷ്ണമായ അഭിമാനത്തോടും വേദനയോടും കൂടി ഉയർന്നു. താൻ അപമാനിക്കപ്പെടാൻ വേണ്ടിയാണോ ഇത്രയും വലിയൊരു യുദ്ധം കടലുകൾ കടന്ന് നടത്തിയതെന്ന് അവൾ രാമനോടു നേരിട്ടു ചോദിച്ചു. ഹനുമാൻ അശോകവനത്തിൽ എത്തിയപ്പോഴേ തന്റെ മനസ്സിൽ സംശയമുണ്ടെന്നറിഞ്ഞിരുന്നെങ്കിൽ, അന്നുതന്നെ താൻ തന്റെ ദുരിതത്തിന് അറുതി വരുത്തിയേനെയെന്നും, അനേകം യോദ്ധാക്കളുടെ രക്തം പാഴാകുമായിരുന്നില്ലെന്നും അവൾ വേദനയോടെ ഓർമിപ്പിച്ചു.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-അഗ്നിദേവൻ സീതയെ അനർത്ഥമില്ലാതെ തിരികെ നൽകി, അവളുടെ സത്യത്തിന് സാക്ഷ്യം വഹിച്ചുവെന്നാണ് വിവരണം. സംഗമം സാധ്യമായി; അതിലേക്കെത്തിയ വേദനയും കഥയിൽ ശേഷിക്കുന്നു.
+<reflective> ശത്രുവിന്റെ ബലത്തിന് മുന്നിൽ നിസ്സഹായയായിപ്പോയ ശരീരമുണ്ടായിരിക്കാം; പക്ഷേ തന്റെ ഹൃദയവും പ്രണയവും ഒരു നിമിഷം പോലും അവനെ വഞ്ചിച്ചിട്ടില്ലെന്ന് സീത അസന്നിഗ്ധമായി പ്രഖ്യാപിച്ചു. ജനകന്റെ മകളെന്ന അഭിമാനത്തെയും, ഭൂമിയിലുള്ള തന്റെ സത്യത്തെയും ഓർമിപ്പിച്ചുകൊണ്ട് അവൾ ഉറച്ചുനിന്നു. <solemn> മിണ്ടാതെയുള്ളൊരു സഹനമായിരുന്നില്ല ആ രംഗം; യുദ്ധക്കളത്തിലെ ഏത് ശബ്ദത്തെയും കവച്ചുവയ്ക്കുന്ന, മുറിവേറ്റൊരു സ്ത്രീയുടെ ശക്തമായ, ചരിത്രത്തിൽ എന്നും മുഴങ്ങുന്ന മറുപടിയായിരുന്നു.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ഈ പതിപ്പിൽ മായാസീതയുടെ വിശദീകരണം ചേർത്തിട്ടില്ല. ഇനി മടങ്ങാനുള്ള സമയം. വനവാസത്തിന്റെ അവസാനം അയോധ്യയിൽ അവരെ കാത്തിരിക്കുന്നത് ആരൊക്കെയാണ്?
+### S04E16-B — അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും
 
+<solemn> മറ്റൊരാളുടെ സംശയത്തിന് മുന്നിൽ കേണപേക്ഷിക്കാൻ സീത തയ്യാറായില്ല. നിറഞ്ഞുതുളുമ്പിയ കണ്ണുകൾ തുടച്ചുകൊണ്ട് അവൾ ലക്ഷ്മണന്റെ നേർക്കു തിരിഞ്ഞു. തെറ്റുകാരിയല്ലെന്നതിന് തനിക്ക് ഇനി ഒറ്റ സാക്ഷി മാത്രം മതിയെന്നു പറഞ്ഞുകൊണ്ട്, ഒരു അഗ്നി ഒരുക്കാൻ സീത ശാന്തമായി ആവശ്യപ്പെട്ടു; പൊതുവേദിയിൽ തനിക്കുണ്ടായ മുറിവിനെ ഇനി വാക്കുകൾകൊണ്ടു മാത്രം മായ്ക്കാനാവില്ലെന്നായിരുന്നു അവളുടെ വേദന. <pause> ലക്ഷ്മണൻ ഹൃദയം തകർന്ന് രാമനെ നോക്കിയെങ്കിലും, രാജാവിന്റെ കല്ലുപോലുള്ള നിശ്ശബ്ദത അവനെ നിസ്സഹായനാക്കി. സീതയുടെ ഈ കഠിനമായ തീരുമാനം ഇന്നത്തെ ലോകത്തുള്ള ആരെങ്കിലും അനുകരിക്കേണ്ട ഒരു മാതൃകയോ ആഘോഷിക്കേണ്ട പരീക്ഷയോ അല്ല; അപമാനത്തിന്റെ ആഴം സൃഷ്ടിച്ച നിസ്സഹായതയുടെ ശബ്ദമാണ് ആ രംഗം നമുക്ക് മുന്നിൽ തുറന്നുവയ്ക്കുന്നത്.
+
+<reverent> തിരമാല പോലുള്ള നിശ്ശബ്ദതയിൽ സീത അഗ്നിസാക്ഷിയായി മുന്നോട്ടുവന്നു. അവളുടെ ആത്മധൈര്യത്തിനും ദുഃഖത്തിനും സാക്ഷിയായി പ്രപഞ്ചമാകെ വിറച്ചു; ചുറ്റുമുള്ള സൈന്യങ്ങൾ കണ്ണുകൾ അടച്ചു, പക്ഷികൾ പോലും ചിറകടിക്കാൻ മറന്നു. തൊട്ടുപിന്നാലെ അഗ്നിദേവൻ തന്നെ ഉജ്ജ്വലതേജസ്സോടെ പ്രത്യക്ഷപ്പെട്ട്, സീതയുടെ പവിത്രതയിൽ ഒരല്പംപോലും കളങ്കമില്ലെന്ന് പൊതുവേദിയിൽ പ്രഖ്യാപിച്ച് അവളെ സുരക്ഷിതയായി രാമന്റെ മുന്നിലേക്കു തിരിച്ചേൽപ്പിച്ചു. <warm> ആകാശത്ത് ദേവന്മാരും പിതാവായ ദശരഥന്റെ സാന്നിധ്യവും തെളിഞ്ഞു; വനവാസം പൂർത്തിയായ ആ മക്കളെ ദശരഥൻ വാത്സല്യത്തോടെ അനുഗ്രഹിച്ചു, സീതയുടെ വേദനയിൽ സാന്ത്വനം നൽകി, ലക്ഷ്മണന്റെ ത്യാഗത്തെ ഹൃദയപൂർവം പ്രശംസിച്ചു.
+
+<reflective> ഒടുവിൽ രാമൻ സീതയെ സ്വീകരിച്ചു. ലോകത്തിന്റെ സംശയങ്ങൾക്ക് മുന്നിൽ രാജാവെന്ന നിലയ്ക്ക് പൊതുസാക്ഷ്യം അനിവാര്യമായിരുന്നുവെന്നും, തനിക്കൊരിക്കലും സീതയുടെ മനസ്സിനെ സംശയിച്ചിട്ടില്ലെന്നും രാമൻ വിശദീകരിച്ചു; പക്ഷേ ജനങ്ങളുടെ നാവുകളെ ഭയന്ന രാജാവിന്റെ ആ വാക്കുകൾ വേദന മായ്ക്കാൻ പോരായിരുന്നു. <thoughtful> ആ വിശദീകരണം ഒരു അസ്വാഭാവികമായ സമാധാനം മാത്രമാണ് നൽകിയത്; മറ്റുചില പാരമ്പര്യങ്ങളിൽ കാണുന്ന മായാസീതയുടെ വിശദീകരണം ചേർത്ത് ഈ മുറിവിനെ മറയ്ക്കുന്നില്ല എന്നതാണ് വാല്മീകിയുടെ ആഖ്യാനത്തിന്റെ കഠിനമായ സത്യം.
+
+### S04E16-C — തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും
+
+<reflective> അശോകവനത്തിന്റെ രാത്രികളിലും രാവണന്റെ ഭീഷണികൾക്കിടയിലും സീതയുടെ ഒപ്പം നിന്ന നമ്മളെപ്പോലുള്ള ശ്രോതാക്കൾക്ക്, അവളുടെ സത്യം തെളിയിക്കാൻ ഒരു തീയുടെയും ആവശ്യമില്ലായിരുന്നു. <pause> നമുക്ക് മുമ്പേ അറിയാവുന്ന ആ സത്യത്തിന്, ഒരു വലിയ വിജയത്തിനുശേഷം പൊതുസഭയിൽ വീണ്ടും സാക്ഷ്യം തേടേണ്ടിവന്നുവെന്നതാണ് ഈ അധ്യായം നൽകുന്ന ഏറ്റവും ആഴമുള്ള വേദന. ഒരൊറ്റ നിമിഷത്തിൽ സമാധാനം തിരിച്ചുവന്നെന്നു പറഞ്ഞ്, കിരീടധാരണം എല്ലാ ദുഃഖങ്ങളും മായ്ച്ചുകളഞ്ഞെന്നു പറഞ്ഞ്, ഈ നോവിനെ മറയ്ക്കാൻ ആഖ്യാനം ശ്രമിക്കുന്നില്ല.
+
+<softly> രാജധർമത്തെക്കുറിച്ചുള്ള രാമന്റെ വിശദീകരണം കേൾക്കാം, അത് ഒരു ഭരണാധികാരിയുടെ ഭയവും പൊതുസമ്മർദവും നമ്മെ കാണിച്ചുതരുന്നു; പക്ഷേ അത് സീത അനുഭവിച്ച അപമാനത്തിന്റെ പാടുകളെ എളുപ്പത്തിൽ തുടച്ചുമാറ്റുന്നില്ല. പുനഃസംഗമത്തിന്റെ തിളക്കത്തിനു താഴെയും, രണ്ടു ഹൃദയങ്ങൾക്കിടയിൽ പൊടുന്നനെ വിരിഞ്ഞ ആ നിശ്ശബ്ദമായ വിള്ളൽ വേദനയായി ശേഷിക്കുന്നു. സ്നേഹമുള്ളവർ തമ്മിൽപ്പോലും പരസ്യസംശയം ഉണ്ടാക്കുന്ന ആഘാതം എത്ര ആഴമുള്ളതാണെന്ന് ആ മൗനം നമ്മോടു പറയുന്നു. ഒരു വലിയ വാക്യത്തിലോ ലളിതമായ ഗുണപാഠത്തിലോ ഒതുക്കാനാവാത്ത മനുഷ്യവേദനയാണ് ആ രംഗത്തെ എന്നും സജീവമായി നിർത്തുന്നത്; തലമുറകൾ കഴിഞ്ഞിട്ടും സീതയുടെ ആ ചോദ്യം നമ്മോട് സംസാരിച്ചുകൊണ്ടേയിരിക്കുന്നു.
+
+<warm> യുദ്ധത്തിൽ വീണവരെ ഓർത്തുള്ള നിശ്ശബ്ദമായ അനുശോചനവും ലങ്കയിലെ ക്രമീകരണങ്ങളും പതിയെ പൂർത്തിയായി. മുറിവേറ്റ നഗരം വിഭീഷണന്റെ കൈകളിൽ പുതിയ പ്രത്യാശയോടെ സമാധാനത്തിലേക്ക് തിരിഞ്ഞു. വിഭീഷണന്റെ ആതിഥ്യം സ്വീകരിച്ചശേഷം, പതിനാലു വർഷത്തെ കഠിനയാത്രയുടെ അന്ത്യം കുറിച്ച് രാമനും സീതയും ലക്ഷ്മണനും അയോധ്യയിലേക്ക് മടങ്ങാൻ തയ്യാറായി. <solemn> പക്ഷേ പുഷ്പകവിമാനം ആകാശത്തിലേക്കുയരുമ്പോൾ, അവരുടെ മനസ്സുകളിൽ വിജയത്തിനൊപ്പം വേദനയുടെയും നഷ്ടപ്പെട്ടവരുടെയും അപൂർവമായൊരു നിശ്ശബ്ദത കൂടി യാത്ര ചെയ്യുകയായിരുന്നു; <thoughtful> ആ യാത്ര ഇനി വീടിന്റെ വെളിച്ചത്തിലേക്കാണോ, അതോ പിന്നീടു വരാനിരിക്കുന്ന പുതിയ ചോദ്യങ്ങളിലേക്കാണോ എന്നറിയാതെ.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- സീത — Sita; test the name in the actual sentence, not in isolation.
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- ലക്ഷ്മണൻ — Lakshmana; test the name in the actual sentence, not in isolation.
-- അഗ്നിദേവൻ — Agni Deva; test the name in the actual sentence, not in isolation.
-- ഹനുമാൻ — Hanuman; test the name in the actual sentence, not in isolation.
+- സീത — Sita; audition inside the sentence.
+- രാമൻ — Rama; audition inside the sentence.
+- ലക്ഷ്മണൻ — Lakshmana; audition inside the sentence.
+- അഗ്നിദേവൻ — Agni Deva; audition inside the sentence.
+- ഹനുമാൻ — Hanuman; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E16-SH01 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S04E16-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E16-SH03 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S04E16-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E16-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E16-SH06 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E16-A | പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 77–105s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E16-B | അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 76–102s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E16-C | തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും | ചിന്താപരമായി, അല്പം സാവധാനത്തിൽ; ശ്രോതാവിന് ഓർക്കാനും ബന്ധിപ്പിക്കാനും സമയം നൽകുക. | 71–97s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 92 (whitespace heuristic). Planning speech range: 40–53 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **516** (up from 92 in v0.1). Provisional speech range: **224–304s** (3.7–5.1 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

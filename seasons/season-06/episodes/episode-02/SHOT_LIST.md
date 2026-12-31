@@ -1,18 +1,16 @@
-# S06E02 — six-scene shot board
+# S06E02 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 49s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~257s (4.3 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S06E02-SH01 | 0–8s | Close / 65mm equivalent | EXP-020, CH-055, CH-056 | Ganesha completes a respectful circle around parents in the courtyard. |
-| S06E02-SH02 | 8–16s | Wide / 28mm equivalent | EXP-020, EXP-021, CH-055, CH-056 | Brothers hear a family challenge; no fruit shown. |
-| S06E02-SH03 | 16–24s | Medium / 40mm equivalent | EXP-021, EXP-023, EXP-020, EXP-022 | Kartikeya travels on peacock, separate insert of thoughtful Ganesha beside mouse. |
-| S06E02-SH04 | 24–33s | Medium close / 50mm equivalent | EXP-020, CH-055, CH-056 | Ganesha addresses parents with open hands, no smug grin. |
-| S06E02-SH05 | 33–41s | Close reaction / 65mm equivalent | EXP-020, EXP-021, CH-055, CH-056 | Brothers reunited at equal eye level, parents attentive to both. |
-| S06E02-SH06 | 41–49s | Closing wide / 35mm equivalent | EXP-020 | Family courtyard dissolves to an extravagant empty dining hall. |
+| S06E02-A | 0–88s (est.) | 170w | സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E02-B | 88–182s (est.) | 182w | മാതാപിതാക്കൾതന്നെയാണ് ലോകം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E02-C | 182–257s (est.) | 144w | രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-02/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-02/SHOT_LIST.md).

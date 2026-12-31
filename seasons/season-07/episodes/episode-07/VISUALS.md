@@ -1,65 +1,25 @@
-# S07E07 — original episode image specifications
+# S07E07 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure.
 
-## S07E07-SH01 · proposed `S07E07-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/VISUALS.md).
 
-Narrative moment: One nectar vessel between two tense groups, Mohini approaches calmly.
-
-```text
-Create one original portrait 9:16 cinematic still for S07E07, shot S07E07-SH01. World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Exact moment: One nectar vessel between two tense groups, Mohini approaches calmly. Identity/state anchors: Mohini: Adult feminine Vishnu manifestation, brown skin, composed oval face, long dark hair, dignified blue-and-gold drape, one nectar vessel. No sexualised costume or film-dance likeness. Episode state: adult feminine Vishnu manifestation, dignified ceremonial state. Devas: Ensemble of celestial adults with varied brown complexions, individual faces, ivory, pale gold and storm-blue drapery. Roles and props assigned per scene. No cloned Indras and no automatic extra arms; named deities always use their own master records. Episode state: distinct waiting ensemble. Asuras: Ensemble with varied brown complexions and individual adult faces, dark red, bronze and muted purple woven garments. Disciplined, fearful and proud personalities, not a uniformly grotesque race. Role-specific body scale and props; do not duplicate a named antagonist. Episode state: distinct rival ensemble. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S07E07-SH02 · proposed `S07E07-SH02-v01.png`
-
-Narrative moment: Dhanvantari’s vessel changes custody through cut, asuras argue at respectful distance.
+## S07E07-A — ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S07E07, shot S07E07-SH02. World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Exact moment: Dhanvantari’s vessel changes custody through cut, asuras argue at respectful distance. Identity/state anchors: Dhanvantari: Adult divine healer figure, serene long face, warm brown skin, dark curls, ivory-blue cloth and one nectar pot. Do not borrow unverified medical equipment or promise treatments. Episode state: nectar-bearing deity in context. Asuras: Ensemble with varied brown complexions and individual adult faces, dark red, bronze and muted purple woven garments. Disciplined, fearful and proud personalities, not a uniformly grotesque race. Role-specific body scale and props; do not duplicate a named antagonist. Episode state: distinct rival ensemble. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S07E07-A (മോഹിനിയും അമൃതവും — ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും). World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S07E07-SH03 · proposed `S07E07-SH03-v01.png`
-
-Narrative moment: Mohini gestures toward orderly seating, asuras hand over the vessel.
+## S07E07-B — രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S07E07, shot S07E07-SH03. World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Exact moment: Mohini gestures toward orderly seating, asuras hand over the vessel. Identity/state anchors: Mohini: Adult feminine Vishnu manifestation, brown skin, composed oval face, long dark hair, dignified blue-and-gold drape, one nectar vessel. No sexualised costume or film-dance likeness. Episode state: adult feminine Vishnu manifestation, dignified ceremonial state. Asuras: Ensemble with varied brown complexions and individual adult faces, dark red, bronze and muted purple woven garments. Disciplined, fearful and proud personalities, not a uniformly grotesque race. Role-specific body scale and props; do not duplicate a named antagonist. Episode state: distinct rival ensemble. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S07E07-B (മോഹിനിയും അമൃതവും — രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും). World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S07E07-SH04 · proposed `S07E07-SH04-v01.png`
-
-Narrative moment: Two clear seating lines, Mohini serves devas; vessel remains one.
+## S07E07-C — യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S07E07, shot S07E07-SH04. World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Exact moment: Two clear seating lines, Mohini serves devas; vessel remains one. Identity/state anchors: Mohini: Adult feminine Vishnu manifestation, brown skin, composed oval face, long dark hair, dignified blue-and-gold drape, one nectar vessel. No sexualised costume or film-dance likeness. Episode state: adult feminine Vishnu manifestation, dignified ceremonial state. Devas: Ensemble of celestial adults with varied brown complexions, individual faces, ivory, pale gold and storm-blue drapery. Roles and props assigned per scene. No cloned Indras and no automatic extra arms; named deities always use their own master records. Episode state: distinct waiting ensemble. Asuras: Ensemble with varied brown complexions and individual adult faces, dark red, bronze and muted purple woven garments. Disciplined, fearful and proud personalities, not a uniformly grotesque race. Role-specific body scale and props; do not duplicate a named antagonist. Episode state: distinct rival ensemble. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S07E07-C (മോഹിനിയും അമൃതവും — യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും). World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S07E07-SH05 · proposed `S07E07-SH05-v01.png`
-
-Narrative moment: Nectar vessel rests after distribution, Mohini’s Vishnu identity suggested by light.
-
-```text
-Create one original portrait 9:16 cinematic still for S07E07, shot S07E07-SH05. World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Exact moment: Nectar vessel rests after distribution, Mohini’s Vishnu identity suggested by light. Identity/state anchors: Mohini: Adult feminine Vishnu manifestation, brown skin, composed oval face, long dark hair, dignified blue-and-gold drape, one nectar vessel. No sexualised costume or film-dance likeness. Episode state: adult feminine Vishnu manifestation, dignified ceremonial state. Devas: Ensemble of celestial adults with varied brown complexions, individual faces, ivory, pale gold and storm-blue drapery. Roles and props assigned per scene. No cloned Indras and no automatic extra arms; named deities always use their own master records. Episode state: distinct waiting ensemble. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S07E07-SH06 · proposed `S07E07-SH06-v01.png`
-
-Narrative moment: Vessel light dissolves to a lone forest path beneath stars.
-
-```text
-Create one original portrait 9:16 cinematic still for S07E07, shot S07E07-SH06. World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure. Exact moment: Vessel light dissolves to a lone forest path beneath stars. Identity/state anchors: Mohini: Adult feminine Vishnu manifestation, brown skin, composed oval face, long dark hair, dignified blue-and-gold drape, one nectar vessel. No sexualised costume or film-dance likeness. Episode state: adult feminine Vishnu manifestation, dignified ceremonial state. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

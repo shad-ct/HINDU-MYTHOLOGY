@@ -1,61 +1,67 @@
-# S02E01 — AI Studio audio copy sheet
+# S02E01 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-മരണം അടുത്തെത്തിയപ്പോൾ മാർക്കണ്ഡേയൻ ഓടിയില്ല. ശിവലിംഗത്തിനരികിൽ നിന്നു. ശൈവഭക്തിപാരമ്പര്യത്തിൽ പറയുന്ന ഈ കഥ, ഭയത്തിനുമുന്നിലെ വിശ്വാസത്തെക്കുറിച്ചാണ്.
+### S02E01-A — മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ആയുസ്സ് ചെറുതായിരിക്കുമെന്ന അറിവോടെയാണ് അവൻ വളർന്നത്. ദിവസങ്ങൾ എണ്ണിയിരിക്കാതെ ശിവഭക്തിയിൽ ജീവിച്ചു. പക്ഷേ നിർണായകദിവസം എത്തിയപ്പോൾ ഭയം യാഥാർത്ഥ്യമായി.
+<storytelling> പച്ചമരങ്ങളുടെ തണലും നനഞ്ഞ മണ്ണിന്റെ സുഗന്ധവും കൂവളത്തിലകളുടെ മണവും നിറഞ്ഞ ഒരു ശാന്തമായ കാട്ടാശ്രമത്തിലായിരുന്നു മൃകണ്ഡുമഹർഷിയും ഭാര്യ മരുദ്വതിയും ജീവിച്ചിരുന്നത്. എല്ലാ സായാഹ്നത്തിലും മുറ്റത്തെ പഴയ ശിലാലിംഗത്തിനുമുന്നിൽ അവർ ഒരു ചെറിയ മൺവിളക്ക് കൊളുത്തിവയ്ക്കും. <softly> കാറ്റു വീശുമ്പോൾ ആ വിളക്കിന്റെ നാളം മെല്ലെ വിറയ്ക്കും; അതുപോലെയായിരുന്നു അവരുടെ ഹൃദയങ്ങളിൽ കാലങ്ങളായി അടക്കിപ്പിടിച്ചിരുന്ന ഒരു ആഗ്രഹവും. അകലെയുള്ള ആശ്രമങ്ങളിൽനിന്ന് കുട്ടികളുടെ ചിരിയും കളിയും ഉയർന്നുകേൾക്കുമ്പോഴെല്ലാം മരുദ്വതിയുടെ കണ്ണുകൾ നിറയും. ആരുമറിയാതെ സാരിത്തുമ്പാൽ കണ്ണീർ തുടയ്ക്കുന്ന ഭാര്യയെ മൃകണ്ഡു നിശ്ശബ്ദനായി നോക്കി കൈകളിൽ തലോടും.
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-യമൻ അവനെ തേടിയെത്തി. മാർക്കണ്ഡേയൻ ശിവലിംഗത്തെ ചേർത്തുപിടിച്ചു. യമന്റെ പാശം ഭക്തനോടൊപ്പം ലിംഗത്തെയും ചുറ്റിയെന്നാണ് ഈ പാരമ്പര്യത്തിലെ വിവരണം.
+<reverent> ശൈവഭക്തിപാരമ്പര്യത്തിലെ ഈ ഹൃദയസ്പർശിയായ കഥ പ്രകാരം, വർഷങ്ങൾ നീണ്ട തീവ്രമായ പ്രാർത്ഥനയ്ക്കും വ്രതങ്ങൾക്കും ഒടുവിൽ ശിവൻ അവരുടെ മുന്നിൽ പ്രസന്നനായി പ്രത്യക്ഷപ്പെട്ടു. ഒരു കുഞ്ഞിനായി വിറയ്ക്കുന്ന കൈകളോടെ നിന്ന ദമ്പതികൾക്ക് മുന്നിൽ ഭഗവാൻ അസാധാരണമായ ഒരു തിരഞ്ഞെടുപ്പ് വച്ചു. <thoughtful> അധികം അറിവോ നന്മയോ ഇല്ലാത്ത, എന്നാൽ ദീർഘകാലം ജീവിക്കുന്ന ഒരു മകനാണോ നിങ്ങൾക്ക് വേണ്ടത്? അതോ ലോകത്തിന് മുഴുവൻ വെളിച്ചം പകരുന്ന, വിവേകവും ഭക്തിയും കാരുണ്യവും നിറഞ്ഞ, എന്നാൽ വളരെ കുറച്ചുകാലം മാത്രം ഈ ഭൂമിയിൽ ജീവിക്കുന്ന ഉത്തമനായ ഒരു മകനാണോ? <pause> ആ ചോദ്യത്തിനുമുന്നിൽ ആശ്രമത്തിലെ കാറ്റുപോലും ഒരു നിമിഷം നിശ്ചലമായി. മൃകണ്ഡുവും മരുദ്വതിയും പരസ്പരം കണ്ണുകളിലേക്ക് ആഴത്തിൽ നോക്കി. ആ നോട്ടത്തിൽ ഒരു മാതാപിതാക്കളുടെ കടുത്ത വേദനയും, അതേസമയം ഉദാത്തമായ ഒരു തീരുമാനത്തിന്റെ കരുത്തും ഉണ്ടായിരുന്നു. അവർ രണ്ടാമത്തെ അനുഗ്രഹമാണ് സ്വീകരിച്ചത്.
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-അപ്പോൾ ശിവൻ പ്രത്യക്ഷപ്പെട്ടു. ഭക്തനെ സംരക്ഷിക്കാൻ മരണദേവന്റെ മുന്നിൽ നിന്നു. കാലാന്തകൻ എന്ന ശിവരൂപവുമായി ഈ സംഭവത്തെ ഭക്തർ ബന്ധിപ്പിക്കുന്നു.
+<warm> മാസങ്ങൾക്കകം ആശ്രമത്തിലെ നിശ്ശബ്ദതയെ കീറിമുറിച്ച് ഒരു കുഞ്ഞിന്റെ കരച്ചിൽ മുഴങ്ങി. ആ മകന് അവർ മാർക്കണ്ഡേയൻ എന്നു പേരിട്ടു. വളർന്നുതുടങ്ങിയപ്പോൾ അവന്റെ ചിരി മുറ്റത്തെ പക്ഷികളെപ്പോലും ആകർഷിച്ചു; തേൻപോലെ മധുരമായി സംസാരിച്ച അവൻ വേദങ്ങളും ധർമവും അതിവേഗം ഹൃദിസ്ഥമാക്കി. <softly> പക്ഷേ അവന്റെ ഓരോ പിറന്നാളും കടന്നുപോകുമ്പോൾ, ആഹ്ലാദത്തിന്റെ തിരശ്ശീലയ്ക്ക് പിന്നിൽ പറയാതെ ഒളിപ്പിച്ചു വച്ച ഒരു വേദനയും ആ വീട്ടിൽ നിശ്ശബ്ദമായി വളരുകയായിരുന്നു. പല ഭക്തിപാരമ്പര്യങ്ങളും പതിനാറാം വയസ്സിനെ അവന്റെ ആയുസ്സിന്റെ അതിരായി പറയുന്നു. മകൻ ഉറങ്ങുമ്പോൾ അവന്റെ നെറ്റിയിൽ മെല്ലെ മുത്തമിട്ട് മരുദ്വതി കരഞ്ഞു; ആ മൺവിളക്കിന്റെ നാളം പോലെതന്നെ അവന്റെ ജീവനും പൊലിഞ്ഞുപോകുമോ എന്ന ഭയം ആ അമ്മയെ ഉള്ളിൽനിന്ന് ഉലച്ചു.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-മാർക്കണ്ഡേയൻ രക്ഷിക്കപ്പെട്ടു എന്നാണ് കഥ. അവന്റെ പ്രാർത്ഥനയുടെ കേന്ദ്രത്തിലുണ്ടായിരുന്നത് മരണത്തെ പരിഹസിക്കുന്ന ധൈര്യമല്ല; ഭയപ്പെട്ടിട്ടും കൈവിടാത്ത വിശ്വാസമായിരുന്നു.
+### S02E01-B — സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും
 
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-മരണത്തെ നേരിട്ട ഭക്തന്റെ കഥ ഇവിടെ അവസാനിക്കുന്നു. ഇനി, ശിവനിൽനിന്ന് വരം വാങ്ങി ശിവനെത്തന്നെ അപകടത്തിലാക്കിയ വൃകാസുരന്റെ കഥ.
+<storytelling> പതിനാറാം വയസ്സിന്റെ സായാഹ്നം അടുത്തതോടെ ആശ്രമത്തിലെ പഴയ പ്രസന്നത മെല്ലെ മങ്ങി. പൂജയ്ക്കായി കൂവളത്തിലകളും കാട്ടുപൂക്കളും പറിച്ചുകൊണ്ടുവന്ന മാർക്കണ്ഡേയൻ ഒരുനാൾ വൈകുന്നേരം, മൺവിളക്കിനരികിൽ ഇരുന്ന അമ്മയുടെ കവിളിലൂടെ ഉരുണ്ടുവീഴുന്ന ചൂടുള്ള കണ്ണുനീർത്തുള്ളി കണ്ടു. <softly> പുറത്തുനിന്ന് എത്തിയ അച്ഛൻ മകനെ നോക്കി മന്ദഹസിക്കാൻ ശ്രമിച്ചെങ്കിലും ആ കണ്ണുകളിൽ വിറയ്ക്കുന്ന ഒരു ശൂന്യതയും മറയ്ക്കാനാവാത്ത തളർച്ചയും ഉണ്ടായിരുന്നു. മാർക്കണ്ഡേയൻ പൂക്കൾ നിലത്തുവച്ച് അമ്മയുടെ അടുത്തിരുന്നു, ആ കൈകൾ തന്റെ ചെറിയ കൈകളിലൊതുക്കി മെല്ലെ ചോദിച്ചു: അമ്മേ, എന്റെ സാന്നിധ്യം നിങ്ങൾക്ക് എപ്പോഴും സന്തോഷമായിരുന്നു; എന്നിട്ടും ഈ ദിവസങ്ങളിൽ അച്ഛനും അമ്മയും എന്തിനാണ് ഇങ്ങനെ ഉള്ളിലൊതുക്കി കരയുന്നത്?
 
+<solemn> ഇനിയും ആ ഭാരം ഒറ്റയ്ക്ക് ചുമക്കാനാവില്ലെന്ന് മനസ്സിലാക്കിയ മൃകണ്ഡു ദീർഘമായി നിശ്വസിച്ചു. ഇടറിയ ശബ്ദത്തിൽ, വർഷങ്ങൾക്കു മുമ്പ് തങ്ങൾ ചോദിച്ചുവാങ്ങിയ വരത്തെയും ആയുസ്സിന്റെ ആ ചെറിയ പതിനാറാം അതിരിനെയും കുറിച്ച് അദ്ദേഹം മകനോട് തുറന്നുപറഞ്ഞു. <pause> ആ വാർത്ത കേട്ട് മാർക്കണ്ഡേയൻ തളർന്നുപോകുകയോ വിധിയെ പഴിക്കുകയോ ചെയ്തില്ല. അവൻ അമ്മയുടെ കണ്ണീർ മൃദുവായി തുടച്ചുകൊടുത്ത് ഉറച്ച സ്വരത്തിൽ പറഞ്ഞു: അമ്മ കരയരുത്, ഭയം നമ്മുടെ മനസ്സിനെ തകർക്കരുത്. ജീവൻ നൽകിയ ശിവനിൽത്തന്നെയാണ് എന്റെ അഭയവും. അന്നു മുതൽ അവൻ കാട്ടിലെ ചെറിയ ശിവലിംഗത്തിനരികിൽ ചെന്നിരുന്ന് അചഞ്ചലമായ ഭക്തിയിൽ മുഴുകി.
+
+<tense> ഒടുവിൽ വിധിക്കപ്പെട്ട ആ ദിവസം വന്നെത്തി. ഉച്ചയോടെ കാട്ടിലെ കിളികൾ പൊടുന്നനെ നിശ്ശബ്ദരായി; തുറന്ന വാതിൽപ്പടിയിലൂടെ അകത്തേക്ക് വീണ മരങ്ങളുടെ നിഴലുകൾ നീണ്ടുനീണ്ടു വന്നു. പെട്ടെന്ന് വീശിയ തണുത്ത കാറ്റിൽ വിളക്കിന്റെ നാളം ചാഞ്ഞു. വാതിൽക്കൽ യമൻ പ്രത്യക്ഷപ്പെട്ടു. ഇവിടെ യമൻ പകയുള്ള ഒരു ശത്രുവോ ക്രൂരനായ അസുരനോ അല്ല; ജീവികളുടെ ആയുസ്സ് തീർന്നാൽ അവരെ കൊണ്ടുപോകുന്ന പ്രപഞ്ചധർമത്തിന്റെ ഗൗരവമേറിയ കാവൽക്കാരനാണ്. <solemn> അദ്ദേഹം ശാന്തവും ഉറച്ചതുമായ സ്വരത്തിൽ മരണത്തിന്റെ നിയമം മാർക്കണ്ഡേയനെ ഓർമിപ്പിച്ചു: കുഞ്ഞേ, ആയുസ്സ് ആർക്കുവേണ്ടിയും കാത്തുനിൽക്കില്ല; സമയമെത്തി, ഇനി നിനക്ക് എന്നോടൊപ്പം വരാം. <pause> ഭയം ഹൃദയത്തിൽ നുരയുമ്പോഴും കൈവിടാത്ത വിശ്വാസത്തോടെ മാർക്കണ്ഡേയൻ തണുത്ത ശിവലിംഗത്തെ മുറുകെ ചേർത്തുപിടിച്ചു. അപ്പോൾ യമന്റെ കയ്യിലുണ്ടായിരുന്ന പ്രതീകാത്മകമായ പാശം ഇരുട്ടിലൂടെ ചുറ്റിക്കൊണ്ട് ഭക്തനും ആരാധനാമൂർത്തിക്കും നേരെ നീങ്ങി.
+
+### S02E01-C — കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും
+
+<tense> ആ പാശം ശിവലിംഗത്തിന്റെ പരിസരത്തെ തൊട്ട ആ നിമിഷം, കാറ്റിന്റെ ശബ്ദവും കാലത്തിന്റെ ഒഴുക്കും ഒരുമിച്ച് നിശ്ചലമായതുപോലെ തോന്നി. ആശ്രമത്തിന്റെ കൽത്തറ ചെറുതായി വിറച്ചു; ചുറ്റുമുള്ള വന്മരങ്ങളുടെ ഇലകൾ ഒന്നിച്ചൊന്നു നിന്നു. അകലെ കാട്ടിലെ ഇരുട്ടിനെ കീറിമുറിച്ച് അതുവരെ ആരും കാണാത്ത ഒരു പ്രഭാവലയം പരന്നു. മൺവിളക്കിന്റെ ചെറിയ നാളം പൊടുന്നനെ സ്വർണവർണത്തിൽ ആളിക്കത്തി. <reverent> ഭക്തനെ ചേർത്തുപിടിച്ച ആ ശിലാലിംഗത്തിനരികിൽ ശിവൻ പ്രൗഢവും പ്രശാന്തവുമായ രൂപത്തിൽ പ്രത്യക്ഷപ്പെട്ടു; കാലത്തിന്റെ തന്നെ പരിധിയെ മറികടക്കുന്ന, ഭക്തർ ആദരവോടെ വിളിക്കുന്ന കാലാന്തകൻ!
+
+<solemn> അവിടെ നടന്നത് രണ്ടു വ്യക്തികളുടെ നിസ്സാരമായ വഴക്കല്ലായിരുന്നു; അചഞ്ചലമായ മരണനിയമവും അതിരറ്റ ഭക്തസംരക്ഷണവും തമ്മിലുള്ള നേരിട്ടുള്ള കൂടിക്കാഴ്ചയായിരുന്നു. കടുത്ത അക്രമദൃശ്യങ്ങളല്ല, ആ നിശ്ചലമായ പ്രഭയുടെ മഹത്വമാണ് ആ രംഗത്തിന്റെ ജീവൻ. തന്റെ മുന്നിൽ നിൽക്കുന്നത് സമയത്തിനും മരണത്തിനും അപ്പുറമുള്ള സാക്ഷാൽ ശിവശക്തിയാണെന്ന് തിരിച്ചറിഞ്ഞ യമൻ ഒരു നിമിഷം സ്തംഭിച്ചുനിന്നു. <pause> കയ്യിൽ ഉയർത്തിപ്പിടിച്ച പാശം ആദരവോടെ മെല്ലെ താഴ്ന്നു. ഭക്തനായ ആ ബാലന്റെ മേൽ തനിക്കിനി അധികാരമില്ലെന്ന് മരണത്തിന്റെ കാവൽക്കാരൻ തലകുനിച്ച് അംഗീകരിച്ചു. ശിവന്റെ വാത്സല്യപൂർണമായ നോട്ടം താഴേക്ക് വീണു.
+
+<warm> വിറച്ചുകൊണ്ടിരുന്ന മാർക്കണ്ഡേയന്റെ തോളിൽ ഭഗവാൻ മെല്ലെ കൈവച്ചു; അവന്റെ കണ്ണുകളിലെ ഭയം അപ്പോൾത്തന്നെ അലിഞ്ഞുപോയി. ഈ ശൈവഭക്തിപാരമ്പര്യത്തിൽ ഭഗവാൻ അവന് ദീർഘായുസ്സും അനശ്വരമായ അനുഗ്രഹവും നൽകി. പിറ്റേന്ന് പ്രഭാതം വിരിഞ്ഞപ്പോൾ നനഞ്ഞ പുൽത്തകിടിയിലൂടെ കണ്ണീരോടെ ഓടിയെത്തിയ മൃകണ്ഡുവും മരുദ്വതിയും കണ്ടത്, തെളിഞ്ഞുകത്തുന്ന മൺവിളക്കിനരികിൽ ജീവനോടെ പുഞ്ചിരിച്ചുകൊണ്ട് നിൽക്കുന്ന സ്വന്തം മകനെയാണ്! ആ അമ്മയുടെ ആലിംഗനത്തിൽ വർഷങ്ങളായി ഉരുകിയിരുന്ന ഭയം അന്ന് അവസാനിച്ചു. <reflective> പിൽക്കാലത്തെ വിവിധ പുരാണങ്ങളിൽ മാർക്കണ്ഡേയൻ അനേകം യുഗങ്ങൾ കണ്ട ജ്ഞാനിയായ മഹർഷിയായി വീണ്ടും കടന്നുവരുന്നുണ്ട്; ഓരോ പാരമ്പര്യത്തിനും അതിന്റേതായ വഴിയും ഭാവവുമുണ്ട്. മരണത്തിന്റെ വാതിൽപ്പടിയിൽ ഭയപ്പെട്ടിട്ടും വിശ്വാസം കൈവിടാത്ത ഒരു ബാലന്റെ കഥ ഇവിടെ പൂർത്തിയാകുന്നു. എന്നാൽ ഇനി നാം കേൾക്കാൻ പോകുന്നത്, കരുണയോടെ നൽകിയ ഒരു വരം തന്നെ ശിവനെത്തന്നെ ഭയങ്കരമായ ഒരു ഓട്ടത്തിലേക്ക് തള്ളിയിട്ട വൃകാസുരന്റെ വിചിത്രകഥയാണ്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- മാർക്കണ്ഡേയൻ — Markandeya; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- യമധർമ്മൻ — Yama; test the name in the actual sentence, not in isolation.
-- മൃകണ്ഡുമുനി — Sage Mrikandu; test the name in the actual sentence, not in isolation.
-- മരുദ്വതി — Marudvati; test the name in the actual sentence, not in isolation.
+- മാർക്കണ്ഡേയൻ — Markandeya; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- യമധർമ്മൻ — Yama; audition inside the sentence.
+- മൃകണ്ഡുമുനി — Sage Mrikandu; audition inside the sentence.
+- മരുദ്വതി — Marudvati; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S02E01-SH01 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E01-SH02 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E01-SH03 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E01-SH04 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E01-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E01-SH06 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S02E01-A | മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 95–128s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E01-B | സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 91–124s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E01-C | കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 86–117s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 82 (whitespace heuristic). Planning speech range: 36–47 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **628** (up from 82 in v0.1). Provisional speech range: **272–369s** (4.5–6.2 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

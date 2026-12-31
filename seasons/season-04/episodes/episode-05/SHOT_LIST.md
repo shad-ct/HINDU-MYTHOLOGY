@@ -1,18 +1,17 @@
-# S04E05 — six-scene shot board
+# S04E05 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 53s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~331s (5.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E05-SH01 | 0–9s | Close / 65mm equivalent | CH-126, CH-070, CH-110 | Jatayu intercepts Ravana’s vehicle above treetops; Sita visible and alert. |
-| S04E05-SH02 | 9–17s | Wide / 28mm equivalent | CH-110, CH-126, CH-070 | Close on Sita calling out, then Jatayu at vehicle eye line. |
-| S04E05-SH03 | 17–27s | Medium / 40mm equivalent | CH-126, CH-070 | Wing and vehicle clash suggested by wide silhouettes and snapping branch cutaway. |
-| S04E05-SH04 | 27–36s | Medium close / 50mm equivalent | CH-126, CH-070, CH-110 | Jatayu rests behind fallen branches, injured wing covered; vehicle vanishes south. |
-| S04E05-SH05 | 36–45s | Close reaction / 65mm equivalent | CH-109, CH-111, CH-126 | Rama kneels beside elder bird, Lakshmana supports a water vessel; no corpse close-up. |
-| S04E05-SH06 | 45–53s | Closing wide / 35mm equivalent | CH-109, CH-111 | Rama and Lakshmana continue along a forest trail; wing feather remains as a quiet closing detail. |
+| S04E05-A | 0–86s (est.) | 169w | ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E05-B | 86–166s (est.) | 157w | ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E05-C | 166–254s (est.) | 172w | മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E05-D | 254–331s (est.) | 149w | ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-05/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-05/SHOT_LIST.md).

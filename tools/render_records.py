@@ -13,7 +13,9 @@ def refresh():
         d['review_sheet_files']=[str(p.relative_to(ROOT)) for p in imgs]
         design=folder/'DESIGN.md'
         txt=design.read_text()
-        preview='\n'.join(f'![{d["ml"]} — generated draft](previews/{p.name})' for p in imgs) if imgs else 'No rendered preview yet. Generation is tracked in the series render backlog.'
+        preview=f'![{d["ml"]} — current generated draft](previews/{imgs[-1].name})' if imgs else 'No rendered preview yet. Generation is tracked in the series render backlog.'
+        if len(imgs)>1:
+            preview+='\n\nLatest version shown. Earlier images are retained in the asset inventory and generation history; use the latest version for review.'
         txt=re.sub(r'(## Preview\n\n).*?(\n## Asset inventory)',lambda m:m[1]+preview+'\n'+m[2],txt,flags=re.S)
         if imgs:
             links=', '.join(f'[{p.name}](previews/{p.name})' for p in imgs)

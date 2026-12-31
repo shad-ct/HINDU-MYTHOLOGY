@@ -1,23 +1,32 @@
-# S05E08 — Malayalam publishing and cover draft
+# S05E08 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 പാർവതി തിരഞ്ഞെടുത്ത തപസ്സിന്റെ വഴി
 
-## Alternate title
+## Suggested multipart release titles
 
-പാർവതിയുടെ തപസ്സ്: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E08-A**: പാർവതിയുടെ തപസ്സ് — ഭാഗം A: ഹിമാലയത്തിലെ പെൺകുട്ടിയും താരകന്റെ വരവും
+- **S05E08-B**: പാർവതിയുടെ തപസ്സ് — ഭാഗം B: അകാലവസന്തവും രതിയുടെ കണ്ണുനീരും
+- **S05E08-C**: പാർവതിയുടെ തപസ്സ് — ഭാഗം C: തപസ്സിന്റെ ദൃഢതയും ബ്രഹ്മചാരിയുടെ പരീക്ഷണവും
+- **S05E08-D**: പാർവതിയുടെ തപസ്സ് — ഭാഗം D: രണ്ടു ലോകങ്ങൾ ഒന്നിച്ച ആ വിവാഹവും അടുത്ത അധ്യായവും
 
 ## Copyable description
 
 ```text
-പാർവതിയുടെ കഥയിൽ വിവാഹം ഒരു സമ്മാനം മാത്രം അല്ല. സ്വന്തം തീരുമാനത്തിനായി അവൾ സ്വീകരിച്ച ദീർഘമായ തപസ്സിന്റെ വഴിയുണ്ട്. ആ തീരുമാനത്തിന് വ്യക്തമായ ശബ്ദവും ഉണ്ടായിരുന്നു.
+പാർവതി തിരഞ്ഞെടുത്ത തപസ്സിന്റെ വഴി — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ ശിവൻ സ്വരൂപം വെളിപ്പെടുത്തി. അവരുടെ സംഗമത്തിലേക്കും വിവാഹത്തിലേക്കും കഥ നീങ്ങി. മറ്റൊരാളുടെ ഇഷ്ടമില്ലാതെ ബന്ധം നിർബന്ധിക്കാമെന്ന സന്ദേശമല്ല ഇത്.
+മഞ്ഞുവിരിയുന്ന ഹിമാലയത്തിന്റെ അധിപനായ ഹിമവാന്റെയും പ്രിയപത്നി മേനയുടെയും കൊട്ടാരത്തിലേക്ക് പുതിയൊരു പ്രഭാതംപോലെ പാർവതി പിറന്നുവീണു. സതിയുടെ ആ നിത്യപ്രകാശം പുതിയൊരു ജന്മത്തിലൂടെ, സ്വന്തമായ ഒരു ശബ്ദത്തോടെ വളരുകയായിരുന്നു. മാതാപിതാക്കളുടെ കരുതലിൽ വളർന്ന അവളുടെ മനസ്സിൽ ചെറുപ്പം മുതലേ ശിവനോടുള്ള അഗാധമായ സ്നേഹമായിരുന്നു; ഒരുനാൾ നാരദമഹർഷി അവിടേക്ക് വന്ന് അവളുടെ കൈരേഖകൾ നോക്കി മഹത്തായ ഭാവി സൂചിപ്പിച്ചു.
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ അതേസമയത്ത് സ്വർഗ്ഗലോകത്ത് മറ്റൊരു ഭീതി പടർന്നുപിടിച്ചിരുന്നു — താരകാസുരൻ നേടിയ കഠിനമായ വരം! ശിവനിൽനിന്ന് ജനിക്കുന്ന പുത്രന് മാത്രമേ അവനെ വധിക്കാനാകൂ എന്നായിരുന്നു വ്യവസ്ഥ. അതിനാൽ ദേവന്മാരുടെ ലോകം മുഴുവൻ, മഞ്ഞുമലയുടെ മുകളിലേക്ക് പ്രതീക്ഷയോടെ നോക്കിനിന്നു. പക്ഷേ സതിയുടെ നഷ്ടത്തിനു ശേഷം ശിവൻ ലോകകാര്യങ്ങളെല്ലാം വെടിഞ്ഞ്, കൈലാസശിഖരങ്ങളിൽ അചഞ്ചലമായ ധ്യാനത്തിൽ ലയിച്ചിരിക്കുകയായിരുന്നു; ആരെയും കാണാതെയും ശബ്ദം കേൾക്കാതെയും.
+
+സ്വന്തം രക്ഷയ്ക്കായി വെമ്പിയ ഇന്ദ്രനും ദേവന്മാരും ഒരു കുറുക്കുവഴി തേടി: പ്രണയദേവനായ കാമദേവന്റെ സഹായം! വസന്തവും തന്റെ പ്രിയപത്നി രതിയും കൂട്ടി കാമദേവൻ തണുത്തുറഞ്ഞ കൈലാസത്തിലേക്ക് യാത്രതിരിച്ചു. ഒരു മകളുടെ നിഷ്കളങ്കമായ സ്നേഹവും ദേവന്മാരുടെ സൈനികാവശ്യവും ഇവിടെ ഒരേ ലക്ഷ്യത്തിലേക്കു നീങ്ങുന്നതുപോലെ തോന്നിയെങ്കിലും, അവ രണ്ടും ഒരിക്കലും ഒരേ കാര്യമായിരുന്നില്ല; പാർവതിയുടെ ഹൃദയത്തിന്റെ തിരഞ്ഞെടുപ്പും സ്വർഗ്ഗത്തിന്റെ ഭയവും വേറിട്ടുതന്നെ നിന്നു.
+
+എന്നാൽ കൊടുംതണുപ്പുള്ള കൈലാസത്തിലേക്ക് പോകുമ്പോൾ, കാമദേവന്റെ മനസ്സിലും ഒരു നേരിയ ഭീതിയും രതിയുടെ കണ്ണുകളിൽ ആഴമേറിയ ആശങ്കയും ഉണ്ടായിരുന്നു. സർവ്വലോകവും ആരാധിക്കുന്ന, കാലത്തെപ്പോലും ജയിച്ച മഹായോഗിയുടെ ധ്യാനം തകർക്കുക എന്നത് തീനാളത്തോടു കളിക്കുന്നതുപോലെയായിരുന്നു. എന്നിട്ടും ദേവന്മാരുടെ പ്രതീക്ഷയും കല്പനയും ഏറ്റെടുത്ത്, കരിമ്പുവില്ലും പുഷ്പബാണങ്ങളുമായി അയാൾ മഞ്ഞുവിരിയുന്ന മലമുകളിലേക്ക് പതുക്കെ നടന്നു; വരാനിരിക്കുന്ന ആ ഒരൊറ്റ നിമിഷം പ്രണയത്തിന്റെയും തപസ്സിന്റെയും ചരിത്രത്തെ എന്നെന്നേക്കുമായി മാറ്റിയെഴുതാൻ പോവുകയായിരുന്നു. തന്റെ ഭാര്യയുടെ നിറകണ്ണുകൾ മറച്ചുവച്ച്, ലോകരക്ഷയ്ക്കു വേണ്ടി സ്വയം സമർപ്പിച്ച കാമദേവന്റെ ആ യാത്ര ഒരു പരീക്ഷണത്തിലേക്കായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-പാർവതിയുടെ തപസ്സ് എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+പാർവതിയുടെ തപസ്സ് എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **സ്വയം തിരഞ്ഞെടുത്ത വഴി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Parvati in simple ascetic cloth before Himalayan dawn, Shiva distant; resolve in her gaze, no emaciation. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E08 (പാർവതിയുടെ തപസ്സ്). Parvati in simple ascetic cloth before Himalayan dawn, Shiva distant; resolve in her gaze, no emaciation. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-08/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-08/PUBLISHING.md).

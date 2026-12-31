@@ -1,23 +1,30 @@
-# S04E05 — Malayalam publishing and cover draft
+# S04E05 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 സീതയ്ക്കായി രാവണനെ തടഞ്ഞ ജടായു
 
-## Alternate title
+## Suggested multipart release titles
 
-ജടായുവിന്റെ പോരാട്ടം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E05-A**: ജടായുവിന്റെ പോരാട്ടം — ഭാഗം A: ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും
+- **S04E05-B**: ജടായുവിന്റെ പോരാട്ടം — ഭാഗം B: ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും
+- **S04E05-C**: ജടായുവിന്റെ പോരാട്ടം — ഭാഗം C: മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും
+- **S04E05-D**: ജടായുവിന്റെ പോരാട്ടം — ഭാഗം D: ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും
 
 ## Copyable description
 
 ```text
-രാവണനെ തോൽപ്പിക്കാനാകുമോ എന്ന് കണക്കുകൂട്ടാതെ ജടായു മുന്നോട്ടുവന്നു. സീതയെ കൊണ്ടുപോകുന്നത് കണ്ടപ്പോൾ, അനീതിയെ തടയുകയാണ് ആദ്യം വേണ്ടതെന്ന് അവൻ തീരുമാനിച്ചു.
+സീതയ്ക്കായി രാവണനെ തടഞ്ഞ ജടായു — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-രാമനും ലക്ഷ്മണനും എത്തിയപ്പോൾ സംഭവിച്ചത് അറിയിച്ചു. രാമന്റെ കൈകളരികിൽ ജടായുവിന്റെ ജീവൻ അവസാനിച്ചു. രാമൻ അവന് ആദരത്തോടെ അന്ത്യകർമ്മങ്ങൾ ചെയ്തു.
+അത്രിയുടെയും അനസൂയയുടെയും സ്നേഹമസൃണമായ ആശ്രമം പിന്നിട്ട് അവർ ദണ്ഡകാരണ്യത്തിന്റെ ഇരുണ്ട പച്ചപ്പിലേക്കു കടന്നു. ഉയരമുള്ള മരങ്ങളും ശാന്തമായ തപോവനങ്ങളും നിറഞ്ഞ ആ കാടിന്റെ വക്കിൽത്തന്നെ, വിരാധൻ എന്ന ഭീമൻ രാക്ഷസൻ വഴി തടഞ്ഞുനിന്നു. രാമലക്ഷ്മണന്മാർ പോരാടി അവനെ വീഴ്ത്തിയപ്പോൾ ശാപമോചിതനായ വിരാധൻ, അവർക്ക് ശരഭംഗമഹർഷിയുടെ ആശ്രമത്തിലേക്കുള്ള വഴി കാട്ടിക്കൊടുത്തു. ദേവേന്ദ്രന്റെ രഥം ആകാശത്തു കാത്തുനിന്നിട്ടും രാമനെ കാണാനായി മാത്രം കാത്തിരുന്ന ശരഭംഗൻ, ആതിഥ്യം നൽകിയശേഷം അഗ്നിയിലേക്കു യാത്രയായി. തുടർന്ന് രാക്ഷസരുടെ ആക്രമണങ്ങളിൽ വലഞ്ഞ മുനിമാരെ സംരക്ഷിക്കുമെന്ന് രാമൻ വാക്കുനൽകി.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ അന്നു രാത്രി സീത, ശാന്തവും ആഴമുള്ളതുമായ ഒരു സംശയം രാമന്റെ മുന്നിൽ വച്ചു: പണ്ട് ഒരു മുനിക്ക് മറ്റൊരാൾ സൂക്ഷിക്കാൻ നൽകിയ വാൾ കൊണ്ടുനടന്ന് മനസ്സ് ക്രൂരമായതുപോലെ, കാരണമില്ലാതെയും ആയുധം നമ്മിൽ അക്രമവാസന ഉണർത്തില്ലേ? വനത്തിലേക്ക് തപസ്സിയായി വന്ന നമ്മൾ പുതിയ ശത്രുക്കളെ ക്ഷണിച്ചുവരുത്തുകയില്ലേ? രാമൻ അവളെ അല്പവും അവഗണിക്കാതെ ആദരത്തോടെ കേട്ടു; സീതയുടെ കരുതൽ തനിക്ക് കരുത്താണെന്നു പറഞ്ഞെങ്കിലും, ആശ്രമവാസികൾക്ക് നൽകിയ വാക്ക് മാറ്റാനാവില്ലെന്ന് അദ്ദേഹം വ്യക്തമാക്കി.
+
+തുടർന്ന് പത്തുവർഷത്തോളം അവർ കാട്ടിലെ പല ആശ്രമങ്ങളും താണ്ടി സുതീക്ഷ്ണനെയും, ദക്ഷിണദിക്കിലെ പ്രശസ്തനായ അഗസ്ത്യമഹർഷിയെയും സന്ദർശിച്ചു. അഗസ്ത്യമഹർഷി നൽകിയ വിഷ്ണുധനുസ്സും അക്ഷയമായ ആവനാഴികളും വാങ്ങി, അദ്ദേഹത്തിന്റെ നിർദേശപ്രകാരം മൂവരും ഗോദാവരീതീരത്തെ മനോഹരമായ പഞ്ചവടിയിലേക്കു നീങ്ങി. അവിടെയാണ് തങ്ങൾക്കു ചിറകുകളുള്ള ഒരു വല്യച്ഛനെപ്പോലെ കാവലിരുന്ന ജടായുവിനെ അവർ കണ്ടുമുട്ടിയത് — ഞാൻ നിങ്ങളുടെ പിതാവ് ദശരഥന്റെ പഴയ സുഹൃത്താണ്; നിങ്ങൾ പുറത്തുപോകുമ്പോഴെല്ലാം സീതയെ ഞാൻ കാക്കാം എന്നദ്ദേഹം സ്നേഹപൂർവം ഉറപ്പുനൽകി. ലക്ഷ്മണൻ മണ്ണും മുളയും ഇലകളും ചേർത്ത് മനോഹരമായൊരു പർണശാല തീർത്തു. കൊടുങ്കാറ്റു പൊട്ടിവീഴുംമുമ്പുള്ള ഏറ്റവും ശാന്തമായ നിമിഷമായിരുന്നു അത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-ജടായുവിന്റെ പോരാട്ടം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ജടായുവിന്റെ പോരാട്ടം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ജയിക്കാനല്ല, തടയാൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Jatayu blocks Ravana’s aerial path while Sita reaches toward help from a secure vehicle; no falling person. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E05 (ജടായുവിന്റെ പോരാട്ടം). Jatayu blocks Ravana’s aerial path while Sita reaches toward help from a secure vehicle; no falling person. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-05/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-05/PUBLISHING.md).

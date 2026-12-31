@@ -1,62 +1,80 @@
-# S03E04 — AI Studio audio copy sheet
+# S03E04 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-അക്രൂരൻ വെള്ളത്തിലേക്ക് നോക്കി. അവിടെ കണ്ട ദിവ്യരൂപം അത്ഭുതപ്പെടുത്തി. തിരിഞ്ഞുനോക്കുമ്പോൾ കൃഷ്ണനും ബലരാമനും രഥത്തിൽ ഇരിപ്പുണ്ട്. ഒരേ യാത്രയിലെ രണ്ട് കാഴ്ചകൾ.
+### S03E04-A — അക്രൂരന്റെ ധർമ്മസങ്കടം
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ യാത്ര തുടങ്ങിയത് വൃന്ദാവനത്തിൽനിന്നാണ്. കംസൻ കൃഷ്ണനെയും ബലരാമനെയും മഥുരയിലേക്ക് വിളിച്ചിരുന്നു. ക്ഷണത്തിന് പിന്നിൽ അവരെ കൊല്ലാനുള്ള പദ്ധതിയുണ്ടായിരുന്നു.
+<tense> മഥുരയിലെ ഉയർന്ന കൊട്ടാരത്തിൽ കംസന്റെ ഉറക്കം എന്നേക്കുമായി തകർന്നുപോയി. ദേവകിയുടെ എട്ടാമത്തെ കുഞ്ഞ് ജീവനോടെയുണ്ടെന്നും ഗോകുലത്തിൽനിന്നു വൃന്ദാവനത്തിലേക്കു മാറിയ നന്ദന്റെ വീട്ടിൽ വളരുന്ന കൃഷ്ണനാണ് തന്റെ വരാനിരിക്കുന്ന വിധിയെന്നും നാരദമഹർഷിയിലൂടെ അറിഞ്ഞപ്പോൾ, രാജാവ് പരിഭ്രാന്തിയോടെ ഒരു കൊടിയ ചതിക്കൂട് ഒരുക്കി. ധനുര്യാഗത്തിന്റെ പേരിൽ കൃഷ്ണനെയും ബലരാമനെയും മഥുരയിലേക്ക് ആഘോഷപൂർവം ക്ഷണിക്കുക; നഗരവാതിൽക്കൽ കുവലയാപീഡം എന്ന മദയാനയെയും അരങ്ങിൽ ചാണൂരനെയും മുഷ്ടികനെയും പോലുള്ള കൊടിയ മല്ലന്മാരെയും നിർത്തി അവരെ ഇല്ലാതാക്കുക.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-അക്രൂരൻ ഭക്തനായിരുന്നു. പക്ഷേ അവൻ കൊണ്ടുവന്ന വാർത്ത ഗ്രാമത്തിന് ദുഃഖമായി. കൃഷ്ണനെ നഷ്ടപ്പെടുമെന്ന ഭയത്തിൽ ഗോപികമാർ രഥത്തിനരികിൽ നിന്നു.
+<storytelling> ഈ അപകടകരമായ ക്ഷണം വൃന്ദാവനത്തിൽ എത്തിക്കാൻ കംസൻ തിരഞ്ഞെടുത്തത് കൃഷ്ണനോട് അഗാധഭക്തിയുള്ള ബന്ധുവായ അക്രൂരനെയാണ്. അക്രൂരൻ എന്ന വാക്കിനർത്ഥം തന്നെ ക്രൂരനല്ലാത്തവൻ എന്നാണ്. <thoughtful> അതുകൊണ്ടുതന്നെ സ്വർണരഥം തെളിച്ച് വൃന്ദാവനത്തിലേക്കു പോകുന്ന നീണ്ട വഴിയിലുടനീളം അയാളുടെ മനസ്സ് രണ്ടായി പിളർന്നുനിൽക്കുകയായിരുന്നു. ഒരുവശത്ത് രാജാവിന്റെ ചതിനിറഞ്ഞ ആജ്ഞ നിറവേറ്റേണ്ട കർത്തവ്യഭാരം; മറുവശത്ത് വർഷങ്ങളായി മനസ്സിൽ പൂജിച്ചിരുന്ന കൃഷ്ണന്റെ മുഖം നേരിട്ടൊന്നു കാണാമെന്ന അതിരറ്റ ആഗ്രഹം! ആ കുഞ്ഞുങ്ങളെ അപകടത്തിലേക്കു നയിക്കുന്ന കാരണക്കാരനാകുമോ ഞാൻ എന്നു ഭയപ്പെട്ടുകൊണ്ടുതന്നെ, കൃഷ്ണന് എല്ലാ കെണികളെയും അതിജീവിക്കാൻ കഴിയുമെന്ന വിശ്വാസത്തോടെ അക്രൂരൻ കുതിരകളെ മുന്നോട്ടു തെളിച്ചു.
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-രഥം പുറപ്പെട്ടു. വഴിയിൽ യമുനയിൽ സ്നാനത്തിനിറങ്ങിയ അക്രൂരന് ദിവ്യദർശനം ലഭിച്ചു. കൃഷ്ണന്റെയും ബലരാമന്റെയും അതീതമായ സ്വഭാവം ആ കാഴ്ച വെളിപ്പെടുത്തി.
+<warm> സന്ധ്യാസൂര്യന്റെ ചുവന്ന വെളിച്ചം പരന്ന വൃന്ദാവനത്തിന്റെ പൊടിവഴികളിലെത്തിയപ്പോൾ, മണ്ണിൽ പതിഞ്ഞ താമരയും ശംഖും ചക്രവും തെളിഞ്ഞ കുഞ്ഞുകാൽപ്പാടുകൾ കണ്ട അക്രൂരൻ രഥത്തിൽനിന്നിറങ്ങി ആ പൊടിയിൽ വീണു പൊട്ടിക്കരഞ്ഞു. കളി കഴിഞ്ഞ് മടങ്ങിയെത്തിയ രണ്ടു തേജസ്വിയായ സഹോദരന്മാരും ഓടിവന്ന് അവനെ സ്നേഹത്തോടെ ആലിംഗനം ചെയ്തപ്പോൾ അക്രൂരന്റെ വേദനയെല്ലാം അലിഞ്ഞുപോയി. <softly> പക്ഷേ അത്താഴത്തിനു ശേഷം വിളക്കിന്റെ വെട്ടത്തിൽ മഥുരയിലെ ക്ഷണത്തിന്റെ വാർത്ത പുറത്തുവന്നതോടെ, സന്തോഷം നിറഞ്ഞ ആ ഗ്രാമത്തിന്റെ മുഖമാകെ വാടിത്തുടങ്ങി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വെള്ളത്തിൽ ദിവ്യദർശനം; കരയിൽ പരിചിതരായ രണ്ടു സഹോദരങ്ങൾ. അക്രൂരന്റെ ഭക്തി കൂടുതൽ ആഴപ്പെട്ടു. പിന്നെ യാത്ര മഥുരയിലേക്കു തുടർന്നു.
+### S03E04-B — ഒരു രഥവും മൂന്ന് ഹൃദയങ്ങളും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവർ മുന്നോട്ടുപോയി. വൃന്ദാവനത്തിലെ കാത്തിരിപ്പ് അവിടെ ശേഷിച്ചു. ആ വിരഹത്തിനിടയിലേക്ക് പിന്നീട് ഒരു സന്ദേശവുമായി ഉദ്ധവൻ എത്തി. അതാണ് അടുത്ത കഥ.
+<softly> പിറ്റേന്നു പുലർച്ചെ മഥുരയിലെ ഉത്സവം കാണാൻ പോകാനൊരുങ്ങുന്ന നന്ദനും ഗോപന്മാരും പാലും തൈരും വെണ്ണയും തേനും കാളവണ്ടികളിൽ നിറയ്ക്കുകയായിരുന്നു; കൊട്ടാരത്തിനുള്ളിൽ കാത്തിരിക്കുന്ന കൊലക്കളത്തെക്കുറിച്ച് ആ നിഷ്കളങ്കർക്ക് ഒരറിവുമുണ്ടായിരുന്നില്ല. പ്രഭാതവെളിച്ചത്തിൽ സ്വർണരഥം പുറപ്പെടാനായപ്പോൾ യശോദ കരഞ്ഞുവിറച്ച് മകന്റെ കൈവിടാൻ മടിച്ചു. <whispering> നീ എത്രയും വേഗം അമ്മയുടെ അടുത്തേക്ക് മടങ്ങിവരില്ലേ എന്ന അവളുടെ നിസ്സഹായമായ ചോദ്യം രാവിലത്തെ തണുത്ത കാറ്റിൽ അലിഞ്ഞു.
 
+<softly> ഏറ്റവും ഹൃദയഭേദകമായ രംഗം ആ രഥത്തിന്റെ ചക്രങ്ങൾക്കു ചുറ്റുമായിരുന്നു. നാണവും മടിയും മറന്ന് ഗോപികമാർ ഓടിയെത്തി കുതിരകളുടെ കടിഞ്ഞാണും ചക്രങ്ങളും തടഞ്ഞുനിർത്തി. അക്രൂരാ, ക്രൂരനല്ലാത്തവൻ എന്ന പേര് നിനക്കെങ്ങനെ ചേരും? ഞങ്ങളുടെ കണ്ണുകളിലെ ഒരേയൊരു വെളിച്ചത്തെ നീ ഞങ്ങളിൽനിന്നു മോഷ്ടിച്ചുകൊണ്ടുപോവുകയാണല്ലോ! കൃഷ്ണൻ ശാന്തമായി തിരിഞ്ഞുനിന്ന് അവരെ ആശ്വസിപ്പിച്ചു; ദൗത്യം തീർത്തു മടങ്ങിവരുമെന്ന പ്രതീക്ഷ നൽകിയെങ്കിലും, പൊടിപടലങ്ങൾ ഉയർത്തിക്കൊണ്ട് ആ രഥം വൃന്ദാവനത്തിന്റെ നിശ്ശബ്ദതയിലേക്കു നീങ്ങി. <reflective> ആ ഒരൊറ്റ രഥം ഒരേസമയം മൂന്ന് വ്യത്യസ്ത ഹൃദയങ്ങളെയാണ് വഹിച്ചത്: വേർപാടിൽ തകരുന്ന യശോദയുടെയും ഗോപികമാരുടെയും കണ്ണീർ, മഹത്തായ ദൗത്യത്തിലേക്കു നടക്കുന്ന കൃഷ്ണന്റെ ശാന്തത, പിന്നെ ദർശനസന്തോഷം നിറഞ്ഞ അക്രൂരന്റെ ഭക്തി.
+
+<reverent> യാത്രാമധ്യേ ഉച്ചനേരത്ത് യമുനയിൽ സ്നാനത്തിനിറങ്ങിയ അക്രൂരൻ വെള്ളത്തിൽ മുങ്ങിപ്പൊങ്ങിയപ്പോൾ അവന്റെ കൺമുന്നിൽ വിശ്വസിക്കാനാവാത്തൊരു കാഴ്ച വിരിഞ്ഞു. ആഴങ്ങളിൽ അനന്തശേഷന്മേൽ ശയിക്കുന്ന ദിവ്യമായ വിഷ്ണുരൂപം! ഞെട്ടിത്തരിച്ച് തലയുയർത്തി കരയിലേക്കു നോക്കിയപ്പോൾ രഥത്തിൽ കൃഷ്ണനും ബലരാമനും ശാന്തമായി ഇരിപ്പുണ്ട്; വീണ്ടും മുങ്ങിയപ്പോൾ ജലത്തിൽ അതേ മഹാരൂപം. <pause> ആ രണ്ടു ബാലന്മാർ ആരാണെന്ന് അക്രൂരന് ആഴത്തിൽ മനസ്സിലായെങ്കിലും, പിന്നിൽ കരഞ്ഞുനിൽക്കുന്ന വൃന്ദാവനത്തിന്റെ ദുഃഖം ആ ദിവ്യദർശനംകൊണ്ട് മാഞ്ഞുപോയില്ല.
+
+### S03E04-C — മഥുരയിലെ വഴികളിൽ
+
+<storytelling> ഉച്ചവെയിലിൽ മഥുരയിലെ ഉയർന്ന സ്വർണകവാടങ്ങളും കല്ലുപാകിയ വീഥികളും ചന്ദനമണം പരക്കുന്ന ചന്തകളും കണ്ടപ്പോൾ ഗ്രാമബാലന്മാർക്ക് ഒരു പുതിയ ലോകം തുറന്നതുപോലെയായി. മട്ടുപ്പാവുകളിൽനിന്ന് നഗരവാസികൾ ആ തേജസ്വികളായ സഹോദരന്മാരെ അദ്ഭുതത്തോടെ നോക്കി പൂക്കൾ വിതറി. ആ തെരുവിൽ നടന്ന ഓരോ ചെറിയ കൂടിക്കാഴ്ചയും വലിയൊരു മാറ്റത്തിന്റെ തുടക്കമായിരുന്നു; നഗരത്തിലെ അഹങ്കാരവും വിനയവും മുഖാമുഖം നിന്ന നിമിഷങ്ങളായിരുന്നു അവ.
+
+<storytelling> കംസന്റെ രാജവസ്ത്രങ്ങൾ ചുമക്കുന്ന അഹങ്കാരിയായ അലക്കുകാരൻ തങ്ങളെ അപമാനിക്കുകയും നല്ല ഉടുപ്പുകൾ നൽകാൻ മടിക്കുകയും ചെയ്തതിനു പിന്നാലെ, എളിയ പൂമാലക്കാരനായ സുദാമൻ നിറകണ്ണുകളോടെ ഓടിവന്ന് അവരെ സ്വന്തം ചെറിയ വീട്ടിൽ ഇരുത്തി, ഏറ്റവും സുഗന്ധമുള്ള താമരമാലകളും മുല്ലമാലകളും ചാർത്തി അനുഗ്രഹം വാങ്ങി. <warm> പിന്നീട് അവർ കണ്ടുമുട്ടിയത് രാജാവിനു ചന്ദനക്കൂട്ട് കൊണ്ടുപോവുകയായിരുന്ന ത്രിവക്ര എന്ന കുബ്ജയെയാണ്. അവളുടെ ശാരീരികാവസ്ഥയെ ഒരു നിമിഷം പോലും പരിഹസിക്കാതെ, അവളുടെ സ്നേഹപൂർണമായ സേവനം സന്തോഷത്തോടെ സ്വീകരിച്ച കൃഷ്ണൻ, ആദരവോടെ അവളുടെ താടിയിൽ വിരൽതൊട്ട് ഉയർത്തി; നിമിഷങ്ങൾക്കകം നിവർന്നുനിന്ന ആ സ്ത്രീയുടെ മുഖത്ത് വർഷങ്ങളായുള്ള ഭാരം മാറിയ നിർമലമായ പുഞ്ചിരി വിടർന്നു.
+
+<reflective> അങ്ങനെ കൊട്ടാരത്തിലെ അധികാരികളേക്കാൾ മുമ്പ്, മഥുരയിലെ സാധാരണക്കാരുടെ കനിവിനെയാണ് കൃഷ്ണൻ നെഞ്ചോടു ചേർത്തത്. <tense> പിന്നീട് കാവൽക്കാരെ കടന്ന് അവർ യാഗശാലയിലേക്കു നടന്നു. അവിടെ സൂക്ഷിച്ചിരുന്ന ഭീമമായ ശിവധനുസ്സിനെ ആർക്കും അനക്കാൻപോലും കഴിയുമായിരുന്നില്ല. <firm> കൃഷ്ണൻ അനായാസമായി അത് ഉയർത്തി കുലച്ച നിമിഷം, നഗരമാകെ വിറപ്പിച്ച ഒരു ഇടിമുഴക്കത്തോടെ ആ വില്ല് രണ്ടായി ഒടിഞ്ഞുവീണു! കൊട്ടാരത്തിന്റെ ഉയർന്ന മാളികയിലിരുന്ന കംസന്റെ നെഞ്ചിൽ ആ ശബ്ദം മരണത്തിന്റെ മുന്നറിയിപ്പായി മുഴങ്ങി.
+
+### S03E04-D — കംസന്റെ വീഴ്ചയും തിരികെപ്പോകാനാവാത്ത ദൂരവും
+
+<tense> പിറ്റേന്നു പുലർച്ചെ ഉത്സവരംഗം ആരവങ്ങളും കാഹളനാദവുംകൊണ്ടു പ്രകമ്പനം കൊണ്ടു. ഉയർന്ന സിംഹാസനത്തിലിരുന്ന് കംസൻ അസ്വസ്ഥനായി താഴേക്കു നോക്കി. കവാടത്തിനരികെ പാപ്പാൻ ആജ്ഞാപിച്ചതനുസരിച്ച് കുവലയാപീഡം എന്ന കൂറ്റൻ കൊമ്പനാന ചീറിപ്പാഞ്ഞടുത്തു; നീണ്ട പോരാട്ടത്തിനൊടുവിൽ കൃഷ്ണനും ബലരാമനും ആ ആനയെ കീഴടക്കി ധൈര്യത്തോടെ അരങ്ങിലേക്കു കടന്നു. <solemn> പ്രായത്തിലും ശരീരത്തിലും ഒട്ടും തുല്യരല്ലാത്ത രണ്ടു ബാലന്മാരെ ചാണൂരനെയും മുഷ്ടികനെയും പോലുള്ള കൊടിയ മല്ലന്മാരോട് പൊരുതാൻ നിർത്തുന്നത് കടുത്ത അനീതിയാണെന്ന് സദസ്സിലെ സ്ത്രീകൾ വിറച്ചുകൊണ്ട് പരസ്പരം പറഞ്ഞു.
+
+<firm> എന്നാൽ ആ അരങ്ങിൽ കൃഷ്ണൻ ചാണൂരനെയും ബലരാമൻ മുഷ്ടികനെയും ഉഗ്രമായ പോരാട്ടത്തിൽ പരാജയപ്പെടുത്തി. ഭയംകൊണ്ട് സമനില തെറ്റിയ കംസൻ, വസുദേവനെയും നന്ദനെയും ഉഗ്രസേനനെയും ബന്ധിക്കാൻ അലറിയ നിമിഷം കൃഷ്ണൻ ആ ഉയർന്ന മഞ്ചത്തിലേക്ക് ചാടിയെത്തി; വർഷങ്ങളോളം മഥുരയെ ഇരുട്ടിലാഴ്ത്തിയ ആ സ്വേച്ഛാധിപത്യത്തിന് ഭീകരമായ രക്തച്ചൊരിച്ചിലില്ലാതെ ഉറച്ച അന്ത്യം കുറിച്ചു. <warm> താമസിയാതെ തടവറയുടെ കൽവാതിലുകൾ തുറന്നു. വർഷങ്ങളോളം ഇരുട്ടിൽ കരഞ്ഞുതീർത്ത ദേവകിയും വസുദേവനും മക്കളെ കണ്ടു നിറകണ്ണുകളോടെ മാറോട് ചേർത്തു; സിംഹാസനം നഷ്ടപ്പെട്ടിരുന്ന വൃദ്ധനായ ഉഗ്രസേനൻ വീണ്ടും മഥുരയുടെ രാജാവായി അവരോധിക്കപ്പെട്ടു.
+
+<softly> പക്ഷേ ആ വിജയത്തിനൊപ്പം ഹൃദയത്തിൽ തങ്ങുന്നൊരു വേദന ബാക്കിയായി. നന്ദനെ നിറകണ്ണുകളോടെ ആലിംഗനം ചെയ്ത് മടക്കി അയയ്ക്കുമ്പോൾ പോലും, മഥുരയുടെ സുരക്ഷയും പുറത്തുനിന്നു വളരുന്ന രാഷ്ട്രീയഭീഷണികളും കാരണം കൃഷ്ണന് യശോദയുടെ അരികിലേക്ക് ഉടൻ ഓടിയെത്താനായില്ല. <reflective> വൃന്ദാവനത്തിലെ കാത്തിരിപ്പും നഗരത്തിലെ ഉത്തരവാദിത്തങ്ങളും തമ്മിലുള്ള ആ നീളുന്ന ദൂരവും നിശ്ശബ്ദതയുമാണ് അടുത്ത അധ്യായത്തിൽ ഉദ്ധവന്റെ യാത്രയ്ക്കു വഴിയൊരുക്കുന്നത്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- അക്രൂരൻ — Akrura; test the name in the actual sentence, not in isolation.
-- കൃഷ്ണൻ — Krishna; test the name in the actual sentence, not in isolation.
-- ബലരാമൻ — Balarama; test the name in the actual sentence, not in isolation.
-- വൃന്ദാവനത്തിലെ ഗോപികമാർ — Gopis of Vrindavan; test the name in the actual sentence, not in isolation.
-- നന്ദഗോപൻ — Nanda; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
+- അക്രൂരൻ — Akrura; audition inside the sentence.
+- കൃഷ്ണൻ — Krishna; audition inside the sentence.
+- ബലരാമൻ — Balarama; audition inside the sentence.
+- വൃന്ദാവനത്തിലെ ഗോപികമാർ — Gopis of Vrindavan; audition inside the sentence.
+- നന്ദഗോപൻ — Nanda; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
+- Chanura & Mushtika (ചാണൂരൻ, മുഷ്ടികൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Kuvalayapida (കുവലയാപീഡം) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Ugrasena (ഉഗ്രസേനൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S03E04-SH01 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S03E04-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S03E04-SH03 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S03E04-SH04 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S03E04-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S03E04-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S03E04-A | അക്രൂരന്റെ ധർമ്മസങ്കടം | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 69–93s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E04-B | ഒരു രഥവും മൂന്ന് ഹൃദയങ്ങളും | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 68–92s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E04-C | മഥുരയിലെ വഴികളിൽ | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 66–90s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E04-D | കംസന്റെ വീഴ്ചയും തിരികെപ്പോകാനാവാത്ത ദൂരവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 63–86s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 89 (whitespace heuristic). Planning speech range: 39–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **617** (up from 89 in v0.1). Provisional speech range: **266–361s** (4.4–6.0 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

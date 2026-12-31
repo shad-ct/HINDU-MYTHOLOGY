@@ -1,18 +1,16 @@
-# S04E15 — six-scene shot board
+# S04E15 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 52s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~272s (4.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E15-SH01 | 0–11s | Close / 65mm equivalent | CH-109, CH-070 | Two chariots face across battlefield at dawn, commanders’ identities readable. |
-| S04E15-SH02 | 11–20s | Wide / 28mm equivalent | CH-154, CH-109, CH-070 | Matali holds reins on celestial but grounded chariot; Rama behind him, Ravana opposite. |
-| S04E15-SH03 | 20–29s | Medium / 40mm equivalent | CH-109, CH-070 | Rama releases one arrow; cut before contact to Ravana’s falling standard. |
-| S04E15-SH04 | 29–37s | Medium close / 50mm equivalent | CH-138, CH-139 | Mandodari and Vibhishana beside covered remains, no triumphant crowd in same plane. |
-| S04E15-SH05 | 37–44s | Close reaction / 65mm equivalent | CH-109, CH-139 | Rama addresses Vibhishana respectfully; distant ceremonial smoke, no corpse display. |
-| S04E15-SH06 | 44–52s | Closing wide / 35mm equivalent | CH-130 | Hanuman turns toward intact grove with news; Sita not yet brought to assembly. |
+| S04E15-A | 0–89s (est.) | 172w | മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E15-B | 89–180s (est.) | 176w | അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E15-C | 180–272s (est.) | 179w | മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-15/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-15/SHOT_LIST.md).

@@ -1,10 +1,10 @@
-# S07E08 — ധ്രുവൻ
+# S07E08 — ധ്രുവൻ (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
+**Status: v0.3 deep storytelling draft (4 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
-[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md)
+[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-08/README.md)
 
-[STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
+[PARTS](PARTS.md) · [STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
 
 ## Episode purpose
 
@@ -12,18 +12,29 @@ A child’s hurt becomes a spiritual search; recognition matters more than reven
 
 World: Royal household exclusion, compassionate mother’s room, forest guidance and divine encounter, final polar-star symbol.
 
-Proposed video title: **അപമാനത്തിൽനിന്ന് ധ്രുവന്റെ യാത്ര**
+Proposed base title: **അപമാനത്തിൽനിന്ന് ധ്രുവന്റെ യാത്ര** (multipart release titles in [PUBLISHING.md](PUBLISHING.md))
 
-Six authored scenes; 85 whitespace-separated Malayalam words; planning board 50 seconds at a provisional 120 words/minute plus pauses. This is not a measured audio runtime. The original 45–55 second aim is retained where practical; use up to 119 seconds when needed, or edit after listening.
+## v0.3 deep storytelling summary
 
-## Story and production status
+- Preserved episode ID: `S07E08` (linked to the original roadmap and character registry)
+- Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
+- Spoken Malayalam words: **473 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-08/README.md), 5.56×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **204–278s total** (3.4–4.6 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
-The complete voice-over is in SCRIPT.md; AI Studio copy blocks are in AUDIO.md and AUDIO_CLEAN.md. CAST.md distinguishes on-screen shot assignments from optional/context roles. No thumbnail, episode image, animation, narration or music is asserted to exist.
+## Parts overview
 
-## Immediate research issue
+| Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
+| --- | --- | --- | --- | --- |
+| S07E08-A | [ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും](parts/part-a.md) | 130 | 56–76s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E08-B | [മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും](parts/part-b.md) | 123 | 53–72s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E08-C | [വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും](parts/part-c.md) | 114 | 49–67s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E08-D | [യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും](parts/part-d.md) | 106 | 46–63s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+
+## Immediate research / tradition issue
 
 No child-abuse scene or ascetic technique instructions. Do not equate Dhruva’s story with modern astronomy’s historical origin.
 
 ## Next action
 
-Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.

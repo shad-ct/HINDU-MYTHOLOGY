@@ -1,59 +1,66 @@
-# S08E02 — AI Studio audio copy sheet
+# S08E02 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-നിന്റെ വംശം ഏതാണ് എന്ന ചോദ്യത്തിന്, അറിയില്ലെന്ന് സത്യകാമൻ പറഞ്ഞു. ആ സത്യസന്ധത തന്നെ അവന്റെ പഠനത്തിന് വാതിൽ തുറന്നു. ഛാന്ദോഗ്യോപനിഷത്തിലെ കഥയാണിത്.
+### S08E02-A — ജാബാലയുടെ സത്യസന്ധമായ മറുപടി
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-വിദ്യ പഠിക്കാൻ പോകുംമുമ്പ് അവൻ അമ്മയായ ജാബാലയോട് ചോദിച്ചു. അറിയാത്ത കാര്യം അറിയാമെന്നു പറയാൻ അവൾ തയ്യാറായില്ല. സ്വന്തം പേരും സത്യവും മകനു നൽകി.
+<storytelling> ഛാന്ദോഗ്യോപനിഷത്തിന്റെ നാലാം അധ്യായത്തിലാണ് ഹൃദയം തൊടുന്ന സത്യകാമ ജാബാലന്റെ കഥയുള്ളത്. ഇളംവെയിൽ പതിക്കുന്ന, ചെളിമണ്ണുകൊണ്ട് മെഴുകിയ ഒരു ലളിതമായ വീട്ടുമുറ്റം. അകലെ കാട്ടിനുള്ളിൽ വേദപഠനം നടക്കുന്ന ഗുരുകുലത്തിൽ ചേരണമെന്ന ആഗ്രഹം യുവനായ സത്യകാമന്റെ കണ്ണുകളിൽ തിളങ്ങുകയാണ്. യാത്ര തിരിക്കാൻ നേരം, അവൻ തന്റെ പ്രിയപ്പെട്ട അമ്മയായ ജാബാലയുടെ അടുത്തെത്തി വിനയപൂർവ്വം ചോദിച്ചു: അമ്മേ, ഞാൻ വേദം പഠിക്കാനായി ഗുരുവിന്റെ അടുത്തേക്കു പോവുകയാണ്; അദ്ദേഹം എന്റെ ഗോത്രം ഏതാണെന്ന് ചോദിച്ചാൽ ഞാൻ എന്താണ് മറുപടി പറയേണ്ടത്?
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഗുരുവായ ഹാരിദ്രുമത ഗൗതമന്റെ മുന്നിൽ സത്യകാമൻ അതേ മറുപടി പറഞ്ഞു. അനുകൂലമായ വംശകഥ കെട്ടിച്ചമച്ചില്ല. ഭയത്തിനിടയിലും സത്യം മറച്ചില്ല.
+<softly> ആ ചോദ്യം കേട്ട് ജാബാല തലകുനിച്ചില്ല; അവളുടെ മുഖത്ത് നാണക്കേടോ ഭയമോ കള്ളത്തരമോ ഒന്നും ഉണ്ടായിരുന്നില്ല. സ്വന്തം ജീവിതത്തെ യാതൊരു മറയുമില്ലാതെ ഉൾക്കൊണ്ട ഒരമ്മയുടെ ശാന്തമായ ആത്മവിശ്വാസത്തോടെ അവൾ മകന്റെ കണ്ണിലേക്കു നോക്കി പറഞ്ഞു: മകനേ, നിന്റെ അച്ഛന്റെ ഗോത്രം ഏതാണെന്ന് എനിക്കു കൃത്യമായി അറിയില്ല. യൗവനത്തിൽ പല വീടുകളിലും ജോലിയും സേവനവും ചെയ്തുകൊണ്ട് ജീവിച്ചകാലത്താണ് നീ പിറന്നത്. ആ തിരക്കുകൾക്കിടയിൽ വംശപ്പേര് ചോദിച്ചറിയാൻ എനിക്കായില്ല. <pause> എന്റെ പേര് ജാബാല എന്നാണ്; നിന്റെ പേര് സത്യകാമൻ. അതിനാൽ ഗുരു ചോദിക്കുമ്പോൾ നീ സത്യകാമ ജാബാലൻ എന്നുതന്നെ നേരേ പറയുക!
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ഗുരു അവന്റെ സത്യസന്ധത തിരിച്ചറിഞ്ഞു. ശിഷ്യനായി സ്വീകരിച്ചു. പുരാതന സാമൂഹികഭാഷയിലുള്ള ഈ ഭാഗത്തെ ഇന്നത്തെ എല്ലാ ചോദ്യങ്ങളുടെയും ലളിതമായ ഉത്തരമാക്കേണ്ടതില്ല.
+<reflective> അറിയാത്തതിനെ അറിയാമെന്ന് അഭിനയിക്കാനോ, ഭാവി സുരക്ഷിതമാക്കാൻ ഒരു വ്യാജവംശകഥ കെട്ടിച്ചമയ്ക്കാനോ ആ അമ്മ മകനോട് പറഞ്ഞില്ല. സ്വന്തം പേരും സത്യവും മാത്രമാണ് അവൾ മകനു നൽകിയ അമൂല്യമായ കൈമുതൽ. <storytelling> ആ വാക്കുകളും ഹൃദയത്തിൽ സൂക്ഷിച്ച്, സത്യകാമൻ പച്ചപിടിച്ച കാട്ടിനുള്ളിലെ ഹാരിദ്രുമത ഗൗതമന്റെ ആശ്രമത്തിലേക്കു നടന്നു. ഇവിടെയുള്ള ഈ ഗുരുവായ ഗൗതമൻ, രാമായണത്തിലെ അഹല്യയുടെ ഭർത്താവായ ഗൗതമമുനിയല്ല എന്ന കാര്യം നാം പ്രത്യേകം ഓർക്കണം. ആശ്രമമുറ്റത്തെ തണലിലിരുന്ന ആ ആചാര്യന്റെ മുന്നിൽ ചെന്നുനിന്ന്, തനിക്ക് പഠിക്കാൻ ആഗ്രഹമുണ്ടെന്ന് സത്യകാമൻ അറിയിച്ചു. <firm> ഗുരു പതിവുപോലെ ഗോത്രം ഏതാണെന്ന് ചോദിച്ചപ്പോൾ, മാറ്റിനിർത്തപ്പെടുമോ എന്ന ഭയത്തിനുമുന്നിലും പതറാതെ, അമ്മ തന്ന അതേ വാക്കുകൾ ഒരു അക്ഷരംപോലും കുറയ്ക്കാതെ സത്യകാമൻ നേരായി ഉച്ചരിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പിന്നീട് പ്രകൃതിയോടും ജീവിതത്തോടും ചേർന്ന ദീർഘപഠനത്തിലേക്ക് കഥ നീങ്ങുന്നു. ഇവിടെ പൂർത്തിയാകുന്നത് പഠിക്കാനുള്ള പ്രവേശനമാണ്: സ്വന്തം സത്യം മറയ്ക്കാതെ നേടിയ അവസരം.
+### S08E02-B — നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സത്യകാമന്റെ ആദ്യപടി ഇവിടെ അവസാനിക്കുന്നു. അടുത്തത്, സ്വന്തം ജീവൻ മറ്റുള്ളവരുടെ രക്ഷയ്ക്കായി വിട്ടുനൽകിയ ദധീചിയുടെ പുരാണകഥ.
+<warm> ആ നിമിഷം ഗുരുകുലത്തിലെ മറ്റു ശിഷ്യന്മാരുടെ സംസാരം പെട്ടെന്ന് നിലച്ചു; മുറ്റത്തെ വായുവിൽ അസാധാരണമായ ഒരു നിശ്ശബ്ദത പടർന്നു. കള്ളം പറയാതെ, താഴ്ന്നുനിൽക്കാതെ, അമ്മയുടെ പേരും തനിക്കറിയാത്ത ചരിത്രവും തെളിഞ്ഞ കണ്ണുകളോടെ പറഞ്ഞ സത്യകാമനെ ഗുരു ഹാരിദ്രുമത ഗൗതമൻ ആശ്ചര്യത്തോടും ആദരവോടും കൂടി നോക്കി. <reverent> ഒരു നിമിഷംപോലും ആലോചിക്കാതെ അദ്ദേഹം പുഞ്ചിരിയോടെ പറഞ്ഞു: സത്യത്തിൽനിന്ന് ഒട്ടും വ്യതിചലിക്കാത്തവന് മാത്രമേ ഇത്രയും തെളിമയോടെ സംസാരിക്കാനാവൂ! കുഞ്ഞേ, ചമതയും വിറകും കൊണ്ടുവരിക; നിന്റെ ഈ സത്യസന്ധതതന്നെയാണ് ഉന്നതമായ യോഗ്യത. ഞാൻ നിന്നെ ശിഷ്യനായി സ്വീകരിച്ചിരിക്കുന്നു! <pause> പക്ഷേ പുസ്തകങ്ങളുടെ വരികളും ക്ലാസ്സ്മുറിയുമല്ലായിരുന്നു സത്യകാമന്റെ ആദ്യത്തെ പാഠശാല.
 
+<storytelling> ആശ്രമത്തിലെ കന്നുകാലിത്തൊഴുത്തിൽനിന്ന് നാനൂറ് മെലിഞ്ഞതും ക്ഷീണിച്ചതുമായ ദുർബലപ്പശുക്കളെ ഗുരു സത്യകാമനെ ഏൽപ്പിച്ചു. അദ്ദേഹം ശാന്തമായി നിർദേശിച്ചു: കാട്ടിൽ പോയി ഇവയെ പരിപാലിക്കുക; ഇവ ആയിരമാകുന്നതുവരെയും നീ ഇനി മടങ്ങിവരേണ്ടതില്ല! പശുക്കളെയും തെളിച്ച് സത്യകാമൻ അനന്തമായ വനമേടുകളിലേക്കു നടന്നു. വർഷങ്ങൾ പലതു കടന്നുപോയി. തുള്ളിത്തുള്ളിയായി പെയ്യുന്ന മൺസൂൺ മഴയിലും, വരണ്ട വേനൽക്കാറ്റിലും, പ്രഭാതത്തിലെ മഞ്ഞിലും, രാത്രിയുടെ കുളിരിലും ഓരോ പശുവിനെയും കുഞ്ഞുക്കിടാവിനെയും അവൻ സ്വന്തം കുടുംബത്തെപ്പോലെ സ്നേഹിച്ചു, രോഗം വന്നപ്പോൾ ശുശ്രൂഷിച്ചു, പച്ചപ്പുൽമേടുകൾ തേടിനടന്നു.
+
+<curious> ആ ഏകാന്തമായ സേവനത്തിനിടയിലാണ് മനുഷ്യരല്ലാത്ത നാല് വിസ്മയിപ്പിക്കുന്ന അധ്യാപകർ സത്യകാമനെ വിളിച്ചുപഠിപ്പിച്ചത്! ഒരുനാൾ കൂട്ടത്തിലെ കരുത്തുറ്റ വൃഷഭം, കാള, അവന്റെ പേരുചൊല്ലി വിളിച്ച് കിഴക്കും പടിഞ്ഞാറും തെക്കും വടക്കും ഉൾപ്പെടുന്ന ദിക്കുകളുടെ അനന്തമായ പ്രകാശത്തെക്കുറിച്ച് ബ്രഹ്മത്തിന്റെ ആദ്യപാദം ഉപദേശിച്ചു. പിന്നീടൊരിക്കൽ സന്ധ്യയ്ക്കുകത്തിച്ച അഗ്നിജ്വാലയുടെ ചൂടിലിരിക്കെ, ഭൂമിയും ആകാശവും സമുദ്രവും അടങ്ങുന്ന ലോകങ്ങളെക്കുറിച്ച് അഗ്നിതന്നെ രണ്ടാമത്തെ പാദം പറഞ്ഞുതന്നു. <softly> ദിവസങ്ങൾക്കുശേഷം അസ്തമയചുവപ്പുള്ള മാനത്തിലൂടെ പറന്നുവന്ന വെളുത്ത ഹംസം, സൂര്യനും ചന്ദ്രനും മിന്നലും ഉൾപ്പെടുന്ന ജ്യോതിസ്സുകളെക്കുറിച്ച് മൂന്നാം പാദം ഉപദേശിച്ചു. ഒടുവിൽ താമരക്കുളത്തിൽനിന്ന് പൊങ്ങിവന്ന മദ്ഗു എന്ന നീർപ്പക്ഷി, പ്രാണനും കണ്ണും കാതും മനസ്സും നിറയ്ക്കുന്ന ജീവതേജസ്സിനെക്കുറിച്ചുള്ള നാലാമത്തെ പാദവും തുറന്നുകാണിച്ചു!
+
+### S08E02-C — ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക്
+
+<storytelling> വർഷങ്ങൾ നീണ്ട വനവാസത്തിനുശേഷം, ഒരു പ്രസന്നമായ പുലരിയിൽ അകലെയുള്ള പൊടിപടലമുയർത്തി വലിയൊരു കന്നുകാലിക്കൂട്ടം ഗുരുകുലത്തിലേക്കു കയറിവന്നു. ഒരു കാലത്ത് എല്ലുന്തിയതും ദുർബലവുമായിരുന്ന നാനൂറ് പശുക്കൾക്ക് പകരം, ഇപ്പോൾ ആരോഗ്യവും കരുത്തും തിളക്കവുമുള്ള ആയിരം പശുക്കളുടെ അമറൽ കാടിനെ മുഴുവൻ ഉണർത്തുകയാണ്. അവയ്ക്കു പിന്നാലെ, വനത്തിന്റെ കാറ്റും വെയിലും ആഗിരണം ചെയ്തതുപോലെ തികച്ചും ശാന്തനായി സത്യകാമൻ നടന്നെത്തി. <warm> ആശ്രമമുറ്റത്തിരുന്ന ഗുരു ഹാരിദ്രുമത ഗൗതമന്റെ കണ്ണുകൾ സത്യകാമന്റെ മുഖത്ത് പതിഞ്ഞതും അദ്ദേഹം വിസ്മയത്തോടെ വിളിച്ചുപറഞ്ഞു: മകനേ, നിന്റെ മുഖം ബ്രഹ്മത്തെ നേരിട്ടറിഞ്ഞ ഒരാളെപ്പോലെ പ്രകാശിക്കുന്നുണ്ടല്ലോ! കാട്ടിൽവച്ച് ആരാണ് നിനക്ക് ഈ മഹാജ്ഞാനം ഉപദേശിച്ചുതന്നത്?
+
+<pause> സത്യകാമൻ വിനയപൂർവ്വം തലകുനിച്ചുനിന്ന്, വൃഷഭവും അഗ്നിയും ഹംസവും മദ്ഗുവും തനിക്ക് പറഞ്ഞുതന്ന അനുഭവം ഒരു മറയുമില്ലാതെ ഗുരുവിനോട് വിവരിച്ചു. <reverent> എങ്കിലും പ്രകൃതിയിൽനിന്ന് ലഭിച്ച ആ ജ്ഞാനംകൊണ്ട് മാത്രം അവൻ അഹങ്കരിച്ചില്ല! അവൻ ഗുരുവിന്റെ കാൽക്കൽ ഇരുന്നുകൊണ്ട് അപേക്ഷിച്ചു: ഗുരുനാഥാ, അങ്ങേപ്പോലെ നേരിട്ടുള്ള ആചാര്യനിൽനിന്ന് കേൾക്കുമ്പോഴേ ആ അറിവ് പൂർണമായി തെളിയൂ എന്നാണ് ഞാൻ കേട്ടിരിക്കുന്നത്. അങ്ങ് തന്നെ എനിക്ക് ആ സത്യം ഉപദേശിച്ചാലും! <warm> സത്യകാമന്റെ ആ വിനയത്തിൽ മനംനിറഞ്ഞ ഗൗതമൻ, സന്തോഷത്തോടെ ആ അറിവിന് പൂർണത നൽകുകയും, ഒരൊറ്റ പാഠവും മറച്ചുവയ്ക്കാതെ അവനെ അനുഗ്രഹിക്കുകയും ചെയ്തു.
+
+<reflective> ഇവിടെ നമ്മൾ സത്യസന്ധമായി ഒരു കാര്യം ഓർക്കേണ്ടതുണ്ട്: പുരാതനകാലത്തെ വർണഭാഷയും അന്നത്തെ സാമൂഹികനിയമങ്ങളുടെ അതിരുകളും ഈ ഛാന്ദോഗ്യോപനിഷത്ത് ഭാഗത്തിൽ തന്നെ നിഴലിക്കുന്നുണ്ട്. അതിനാൽ ഈ ഒരൊറ്റ കഥകൊണ്ട് അന്നത്തെ എല്ലാ സാമൂഹികഅകലങ്ങളും ഒരു രാത്രികൊണ്ട് മാഞ്ഞുപോയി എന്ന് അതിശയോക്തിയായി പറയാൻ പാടില്ല. <softly> പക്ഷേ, ആ കാലത്തിന്റെ മതിലുകൾക്ക് നടുവിലും അറിയാത്തത് സത്യമായി പറയാനും, സ്വന്തം അമ്മയെ നാണമില്ലാതെ ചേർത്തുപിടിക്കാനും, കാട്ടിലെ ചെറുജീവികളിൽനിന്ന് വരെ പഠിക്കാനും സത്യകാമൻ കാണിച്ച ധൈര്യം ഇന്നും തിളങ്ങുകയാണ്. ഇനി ഉപനിഷത്തിലെ ശാന്തമായ പുൽമേടുകളിൽനിന്ന് പുരാണത്തിലെ ഇടിമുഴക്കമുള്ള ഒരു കടുത്ത ത്യാഗകഥയിലേക്കു പോകാം.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- സത്യകാമ ജാബാലൻ — Satyakama Jabala; test the name in the actual sentence, not in isolation.
-- ജാബാല — Jabala; test the name in the actual sentence, not in isolation.
-- ഹാരിദ്രുമത ഗൗതമൻ — Gautama Haridrumata; test the name in the actual sentence, not in isolation.
+- സത്യകാമ ജാബാലൻ — Satyakama Jabala; audition inside the sentence.
+- ജാബാല — Jabala; audition inside the sentence.
+- ഹാരിദ്രുമത ഗൗതമൻ — Gautama Haridrumata; audition inside the sentence.
+- Vrishabha, Agni, Hamsa & Madgu (കാള, അഗ്നി, ഹംസം, മദ്ഗു — four natural teachers) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S08E02-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S08E02-SH02 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E02-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S08E02-SH04 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E02-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E02-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S08E02-A | ജാബാലയുടെ സത്യസന്ധമായ മറുപടി | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 83–112s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E02-B | നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 81–110s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E02-C | ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക് | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 81–109s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 92 (whitespace heuristic). Planning speech range: 40–53 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **564** (up from 92 in v0.1). Provisional speech range: **245–331s** (4.1–5.5 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

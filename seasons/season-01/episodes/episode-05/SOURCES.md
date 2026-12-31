@@ -30,3 +30,7 @@ No invented conch drowning the second phrase unless the selected edition support
 ## Lock record
 
 Edition/version chosen: provisional above. Exact verses checked: see actual checking level, otherwise pending. Reviewer/date: pending. Approved script version: none. Researcher must update this record before production lock.
+
+## Episode 5 audio handoff — passage check
+
+Read Ganguli's Drona Parva [Section CXCI](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc493179.html) and [Section CXCII](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc493180.html). CXCI supports Bhima killing the elephant named Asvatthaman and Yudhishthira announcing the name's death while saying the elephant qualification indistinctly. No conch drowning the qualification is added. CXCII describes continued fighting; [CXCIII](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc493181.html), also read, supplies Bhima’s further admonition, Drona laying aside his weapons and Dhrishtadyumna’s killing of him; the short compresses that sequence and must not portray an instantaneous surrender solely at the first announcement. The elephant and Drona's living son are distinct. The Malayalam narration is an original condensed adaptation, not a quotation. Recording duration and performance remain pending.

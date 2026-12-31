@@ -1,0 +1,451 @@
+{
+  "installed_at_utc": "2026-12-31T09:14:24.000755+00:00",
+  "installed_count": 53,
+  "source_repositories": 8,
+  "skills": [
+    {
+      "name": "video-editing-skill",
+      "directory": "/home/mrrobot/.codex/skills/video-editing-skill",
+      "source_repository": "https://github.com/social-media-skills/video-editing-skill",
+      "source_path": "skills/video-editing-skill/SKILL.md",
+      "discovery_commit": "f94d0517d717de281ee23569094aac616d32f4ef",
+      "skill_file_sha256": "31d078e142380a353739f89058ebdfac953214098378c43b973a777d7d73345f"
+    },
+    {
+      "name": "effects",
+      "directory": "/home/mrrobot/.codex/skills/effects",
+      "source_repository": "https://github.com/vibha-ramprakash/claude-video-effects",
+      "source_path": "SKILL.md",
+      "discovery_commit": "0d0b3aae07cfcd2c87802cbb73f98bac673ef0ff",
+      "skill_file_sha256": "2fdc2ab8be2e9eb2cc540e465e8af36ae0a3ed6c39c7631f2c4824db1e9629a1"
+    },
+    {
+      "name": "video-effects",
+      "directory": "/home/mrrobot/.codex/skills/video-effects",
+      "source_repository": "https://github.com/JesseEisenbart/video-effects-skill",
+      "source_path": "SKILL.md",
+      "discovery_commit": "2b173e39acfa3206228bcee05cc66171ba0e4202",
+      "skill_file_sha256": "c6ad10aeef87ef2ece55bb4e07316e92a37fd50d967a6673835bf14f591237a5"
+    },
+    {
+      "name": "background-removal",
+      "directory": "/home/mrrobot/.codex/skills/background-removal",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "background-removal/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "34370eb89c20e2e9d5c9dbb6cfe073f75708da101d85c9b59d4a6224cb847b60"
+    },
+    {
+      "name": "face-swap",
+      "directory": "/home/mrrobot/.codex/skills/face-swap",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "face-swap/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "31e5ea8615c815dcb3ed8900eaf4bc6c281e82fce7cbf73363ac6c8675d8e9c2"
+    },
+    {
+      "name": "image-editing",
+      "directory": "/home/mrrobot/.codex/skills/image-editing",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "image-editing/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "d71d145d3e2599ae61f495a4e355ae0c02974efa94d7a8af5f2a65c5ba0711c3"
+    },
+    {
+      "name": "image-generation",
+      "directory": "/home/mrrobot/.codex/skills/image-generation",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "image-generation/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "9c38a8dfb9f14322d533e7951d7d228aed9a3cd67caa2c35b932dadbe27ada7d"
+    },
+    {
+      "name": "image-upscaling",
+      "directory": "/home/mrrobot/.codex/skills/image-upscaling",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "image-upscaling/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "9b541fea67dc37e3df8fdca37d57759b60cfcb732db32b03e807023f662c22f2"
+    },
+    {
+      "name": "lyrics-generation",
+      "directory": "/home/mrrobot/.codex/skills/lyrics-generation",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "lyrics-generation/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "0a9c86621315e6c73d0e807ae61f09c5de57b42264c91dc4a62c0f64fb15e351"
+    },
+    {
+      "name": "music-generation",
+      "directory": "/home/mrrobot/.codex/skills/music-generation",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "music-generation/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "0d297e5dfe143582776e276cba5290599ee1d3c43dc09dfcd391ed98f997699a"
+    },
+    {
+      "name": "song-generation",
+      "directory": "/home/mrrobot/.codex/skills/song-generation",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "song-generation/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "00aa8428ea5c41eeb6e3a4e85f09e7b7907060fce9dc1deeba096e0f35bddb91"
+    },
+    {
+      "name": "eachlabs-sound-effects",
+      "directory": "/home/mrrobot/.codex/skills/eachlabs-sound-effects",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "sound-effects/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "39d3d39986def0e6e06cd84d456cae08a11254d6b9bef4f96fdca22e5514a142"
+    },
+    {
+      "name": "speech-to-text",
+      "directory": "/home/mrrobot/.codex/skills/speech-to-text",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "speech-to-text/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "5bd9069191d86f49d764991a73b7f8e55a6b5fc2e229157acf4f4f29ceb94adf"
+    },
+    {
+      "name": "text-to-speech",
+      "directory": "/home/mrrobot/.codex/skills/text-to-speech",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "text-to-speech/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "fe8189827315dd1e50faae4bfe85548888d004fc97667218b4974d3f9e19e844"
+    },
+    {
+      "name": "video-editing",
+      "directory": "/home/mrrobot/.codex/skills/video-editing",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "video-editing/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "8fcfffbbfee19cae2fe18ef03d6b78d063f6ff6fe7553f417a7383f9ecdc8bda"
+    },
+    {
+      "name": "video-generation",
+      "directory": "/home/mrrobot/.codex/skills/video-generation",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "video-generation/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "6ccd1e5cd5dd33feb53c7fa2e60f4a64d668abe6a7551785c05109f87bb6ed52"
+    },
+    {
+      "name": "voice-generation",
+      "directory": "/home/mrrobot/.codex/skills/voice-generation",
+      "source_repository": "https://github.com/awesome-genmedia/skills",
+      "source_path": "voice-generation/SKILL.md",
+      "discovery_commit": "e4e641e21e59561fab7ab2bb7d90889e04aed84e",
+      "skill_file_sha256": "16b1f98a8246d350a512cd3678e5ed2f6168c8a045faedd36d310db638ece44f"
+    },
+    {
+      "name": "explainer-default",
+      "directory": "/home/mrrobot/.codex/skills/explainer-default",
+      "source_repository": "https://github.com/Barty-Bart/motion-graphics",
+      "source_path": "skills/explainer-default/SKILL.md",
+      "discovery_commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "skill_file_sha256": "3dc4247d1e916cc070c432afbff4fb211e224ad463b4ca10c90c617abf68162e"
+    },
+    {
+      "name": "explainer-engaging",
+      "directory": "/home/mrrobot/.codex/skills/explainer-engaging",
+      "source_repository": "https://github.com/Barty-Bart/motion-graphics",
+      "source_path": "skills/explainer-engaging/SKILL.md",
+      "discovery_commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "skill_file_sha256": "969a4114a2396cd62bc381da6c8ffe61b68e471d3e4f16206d74d7574340d656"
+    },
+    {
+      "name": "explainer-high-energy",
+      "directory": "/home/mrrobot/.codex/skills/explainer-high-energy",
+      "source_repository": "https://github.com/Barty-Bart/motion-graphics",
+      "source_path": "skills/explainer-high-energy/SKILL.md",
+      "discovery_commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "skill_file_sha256": "4aafa6ddae8bc81e4e621d2852d2d0675d421bbba318eb81334f4dac1556fdec"
+    },
+    {
+      "name": "motion-broll",
+      "directory": "/home/mrrobot/.codex/skills/motion-broll",
+      "source_repository": "https://github.com/Barty-Bart/motion-graphics",
+      "source_path": "skills/motion-broll/SKILL.md",
+      "discovery_commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "skill_file_sha256": "78e7d064aba37b8b10ea39973c61200e3c16e325fa20074f97ab29e1df1866d2"
+    },
+    {
+      "name": "object-separation",
+      "directory": "/home/mrrobot/.codex/skills/object-separation",
+      "source_repository": "https://github.com/Barty-Bart/motion-graphics",
+      "source_path": "skills/object-separation/SKILL.md",
+      "discovery_commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "skill_file_sha256": "cf176a155dd3cd406dd948deafb316e09d6395ceaae018ba188b7bb47d08e002"
+    },
+    {
+      "name": "sound-effects",
+      "directory": "/home/mrrobot/.codex/skills/sound-effects",
+      "source_repository": "https://github.com/Barty-Bart/motion-graphics",
+      "source_path": "skills/sound-effects/SKILL.md",
+      "discovery_commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "skill_file_sha256": "acce096a668b20b4592919a39349ec82931075f529eafb40b8b82062c57d3692"
+    },
+    {
+      "name": "ai-sound-effects-generator",
+      "directory": "/home/mrrobot/.codex/skills/ai-sound-effects-generator",
+      "source_repository": "https://github.com/beatra-ai/ai-sound-effects-generator-skill",
+      "source_path": "skills/ai-sound-effects-generator/SKILL.md",
+      "discovery_commit": "ce3aa8323c1e14ae216ca9104cfc58a1f1bba77f",
+      "skill_file_sha256": "61de4f826bb9a13a0179171dfdbd4976f2d9fafe064bd87347306251ddd5de90"
+    },
+    {
+      "name": "ffmpeg-audio-processing",
+      "directory": "/home/mrrobot/.codex/skills/ffmpeg-audio-processing",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-audio-processing/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "001943d16329f201ce46274cc4984604fd84130fc159b2bc23aa1cde2ffc074c"
+    },
+    {
+      "name": "ffmpeg-format-conversion",
+      "directory": "/home/mrrobot/.codex/skills/ffmpeg-format-conversion",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-format-conversion/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "6fcdc408c24f7de69852def7a49f9c58ad00bb9dda8ec763df44618628251f4c"
+    },
+    {
+      "name": "ffmpeg-media-info",
+      "directory": "/home/mrrobot/.codex/skills/ffmpeg-media-info",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-media-info/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "38f1012b7e72fbaccae2a90e66da8c8832c3b33dab59796a513974efbd8b9c0a"
+    },
+    {
+      "name": "ffmpeg-video-editing",
+      "directory": "/home/mrrobot/.codex/skills/ffmpeg-video-editing",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-video-editing/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "707848935613f497d9d4a8992ec4184695ba2c9a1ac46b0a05ee7fd5d0067483"
+    },
+    {
+      "name": "ffmpeg-video-filters",
+      "directory": "/home/mrrobot/.codex/skills/ffmpeg-video-filters",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/multilingual-video-dubbing/environment/skills/ffmpeg-video-filters/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "8881bfa5b93551a93ba1658f1123bb4e564ef331b370c9fd23bd658d61db1507"
+    },
+    {
+      "name": "audio-extractor",
+      "directory": "/home/mrrobot/.codex/skills/audio-extractor",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/video-silence-remover/environment/skills/audio-extractor/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "519c65b662030cf4e67e1babbbafad4484e9c8f4d8dd03a931e4a8f9023b1aaa"
+    },
+    {
+      "name": "energy-calculator",
+      "directory": "/home/mrrobot/.codex/skills/energy-calculator",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/video-silence-remover/environment/skills/energy-calculator/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "4eb4e3e82f5044b38e934dee98cf66735bb3fa54ee0896e1369188354dda349f"
+    },
+    {
+      "name": "pause-detector",
+      "directory": "/home/mrrobot/.codex/skills/pause-detector",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/video-silence-remover/environment/skills/pause-detector/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "3d8095f46ef213b6f0e4d5987a29bbcc709ae2e0caa326f2af7e8486ec900889"
+    },
+    {
+      "name": "report-generator",
+      "directory": "/home/mrrobot/.codex/skills/report-generator",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/video-silence-remover/environment/skills/report-generator/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "33367acf4fed65325f60120cc54662e5c814562a49040f66f966270b19aa9d11"
+    },
+    {
+      "name": "segment-combiner",
+      "directory": "/home/mrrobot/.codex/skills/segment-combiner",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/video-silence-remover/environment/skills/segment-combiner/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "cc716f88354c1447f71f38890ae1efeb4a5ceed9c67b545831a58ea04afc1212"
+    },
+    {
+      "name": "silence-detector",
+      "directory": "/home/mrrobot/.codex/skills/silence-detector",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/video-silence-remover/environment/skills/silence-detector/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "c5e4e03d8eb94edffbc0ddf09df7a07260d349041408dd12204d2d5b67a309ef"
+    },
+    {
+      "name": "video-processor",
+      "directory": "/home/mrrobot/.codex/skills/video-processor",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/video-silence-remover/environment/skills/video-processor/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "33d90344f81f15d1da43d8b41231167c39c8f8d5f3a929d41ce051992b415148"
+    },
+    {
+      "name": "ffmpeg-keyframe-extraction",
+      "directory": "/home/mrrobot/.codex/skills/ffmpeg-keyframe-extraction",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/mario-coin-counting/environment/skills/ffmpeg-keyframe-extraction/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "67d169e60ca71c40cd3aca75b8f6ca6d9dba8ba64fa4b15eb6ef50880f84e92e"
+    },
+    {
+      "name": "video-frame-extraction",
+      "directory": "/home/mrrobot/.codex/skills/video-frame-extraction",
+      "source_repository": "https://github.com/benchflow-ai/skillsbench",
+      "source_path": "tasks/jpg-ocr-stat/environment/skills/video-frame-extraction/SKILL.md",
+      "discovery_commit": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+      "skill_file_sha256": "b8109889c9b72953b52c55d17d0fa1d6f1083f6a6d1d378cdda6b6509c38fa18"
+    },
+    {
+      "name": "broll",
+      "directory": "/home/mrrobot/.codex/skills/broll",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/broll/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "21e0547b1728256260bc15979f9694677582dac8853415a847d41c2adb431f1e"
+    },
+    {
+      "name": "clips",
+      "directory": "/home/mrrobot/.codex/skills/clips",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/clips/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "ab3f228f95e270d51f5eed221023b5416909fd17a411f2ed28d4bebade1255aa"
+    },
+    {
+      "name": "codex-images",
+      "directory": "/home/mrrobot/.codex/skills/codex-images",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/codex-images/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "c8c56ebbf5a016b4bad271ab24db862d2d469ea6153aad95521da84f07ed6abf"
+    },
+    {
+      "name": "editing",
+      "directory": "/home/mrrobot/.codex/skills/editing",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/editing/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "06d0fa2c92f691c76d33bcbd5bf82026a8562fa7637dd0c4ac840bb0bbae1d89"
+    },
+    {
+      "name": "insta-audit",
+      "directory": "/home/mrrobot/.codex/skills/insta-audit",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/insta-audit/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "df875dbbd31b661c78b083653a88a07fef2e4661554f7b0c3ef065720e5ac053"
+    },
+    {
+      "name": "outliers",
+      "directory": "/home/mrrobot/.codex/skills/outliers",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/outliers/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "16377bf12baac3a3330ec11a24a13f4fbc1312839570d8f10b3a1f9758cd4fa0"
+    },
+    {
+      "name": "pourquoi-acheter-editing-ia-pro",
+      "directory": "/home/mrrobot/.codex/skills/pourquoi-acheter-editing-ia-pro",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/pourquoi-acheter-editing-ia-pro/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "c4fb59a16735f497bd844c0f6705c2ffd413b044ad72c3cd11f3c1ce18776de2"
+    },
+    {
+      "name": "publish",
+      "directory": "/home/mrrobot/.codex/skills/publish",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/publish/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "c08a69423be2b50f08379348b4fa5f464e87c20d408089760dc7ed9143821aba"
+    },
+    {
+      "name": "short-editing",
+      "directory": "/home/mrrobot/.codex/skills/short-editing",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/short-editing/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "28f01905fbe4bc249368bd7550b0e621d0e3726219306e65112ae6bff523d03f"
+    },
+    {
+      "name": "short-translate",
+      "directory": "/home/mrrobot/.codex/skills/short-translate",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/short-translate/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "2078df7665b42c0096cfd5c8276652777debf1950cc25bd7bac55776c3ecf62d"
+    },
+    {
+      "name": "steal",
+      "directory": "/home/mrrobot/.codex/skills/steal",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/steal/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "1c732d6df6c974b2cc3a7ae0678e9d1775ef3d01c9dbf53c021b221067371012"
+    },
+    {
+      "name": "studio-script",
+      "directory": "/home/mrrobot/.codex/skills/studio-script",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/studio-script/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "6437916c8ebde14c9db8338517997c362e35256bfff00a956a4612838e6c7635"
+    },
+    {
+      "name": "studio-setup",
+      "directory": "/home/mrrobot/.codex/skills/studio-setup",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/studio-setup/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "28be5385c7b831de1806b1c44319af4aa268d676dca10c8fceab0140ccf846bc"
+    },
+    {
+      "name": "vox",
+      "directory": "/home/mrrobot/.codex/skills/vox",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/vox/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "2222155f4d83ae2ac3d8a456ca85c4de615a32c7bec4f466be5f73850b31ff66"
+    },
+    {
+      "name": "youtube-editing",
+      "directory": "/home/mrrobot/.codex/skills/youtube-editing",
+      "source_repository": "https://github.com/melvynx/video-agent-skills",
+      "source_path": "skills/youtube-editing/SKILL.md",
+      "discovery_commit": "537c354e2429210a93b0dba8128624556362465a",
+      "skill_file_sha256": "f71334e1dc0c6e373f05081c686b8ab702ebf86e2e14cd079bb5fa6c32fa64f0"
+    }
+  ],
+  "local_runtimes": {
+    "ffmpeg": "/usr/bin/ffmpeg",
+    "ffprobe": "/usr/bin/ffprobe",
+    "node": "/usr/bin/node",
+    "chrome": "/usr/bin/google-chrome",
+    "remotion_dependencies_installed": true,
+    "short_editing_dependencies_installed": true,
+    "effects_python_venv_installed": true
+  },
+  "remaining_optional_setup": [
+    "Provider API credentials, only when those services are requested.",
+    "Short-editing whisper.cpp and speech model can be installed when its transcription route is used.",
+    "Optional short-editing icon assets are not yet built.",
+    "Music-bed generation was not run."
+  ],
+  "local_adaptations": [
+    "Renamed the Awesome Genmedia sound-effects entry to eachlabs-sound-effects to avoid collision with the Barty-Bart skill.",
+    "Condensed studio-script metadata description to 1000 characters; full skill instructions preserved."
+  ],
+  "episode_status": "Episode 4 reported done by user; proceed to Episode 5 audio-first."
+}

@@ -1,0 +1,15 @@
+# S06E07 — named sub-episode parts (v0.3)
+
+All 3 parts are designed to be recorded and released either as connected sub-episodes (`S06E07 Part A`, `Part B`, ...) or assembled into one longer episode. Runtime follows the story and measured recording — **no 60s/120s limit applies**.
+
+[Episode README](README.md) · [Full combined SCRIPT](SCRIPT.md) · [Full AUDIO sheet](AUDIO.md) · [Archived v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/SCRIPT.md)
+
+| Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
+| --- | --- | --- | --- | --- | --- | --- |
+| `S06E07-A` | താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും | `storytelling` | 122 | 53–73s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E07-B` | സേനകളേറ്റുമുട്ടിയ മഹാസമരം | `tense` | 108 | 47–65s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E07-C` | വേലിന്റെ പ്രകാശവും പുതിയ പ്രഭാതവും | `solemn` | 111 | 49–66s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+
+## Recording tip
+
+Record each part individually using the same AI Studio voice and direction instruction so every sub-episode has clean pacing and room for character introductions and transitions. If the selected voice speaks `<tags>` aloud, use the untagged companion block inside each part sheet with the Malayalam direction cue.

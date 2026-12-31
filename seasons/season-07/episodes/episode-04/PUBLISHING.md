@@ -1,23 +1,32 @@
-# S07E04 — Malayalam publishing and cover draft
+# S07E04 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 തൂണിലും ഉണ്ടോ എന്ന ചോദ്യത്തിന്റെ മറുപടി
 
-## Alternate title
+## Suggested multipart release titles
 
-നരസിംഹാവതാരം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E04-A**: നരസിംഹാവതാരം — ഭാഗം A: പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും
+- **S07E04-B**: നരസിംഹാവതാരം — ഭാഗം B: ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും
+- **S07E04-C**: നരസിംഹാവതാരം — ഭാഗം C: സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും
+- **S07E04-D**: നരസിംഹാവതാരം — ഭാഗം D: ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം
 
 ## Copyable description
 
 ```text
-നിന്റെ ദൈവം ഈ തൂണിലും ഉണ്ടോ? ഹിരണ്യകശിപുവിന്റെ വെല്ലുവിളിക്ക് കഥ നൽകുന്ന മറുപടി നരസിംഹനാണ്. മനുഷ്യനോ മൃഗമോ മാത്രമല്ലാത്ത ദിവ്യരൂപം.
+തൂണിലും ഉണ്ടോ എന്ന ചോദ്യത്തിന്റെ മറുപടി — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-പ്രഹ്ലാദൻ ദൈവത്തെ സമീപിച്ചു. ഉഗ്രരൂപത്തിന് മുന്നിൽ ഭക്തിയുടെ ശാന്തമായ സ്വരം കേൾക്കപ്പെട്ടു. കുട്ടിയുടെ ജീവനും വിശ്വാസത്തിനുള്ള ഇടവും സംരക്ഷിക്കപ്പെട്ടു.
+ഹിരണ്യാക്ഷന്റെ മരണവാർത്ത കൊട്ടാരത്തിലേക്ക് കടന്നുവന്നപ്പോൾ, അവിടെ കേട്ടത് വിലാപത്തിന്റെ കരച്ചിലല്ല; പ്രതികാരത്തിന്റെ ഭയാനകമായ മൗനമായിരുന്നു. സഹോദരന്റെ ഓർമയ്ക്കു മുന്നിൽ നിന്ന് ഹിരണ്യകശിപു കടുത്ത ശപഥം ചെയ്തു: എന്നെ കീഴടക്കാൻ കഴിയാത്ത ശക്തി ഞാൻ നേടും; ഈ മൂന്നു ലോകങ്ങളിലും വിഷ്ണുവിന്റെ നാമം ഉച്ചരിക്കുന്നവർ ഇനി ജീവിക്കുകയില്ല! ആ അഗ്നി മനസ്സിൽ സൂക്ഷിച്ചുകൊണ്ട് അവൻ മന്ദരതാഴ്വരയിലേക്ക് കഠിനതപസ്സിനായി യാത്രതിരിച്ചു.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+രാജാവിന്റെ അസാന്നിധ്യത്തിൽ കൊട്ടാരത്തിൽ തനിച്ചായ ഗർഭിണിയായ രാജ്ഞി കയാധുവിനെ ഇന്ദ്രൻ കടൽത്തീരത്തേക്ക് പിടിച്ചുകൊണ്ടുപോയി. ഹിരണ്യകശിപുവിന്റെ മകൻ വളർന്നാൽ വീണ്ടും സ്വർഗത്തിന് വലിയ ഭീഷണിയാകുമെന്നായിരുന്നു ഇന്ദ്രന്റെ ഭയം. കയാധു കണ്ണീരോടെ അഭയം വിളിച്ചുകേണെങ്കിലും ഭീതിപൂണ്ട ദേവേന്ദ്രൻ ചെവിക്കൊണ്ടില്ല.
+
+എന്നാൽ വഴിമധ്യേ വീണയുമായി നിൽക്കുകയായിരുന്ന നാരദമുനി കൈയുയർത്തി ഇന്ദ്രനെ തടഞ്ഞുനിർത്തി: നിർത്തുക ദേവേന്ദ്രാ, നിരപരാധിയായ ഈ സ്ത്രീയെ എവിടെയാണ് കൊണ്ടുപോകുന്നത്? ഇവളുടെ ഗർഭത്തിലിരിക്കുന്നത് മഹാനായ ഒരു വിഷ്ണുഭക്തനാണ്; ഉടനെ ഇവളെ വിട്ടയയ്ക്കുക! തന്റെ തെറ്റു തിരിച്ചറിഞ്ഞ ഇന്ദ്രൻ ലജ്ജയോടെ ശിരസ്സ് നമിച്ചു പിൻവാങ്ങി. നാരദൻ കയാധുവിനെ തുളസിയും മണവും നിറഞ്ഞ തന്റെ ശാന്തമായ ആശ്രമത്തിലേക്ക് സ്നേഹപൂർവം കൂട്ടിക്കൊണ്ടുപോയി.
+
+അവിടെ നിലവിളക്കുകൾ തെളിഞ്ഞുനിൽക്കുന്ന സായാഹ്നങ്ങളിൽ, മുനി കയാധുവിന് ആത്മജ്ഞാനത്തിന്റെയും വിഷ്ണുഭക്തിയുടെയും മധുരമായ ഗീതങ്ങൾ സ്നേഹത്തോടെ പാടിക്കൊടുത്തു. എത്രയോ കരഞ്ഞ ആ രാത്രികൾക്ക് ശേഷം, നാരദന്റെ ആശ്രമത്തിലെ തണുത്ത കാറ്റും തുളസിമണവും ആ അമ്മയുടെ ഉള്ളിലെ ഭീതി പതുക്കെ മായ്ച്ചുകളഞ്ഞു. ഭർത്താവിനെ ഓർത്തുള്ള വേദനയിൽ രാജ്ഞി പതിയെ ഉറക്കത്തിലേക്ക് മയങ്ങിയപ്പോഴും, ഗർഭത്തിൽ വളരുന്ന കുഞ്ഞുപ്രഹ്ലാദന്റെ ഉണർന്ന ഹൃദയം ആ ഓരോ അക്ഷരവും നിശ്ശബ്ദമായി ഒപ്പിയെടുത്തു. പ്രഹ്ലാദന്റെ അചഞ്ചലമായ വിശ്വാസം ആകസ്മികമായി പൊട്ടിമുളച്ചതല്ല; ദുഃഖത്തിന്റെ രാത്രികളിൽ നാരദൻ നൽകിയ ആ കരുണയുടെയും അഭയത്തിന്റെയും അനശ്വരമായ സമ്മാനമായിരുന്നു അത്. ആ വിത്ത് ഒരു കൊട്ടാരത്തിന്റെ മുഴുവൻ അഹങ്കാരത്തെക്കാൾ വലുതായി വളരുകയായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-നരസിംഹാവതാരം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+നരസിംഹാവതാരം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **തൂണിലും ഉണ്ടോ?**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Narasimha appears beside one fractured pillar at dusk, Prahlada safe in foreground, king distant. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E04 (നരസിംഹാവതാരം). Narasimha appears beside one fractured pillar at dusk, Prahlada safe in foreground, king distant. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-04/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-04/PUBLISHING.md).

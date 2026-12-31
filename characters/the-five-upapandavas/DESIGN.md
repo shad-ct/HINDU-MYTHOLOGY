@@ -34,13 +34,13 @@ Create a 9:16 full-body portrait with face readable at phone size, then a chest-
 
 ## Preview
 
-No rendered preview yet. Generation is tracked in the series render backlog.
+![ഉപപാണ്ഡവർ — current generated draft](previews/review-sheet-v1.png)
 
 ## Asset inventory
 
 | Asset | State | File |
 | --- | --- | --- |
-| review-sheet | Planned; no image generated | — |
+| review-sheet | Generated draft; approval pending | [review-sheet-v1.png](previews/review-sheet-v1.png) |
 | portrait | Planned; no image generated | — |
 | turnaround | Planned; no image generated | — |
 | expressions | Planned; no image generated | — |
@@ -52,5 +52,7 @@ No rendered preview yet. Generation is tracked in the series render backlog.
 Aliases from local registry: The five Upapandavas. Narrative starting point: [Mahabharata](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan). Read [research ledger](../../planning/RESEARCH.md) for checked claims and remaining uncertainties. Source-draft appearance listings are planned appearances, not evidence that every character needs an on-screen shot.
 
 ## Review record
+
+**Generated-label caution:** the preview adds exact ages and personal names that were not verified. Use provisional member IDs U1–U5 for review; check the selected textual edition before adopting names, spellings, parentage or ages in episode material. See previews/GENERATION_LOG.md.
 
 No user approval recorded. Review face, age, complexion, hair, costume, iconography, scale, props and dignity. Record requested changes in BACKLOG.md with the affected state and version. Do not overwrite v1 when generating v2.

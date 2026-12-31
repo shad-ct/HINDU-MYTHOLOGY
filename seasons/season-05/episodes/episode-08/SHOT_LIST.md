@@ -1,18 +1,17 @@
-# S05E08 — six-scene shot board
+# S05E08 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 54s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~388s (6.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E08-SH01 | 0–11s | Close / 65mm equivalent | CH-056 | Parvati at mountain forest edge, leaving royal ornaments on a cloth. |
-| S05E08-SH02 | 11–19s | Wide / 28mm equivalent | CH-056, EXP-016, EXP-017, CH-055 | Family listens to Parvati at a mountain household, Shiva in separate distant meditation shot. |
-| S05E08-SH03 | 19–27s | Medium / 40mm equivalent | CH-056 | Seasonal light changes around healthy Parvati seated at one shrine spot. |
-| S05E08-SH04 | 27–36s | Medium close / 50mm equivalent | CH-055, CH-056 | Shiva in brahmin disguise questions Parvati, she answers upright without pleading. |
-| S05E08-SH05 | 36–45s | Close reaction / 65mm equivalent | CH-055, CH-056 | Separate cut to Shiva’s deity form; mutual recognition, both calm. |
-| S05E08-SH06 | 45–54s | Closing wide / 35mm equivalent | CH-055, CH-056 | Shiva and Parvati beside a household lamp; no unintroduced children’s faces yet. |
+| S05E08-A | 0–95s (est.) | 184w | ഹിമാലയത്തിലെ പെൺകുട്ടിയും താരകന്റെ വരവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E08-B | 95–196s (est.) | 198w | അകാലവസന്തവും രതിയുടെ കണ്ണുനീരും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E08-C | 196–292s (est.) | 186w | തപസ്സിന്റെ ദൃഢതയും ബ്രഹ്മചാരിയുടെ പരീക്ഷണവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E08-D | 292–388s (est.) | 186w | രണ്ടു ലോകങ്ങൾ ഒന്നിച്ച ആ വിവാഹവും അടുത്ത അധ്യായവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-08/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-08/SHOT_LIST.md).

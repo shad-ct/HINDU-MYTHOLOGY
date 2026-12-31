@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-12-30T20:05:38+05:30",
+  "event": "failed",
+  "id": "CH-082",
+  "slug": "yashoda",
+  "name": "Yashoda",
+  "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"plus\\\",\\\"resets_at\\\":1798652309,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":null,\\\"resets_in_seconds\\\":10972}}\")",
+  "resolved_at": "2026-12-31T01:52:31+05:30",
+  "resolution": "A real review-sheet PNG was subsequently generated and passed full delivery verification."
+}

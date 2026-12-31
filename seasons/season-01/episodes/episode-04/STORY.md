@@ -28,7 +28,7 @@ Staging: Huge warrior emerges through torch haze; Bhima watches from friendly fl
 
 ### 3. S01E04-SH03
 
-സൈന്യം തകരുമെന്ന ഭയത്തിൽ ദുര്യോധനൻ കർണ്ണനോട് സഹായം തേടി. ഘടോൽക്കചനെ ഉടൻ തടയണം. പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
+സൈന്യം തകരുമെന്ന ഭയത്തിൽ കൗരവവീരന്മാർ കർണ്ണനോട് സഹായം തേടി. ഘടോൽക്കചനെ ഉടൻ തടയണം. പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
 
 Staging: Duryodhana points toward retreating torch lines; Karna holds back the weapon.
 

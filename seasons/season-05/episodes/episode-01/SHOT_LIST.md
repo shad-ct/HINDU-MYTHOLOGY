@@ -1,18 +1,17 @@
-# S05E01 — six-scene shot board
+# S05E01 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 46s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~402s (6.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E01-SH01 | 0–8s | Close / 65mm equivalent | EXP-001, EXP-002 | Durga faces a distant buffalo silhouette, lion grounded beside her. |
-| S05E01-SH02 | 8–16s | Wide / 28mm equivalent | CH-062, CH-007, EXP-001 | Devas gather, separated rays lead toward an unformed goddess silhouette. |
-| S05E01-SH03 | 16–22s | Medium / 40mm equivalent | EXP-001 | Durga in fixed multiarm reference, weapons held apart; lion in a stable stance. |
-| S05E01-SH04 | 22–30s | Medium close / 50mm equivalent | EXP-001, EXP-002 | Separate buffalo and warrior Mahisha keyframes, not an uncontrolled morph. |
-| S05E01-SH05 | 30–38s | Close reaction / 65mm equivalent | EXP-001, CH-062 | Fallen standard and empty battlefield, Durga upright; no graphic impalement. |
-| S05E01-SH06 | 38–46s | Closing wide / 35mm equivalent | EXP-001 | Goddess silhouette dissolves to a quiet cosmic ocean. |
+| S05E01-A | 0–108s (est.) | 210w | കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E01-B | 108–204s (est.) | 187w | ദേവതേജസ്സുകൾ ഒത്തുചേർന്ന ആ നിമിഷം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E01-C | 204–308s (est.) | 202w | ചിക്ഷുരനും ചാമരനും വീണ പോരാട്ടഭൂമി | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E01-D | 308–402s (est.) | 183w | രൂപങ്ങൾ മാറിയ മഹിഷനും ദേവന്മാരുടെ സ്തുതിയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-01/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-01/SHOT_LIST.md).

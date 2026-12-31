@@ -1,10 +1,10 @@
-# S06E05 — വ്യാസന്റെ എഴുത്തുകാരൻ
+# S06E05 — വ്യാസന്റെ എഴുത്തുകാരൻ (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
+**Status: v0.3 deep storytelling draft (4 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
-[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md)
+[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-05/README.md)
 
-[STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
+[PARTS](PARTS.md) · [STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
 
 ## Episode purpose
 
@@ -12,18 +12,29 @@ A clearly labelled later scribal legend explores understanding before transcript
 
 World: Quiet hermitage writing space with palm leaves and oil lamp; two thinkers in sustained exchange, not a hurried pen factory.
 
-Proposed video title: **വ്യാസനും ഗണേശനും വച്ച രണ്ട് നിബന്ധനകൾ**
+Proposed base title: **വ്യാസനും ഗണേശനും വച്ച രണ്ട് നിബന്ധനകൾ** (multipart release titles in [PUBLISHING.md](PUBLISHING.md))
 
-Six authored scenes; 86 whitespace-separated Malayalam words; planning board 50 seconds at a provisional 120 words/minute plus pauses. This is not a measured audio runtime. The original 45–55 second aim is retained where practical; use up to 119 seconds when needed, or edit after listening.
+## v0.3 deep storytelling summary
 
-## Story and production status
+- Preserved episode ID: `S06E05` (linked to the original roadmap and character registry)
+- Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
+- Spoken Malayalam words: **599 words** (up from **86 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-05/README.md), 6.97×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **261–354s total** (4.3–5.9 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
-The complete voice-over is in SCRIPT.md; AI Studio copy blocks are in AUDIO.md and AUDIO_CLEAN.md. CAST.md distinguishes on-screen shot assignments from optional/context roles. No thumbnail, episode image, animation, narration or music is asserted to exist.
+## Parts overview
 
-## Immediate research issue
+| Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
+| --- | --- | --- | --- | --- |
+| S06E05-A | [മഹാകാവ്യത്തിന് ഒരു എഴുത്തുകാരനെ തേടി](parts/part-a.md) | 154 | 67–91s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E05-B | [കുരുക്കഴിഞ്ഞ കൂടശ്ലോകങ്ങളുടെ ബുദ്ധിയുദ്ധം](parts/part-b.md) | 143 | 62–85s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E05-C | [ഓർമയും എഴുത്തും തുടങ്ങുന്ന പുണ്യമുഹൂർത്തം](parts/part-c.md) | 125 | 55–74s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E05-D | [പരശുരാമന്റെ കോടാലിയും ഏകദന്തന്റെ മഹിമയും](parts/part-d.md) | 177 | 77–104s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+
+## Immediate research / tradition issue
 
 Broken tusk origin is one variant and is not acted here. No Sanskrit epic lines copied. The original Malayalam paraphrase explains the conditions without presenting them as quotations.
 
 ## Next action
 
-Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.

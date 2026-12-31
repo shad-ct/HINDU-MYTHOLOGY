@@ -1,23 +1,30 @@
-# S04E09 — Malayalam publishing and cover draft
+# S04E09 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 സമുദ്രം കടന്ന ഹനുമാന്റെ ലക്ഷ്യം
 
-## Alternate title
+## Suggested multipart release titles
 
-ഹനുമാന്റെ ലങ്കായാത്ര: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E09-A**: ഹനുമാന്റെ ലങ്കായാത്ര — ഭാഗം A: സ്വയംപ്രഭയുടെ ഗുഹയും സമ്പാതിയുടെ വാക്കുകളും
+- **S04E09-B**: ഹനുമാന്റെ ലങ്കായാത്ര — ഭാഗം B: ജാംബവാന്റെ പ്രേരണയും കടൽച്ചാട്ടവും
+- **S04E09-C**: ഹനുമാന്റെ ലങ്കായാത്ര — ഭാഗം C: രാത്രിയിലെ ലങ്കയും ലങ്കിനിയുടെ തോൽവിയും
+- **S04E09-D**: ഹനുമാന്റെ ലങ്കായാത്ര — ഭാഗം D: മണ്ഡോദരിയെ കണ്ട തെറ്റും അശോകവനത്തിലെ സീതയും
 
 ## Copyable description
 
 ```text
-മുന്നിൽ സമുദ്രം. അപ്പുറം സീത ഉണ്ടാകാമെന്ന പ്രതീക്ഷ. ഹനുമാന്റെ വലിയ ചാട്ടത്തിന് പിന്നിൽ ശക്തിപ്രകടനമല്ല, ഒരാളെ കണ്ടെത്താനുള്ള ഉത്തരവാദിത്തമായിരുന്നു.
+സമുദ്രം കടന്ന ഹനുമാന്റെ ലക്ഷ്യം — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ ലങ്ക ദൂരത്ത് തെളിഞ്ഞു. ഹനുമാൻ രൂപം ചെറുതാക്കി നഗരത്തിലേക്ക് കടക്കാൻ തയ്യാറായി. സമുദ്രം കടന്നെങ്കിലും സീതയെ കണ്ടെത്താനുണ്ടായിരുന്നു.
+വിന്ധ്യപർവതത്തിന്റെ ചുട്ടുപൊള്ളുന്ന കാടുകൾ താണ്ടുമ്പോഴും, ഒരു മാസത്തെ കാലാവധി തീരാറായപ്പോഴും തെക്കോട്ടു പോയ സംഘത്തിന് സീതയെക്കുറിച്ച് ഒരു തുമ്പും കിട്ടിയില്ല. ദാഹിച്ചുവലഞ്ഞ അവർ നനഞ്ഞ ചിറകുകളുള്ള വെള്ളപ്പക്ഷികൾ പറന്നിറങ്ങുന്നൊരു ഇരുണ്ട ഗുഹ — ഋക്ഷബിലം — കണ്ടുപിടിച്ചു. പരസ്പരം കൈകോർത്ത് ഇരുട്ടിലൂടെ നടന്നവർ എത്തിപ്പെട്ടത് സ്വർണവൃക്ഷങ്ങളും ജലാശയങ്ങളും നിറഞ്ഞൊരു നിഗൂഢതപോവനത്തിലായിരുന്നു. അവിടെ കൂട്ടുകാരി ഹേമയുടെ ആശ്രമം കാത്തിരുന്ന സ്വയംപ്രഭയെന്ന യോഗിനി അവരെ സ്നേഹത്തോടെ സൽക്കരിച്ചു, കണ്ണടയ്ക്കാൻ പറഞ്ഞ് ഞൊടിയിടയിൽ കടൽത്തീരത്തേക്കെത്തിച്ചു — പക്ഷേ അപ്പോഴേക്കും ഒരു മാസത്തെ സമയം കടന്നുപോയിരുന്നു!
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+മുന്നിൽ ഇരമ്പുന്ന അറ്റമില്ലാത്ത നീലസമുദ്രം മാത്രം; വെറുംകയ്യോടെ മടങ്ങിയാൽ സുഗ്രീവന്റെ ശിക്ഷ ഉറപ്പാണെന്നു ഭയന്ന് അങ്കദനും കൂട്ടരും തകർന്നുപോയി. കിഴക്കോട്ടു തിരിഞ്ഞ് ഭക്ഷണമില്ലാതെ മരണം വരിക്കുന്ന പ്രായോപവേശത്തിന് തയ്യാറായി അവർ കടൽത്തീരത്തിരുന്നു. അപ്പോഴാണ് ചിറകുകളില്ലാത്തൊരു ഭീമൻ പക്ഷി മലമുകളിൽനിന്ന് അവരെ നോക്കി സംസാരിച്ചത്. അത് സമ്പാതിയായിരുന്നു — ജടായുവിന്റെ ജ്യേഷ്ഠൻ! പണ്ടു സൂര്യനോട് മത്സരിച്ചപ്പോൾ അനിയൻ ജടായു വെന്തുപോകാതിരിക്കാൻ സ്വന്തം ചിറകുകൾ വിരിച്ച് കരുതിയവനാണ് സമ്പാതി; ആ ത്യാഗത്തിലാണ് അവന്റെ ചിറകുകൾ കരിഞ്ഞുപോയത്.
+
+അനിയൻ ജടായു സീതയെ രക്ഷിക്കാനായി മരിച്ചുവെന്ന വാർത്ത കേട്ട് സമ്പാതി വിങ്ങിപ്പൊട്ടി. വേദനയ്ക്കിടയിലും ദൂരക്കാഴ്ചയുള്ള തന്റെ കഴുകൻകണ്ണുകൾകൊണ്ട് കടലിനപ്പുറത്തേക്കു നോക്കി അവൻ ആ വലിയ സത്യം പ്രഖ്യാപിച്ചു: നൂറു യോജന അകലെ ലങ്കാദ്വീപിലെ അശോകവനത്തിൽ, രാവണന്റെ കാവലിൽ സീത ജീവനോടെയുണ്ട്! ആ ഒരൊറ്റ വാക്ക്, മരിക്കാൻ ഒരുങ്ങിയിരുന്ന വാനരന്മാരുടെ നിരാശയെ പ്രതീക്ഷയുടെ തീനാളമാക്കി മാറ്റി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-ഹനുമാന്റെ ലങ്കായാത്ര എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഹനുമാന്റെ ലങ്കായാത്ര എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ലക്ഷ്യം ലങ്ക**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Hanuman launched above the ocean, Lanka a tiny horizon shape; stable limbs and visible tail curve give a clear travel direction. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E09 (ഹനുമാന്റെ ലങ്കായാത്ര). Hanuman launched above the ocean, Lanka a tiny horizon shape; stable limbs and visible tail curve give a clear travel direction. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-09/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-09/PUBLISHING.md).

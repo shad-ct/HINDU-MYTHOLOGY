@@ -1,18 +1,17 @@
-# S07E04 — six-scene shot board
+# S07E04 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~341s (5.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S07E04-SH01 | 0–9s | Close / 65mm equivalent | EXP-037, EXP-038 | King gestures to one palace pillar, Prahlada stands at safe distance. |
-| S07E04-SH02 | 9–18s | Wide / 28mm equivalent | EXP-038, EXP-037 | Prahlada upright in court, no child torture imagery. |
-| S07E04-SH03 | 18–26s | Medium / 40mm equivalent | EXP-036, EXP-037 | Separate Narasimha reveal beside pillar, stable lion-human proportions. |
-| S07E04-SH04 | 26–35s | Medium close / 50mm equivalent | EXP-036, EXP-037 | Dusk threshold silhouette, cut before fatal contact to empty crown. |
-| S07E04-SH05 | 35–43s | Close reaction / 65mm equivalent | EXP-038, EXP-036 | Prahlada offers prayer from a respectful distance, Narasimha calming. |
-| S07E04-SH06 | 43–51s | Closing wide / 35mm equivalent | EXP-038 | Pillar shadow becomes a small traveller’s staff beside a ritual hall. |
+| S07E04-A | 0–90s (est.) | 176w | പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E04-B | 90–178s (est.) | 172w | ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E04-C | 178–260s (est.) | 158w | സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E04-D | 260–341s (est.) | 159w | ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-04/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-04/SHOT_LIST.md).

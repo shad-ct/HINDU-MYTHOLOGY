@@ -1,6 +1,6 @@
-# Season 05 — full cast and episode states
+# Season 05 — full cast and v0.3 deep storytelling mentions
 
-| ID | Character | Episodes and states |
+| ID | Character | Episodes and states (base CH/EXP registry) |
 | --- | --- | --- |
 | EXP-030 | [അനന്തശേഷൻ / Ananta Shesha](../../characters/ananta-shesha/DESIGN.md) | [S05E02](episodes/episode-02/CAST.md): cosmic serpent support, not Vasuki |
 | CH-074 | [ബ്രഹ്മാവ് / Brahma](../../characters/brahma/DESIGN.md) | [S05E02](episodes/episode-02/CAST.md): lotus-seated creator with stable heads |
@@ -28,3 +28,9 @@
 | EXP-008 | [ശുംഭൻ / Shumbha](../../characters/shumbha/DESIGN.md) | [S05E04](episodes/episode-04/CAST.md): adult asura ruler, distinct crown and angular face |
 | EXP-015 | [വീരഭദ്രൻ / Virabhadra](../../characters/virabhadra/DESIGN.md) | [S05E07](episodes/episode-07/CAST.md): fierce manifestation, fixed weapons |
 | CH-061 | [വിഷ്ണു / Vishnu](../../characters/vishnu/DESIGN.md) | [S05E02](episodes/episode-02/CAST.md): cosmic resting then combat state |
+
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- [S05E01](episodes/episode-01/CAST.md): King Suratha (സുരഥൻ); Samadhi (സമാധി); Sage Medhas (മേധസ്സുമഹർഷി); Chikshura & Chamara (ചിക്ഷുരൻ, ചാമരൻ)
+- [S05E03](episodes/episode-03/CAST.md): Messenger Sugriva (ദൂതൻ സുഗ്രീവൻ — distinct from Vanara king); Matrikas (മാതൃകാശക്തികൾ)
+- [S05E08](episodes/episode-08/CAST.md): Rati (രതി); Himavan & Mena (ഹിമവാൻ, മേന); Saptarshis (സപ്തർഷികൾ)

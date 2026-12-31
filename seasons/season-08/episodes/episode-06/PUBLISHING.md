@@ -1,23 +1,30 @@
-# S08E06 — Malayalam publishing and cover draft
+# S08E06 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഒരു വാക്ക് കൂട്ടനാശം തടഞ്ഞപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-ആസ്തീകനും സർപ്പസത്രവും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E06-A**: ആസ്തീകനും സർപ്പസത്രവും — ഭാഗം A: കദ്രുവിന്റെ ശാപവും ആസ്തീകന്റെ ജനനവും
+- **S08E06-B**: ആസ്തീകനും സർപ്പസത്രവും — ഭാഗം B: പരീക്ഷിത്തിന്റെ ശാപവും തക്ഷകനും
+- **S08E06-C**: ആസ്തീകനും സർപ്പസത്രവും — ഭാഗം C: ജനമേജയന്റെ സർപ്പസത്രവും ഇന്ദ്രസഭയും
+- **S08E06-D**: ആസ്തീകനും സർപ്പസത്രവും — ഭാഗം D: നിർത്താൻ പറഞ്ഞ വരവും ഇതിഹാസത്തിന്റെ തുടക്കവും
 
 ## Copyable description
 
 ```text
-ഒരു പാമ്പിന്റെ പ്രവൃത്തിക്ക് മറുപടിയായി എല്ലാ സർപ്പങ്ങളെയും നശിപ്പിക്കാൻ തുടങ്ങിയ യാഗം. അത് നിർത്താൻ മുന്നോട്ടുവന്നത് ആസ്തീകൻ. അവന്റെ ആയുധം അഭ്യർത്ഥനയായിരുന്നു.
+ഒരു വാക്ക് കൂട്ടനാശം തടഞ്ഞപ്പോൾ — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ആ അഭ്യർത്ഥന അംഗീകരിക്കപ്പെട്ടു. കൂട്ടനാശം അവസാനിച്ചു. വ്യക്തമായ തെറ്റിന് നീതി തേടുന്നതും എല്ലാവരെയും ഒരുമിച്ച് ശിക്ഷിക്കുന്നതും ഒരേ കാര്യമല്ലെന്ന് കഥ ഓർമ്മിപ്പിക്കുന്നു.
+രുരുവിന്റെ കാട്ടിലെ കോപംപോലെതന്നെ, പക്ഷേ രാജാധികാരത്തിന്റെ കൊടുമുടിയിൽ നിന്നുകൊണ്ട് ഒരു വംശത്തെയാകെ വിഴുങ്ങാനൊരുങ്ങിയ പ്രതികാരകഥയാണ് മഹാഭാരതത്തിലെ ആദിപർവത്തിലുള്ള ആസ്തീകന്റെയും സർപ്പസത്രത്തിന്റെയും കഥ! ഇവിടെ രണ്ട് വലിയ കുടുംബപാരമ്പര്യങ്ങളാണ് ഒരേ ബിന്ദുവിൽ ഒന്നിച്ചുചേരുന്നത്. ആദ്യം സർപ്പവംശത്തിന്റെ ദുരന്തം: സഹോദരി വിനതയുമായുള്ള പന്തയത്തിൽ, അകലെ ആകാശത്തുകൂടെ കടന്നുപോകുന്ന ഉച്ചൈശ്രവസ്സ് എന്ന തൂവെള്ള കുതിരയുടെ വാൽ കറുപ്പാണെന്ന് വരുത്തിത്തീർക്കാൻ സർപ്പമാതാവായ കദ്രു മക്കളോട് ചതിക്കാൻ ആവശ്യപ്പെട്ടു; വാലിൽ ചുറ്റിപ്പിടിക്കണമെന്ന് ആജ്ഞാപിച്ചു! എന്നാൽ സത്യനിഷ്ഠരായ ചില നാഗങ്ങൾ ആ കള്ളത്തരം നിരസിച്ചു. അതിൽ ക്രുദ്ധയായ കദ്രു സ്വന്തം മക്കളെത്തന്നെ ഭയാനകമായി ശപിച്ചു: ഭാവിയിൽ ജനമേജയൻ നടത്തുന്ന യാഗാഗ്നിയിൽ നിങ്ങൾ വെന്തൊടുങ്ങും!
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആ കഠിനശാപത്തിന്റെ നിഴൽ വീണപ്പോൾ, സർപ്പരാജാവായ വാസുകിയുടെ ഉറക്കം നഷ്ടപ്പെട്ടു. നിരപരാധികളായ തന്റെ സഹോദരന്മാരെ രക്ഷിക്കാനായി അദ്ദേഹം ഒരേയൊരു വഴിമാത്രം കണ്ടു: തന്റെ പ്രിയപ്പെട്ട സഹോദരിയായ ജരത്കാരുവിനെ, അതേ പേരുള്ള കഠിനതപസ്വിയായ ജരത്കാരുമഹർഷിക്ക് വിവാഹം ചെയ്തുകൊടുക്കുക. ആ മുനി ലോകമൊന്നാകെ അലഞ്ഞുനടക്കുന്ന കടുത്ത ബ്രഹ്മചാരിയും വിരക്തനുമായിരുന്നു. എന്നാൽ ഒരിക്കൽ ഇരുണ്ട കാട്ടിൽവച്ച്, സന്തതികളില്ലാതെ തന്റെ പിതൃക്കൾ ഒരു അഗാധമായ ഗർത്തത്തിനു മുകളിൽ ദുർബലമായ ഒരു പുൽനാമ്പിൽ തൂങ്ങിനിൽക്കുന്ന ദയനീയകാഴ്ച കണ്ടാണ് അദ്ദേഹത്തിന്റെ മനസ്സലിഞ്ഞത്! കാലമാകുന്ന എലി കരണ്ടുതീർക്കുന്ന ആ പുൽനാമ്പ് പൊട്ടാതിരിക്കാൻ, നിസ്സഹായരായ അവരുടെ നിലവിളി കേട്ട് അദ്ദേഹം ഒടുവിൽ വിവാഹത്തിന് സമ്മതിച്ചു.
+
+വാസുകിയുടെ ആശീർവാദത്തോടും അമ്മയുടെ അഗാധമായ കരുതലോടും കൂടി പിറന്ന അവരുടെ മകനായിരുന്നു ആസ്തീകൻ. വേദപഠനത്തിന്റെ ശാന്തതയും, സർപ്പവംശത്തോടുള്ള വാത്സല്യവും ഒരുപോലെ ഉള്ളിൽ വളർത്തിയാണ് അവൻ ബാല്യം കടന്നത്; ഭയപ്പെടുന്ന അനേകം നാഗങ്ങൾക്ക് അവൻ പ്രതീക്ഷയുടെ ചെറുവിളക്കായിരുന്നു. മുനിയുടെ വിവേകവും നാഗങ്ങളുടെ സ്നേഹവും ഒത്തുചേർന്ന ഈ ബാലനാണ്, വരാനിരിക്കുന്ന കൊടുങ്കാറ്റിൽ രണ്ട് ലോകങ്ങളെയും ഒരേപോലെ ചേർത്തുപിടിക്കാൻ വിധിക്കപ്പെട്ടത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-ആസ്തീകനും സർപ്പസത്രവും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ആസ്തീകനും സർപ്പസത്രവും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **നിർത്താൻ പറഞ്ഞ വാക്ക്**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Astika raises an open hand before Janamejaya’s ritual hall, fire reduced to symbolic light, serpents safe in distant forest. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E06 (ആസ്തീകനും സർപ്പസത്രവും). Astika raises an open hand before Janamejaya’s ritual hall, fire reduced to symbolic light, serpents safe in distant forest. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-06/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-06/PUBLISHING.md).

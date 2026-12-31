@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Malayalam,50,&H00EEE5D6,&H00EEE5D6,&H00131A1B,&H80000000,0,0,0,0,100,100,0,0,1,3.0,1.2,2,100,130,285,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.38,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}അർജുനനുവേണ്ടി\Nകരുതിയ ആയുധം,
+Dialogue: 0,0:00:02.90,0:00:04.90,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഒടുവിൽ മറ്റൊരാളെ വീഴ്ത്തി.
+Dialogue: 0,0:00:05.80,0:00:06.65,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ആ മരണം
+Dialogue: 0,0:00:07.22,0:00:10.50,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}കുരുക്ഷേത്രയുദ്ധത്തിന്റെ\Nകണക്കുകൾ തന്നെ മാറ്റി.
+Dialogue: 0,0:00:11.24,0:00:13.52,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}അഭിമന്യുവിന്റെ\Nമരണത്തിനുശേഷമുള്ള
+Dialogue: 0,0:00:13.60,0:00:15.00,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}മറ്റൊരു രാത്രിയുദ്ധം.
+Dialogue: 0,0:00:15.74,0:00:19.16,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഭീമന്റെയും ഹിഡിംബിയുടെയും\Nമകനായ ഘടോൽക്കചൻ
+Dialogue: 0,0:00:19.90,0:00:21.56,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}കൗരവസൈന്യത്തെ വിറപ്പിച്ചു.
+Dialogue: 0,0:00:22.39,0:00:25.78,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}രാത്രിയിൽ അവന്റെ മായാശക്തി\Nഅതിശക്തമായിരുന്നു.
+Dialogue: 0,0:00:26.50,0:00:28.38,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}സൈന്യം തകരുമെന്ന ഭയത്തിൽ
+Dialogue: 0,0:00:28.43,0:00:31.02,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}കൗരവവീരന്മാർ\Nകർണ്ണനോട് സഹായം തേടി.
+Dialogue: 0,0:00:31.50,0:00:33.58,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഘടോൽക്കചനെ ഉടൻ തടയണം.
+Dialogue: 0,0:00:34.31,0:00:35.15,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}പക്ഷേ
+Dialogue: 0,0:00:35.40,0:00:38.98,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത്\Nവലിയൊരു നഷ്ടമായിരുന്നു.
+Dialogue: 0,0:00:39.62,0:00:41.54,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഇന്ദ്രൻ നൽകിയ വാസവീശക്തി
+Dialogue: 0,0:00:41.83,0:00:43.90,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഒരിക്കൽ മാത്രമേ\Nഉപയോഗിക്കാനാകൂ.
+Dialogue: 0,0:00:44.83,0:00:46.56,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}അർജുനനുവേണ്ടി സൂക്ഷിച്ച അത്,
+Dialogue: 0,0:00:46.92,0:00:47.64,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}കർണ്ണൻ
+Dialogue: 0,0:00:47.88,0:00:49.68,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഘടോൽക്കചനുനേരേ\Nപ്രയോഗിച്ചു.
+Dialogue: 0,0:00:50.46,0:00:51.58,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഘടോൽക്കചൻ വീണു.
+Dialogue: 0,0:00:52.38,0:00:54.82,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}പാണ്ഡവരുടെ പക്ഷത്ത്\Nവലിയൊരു ദുഃഖം.
+Dialogue: 0,0:00:55.66,0:00:57.76,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}കൃഷ്ണൻ മറ്റൊരു ഫലവും കണ്ടു:
+Dialogue: 0,0:00:58.56,0:01:01.88,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}അർജുനനെ കൊല്ലാൻ\Nകരുതിയ ശക്തി ഇനി ഇല്ല.
+Dialogue: 0,0:01:02.55,0:01:03.78,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ഒരാളുടെ നഷ്ടം
+Dialogue: 0,0:01:04.39,0:01:06.32,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}മറ്റൊരാളുടെ രക്ഷയായി.
+Dialogue: 0,0:01:06.94,0:01:07.68,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}പക്ഷേ
+Dialogue: 0,0:01:07.89,0:01:10.52,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}അതുകൊണ്ട് ആ\Nദുഃഖം ചെറുതാകുന്നില്ല.
+Dialogue: 0,0:01:11.07,0:01:12.04,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}അടുത്തത്,
+Dialogue: 0,0:01:12.62,0:01:15.88,Default,,0,0,0,,{\fad(150,120)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}ദ്രോണരെ ആയുധം\Nതാഴെയിടാൻ പ്രേരിപ്പിച്ച വാർത്ത.

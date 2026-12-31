@@ -1,23 +1,30 @@
-# S02E05 — Malayalam publishing and cover draft
+# S02E05 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 അർജുനനെ തോൽപ്പിച്ച ആ വേട്ടക്കാരൻ ആര്?
 
-## Alternate title
+## Suggested multipart release titles
 
-കിരാതാർജുനീയം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E05-A**: കിരാതാർജുനീയം — ഭാഗം A: വനവാസത്തിലെ ആശങ്കയും ഇന്ദ്രകീലത്തിലെ തപസ്സും
+- **S02E05-B**: കിരാതാർജുനീയം — ഭാഗം B: മൂകന്റെ ആക്രമണവും ഒരുപോലെ പതിച്ച രണ്ട് അമ്പുകളും
+- **S02E05-C**: കിരാതാർജുനീയം — ഭാഗം C: വില്ലൊടിഞ്ഞ പോരാട്ടവും തകർന്ന അഹങ്കാരവും
+- **S02E05-D**: കിരാതാർജുനീയം — ഭാഗം D: കൈവന്ന പാശുപതവും നിയന്ത്രണത്തിന്റെ മുന്നറിയിപ്പും
 
 ## Copyable description
 
 ```text
-അർജുനന്റെ അമ്പിന് മുന്നിൽ പലരും വീണിട്ടുണ്ട്. പക്ഷേ കാട്ടിൽ കണ്ട ഒരു വേട്ടക്കാരനെ തോൽപ്പിക്കാൻ അവനു കഴിഞ്ഞില്ല. ആ വേട്ടക്കാരൻ സാധാരണ മനുഷ്യനായിരുന്നില്ല.
+അർജുനനെ തോൽപ്പിച്ച ആ വേട്ടക്കാരൻ ആര്? — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-വേട്ടക്കാരന്റെ രൂപത്തിൽ വന്നത് ശിവനായിരുന്നു. പരീക്ഷയിൽ പ്രസന്നനായ ശിവൻ അർജുനന് പാശുപതാസ്ത്രം നൽകി. ശക്തിയോടൊപ്പം അതിന്റെ ഉപയോഗത്തിലെ ഉത്തരവാദിത്തവും വന്നു.
+ചൂതാട്ടത്തിലെ കടുത്ത തോൽവിക്കും അപമാനത്തിനും പിന്നാലെ പാണ്ഡവർ കൊടുംകാട്ടിൽ വനവാസത്തിലായിരുന്നു. രാത്രിയിൽ ആളിക്കത്തുന്ന ചെറിയ തീകുണ്ഡത്തിന് ചുറ്റും ഇരിക്കുമ്പോൾ അവരുടെ ഉള്ളിൽ പറയാത്ത ഒരു ഭാരവും വേവലാതിയും തിരയടിക്കുകയായിരുന്നു. പതിമൂന്നു വർഷത്തെ ഈ കാത്തിരിപ്പ് കഴിഞ്ഞു മടങ്ങിയെത്തുമ്പോൾ, എതിർപക്ഷത്ത് കാവൽനിൽക്കുന്നത് ഭീഷ്മരുടെയും ദ്രോണരുടെയും കർണന്റെയും അജയ്യമായ വില്ലുകളാണ്. കേവലം മനുഷ്യശക്തിയും ധൈര്യവും കൊണ്ട് മാത്രം ആ മഹായുദ്ധം ജയിക്കാനാകുമോ? ആശ്രമം സന്ദർശിച്ച വ്യാസമഹർഷി നൽകിയ ജ്ഞാനപൂർണമായ നിർദേശപ്രകാരം യുധിഷ്ഠിരൻ തന്റെ പ്രിയപ്പെട്ട അനുജനായ അർജുനന്റെ തോളിൽ കൈവച്ചു; ദിവ്യാസ്ത്രങ്ങൾ നേടാനായി വടക്കൻ മലനിരകളിലേക്ക് പോകാൻ അനുവാദം നൽകി.
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+സഹോദരന്മാരുടെ ഭാവിയും ദ്രൗപതിയുടെ നീതിയും തോളിലേറ്റിയാണ് അർജുനൻ കണ്ണീരോടെ യാത്ര തിരിച്ചത്. ഒഴുകുന്ന മലയരുവികളും കൊടുംകാടും കടന്ന് ഇന്ദ്രകീലപർവതത്തിലെ മഞ്ഞുമൂടിയ ഉയരങ്ങളിലെത്തിയ അവനെ, ഇന്ദ്രന്റെ നിർദേശവും ആത്യന്തികമായി ശിവനിലേക്കാണ് നയിച്ചത്. ഹസ്തിനപുരിയിലെ പ്രശസ്തനായ രാജകുമാരൻ തന്റെ പട്ടുവസ്ത്രങ്ങളും അഹങ്കാരവും മാറ്റിവച്ചു. സ്വന്തം കൈകൊണ്ട് നനഞ്ഞ മണ്ണിൽ തീർത്ത ഒരു ചെറിയ ശിവലിംഗത്തിന് മുന്നിൽ, തണുത്ത കാറ്റും കടുത്ത മഴയും മഞ്ഞുവീഴ്ചയും സഹിച്ചുകൊണ്ട് അവൻ ദീർഘവും ഏകാഗ്രവുമായ തപസ്സ് തുടങ്ങി.
+
+ആ കാട്ടിൽ അർജുനൻ ഒറ്റയ്ക്കായിരുന്നു; എന്നാൽ അവന്റെ പ്രാർത്ഥനകൾ സ്വന്തം പേരിനോ പ്രശസ്തിക്കോ വേണ്ടിയായിരുന്നില്ല. മഹാഭാരതത്തിലെ വനപർവത്തിൽ കാണുന്ന ഈ കിരാതകഥയുടെ തുടക്കം കേവലം ഒരു യോദ്ധാവിന്റെ സാഹസമല്ല; മടങ്ങിവരാൻ കാത്തിരിക്കുന്ന സ്വന്തം കുടുംബത്തെ കാക്കാനുള്ള നിശ്ശബ്ദമായ ഉത്തരവാദിത്തത്തിന്റെയും കരുണയുടെയും യാത്രയാണ്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-കിരാതാർജുനീയം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കിരാതാർജുനീയം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വേട്ടക്കാരന്റെ രഹസ്യം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Arjuna and a composed hunter face each other over two crossed arrows; Shiva’s identity hinted by distant crescent-shaped light, not visible to Arjuna. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E05 (കിരാതാർജുനീയം). Arjuna and a composed hunter face each other over two crossed arrows; Shiva’s identity hinted by distant crescent-shaped light, not visible to Arjuna. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-05/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-05/PUBLISHING.md).

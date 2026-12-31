@@ -30,3 +30,7 @@ Do not put this on Abhimanyu’s death night. One Shakti only, consumed at use. 
 ## Lock record
 
 Edition/version chosen: provisional above. Exact verses checked: see actual checking level, otherwise pending. Reviewer/date: pending. Approved script version: none. Researcher must update this record before production lock.
+
+## Audio handoff passage check
+
+Read Ganguli's Drona Parva [Section CLXXIX](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc493167.html) and [Section CLXXX](https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc493168.html). The first passage supports the terrified Kaurava warriors urging Karna to use the reserved dart, its use against Ghatotkacha and his death. The second supports the Pandavas' grief and Krishna's recognition that Arjuna is safer after the weapon is spent. The appeal is attributed to the Kaurava warriors in the audio handoff, avoiding an unverified personal request by Duryodhana at that exact moment. The grief/strategic-consequence wording is a condensed original adaptation, not a quotation or a full portrayal of Krishna's reaction. Actual audio duration and performance remain pending.

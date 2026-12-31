@@ -1,18 +1,17 @@
-# S04E09 — six-scene shot board
+# S04E09 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 48s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~316s (5.3 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E09-SH01 | 0–8s | Close / 65mm equivalent | CH-130, CH-135 | Hanuman at the southern cliff edge; search party small behind him. |
-| S04E09-SH02 | 8–16s | Wide / 28mm equivalent | CH-135, CH-130 | Jambavan gestures encouragingly, then a separate wide leap keyframe. |
-| S04E09-SH03 | 16–23s | Medium / 40mm equivalent | CH-130, CH-152 | Mainaka rises as a rocky island; Hanuman acknowledges without landing in a hostile stance. |
-| S04E09-SH04 | 23–32s | Medium close / 50mm equivalent | CH-130, CH-151, CH-150 | Two separate panels/shots: Surasa’s test, then ocean shadow trap; never combine the beings. |
-| S04E09-SH05 | 32–40s | Close reaction / 65mm equivalent | CH-130 | Small Hanuman at a high Lanka wall, skyline ahead, no giant body now. |
-| S04E09-SH06 | 40–48s | Closing wide / 35mm equivalent | CH-130 | Moonlit Lanka grove beyond wall; ring secured with Hanuman, not already handed over. |
+| S04E09-A | 0–76s (est.) | 148w | സ്വയംപ്രഭയുടെ ഗുഹയും സമ്പാതിയുടെ വാക്കുകളും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E09-B | 76–161s (est.) | 166w | ജാംബവാന്റെ പ്രേരണയും കടൽച്ചാട്ടവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E09-C | 161–234s (est.) | 141w | രാത്രിയിലെ ലങ്കയും ലങ്കിനിയുടെ തോൽവിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E09-D | 234–316s (est.) | 158w | മണ്ഡോദരിയെ കണ്ട തെറ്റും അശോകവനത്തിലെ സീതയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-09/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-09/SHOT_LIST.md).

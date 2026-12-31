@@ -1,61 +1,77 @@
-# S02E08 — AI Studio audio copy sheet
+# S02E08 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-ജലന്ധരന്റെ തോൽവി ഒരു യുദ്ധത്തിന്റെ അവസാനം മാത്രമായിരുന്നില്ല. അതിനുപിന്നിൽ വൃന്ദയുടെ തകർന്ന വിശ്വാസവുമുണ്ടായിരുന്നു. ശിവപുരാണത്തിലെ ഈ കഥയ്ക്ക് വേദനയുള്ള ഒരു മറുവശമുണ്ട്.
+### S02E08-A — അഗ്നിയിൽനിന്ന് ഉദിച്ച കടൽമകനും വൃന്ദയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സമുദ്രവുമായി ബന്ധപ്പെട്ട ജന്മകഥയുള്ള ജലന്ധരൻ അതിശക്തനായ അസുരരാജാവായി. ദേവന്മാരോട് യുദ്ധം ചെയ്തു. ഒടുവിൽ ശിവനുമായുള്ള ഏറ്റുമുട്ടലിലേക്കും അവന്റെ അധികാരമോഹം നീണ്ടു.
+<storytelling> ശിവപുരാണത്തിലെ ഈ ഗൗരവമേറിയ കഥയുടെ തുടക്കം പ്രപഞ്ചം വിറപ്പിച്ച ഒരു അഗ്നിസ്ഫുലിംഗത്തിലാണ്. ഒരിക്കൽ ശിവനിൽനിന്ന് ഉയർന്ന ഉഗ്രമായ കോപാഗ്നി, പ്രപഞ്ചത്തെ ദഹിപ്പിക്കാതിരിക്കാൻ ആഴമേറിയ സമുദ്രത്തിലേക്ക് വീണു. <reverent> ഗംഗയുടെ ശുദ്ധമായ ഒഴുക്കും കടലിന്റെ ഉപ്പുതിരകളും ചേരുന്ന പുണ്യസംഗമത്തിൽവച്ച് ആ അഗ്നി തണുത്ത് തേജസ്സാർന്ന ഒരു ശിശുവായി മാറി! ആ കുഞ്ഞിന്റെ കരച്ചിൽ ദിക്കുകളാകെ മുഴങ്ങിയപ്പോൾ ബ്രഹ്മാവ് പ്രത്യക്ഷപ്പെട്ട് അവന് ജലന്ധരൻ എന്നു പേരിട്ടു. സമുദ്രദേവൻ അവനെ സ്വന്തം മകനെപ്പോലെ സ്നേഹിച്ചുവളർത്തി; പിന്നീട് അസുരലോകത്തിന്റെ ബുദ്ധിമാനായ ഗുരു ശുക്രാചാര്യരുടെ ശിക്ഷണത്തിൽ ജലന്ധരൻ അസാധാരണബലമുള്ള ഒരു അസുരരാജാവായി വളർന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഭാര്യയായ വൃന്ദയുടെ നിഷ്ഠയും ഭക്തിയും അവന്റെ സംരക്ഷണവുമായി കഥ ബന്ധിപ്പിക്കുന്നു. ആ സംരക്ഷണം തകർക്കാൻ വിഷ്ണു വഞ്ചനയുടെ വഴി സ്വീകരിച്ചു.
+<warm> ആ പ്രതാപത്തിന്റെ നടുവിൽ ശാന്തവും തെളിഞ്ഞതുമായ ഒരു വെളിച്ചമായിരുന്നു അവന്റെ ഭാര്യ വൃന്ദ. കാലനേമി എന്ന അസുരന്റെ മകളായ വൃന്ദ, വിഷ്ണുഭക്തയും നിഷ്കളങ്കയും ഭർത്താവിനോട് അളവറ്റ വിശ്വാസവും സ്നേഹവുമുള്ളവളുമായിരുന്നു. അവളുടെ നിത്യപ്രാർത്ഥനകളും ഹൃദയത്തിലെ കളങ്കമില്ലാത്ത നിഷ്ഠയുമായിരുന്നു ജലന്ധരന്റെ കൊട്ടാരത്തിനകത്തെ ഏറ്റവും വലിയ ആത്മീയകരുത്ത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ജലന്ധരന്റെ രൂപത്തിൽ വന്നത് സ്വന്തം ഭർത്താവല്ലെന്ന് വൃന്ദ തിരിച്ചറിഞ്ഞു. അവളുടെ വിശ്വാസം തകർക്കപ്പെട്ടിരുന്നു. വഞ്ചന മനസ്സിലായപ്പോൾ അവൾ വിഷ്ണുവിനെ ശപിച്ചു.
+<storytelling> എന്നാൽ കൊട്ടാരത്തിലെ അധികാരചർച്ചകളിൽ പഴയൊരു മുറിവ് വീണ്ടും തുറന്നു: ക്ഷീരസമുദ്രം കടഞ്ഞെടുത്തപ്പോൾ ലക്ഷ്മീദേവിയെയും വിലയേറിയ രത്നങ്ങളെയും ദേവന്മാർ സ്വന്തമാക്കിയല്ലോ! <tense> സമുദ്രദേവന്റെ മകനായതിനാൽ തനിക്ക് ലക്ഷ്മിയോട് സഹോദരബന്ധമുണ്ടെന്നും, സമുദ്രത്തിന്റെ സ്വത്തുക്കളിൽ അസുരന്മാർക്കും അവകാശമുണ്ടെന്നും ജലന്ധരൻ വാദിച്ചു. ദൂതന്മാർ കയറിയിറങ്ങിയ ആ പഴയ അമൃതത്തർക്കത്തിന്റെ കനൽ, അധികം വൈകാതെ ഒരു വലിയ യുദ്ധമായി ആളിക്കത്തി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-യുദ്ധഭൂമിയിൽ ശിവൻ ജലന്ധരനെ വധിച്ചു. ദേവന്മാർക്ക് ആശ്വാസമായ ആ അവസാനം, വൃന്ദയുടെ അനുഭവത്തെ ഇല്ലാതാക്കുന്നില്ല. ഒരേ സംഭവത്തിന് വ്യത്യസ്ത വേദനകളുണ്ട്.
+### S02E08-B — അമൃതത്തർക്കവും നീണ്ടുനിന്ന കൈലാസയുദ്ധവും
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ശക്തിയും ഭക്തിയും ഉത്തരവാദിത്തവും ചോദ്യം ചെയ്ത ശിവകഥകൾ ഇവിടെ അവസാനിക്കുന്നു. അടുത്ത സീസണിൽ ഗോകുലത്തിലേക്ക് പോകാം. കുഞ്ഞുകൃഷ്ണനെ തേടിയെത്തുന്ന പൂതനയോടൊപ്പം.
+<tense> അധികം വൈകാതെ ജലന്ധരന്റെ മഹാസൈന്യം ദേവലോകത്തേക്ക് ഇരച്ചുകയറി. കടലിന്റെ ഇരമ്പംപോലെ പാഞ്ഞെത്തിയ അസുരയോദ്ധാക്കൾക്ക് മുന്നിൽ ഇന്ദ്രനും ദേവന്മാരും ഓരോന്നായി തോറ്റുപിന്മാറി; സ്വർഗത്തിലെ മനോഹരമായ കൊട്ടാരങ്ങളും സിംഹാസനങ്ങളും അസുരരാജാവിന്റെ കാൽക്കൽ വീണു. <solemn> പക്ഷേ ജലന്ധരന്റെ അഹങ്കാരം ഒരു വിജയത്തിലും അടങ്ങിയില്ല. ഒടുവിൽ അവൻ കൈലാസത്തിലേക്ക് തന്നെ ദൂതനെ അയച്ച് സാക്ഷാൽ ശിവനെ യുദ്ധത്തിന് വെല്ലുവിളിച്ചു; തന്നെപ്പോലും സൃഷ്ടിച്ച അതേ അഗ്നിയുടെ ഉറവിടത്തോടായിരുന്നു അവന്റെ ധിക്കാരിയായ പോരാട്ടം!
 
+<tense> ആകാശവും ഭൂമിയും വിറച്ചുകൊണ്ട് ശിവന്റെ ഗണങ്ങളും ജലന്ധരന്റെ സേനയും ഏറ്റുമുട്ടി. ആയുധങ്ങളുടെ ശബ്ദവും പൊടിയും യുദ്ധക്കളത്തെ മുഴുവൻ മൂടി. ഒരു വശത്ത് ശുക്രാചാര്യർ തന്റെ പുനരുജ്ജീവനവിദ്യയിലൂടെ വീണുപോയ അസുരയോദ്ധാക്കളെ വീണ്ടും എഴുന്നേൽപ്പിച്ച് യുദ്ധം നീട്ടി; <softly> മറുവശത്ത്, യുദ്ധഭൂമിയിൽനിന്ന് അകലെ ശാന്തമായ കൊട്ടാരമുറ്റത്ത് വിളക്കുതെളിച്ച് പ്രാർത്ഥിച്ചിരുന്ന വൃന്ദയുടെ അചഞ്ചലമായ വിശ്വാസം ജലന്ധരന് അദൃശ്യമായ ഒരു കവചമായി നിന്നു.
+
+<pause> ദിവസങ്ങൾ ആഴ്ചകളായി; എത്ര ഉഗ്രമായ ആയുധം തൊടുത്തിട്ടും ജലന്ധരൻ വീഴുന്നില്ല! നീണ്ട പോരാട്ടത്തിന്റെ ക്ഷീണവും ഭീതിയും ദേവന്മാരെ വിഴുങ്ങിയപ്പോൾ, നേരിട്ടുള്ള യുദ്ധത്തിലൂടെ മാത്രം ഈ പോരാട്ടം അവസാനിക്കില്ലെന്ന ഗൗരവമേറിയ ചിന്ത വിഷ്ണുവിന്റെ മനസ്സിലുയർന്നു. എന്നാൽ ആ തീരുമാനത്തിന് നൽകേണ്ടിവന്ന ധാർമികവില അളവറ്റതായിരുന്നു.
+
+### S02E08-C — വഞ്ചനയുടെ നിഴലും തകർന്ന വിശ്വാസവും
+
+<whispering> ഇവിടെവച്ച് കഥ, യുദ്ധപ്പെരുമ്പറകളിൽനിന്ന് വേറിട്ട്, നിശ്ശബ്ദമായ വൃന്ദയുടെ കൊട്ടാരമുറ്റത്തേക്ക് കടന്നു. പുറത്ത് അകലെയുള്ള മലനിരകളിൽ ആയുധങ്ങൾ മുഴങ്ങുകയും പൊടിപടലങ്ങൾ ഉയരുകയും ചെയ്യുമ്പോൾ, അകത്ത് ഒരു ചെറിയ എണ്ണവിളക്കിനരികിൽ വൃന്ദ തന്റെ ഭർത്താവിന്റെ സുരക്ഷയ്ക്കായി പ്രാർത്ഥിക്കുകയായിരുന്നു. <solemn> ജലന്ധരന്റെ സംരക്ഷണകവചം തകർക്കാനായി വിഷ്ണു തിരഞ്ഞെടുത്ത വഴി യുദ്ധക്കളത്തിലായിരുന്നില്ല; അത് ഒരു പെണ്ണിന്റെ നിഷ്കളങ്കമായ വിശ്വാസത്തെ ലക്ഷ്യമിട്ട വഞ്ചനയായിരുന്നു. ജലന്ധരന്റെ അതേ മുഖവും ശബ്ദവും പുഞ്ചിരിയും ധരിച്ചുകൊണ്ട് വിഷ്ണു ആ ശാന്തമായ മുറ്റത്തേക്ക് കടന്നുചെന്നു.
+
+<softly> യുദ്ധത്തിലെ തന്ത്രമെന്ന പേരിൽ ആ രംഗത്തിന്റെ വേദന ആർക്കും കുറച്ചുകാണാനാവില്ല; അത് അഗാധമായ ഗൗരവത്തോടും സങ്കടത്തോടുംകൂടിത്തന്നെ കേൾക്കേണ്ട നിമിഷമാണ്. വൃന്ദ തന്റെ കൈകൾ നീട്ടി ആദരവോടും പ്രേമത്തോടുംകൂടി സ്വീകരിച്ചത് യുദ്ധത്തിൽനിന്ന് മടങ്ങിയെത്തിയ സ്വന്തം ഭർത്താവെന്ന വിശ്വാസത്തിലായിരുന്നു. മറ്റൊരു രൂപം ചതിയിലൂടെ ആ വിശ്വാസത്തിലേക്ക് കയറിയത് അവളുടെ സമ്മതത്തെയും ആത്മാഭിമാനത്തെയും മുറിച്ചുകളഞ്ഞ തികഞ്ഞ വിശ്വാസലംഘനമായിരുന്നു.
+
+<pause> എന്നാൽ അധികം വൈകാതെ ആ വ്യാജരൂപത്തിന്റെ തിരശ്ശീല പൊളിഞ്ഞുവീണു. <tense> വിളക്കിന്റെ മങ്ങിയ വെളിച്ചത്തിൽ മുന്നിൽ നിൽക്കുന്നത് തന്റെ പ്രിയപ്പെട്ട ഭർത്താവല്ല, താൻ ഹൃദയപൂർവം ആരാധിച്ചിരുന്ന വിഷ്ണുതന്നെയാണെന്ന് തിരിച്ചറിഞ്ഞ ആ നിമിഷം വൃന്ദയുടെ ശ്വാസം നിലച്ചുപോയി. ആ ഞെട്ടൽ വേദനയായി, പിന്നീട് ആത്മാഭിമാനമുള്ള ഒരു സ്ത്രീയുടെ അടക്കാനാവാത്ത കോപമായി ഉയർന്നു!
+
+### S02E08-D — വൃന്ദയുടെ ശാപവും വിജയത്തിന്റെ മറുവശവും
+
+<solemn> തകർന്ന ഹൃദയത്തോടും എന്നാൽ ഒട്ടും താഴാത്ത അന്തസ്സോടുംകൂടി വൃന്ദ വിഷ്ണുവിന് നേരെ വിരൽചൂണ്ടി ശപിച്ചു: ചതിയിലൂടെ എന്നെ എന്റെ ഭർത്താവിൽനിന്ന് അകറ്റിയ നിങ്ങൾക്കും ഒരുനാൾ മനുഷ്യനായി പിറക്കുമ്പോൾ, പ്രിയപ്പെട്ട ഭാര്യയുമായുള്ള കഠിനമായ വേർപാടിന്റെ വേദന അനുഭവിക്കേണ്ടിവരും; കാട്ടിൽ അലഞ്ഞ് മറ്റുള്ളവരുടെ സഹായം തേടേണ്ടിവരും! <reflective> ഈ ശൈവകഥാശാഖയിലെ ആ ശാപം പിൽക്കാലത്തെ രാമസീതാവിയോഗവുമായി പല വ്യാഖ്യാതാക്കളും ചേർത്തുപറയാറുണ്ട്. മറ്റു ചില ഭക്തിപാരമ്പര്യങ്ങളിൽ തുളസിയുടെ ഉത്ഭവവുമായി ചേർന്ന് ശംഖചൂഡന്റെ കഥയും കേൾക്കാറുണ്ടെങ്കിലും, ഇവിടെ നാം കണ്ടത് വൃന്ദയുടെ സ്വന്തം വേദനയും ചരിത്രവും നിറഞ്ഞ ശിവപുരാണരൂപമാണ്.
+
+<tense> അകലെ യുദ്ധഭൂമിയിൽ, ആ അദൃശ്യകവചം പൊളിഞ്ഞ നിമിഷം ശിവൻ തീജ്വാല പോലുള്ള തന്റെ ദിവ്യചക്രം ഉയർത്തി വിട്ടു. അതോടെ ജലന്ധരന്റെ ആയുസ്സും അഹങ്കാരഭരണവും അവസാനിച്ചു. <softly> സ്വർഗത്തിൽ ദേവന്മാർ ആശ്വാസത്തിന്റെ ശംഖുകൾ മുഴക്കി; ആകാശം തെളിഞ്ഞ് കാർമേഘങ്ങൾ നീങ്ങി. പക്ഷേ അതേ നിമിഷത്തിൽ, കൊട്ടാരത്തിന്റെ ശൂന്യമായ മുറ്റത്ത് വൃന്ദയുടെ കണ്ണുനീരിന് ആരും സാക്ഷിയില്ലായിരുന്നു.
+
+<reflective> ഒരേ സംഭവത്തിന് രണ്ടു സത്യങ്ങളുണ്ടെന്ന ഓർമപ്പെടുത്തലോടെയാണ് ഈ രണ്ടാം സീസൺ അവസാനിക്കുന്നത്: ജയിച്ചവരുടെ ആശ്വാസത്തിനൊപ്പം വിശ്വാസം തകർന്നവളുടെ വേദനയും ഇവിടെ നിൽക്കുന്നു. <warm> ഭക്തിയും ശക്തിയും അഹങ്കാരവും ധാർമികവിലയും ചോദ്യംചെയ്ത ഈ ശിവകഥകൾക്ക് നന്ദി. അടുത്ത സീസണിൽ നമുക്ക് ഗോകുലത്തിലെ പുലർവെളിച്ചത്തിലേക്ക് നടക്കാം — പുഞ്ചിരിക്കുന്ന കുഞ്ഞുകൃഷ്ണനെ തേടി ഇരുട്ടിലൂടെ എത്തുന്ന പൂതനയുടെ കഥയോടൊപ്പം.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ജലന്ധരൻ — Jalandhara; test the name in the actual sentence, not in isolation.
-- വൃന്ദ — Vrinda; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- സമുദ്രദേവൻ — Samudra Deva; test the name in the actual sentence, not in isolation.
+- ജലന്ധരൻ — Jalandhara; audition inside the sentence.
+- വൃന്ദ — Vrinda; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- സമുദ്രദേവൻ — Samudra Deva; audition inside the sentence.
+- Shukracharya (ശുക്രാചാര്യർ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S02E08-SH01 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S02E08-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S02E08-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E08-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E08-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E08-SH06 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S02E08-A | അഗ്നിയിൽനിന്ന് ഉദിച്ച കടൽമകനും വൃന്ദയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 55–75s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E08-B | അമൃതത്തർക്കവും നീണ്ടുനിന്ന കൈലാസയുദ്ധവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 51–69s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E08-C | വഞ്ചനയുടെ നിഴലും തകർന്ന വിശ്വാസവും | അല്പം താഴ്ന്ന, അടക്കിപ്പിടിച്ച രഹസ്യസ്വരത്തിൽ; വ്യക്തമായ ഉച്ചാരണത്തോടെ. | 54–73s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E08-D | വൃന്ദയുടെ ശാപവും വിജയത്തിന്റെ മറുവശവും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 57–78s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 91 (whitespace heuristic). Planning speech range: 39–52 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **500** (up from 91 in v0.1). Provisional speech range: **217–295s** (3.6–4.9 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

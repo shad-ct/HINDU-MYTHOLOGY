@@ -1,60 +1,76 @@
-# S05E03 — AI Studio audio copy sheet
+# S05E03 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-രക്തബീജനെ പരിക്കേൽപ്പിക്കുന്നതുതന്നെ പുതിയ അപകടമായി. നിലത്തുവീഴുന്ന രക്തത്തിൽനിന്ന് കൂടുതൽ അസുരന്മാർ ഉണ്ടാകുന്നു. കൂടുതൽ ആക്രമണം മാത്രം ഇവിടെ പരിഹാരമായിരുന്നില്ല.
+### S05E03-A — രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദേവീമാഹാത്മ്യത്തിലെ യുദ്ധത്തിൽ ദേവിയും മാതൃകാശക്തികളും അവനെ നേരിട്ടു. പക്ഷേ പുതിയ രൂപങ്ങൾ വളർന്നുകൊണ്ടിരുന്നു. ശത്രുവിന്റെ ബലം മനസ്സിലാക്കേണ്ടിവന്നു.
+<storytelling> മൂന്നാം ചരിത്രത്തിലെ ഉഗ്രമായ ആ യുദ്ധരംഗത്തേക്ക് നമ്മളിപ്പോൾ കടക്കുകയാണ്. അസുരരാജാക്കന്മാരായ ശുംഭനും നിശുംഭനും സ്വർഗ്ഗലോകം കീഴടക്കി ദേവന്മാരുടെ അധികാരവും യജ്ഞഭാഗവും തട്ടിയെടുത്തിരുന്നു. സഹായം തേടിയ ദേവന്മാരുടെ ആർദ്രമായ പ്രാർത്ഥന കേട്ട് അംബികയായ ചണ്ഡിക ഹിമാലയച്ചരിവിൽ പ്രത്യക്ഷപ്പെട്ടു. അസുരസഭയുടെ ദൂതനായ സുഗ്രീവൻ — രാമായണത്തിലെ വാനരരാജാവല്ല, ആ പേരുള്ള മറ്റൊരു അസുരദൂതൻ — ദേവിയെ സ്വന്തമാക്കണമെന്ന ശുംഭന്റെ ധിക്കാരം നിറഞ്ഞ ആവശ്യം കൊണ്ടുവന്നുകഴിഞ്ഞിരുന്നു. <pause> ആ അപമാനം ദേവി ശാന്തമായി തള്ളിക്കളഞ്ഞതോടെ, കോപിച്ച് പാഞ്ഞടുത്ത ധൂമ്രലോചനൻ ഒരൊറ്റ ഹൂംകാരത്തിൽ ചാമ്പലായി. പിന്നാലെ വലിയ സൈന്യവുമായി എത്തിയ ചണ്ഡനും മുണ്ഡനും യുദ്ധക്കളത്തിൽ വീണുകഴിഞ്ഞിരുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ചണ്ഡിക കാളിയോട് പുതിയ മാർഗം നിർദേശിച്ചു. രക്തം നിലത്തെത്താതിരിക്കാൻ തടയണം. അപ്പോഴാണ് പുനരുത്പത്തിയുടെ ചക്രം നിർത്താനാകുക.
+<tense> അതോടെയാണ് ക്രുദ്ധനായ ശുംഭൻ തന്റെ ഏറ്റവും കരുത്തുറ്റ സൈന്യവ്യൂഹത്തെ മുഴുവൻ ഹിമാലയത്തിലേക്ക് ഇറക്കിയത്. ആ ഭയങ്കരമായ അസുരപടയെ നേരിടാൻ ചണ്ഡികയോടൊപ്പം ദേവന്മാരുടെതന്നെ അന്തർശക്തികളായ മാതൃകകളും യുദ്ധക്കളത്തിലേക്ക് എത്തി! ഹംസത്തിൽ ബ്രാഹ്മണി, കാളപ്പുറത്ത് ത്രിശൂലധാരിയായ മാഹേശ്വരി, മയിൽവാഹനത്തിൽ കൗമാരി, ഗരുഡനിൽ ചക്രധാരിയായ വൈഷ്ണവി, വരാഹരൂപിണിയായ വാരാഹി, സിംഹമുഖിയായ നരസിംഹി, വജ്രമേന്തിയ ഇന്ദ്രാണി! <reverent> ഓരോ മാതൃകയും തന്റെ സ്വന്തം പ്രഭാവത്തോടെയും ആയുധത്തോടെയും എട്ട് ദിക്കുകളും പ്രകാശിപ്പിച്ച് നിന്നു; ആ സ്വർഗ്ഗീയദൃശ്യം കണ്ടുതന്നെ അസുരഭടന്മാർ ഭയത്തോടെ പിന്തിരിഞ്ഞോടി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-കാളി ആ ദൗത്യം ഏറ്റെടുത്തു. രക്തം ഭൂമിയിലെത്തുന്ന വഴി തടഞ്ഞു എന്നാണ് വിവരണം. അതോടെ ഓരോ പ്രഹരവും പുതിയ ശത്രുക്കളെ സൃഷ്ടിക്കുന്ന അവസ്ഥ അവസാനിച്ചു.
+<storytelling> എന്നാൽ ആ തകർന്ന പടയ്ക്കിടയിലൂടെ, പൊടിപടലങ്ങളെ കീറിമുറിച്ച്, അതുവരെ ആരും കണ്ടിട്ടില്ലാത്ത ഒരു ഭീമൻ ശത്രു കനത്ത ചുവടുകളോടെ മുന്നോട്ടുവന്നു. അയാളുടെ കവചം ഇരുണ്ട ചുവപ്പ് നിറത്തിൽ തിളങ്ങി; കണ്ണുകളിൽ നിഷ്ഠുരമായ ആത്മവിശ്വാസം എരിഞ്ഞു. <whispering> അവന്റെ പേര് രക്തബീജൻ! അവന്റെ ശരീരത്തിന് ചുറ്റും കടുത്ത ചുവന്ന തേജസ്സിന്റെ ഒരു വലയം തിളങ്ങുന്നുണ്ടായിരുന്നു.
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-രക്തബീജൻ ഒടുവിൽ വീണു. ജയത്തിന് ശക്തി മാത്രം പോരായിരുന്നു; പ്രശ്നം എങ്ങനെ വളരുന്നു എന്ന് തിരിച്ചറിഞ്ഞ തന്ത്രവും ആവശ്യമായി.
+<solemn> ഒരു വിചിത്രമായ വരം കാരണം, അവൻ സാധാരണ ഒരു യോദ്ധാവിനെക്കാൾ പതിൻമടങ്ങ് അപകടകാരിയായിരുന്നു. അവൻ ചിരിച്ചുകൊണ്ട് ആയുധമുയർത്തിയപ്പോൾ ദേവന്മാരുടെ ശ്വാസം നിലച്ചു; കാരണം ആ രഹസ്യം ഇനി രണഭൂമിയെ മുഴുവൻ പിടിച്ചുകുലുക്കാൻ പോവുകയായിരുന്നു. <softly> അതുവരെ വിജയത്തിന്റെ ആത്മവിശ്വാസത്തിൽ നിന്നിരുന്ന മാതൃകകളുടെ മുഖത്തും ആദ്യമായി ഗൗരവത്തിന്റെ നിഴൽ വീണു; കാറ്റിൽ പൊടിയുടെ ചുവന്ന തിരകൾ ഉയർന്ന്, വരാനിരിക്കുന്ന ഭയങ്കരപരീക്ഷണത്തിന്റെ സൂചന ആകാശത്ത് എഴുതിച്ചേർത്തു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ സംഭവത്തിന്റെ വലിയ യുദ്ധപശ്ചാത്തലത്തിലേക്ക് ഇനി പോകാം. അടുത്തത്, ദേവിയെ കീഴടക്കാമെന്ന് കരുതിയ ശുംഭനും നിശുംഭനും.
+### S05E03-B — ഓരോ തുള്ളിയിലും മുളയ്ക്കുന്ന പ്രതികൾ
 
+<tense> രക്തബീജന് ലഭിച്ചിരുന്ന വരം ലളിതവും എന്നാൽ ഭീകരവുമായിരുന്നു: അവന്റെ ശരീരത്തിൽനിന്ന് ഒരൊറ്റ തുള്ളി രക്തം ഭൂമിയിൽ വീണാൽ, ആ തുള്ളിയിൽനിന്ന് അവനോളം തന്നെ വലുപ്പവും കരുത്തും ആയുധങ്ങളുമുള്ള മറ്റൊരു രക്തബീജൻ ഉയർന്നുവരും! <pause> ആ രഹസ്യം തിരിച്ചറിയുന്നതിന് മുമ്പ്, വൈഷ്ണവി തന്റെ ചക്രത്താലും, ഇന്ദ്രാണി വജ്രത്താലും, മാഹേശ്വരി ശൂലത്താലും, ബ്രാഹ്മണി മന്ത്രജലത്താലും അവനെ പ്രഹരിച്ചപ്പോൾ രണഭൂമിയിലുണ്ടായത് അത്ഭുതകരമായ ഒരു ദുരന്തമായിരുന്നു!
+
+<tense> ചോരയല്ല, ആകാശത്തുകൂടി ചിതറിവീണ ഓരോ ചുവന്ന പ്രകാശകണവും മണ്ണുതൊട്ട നിമിഷംതന്നെ ഒരു പുതിയ നിഴൽയോദ്ധാവായി എഴുന്നേറ്റു! പത്തിൽനിന്ന് നൂറായും, നൂറിൽനിന്ന് ആയിരമായും അവർ വർദ്ധിച്ചപ്പോൾ, അംബികയും മാതൃകകളും ചൊരിയുന്ന ആയുധങ്ങൾ തന്നെ ശത്രുവിന് സഹായമായി മാറി. <reflective> ഒരേ മുഖം, ഒരേ കവചം, ഒരേ കരുത്ത് — കണ്ണെത്താദൂരത്തോളം ആ നിഴലുകൾ പരന്നൊഴുകിയപ്പോൾ പർവതത്തിന്റെ താഴ്വര മുഴുവൻ ഇരുണ്ടുപോയി.
+
+<thoughtful> കൂടുതൽ കരുത്തോടെ അടിക്കുന്തോറും ശത്രു കൂടുതൽ പെരുകുന്ന ഈ വിചിത്രമായ മായക്കെണിക്ക് മുന്നിൽ, സാധാരണ യുദ്ധതന്ത്രവും ശുദ്ധമായ ആയുധബലവും പൂർണ്ണമായി പരാജയപ്പെട്ടു. ആകാശത്തുനിന്ന് ഈ ഭീകരദൃശ്യം കണ്ട ദേവന്മാർ ഭയത്തോടെ തരിച്ചിരുന്നു — ഇതിന് എന്താണ് പോംവഴി? ഓരോ ജയവും തോൽവിയായി മാറുന്ന ഈ ചക്രം ആരാണ് തകർക്കുക? വെറും ബലംകൊണ്ട് ജയിക്കാൻ കഴിയാത്ത ശത്രുവിനെ എങ്ങനെയാണ് നേരിടുക?
+
+<firm> ആ നിർണ്ണായകനിമിഷത്തിലാണ് ചണ്ഡിക ശാന്തവും തീക്ഷ്ണവുമായ ശബ്ദത്തിൽ തന്റെ അരികിൽ നിന്ന കാളിയോട് കൽപ്പിച്ചത്: ചാമുണ്ഡേ, ഇനി നിന്റെ മുഖം ആകാശത്തേക്ക് വിടർത്തൂ; ഇവന്റെ ശരീരത്തിൽനിന്ന് തെറിക്കുന്ന ഒരൊറ്റ തുള്ളിയും മണ്ണ് തൊടരുത്! മുളച്ചുവരുന്ന പ്രതികളെയും അപ്പോഴപ്പോൾത്തന്നെ ഇല്ലാതാക്കൂ. ശക്തി മാത്രം പോരാ, തന്ത്രം മാറ്റേണ്ട സമയമായി!
+
+<pause> ആ ഒരൊറ്റ നിർദേശത്തോടെ, അതുവരെ ഭയത്തിൽ ഉഴറിയ രണഭൂമിയിലെ കാറ്റു പോലും മാറാൻ തുടങ്ങി. ആയുധങ്ങളുടെ എണ്ണമല്ല, അപകടത്തിന്റെ വേരിൽ തൊടുന്ന ബുദ്ധിപരമായ കൃത്യതയാണ് ഇവിടെ വിജയത്തിന് വഴികാട്ടിയായത്. കാളിയുടെ കറുത്ത കണ്ണുകൾ തിളങ്ങി; ആ വലിയ യുദ്ധത്തിന് ഒരു പുതിയ മുഖം പിറക്കുകയായിരുന്നു; ദേവന്മാർ പ്രതീക്ഷയോടെ വീണ്ടും മുന്നോട്ട് നോക്കിനിന്നു.
+
+### S05E03-C — തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും
+
+<tense> ആ കല്പന കേട്ടതും കാളി തന്റെ ഉഗ്രരൂപത്തിൽ രണഭൂമി മുഴുവൻ വ്യാപിച്ചു. താഴെ പതിക്കാൻ തുടങ്ങിയ ഓരോ ചുവന്ന പ്രകാശകണവും മണ്ണ് തൊടുന്നതിനുമുമ്പേ, കൊടുങ്കാറ്റിനേക്കാൾ വേഗത്തിൽ അവൾ ആ വഴി തടഞ്ഞുനിർത്തി; ഉയർന്നുവരാൻ ശ്രമിച്ച ഓരോ പ്രതിച്ഛായയെയും ഭയങ്കരമായ കൃത്യതയോടെ അകറ്റി. <pause> ചണ്ഡികയുടെ ദിവ്യായുധങ്ങളും മാതൃകകളുടെ പ്രഹരങ്ങളും പിന്നെയും നിർത്താതെ തുടർന്നു — പക്ഷേ അത്ഭുതം! ഇനി ഒരൊറ്റ പുതിയ ശത്രുപോലും അവിടെ ജനിച്ചില്ല! ശത്രുക്കളുടെ ആ അനന്തമായ പ്രളയം പതിയെ ഒതുങ്ങിത്തുടങ്ങി; അജയ്യനാണെന്ന് അഹങ്കരിച്ചിരുന്ന രക്തബീജന്റെ രഹസ്യശക്തി തന്നെ കാളിയുടെ സൂക്ഷ്മമായ ഇടപെടലിൽ നിഷ്പ്രഭമായി.
+
+<solemn> നിമിഷങ്ങൾ കടന്നുപോയപ്പോൾ, ഇരുട്ടിലാഴ്ന്നിരുന്ന താഴ്വര വീണ്ടും തെളിഞ്ഞു; ആയുധങ്ങൾ തളർന്നു, ഒരൊറ്റ നിഴൽപോലും ബാക്കിയില്ലാതെ രക്തബീജന്റെ സ്വന്തം കരുത്തും തകർന്ന് അയാൾ നിലംപതിച്ചു. <reflective> പക്ഷേ ആ യുദ്ധം പൂർത്തിയായെന്ന് പറയാൻ കഴിയില്ല; കാരണം ഈ കളത്തിൽ ആയുധംമാത്രമല്ല ജയിച്ചത്, പ്രശ്നം എങ്ങനെയാണ് വളരുന്നത് എന്ന് തിരിച്ചറിഞ്ഞ ശാന്തമായ തന്ത്രം കൂടിയാണ്. ജീവിതത്തിൽ ചില പ്രശ്നങ്ങൾ അങ്ങനെയാണ് — കോപത്തോടെ അടിക്കുന്തോറും അവ പെരുകും; അവയുടെ വേര് തടയുന്ന വിവേകം വരുമ്പോഴാണ് അവ അവസാനിക്കുന്നത്.
+
+<storytelling> പുകപടലങ്ങൾക്കിടയിൽനിന്ന് മാറിപ്പോയ സൈന്യത്തിന് അപ്പുറം, കറുത്ത കൊടികളുയർത്തിയ രണ്ട് രാജകീയ രഥങ്ങൾ ഇപ്പോഴും അകലെ തെളിഞ്ഞുനിൽക്കുന്നുണ്ട് — അവരാണ് ഈ മുഴുവൻ യുദ്ധത്തിന്റെയും യഥാർത്ഥ ഉറവിടമായ ശുംഭനും നിശുംഭനും! <firm> സൈന്യത്തിന്റെ എണ്ണക്കളി ഇവിടെ അവസാനിച്ചു. ആരാണ് ശരിക്കും ഈ മാതൃകാശക്തികളുടെ ഉടമയെന്നും, ആരുടെ ബലത്തിലാണ് ദേവി പൊരുതുന്നതെന്നും ഉള്ള വലിയ ചോദ്യത്തിലേക്കാണ് ഇനി ഈ യുദ്ധം നീങ്ങുന്നത്; ഇരട്ടരാജാക്കന്മാരുടെ അവസാന അങ്കം ഇനി നേരിട്ട് ആരംഭിക്കുകയായി.
+
+<softly> രക്തബീജൻ വീണ വാർത്ത കാട്ടുതീപോലെ അസുരസഭയിലേക്ക് പടർന്നപ്പോൾ, ശുംഭന്റെ മുഖം കടുത്ത രോഷത്താൽ ഇരുണ്ടു; തന്റെ സഹോദരനായ നിശുംഭനെ അയാൾ യുദ്ധക്കളത്തിലേക്ക് അയക്കാൻ തീരുമാനിച്ചു. ആ കാത്തിരിപ്പിന്റെ നിശ്ശബ്ദതയിൽ, ഹിമാലയത്തിന്റെ കൊടുമുടികളിൽനിന്ന് ഇറങ്ങിവരുന്ന തണുത്ത കാറ്റിൽ ഇനി ഉയരാൻ പോകുന്നത് രാജാക്കന്മാരുടെ തന്നെ അഹങ്കാരവും അതിനുള്ള മറുപടിയുമാണ്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ദുർഗ്ഗ / ചണ്ഡിക — Durga / Chandika / Ambika; test the name in the actual sentence, not in isolation.
-- കാളി / ചാമുണ്ഡ — Kali / Chamunda; test the name in the actual sentence, not in isolation.
-- രക്തബീജൻ — Raktabija; test the name in the actual sentence, not in isolation.
-- മാതൃകാശക്തികൾ — Matrikas; test the name in the actual sentence, not in isolation.
+- ദുർഗ്ഗ / ചണ്ഡിക — Durga / Chandika / Ambika; audition inside the sentence.
+- കാളി / ചാമുണ്ഡ — Kali / Chamunda; audition inside the sentence.
+- രക്തബീജൻ — Raktabija; audition inside the sentence.
+- മാതൃകാശക്തികൾ — Matrikas; audition inside the sentence.
+- Messenger Sugriva (ദൂതൻ സുഗ്രീവൻ — distinct from Vanara king) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Matrikas (മാതൃകാശക്തികൾ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S05E03-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E03-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E03-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S05E03-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E03-SH05 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E03-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S05E03-A | രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 85–115s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S05E03-B | ഓരോ തുള്ളിയിലും മുളയ്ക്കുന്ന പ്രതികൾ | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 85–116s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S05E03-C | തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 84–114s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 83 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **586** (up from 83 in v0.1). Provisional speech range: **254–345s** (4.2–5.8 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

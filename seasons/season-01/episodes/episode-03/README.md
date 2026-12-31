@@ -27,3 +27,7 @@ No womb-listening explanation or exact age as verified fact. Do not depict Drona
 ## Next action
 
 Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+
+## Recorded-audio effects delivery
+
+The supplied `Generated Audio December 31, 2026 - 10_44AM.wav` measures 61.81 seconds. The [Episode 3 delivery](../../../../demos/S01E03/README.md) contains captioned and clean enhanced videos, 24 timed Malayalam subtitle cues, a portrait cover, generated scene artwork, sound-effect sources and reproducible build files. The effects pass adds varied camera motion, animated dust/light, soft dissolves, restrained grading and Sound ambience ducked beneath the narration. The original recording and first exports are preserved. This supersedes the provisional 49-second board for this cut. Technical validation confirms 1080 × 1920, 24 fps, 1484 frames, full decoding and complete narration retention. Source and review status for the wider character library are unchanged.

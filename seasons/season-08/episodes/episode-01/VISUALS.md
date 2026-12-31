@@ -1,65 +1,31 @@
-# S08E01 — original episode image specifications
+# S08E01 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness.
 
-## S08E01-SH01 · proposed `S08E01-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/VISUALS.md).
 
-Narrative moment: Young Nachiketas faces seated Yama, empty space gives scale without fear.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E01, shot S08E01-SH01. World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Exact moment: Young Nachiketas faces seated Yama, empty space gives scale without fear. Identity/state anchors: Nachiketas: Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost. Episode state: young seeker, dignified and curious. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: reuse existing dignified cosmic judge, now teacher. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E01-SH02 · proposed `S08E01-SH02-v01.png`
-
-Narrative moment: Father and son in separate memory frame, then child safely seated at a quiet threshold.
+## S08E01-A — വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E01, shot S08E01-SH02. World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Exact moment: Father and son in separate memory frame, then child safely seated at a quiet threshold. Identity/state anchors: Nachiketas: Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost. Episode state: young seeker, dignified and curious. Vajashravasa: Adult ritual householder, greying beard, lined brow, cream-and-rust cloth. Impatience and later regret; no automatic demon styling. Episode state: adult father, regret and impatience in context. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E01-A (നചികേതസ് — വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും). World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E01-SH03 · proposed `S08E01-SH03-v01.png`
-
-Narrative moment: Yama listens as Nachiketas gestures away from symbolic gifts.
+## S08E01-B — മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E01, shot S08E01-SH03. World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Exact moment: Yama listens as Nachiketas gestures away from symbolic gifts. Identity/state anchors: Nachiketas: Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost. Episode state: young seeker, dignified and curious. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: reuse existing dignified cosmic judge, now teacher. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E01-B (നചികേതസ് — മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും). World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E01-SH04 · proposed `S08E01-SH04-v01.png`
-
-Narrative moment: Teacher and student at eye level, two unmarked paths in the distant doorway as metaphor.
+## S08E01-C — മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E01, shot S08E01-SH04. World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Exact moment: Teacher and student at eye level, two unmarked paths in the distant doorway as metaphor. Identity/state anchors: Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: reuse existing dignified cosmic judge, now teacher. Nachiketas: Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost. Episode state: young seeker, dignified and curious. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E01-C (നചികേതസ് — മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും). World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Tone: thoughtful. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E01-SH05 · proposed `S08E01-SH05-v01.png`
-
-Narrative moment: Quiet teaching tableau, no literal soul diagram.
+## S08E01-D — രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E01, shot S08E01-SH05. World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Exact moment: Quiet teaching tableau, no literal soul diagram. Identity/state anchors: Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: reuse existing dignified cosmic judge, now teacher. Nachiketas: Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost. Episode state: young seeker, dignified and curious. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E01-D (നചികേതസ് — രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും). World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Tone: reverent. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E01-SH06 · proposed `S08E01-SH06-v01.png`
-
-Narrative moment: Hall light dissolves to a simple forest-school doorway.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E01, shot S08E01-SH06. World: Austere household sacrifice memory and a quiet threshold of Yama’s dwelling, then teacher-student conversation in spacious stillness. Exact moment: Hall light dissolves to a simple forest-school doorway. Identity/state anchors: Nachiketas: Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost. Episode state: young seeker, dignified and curious. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

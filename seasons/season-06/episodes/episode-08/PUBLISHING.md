@@ -1,23 +1,27 @@
-# S06E08 — Malayalam publishing and cover draft
+# S06E08 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 സൂരപദ്മന്റെ അവസാനവും മയിലിന്റെ അടയാളവും
 
-## Alternate title
+## Suggested multipart release titles
 
-സൂരപദ്മൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E08-A**: സൂരപദ്മൻ — ഭാഗം A: മായാപത്മന്മാരുടെ അസുരസാമ്രാജ്യവും തിരുച്ചെന്തൂരും
+- **S06E08-B**: സൂരപദ്മൻ — ഭാഗം B: വീരബാഹുവിന്റെ ദൂത്യവും മായായുദ്ധവും
+- **S06E08-C**: സൂരപദ്മൻ — ഭാഗം C: മാമരവും മയിലും പൂവൻകോഴിയും
 
 ## Copyable description
 
 ```text
-മുരുകന്റെ മയിലും കോഴിക്കൊടിയും ഒരു യുദ്ധകഥയുമായി ബന്ധിപ്പിക്കപ്പെടുന്നു. തമിഴ് കന്ദപുരാണപാരമ്പര്യത്തിലെ സൂരപദ്മന്റെ അവസാനമാണ് ആ കഥ.
+സൂരപദ്മന്റെ അവസാനവും മയിലിന്റെ അടയാളവും — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവസാനത്തിൽ മയിലും കോഴിയും മുരുകന്റെ വാഹനവും കൊടിയടയാളവുമായി മാറുന്നു. എതിരാളിയുടെ ശക്തി പുതിയൊരു ബന്ധത്തിലേക്ക് സ്വീകരിക്കപ്പെടുന്ന രൂപത്തിലാണ് ഈ പതിപ്പ് അവസാനിക്കുന്നത്.
+തെക്കൻ കടൽത്തീരത്തെ സ്വർണ്ണമണലിൽ വെള്ളിത്തിരകൾ ആർത്തലയ്ക്കുന്ന തിരുച്ചെന്തൂർ. ഉപ്പുകാറ്റിൽ പ്രഭാതവെളിച്ചം നൃത്തം ചെയ്യുന്ന ആ പവിത്രതീരത്താണ് തമിഴ് കന്തപുരാണത്തിലെ മഹത്തായ മുരുകകഥ വിരിയുന്നത്. കടലിന്റെ ആരവങ്ങൾക്കിടയിൽ നിന്ന് ഉയരുന്ന ഈ ഇതിഹാസത്തിന് അതിന്റേതായ താളവും ഗാംഭീര്യവുമുണ്ട്. വടക്കൻ സംസ്കൃതകഥയിൽ നിന്ന് വേറിട്ടൊരു സഹോദരപാരമ്പര്യമാണ് ഇവിടെയുള്ളത്: മായയ്ക്കും കശ്യപമുനിക്കും പിറന്ന മൂന്ന് കരുത്തരായ അസുരസഹോദരന്മാർ — സൂരപദ്മനും സിംഹമുഖനും താരകനും! കൊടിയ തപസ്സിലൂടെ അളവറ്റ വരങ്ങൾ നേടിയ സൂരപദ്മൻ കടലിനു നടുവിൽ ഉയർന്നുനിന്ന തന്റെ മഹേന്ദ്രപുരിക്കോട്ടയിൽ നിന്ന് ആകാശവും ഭൂമിയും ഭയത്താൽ അടക്കിഭരിച്ചു.
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ദേവന്മാരുടെ സ്വാതന്ത്ര്യം കവർന്നെടുത്ത ആ ക്രൂരൻ, ഇന്ദ്രന്റെ സ്വന്തം പുത്രനായ ജയന്തനെപ്പോലും ഇരുണ്ട തടവറയിൽ ചങ്ങലയ്ക്കിട്ടു. കാറ്റും കടലും ആ കഷ്ടപ്പാടിൽ തേങ്ങി; രാത്രികളിൽ പോലും സ്വർഗ്ഗത്തിലെ നക്ഷത്രങ്ങൾ ഭയത്തോടെ വിറച്ചു. ദേവന്മാരുടെ ദീനപ്രാർത്ഥന കേട്ട് മുരുകൻ തന്റെ ദേവസേനയോടൊപ്പം തിരുച്ചെന്തൂരിന്റെ തിരയൊച്ചകൾക്കിടയിൽ പാളയം ഉറപ്പിച്ചു. എന്നിട്ടും ഒറ്റയടിക്ക് ആയുധമെടുക്കാനല്ല ആ കരുണാമയൻ ആദ്യം തീരുമാനിച്ചത്. യുദ്ധത്തിന്റെ തീയിൽ നിരപരാധികളായ ആയിരങ്ങൾ കരിഞ്ഞുപോകാതിരിക്കാൻ, സത്യസന്ധനും നിർഭയനുമായ തന്റെ പ്രധാന സേനാധിപൻ വീരബാഹുവിനെ സമാധാനത്തിന്റെ ദൂതനായി മഹേന്ദ്രപുരിയുടെ കറുത്ത കടൽകവാടങ്ങളിലേക്ക് അയച്ചു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +30,14 @@
 
 ## Pinned discussion prompt
 
-സൂരപദ്മൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+സൂരപദ്മൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **മയിലും കൊടിയും**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Murugan with vel beside a peacock and rooster flag, a split tree silhouette distant; calm aftermath. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E08 (സൂരപദ്മൻ). Murugan with vel beside a peacock and rooster flag, a split tree silhouette distant; calm aftermath. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-08/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-08/PUBLISHING.md).

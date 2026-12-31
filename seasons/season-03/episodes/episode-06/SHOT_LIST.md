@@ -1,18 +1,17 @@
-# S03E06 — six-scene shot board
+# S03E06 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~268s (4.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S03E06-SH01 | 0–8s | Close / 65mm equivalent | CH-101 | Closed fortress gates from captives’ courtyard; no chains on exposed bodies. |
-| S03E06-SH02 | 8–16s | Wide / 28mm equivalent | CH-079, CH-097, CH-089 | Krishna and Satyabhama prepare beside Garuda, purposeful equal framing. |
-| S03E06-SH03 | 16–24s | Medium / 40mm equivalent | CH-079, CH-097, CH-089, CH-099, CH-096 | Garuda approaches layered walls; Mura silhouette blocks first gate, then cuts to Naraka. |
-| S03E06-SH04 | 24–33s | Medium close / 50mm equivalent | CH-079, CH-096, CH-097 | Krishna releases one discus; cut to falling royal standard, no decapitation. |
-| S03E06-SH05 | 33–42s | Close reaction / 65mm equivalent | CH-098, CH-079, CH-101 | Bhudevi meets Krishna; separate gate opens and distinct women step into daylight. |
-| S03E06-SH06 | 42–51s | Closing wide / 35mm equivalent | CH-101 | Freed women gather safely in open courtyard; dissolve to an empty royal assembly hall. |
+| S03E06-A | 0–70s (est.) | 136w | ദ്വാരകയുടെ ഉയർച്ചയും സത്യഭാമയുടെ വരവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E06-B | 70–136s (est.) | 126w | ഗരുഡയാത്രയും മുരന്റെ പ്രതിരോധവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E06-C | 136–203s (est.) | 130w | നരകന്റെ അന്ത്യവും ഭൂദേവിയുടെ അപേക്ഷയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E06-D | 203–268s (est.) | 126w | മോചിതരായ സ്ത്രീകളും പാരിജാതത്തിന്റെ തുടക്കവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-06/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-06/SHOT_LIST.md).

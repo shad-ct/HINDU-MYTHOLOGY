@@ -1,0 +1,6 @@
+Provider: Sound. Source type: generated non-musical sound effects and ambience.
+Duration: 61.8 seconds.
+
+Natural low open-air wind over dusty ground and occasional cloth banner flutter. Faint wooden chariot wheel creaks and rolling dry-earth texture during entry (21–30.6 seconds). A single quiet wooden bow snap near 41.5 seconds and a small wooden rattle during the broken-equipment scene. Softer wind after 49.4 seconds, ending gently. No speech, chanting, musical score, instruments, pitched drones, thunder, gunfire or modern engines requested.
+
+Saved source WAV duration and byte count checked. Audio perception is unavailable in this session; decoding, levels and duration can be verified, but the generated take has not been subjectively auditioned.

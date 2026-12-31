@@ -1,6 +1,6 @@
-# Season 02 — full cast and episode states
+# Season 02 — full cast and v0.3 deep storytelling mentions
 
-| ID | Character | Episodes and states |
+| ID | Character | Episodes and states (base CH/EXP registry) |
 | --- | --- | --- |
 | CH-072 | [അന്ധകാസുരൻ / Andhakasura](../../characters/andhakasura/DESIGN.md) | [S02E07](episodes/episode-07/CAST.md): adult asura king, war to penitent state; disability not a villain marker |
 | CH-003 | [അർജുനൻ / Arjuna](../../characters/arjuna/DESIGN.md) | [S02E05](episodes/episode-05/CAST.md): adult exile ascetic-warrior; bow and unarmoured penance cloth |
@@ -26,3 +26,10 @@
 | CH-060 | [വൃകാസുരൻ / Vrikasura](../../characters/vrikasura/DESIGN.md) | [S02E02](episodes/episode-02/CAST.md): adult asura warrior; ambition, suspicion, panic; not a racial caricature |
 | CH-076 | [വൃന്ദ / Vrinda](../../characters/vrinda/DESIGN.md) | [S02E08](episodes/episode-08/CAST.md): adult queen/devotee with agency; trust to recognition and anger |
 | CH-044 | [യമധർമ്മൻ / Yama](../../characters/yama/DESIGN.md) | [S02E01](episodes/episode-01/CAST.md): dignified judge with symbolic noose |
+
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- [S02E04](episodes/episode-04/CAST.md): Amshuman (അംശുമാൻ); Dilipa (ദിലീപൻ); Jahnu (ജഹ്നുമഹർഷി); Kapila (കപിലമഹർഷി)
+- [S02E05](episodes/episode-05/CAST.md): Muka-boar (മൂകൻ)
+- [S02E06](episodes/episode-06/CAST.md): Nandi (നന്ദി)
+- [S02E08](episodes/episode-08/CAST.md): Shukracharya (ശുക്രാചാര്യർ)

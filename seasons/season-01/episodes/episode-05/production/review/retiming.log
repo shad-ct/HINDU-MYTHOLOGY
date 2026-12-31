@@ -1,0 +1,17 @@
+{
+  "old_recording_seconds": 62.74,
+  "new_recording_seconds": 65.95,
+  "new_sha256": "44467e7bf5b15b8316b18b690b76f31e774877cce81191136fa2053d8788135d",
+  "mean_acoustic_cost": 0.3443186581134796,
+  "scene_starts": [
+    0,
+    10.833333333333334,
+    21.5,
+    31.208333333333332,
+    38.125,
+    43.541666666666664,
+    46.875,
+    54.5
+  ],
+  "method": "Acoustic MFCC dynamic-time-warping from the earlier local recording/cue plan to the supplied 2_47PM recording. Audio is not stretched; phrase timings remain estimates requiring listening review."
+}

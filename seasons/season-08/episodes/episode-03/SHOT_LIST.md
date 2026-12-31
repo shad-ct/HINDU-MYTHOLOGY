@@ -1,18 +1,16 @@
-# S08E03 — six-scene shot board
+# S08E03 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 53s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~279s (4.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S08E03-SH01 | 0–10s | Close / 65mm equivalent | EXP-056 | Dadhichi in portrait, vajra suggested only as light, no bone imagery. |
-| S08E03-SH02 | 10–18s | Wide / 28mm equivalent | CH-007, CH-062, EXP-056 | Indra and distinct devas petition sage, no coercive encirclement. |
-| S08E03-SH03 | 18–28s | Medium / 40mm equivalent | EXP-056, CH-007 | Sage answers with open hands, petitioners listen, no death setup. |
-| S08E03-SH04 | 28–36s | Medium close / 50mm equivalent | EXP-056 | Empty meditation mat, lamp dimming, separate symbolic vajra on cloth. |
-| S08E03-SH05 | 36–46s | Close reaction / 65mm equivalent | CH-007, EXP-057 | Indra holds vajra before distant Vritra silhouette, final impact omitted. |
-| S08E03-SH06 | 46–53s | Closing wide / 35mm equivalent | EXP-056 | Vajra light softens into a forest pool reflection. |
+| S08E03-A | 0–93s (est.) | 181w | വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E03-B | 93–192s (est.) | 192w | കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E03-C | 192–279s (est.) | 168w | വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/SHOT_LIST.md).

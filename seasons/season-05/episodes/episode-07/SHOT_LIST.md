@@ -1,18 +1,17 @@
-# S05E07 — six-scene shot board
+# S05E07 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~388s (6.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E07-SH01 | 0–9s | Close / 65mm equivalent | EXP-013, EXP-014 | Sati at ritual threshold, an empty seat marks Shiva’s exclusion. |
-| S05E07-SH02 | 9–18s | Wide / 28mm equivalent | EXP-013, EXP-014, CH-062 | Daksha turns away as Sati addresses the assembly; witnesses uncomfortable. |
-| S05E07-SH03 | 18–27s | Medium / 40mm equivalent | EXP-013 | Sati’s steady face, then extinguished lamp; death remains entirely off screen. |
-| S05E07-SH04 | 27–36s | Medium close / 50mm equivalent | CH-055, EXP-015 | Shiva grieves; separate Virabhadra silhouette enters deserted ritual hall. |
-| S05E07-SH05 | 36–44s | Close reaction / 65mm equivalent | EXP-014, CH-055 | Ruined altar at dawn, Daksha subdued in distant silhouette; no beheading or replacement-head close-up. |
-| S05E07-SH06 | 44–51s | Closing wide / 35mm equivalent | CH-055 | Quiet mountain dawn after ruin, no instant reincarnation morph. |
+| S05E07-A | 0–101s (est.) | 196w | ദക്ഷന്റെ പ്രൗഢിയും കൈലാസത്തിലെ ലാളിത്യവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E07-B | 101–198s (est.) | 188w | ആകാശത്തിലൂടെ പോയ രഥങ്ങളും ശിവന്റെ മുന്നറിയിപ്പും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E07-C | 198–294s (est.) | 188w | ശൂന്യമായ ഇരിപ്പിടവും നിശ്ശബ്ദമായ വേർപാടും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E07-D | 294–388s (est.) | 183w | വീരഭദ്രന്റെ കോപവും ശക്തിപീഠങ്ങളുടെ ഓർമ്മയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-07/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-07/SHOT_LIST.md).

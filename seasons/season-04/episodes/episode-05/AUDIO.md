@@ -1,61 +1,79 @@
-# S04E05 — AI Studio audio copy sheet
+# S04E05 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-രാവണനെ തോൽപ്പിക്കാനാകുമോ എന്ന് കണക്കുകൂട്ടാതെ ജടായു മുന്നോട്ടുവന്നു. സീതയെ കൊണ്ടുപോകുന്നത് കണ്ടപ്പോൾ, അനീതിയെ തടയുകയാണ് ആദ്യം വേണ്ടതെന്ന് അവൻ തീരുമാനിച്ചു.
+### S04E05-A — ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വനത്തിൽനിന്ന് തട്ടിക്കൊണ്ടുപോയ സീത സഹായത്തിനായി വിളിച്ചു. പ്രായമായ ജടായു രാവണനെ മുന്നറിയിപ്പ് നൽകി. അവളെ വിട്ടയക്കണമെന്ന് ആവശ്യപ്പെട്ടു.
+<storytelling> അത്രിയുടെയും അനസൂയയുടെയും സ്നേഹമസൃണമായ ആശ്രമം പിന്നിട്ട് അവർ ദണ്ഡകാരണ്യത്തിന്റെ ഇരുണ്ട പച്ചപ്പിലേക്കു കടന്നു. ഉയരമുള്ള മരങ്ങളും ശാന്തമായ തപോവനങ്ങളും നിറഞ്ഞ ആ കാടിന്റെ വക്കിൽത്തന്നെ, വിരാധൻ എന്ന ഭീമൻ രാക്ഷസൻ വഴി തടഞ്ഞുനിന്നു. രാമലക്ഷ്മണന്മാർ പോരാടി അവനെ വീഴ്ത്തിയപ്പോൾ ശാപമോചിതനായ വിരാധൻ, അവർക്ക് ശരഭംഗമഹർഷിയുടെ ആശ്രമത്തിലേക്കുള്ള വഴി കാട്ടിക്കൊടുത്തു. ദേവേന്ദ്രന്റെ രഥം ആകാശത്തു കാത്തുനിന്നിട്ടും രാമനെ കാണാനായി മാത്രം കാത്തിരുന്ന ശരഭംഗൻ, ആതിഥ്യം നൽകിയശേഷം അഗ്നിയിലേക്കു യാത്രയായി. തുടർന്ന് രാക്ഷസരുടെ ആക്രമണങ്ങളിൽ വലഞ്ഞ മുനിമാരെ സംരക്ഷിക്കുമെന്ന് രാമൻ വാക്കുനൽകി.
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-രാവണൻ കേട്ടില്ല. ആകാശത്ത് പോരാട്ടം നടന്നു. ജടായു തന്റെ മുഴുവൻ ബലവും ഉപയോഗിച്ച് യാത്ര തടഞ്ഞു. പക്ഷേ എതിരാളിയുടെ ആയുധബലം കൂടുതൽ ആയിരുന്നു.
+<thoughtful> എന്നാൽ അന്നു രാത്രി സീത, ശാന്തവും ആഴമുള്ളതുമായ ഒരു സംശയം രാമന്റെ മുന്നിൽ വച്ചു: പണ്ട് ഒരു മുനിക്ക് മറ്റൊരാൾ സൂക്ഷിക്കാൻ നൽകിയ വാൾ കൊണ്ടുനടന്ന് മനസ്സ് ക്രൂരമായതുപോലെ, കാരണമില്ലാതെയും ആയുധം നമ്മിൽ അക്രമവാസന ഉണർത്തില്ലേ? വനത്തിലേക്ക് തപസ്സിയായി വന്ന നമ്മൾ പുതിയ ശത്രുക്കളെ ക്ഷണിച്ചുവരുത്തുകയില്ലേ? <warm> രാമൻ അവളെ അല്പവും അവഗണിക്കാതെ ആദരത്തോടെ കേട്ടു; സീതയുടെ കരുതൽ തനിക്ക് കരുത്താണെന്നു പറഞ്ഞെങ്കിലും, ആശ്രമവാസികൾക്ക് നൽകിയ വാക്ക് മാറ്റാനാവില്ലെന്ന് അദ്ദേഹം വ്യക്തമാക്കി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഗുരുതരമായി പരിക്കേറ്റ ജടായു നിലത്തുവീണു. രാവണൻ സീതയുമായി മുന്നോട്ടുപോയി. രക്ഷിക്കാൻ കഴിയാത്തതിന്റെ ദുഃഖത്തിനിടയിലും, വിവരം പറയാൻ ജടായു ജീവൻ പിടിച്ചുനിന്നു.
+<storytelling> തുടർന്ന് പത്തുവർഷത്തോളം അവർ കാട്ടിലെ പല ആശ്രമങ്ങളും താണ്ടി സുതീക്ഷ്ണനെയും, ദക്ഷിണദിക്കിലെ പ്രശസ്തനായ അഗസ്ത്യമഹർഷിയെയും സന്ദർശിച്ചു. അഗസ്ത്യമഹർഷി നൽകിയ വിഷ്ണുധനുസ്സും അക്ഷയമായ ആവനാഴികളും വാങ്ങി, അദ്ദേഹത്തിന്റെ നിർദേശപ്രകാരം മൂവരും ഗോദാവരീതീരത്തെ മനോഹരമായ പഞ്ചവടിയിലേക്കു നീങ്ങി. <warm> അവിടെയാണ് തങ്ങൾക്കു ചിറകുകളുള്ള ഒരു വല്യച്ഛനെപ്പോലെ കാവലിരുന്ന ജടായുവിനെ അവർ കണ്ടുമുട്ടിയത് — ഞാൻ നിങ്ങളുടെ പിതാവ് ദശരഥന്റെ പഴയ സുഹൃത്താണ്; നിങ്ങൾ പുറത്തുപോകുമ്പോഴെല്ലാം സീതയെ ഞാൻ കാക്കാം എന്നദ്ദേഹം സ്നേഹപൂർവം ഉറപ്പുനൽകി. ലക്ഷ്മണൻ മണ്ണും മുളയും ഇലകളും ചേർത്ത് മനോഹരമായൊരു പർണശാല തീർത്തു. <softly> കൊടുങ്കാറ്റു പൊട്ടിവീഴുംമുമ്പുള്ള ഏറ്റവും ശാന്തമായ നിമിഷമായിരുന്നു അത്.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-രാമനും ലക്ഷ്മണനും എത്തിയപ്പോൾ സംഭവിച്ചത് അറിയിച്ചു. രാമന്റെ കൈകളരികിൽ ജടായുവിന്റെ ജീവൻ അവസാനിച്ചു. രാമൻ അവന് ആദരത്തോടെ അന്ത്യകർമ്മങ്ങൾ ചെയ്തു.
+### S04E05-B — ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-സീതയുടെ തിരച്ചിലിന് വഴികാട്ടിയായത് ആ അവസാന സാക്ഷ്യം. അടുത്തത്, ഏറെക്കാലം കാത്തിരുന്ന ശബരിയുടെ ആശ്രമത്തിലേക്ക് രാമൻ എത്തുമ്പോൾ.
+<tense> ഗോദാവരിയുടെ തീരത്തെ ആ സമാധാനം തകർന്നത് ഒരു മധ്യാഹ്നത്തിലാണ്. ലങ്കാധിപനായ രാവണന്റെ സഹോദരി ശൂർപ്പണഖയുടെ നിഴൽ പഞ്ചവടിയിലേക്കു വീണു. രാമനെ കണ്ട മാത്രയിൽ ആകൃഷ്ടയായ അവൾ അദ്ദേഹത്തോടു വിവാഹാഭ്യർത്ഥന നടത്തി. തനിക്ക് ഭാര്യയുണ്ടെന്ന് രാമൻ പറഞ്ഞപ്പോൾ, അവൾ ലക്ഷ്മണന്റെ അടുത്തേക്കു തിരിഞ്ഞു. ഇരുവരും ഒഴിഞ്ഞുമാറിയപ്പോൾ അവളുടെ നിരാശ പെട്ടെന്ന് ക്രൂരമായ പകയായി മാറി — നിങ്ങളുടെ ഈ സീതയാണ് എന്റെ തടസ്സമെന്ന് ഗർജിച്ച്, ഭയന്നുവിറച്ച സീതയെ ആക്രമിക്കാൻ അവൾ കുതിച്ചു!
 
+<solemn> ആ അപകടനിമിഷത്തിൽ രാമന്റെ നിർദേശപ്രകാരം ലക്ഷ്മണൻ വാളൂരി ശൂർപ്പണഖയുടെ മൂക്കും കാതുകളും ഛേദിച്ചു. ഇത് ഒരു സ്ത്രീയുടെ രൂപത്തെ പരിഹസിച്ച് ചിരിക്കാനുള്ള തമാശരംഗമല്ല; വനവാസത്തിനിടെ ഉയർന്ന അക്രമവും നിയന്ത്രണമില്ലാത്ത തിരിച്ചടിയും എങ്ങനെ ഒരു മഹായുദ്ധത്തിനു തിരികൊളുത്തിയെന്ന കടുത്ത വഴിത്തിരിവാണ്. <tense> ചോരയൊലിക്കുന്ന മുഖവുമായി നിലവിളിച്ച് ശൂർപ്പണഖ ജനസ്ഥാനത്തെ തന്റെ സഹോദരൻ ഖരന്റെ അടുത്തേക്കോടി. വാർത്ത കേട്ട് ജ്വലിച്ച ഖരനും ദൂഷണനും ത്രിശിരസ്സും പതിനാലായിരം രാക്ഷസപ്പടയുമായി പഞ്ചവടിയെ വളഞ്ഞു.
+
+<storytelling> സീതയെ സുരക്ഷിതമായൊരു ഗുഹയിൽ ലക്ഷ്മണനൊപ്പം നിർത്തി, രാമൻ ഒറ്റയ്ക്ക് ആ മഹാസൈന്യത്തെ നേരിട്ടു. ആകാശം അമ്പുകളാൽ ഇരുണ്ട്, മുനിമാർ മരക്കൂട്ടങ്ങളിൽ നിന്നു പ്രാർത്ഥനയോടെ നോക്കിനിന്ന ആ ഘോരയുദ്ധത്തിൽ ഖരനും ദൂഷണനും ത്രിശിരസ്സും ആ മുഴുവൻ പടയും നിലംപതിച്ചു. <whispering> രക്ഷപ്പെട്ടോടിയ ശൂർപ്പണഖ കടൽ കടന്ന് ലങ്കയുടെ രാജസഭയിലെത്തി, സിംഹാസനത്തിലിരുന്ന രാവണന്റെ മുന്നിൽ കടുത്ത വാക്കുകളാൽ ക്ഷോഭവും പകയും ചൊരിഞ്ഞു — നിന്റെ രാജ്യം ഉറങ്ങിക്കിടക്കുമ്പോൾ തീ വാതിൽക്കലെത്തിക്കഴിഞ്ഞു! സീതയുടെ തേജസ്സും സഹോദരന്മാരുടെ മരണവും കേട്ട നിമിഷം, രാവണന്റെ മനസ്സിൽ പ്രതികാരത്തിന്റെയും ആസക്തിയുടെയും ഇരുണ്ട അഗ്നി ആളിക്കത്തി.
+
+### S04E05-C — മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും
+
+<tense> രാവണൻ നേരെ ചെന്നത് പണ്ട് വിശ്വാമിത്രന്റെ യാഗത്തിൽ രാമന്റെ അമ്പിൽനിന്ന് കഷ്ടിച്ചു രക്ഷപ്പെട്ട് കടൽത്തീരത്ത് തപസ്സുചെയ്യുന്ന മാരീചന്റെ അടുത്തേക്കാണ്. സ്വർണമാനായി വേഷംമാറി രാമനെ അകറ്റി സീതയെ തട്ടിക്കൊണ്ടുപോകാൻ സഹായിക്കണമെന്ന ആവശ്യം കേട്ട് മാരീചൻ വിറച്ചുപോയി. <solemn> ഉറങ്ങുന്ന സിംഹത്തെ തൊട്ടുണർത്തരുത് രാവണാ! രാമൻ വെറുമൊരു മനുഷ്യനല്ല, അദ്ദേഹത്തിന്റെ പേരുകേട്ടാൽ തന്നെ എന്റെ മനസ്സ് നടുങ്ങുന്നു; ഈ ദുരഭിമാനം ലങ്കയെ മുച്ചൂടും നശിപ്പിക്കുമെന്ന് അവൻ കേണുപറഞ്ഞു. എന്നാൽ രാവണന്റെ വാളിനു മുന്നിൽ ഒരൊറ്റ വഴിയേ ബാക്കിയുള്ളൂ — നിന്റെ കയ്യിൽ മരിക്കുന്നതിലും ഭേദം രാമന്റെ അമ്പേറ്റു മരിക്കുക എന്നു മനസ്സിൽ കരുതി മാരീചൻ മനസ്സില്ലാമനസ്സോടെ സമ്മതിച്ചു.
+
+<storytelling> പഞ്ചവടിയിലെ പൂന്തോട്ടത്തിൽ വെള്ളിപ്പുള്ളികളും രത്നത്തിളക്കവുമുള്ളൊരു സ്വർണമാൻ തുള്ളിച്ചാടി എത്തി. കൗതുകത്തോടെ സീത അതിനെ പിടിച്ചുതരാൻ രാമനോടപേക്ഷിച്ചു. സംശയം തോന്നിയ ലക്ഷ്മണൻ ഇതു മായാരക്ഷസനാണെന്ന് മുന്നറിയിപ്പു നൽകിയിട്ടും, ജീവനോടെയല്ലെങ്കിൽ തോലെങ്കിലും വേണമെന്നു കരുതി രാമൻ വില്ലെടുത്തു. മാനിനെ പിന്തുടർന്ന് രാമൻ അകന്നുപോയി. <tense> അകലെ വനത്തിൽ രാമന്റെ അമ്പേറ്റ് മരണവെപ്രാളത്തിൽ വീണ മാരീചൻ, അവസാന ശ്വാസത്തിൽ രാമന്റെ ശബ്ദം അനുകരിച്ചു വിളിച്ചു — ഹാ സീതേ! ഹാ ലക്ഷ്മണാ!
+
+<solemn> ആ നിലവിളി കേട്ട് സീത തളർന്നുവിറച്ചു; ഉടൻ രാമനെ രക്ഷിക്കാൻ പോകണമെന്ന് ലക്ഷ്മണനോട് കേണു. അത് മായയാണെന്നും ജ്യേഷ്ഠൻ തോൽക്കില്ലെന്നും ആവർത്തിച്ചിട്ടും, ഭയത്താൽ കീഴടക്കപ്പെട്ട സീതയുടെ കടുത്ത വാക്കുകൾ ലക്ഷ്മണന്റെ നെഞ്ച് പിളർന്നു. ഒടുവിൽ മനസ്സില്ലാമനസ്സോടെ ലക്ഷ്മണൻ തിരിഞ്ഞുനടന്നു — ഇവിടെ വാല്മീകിരാമായണത്തിൽ വരയ്ക്കുന്ന ലക്ഷ്മണരേഖയില്ല. തനിച്ച് പർണശാലയിൽ നിന്ന സീതയുടെ മുന്നിലേക്ക് കാഷായവസ്ത്രമണിഞ്ഞ് സന്യാസിവേഷത്തിൽ രാവണനെത്തി. അതിഥിധർമ്മം മാനിച്ച് അവൾ ജലവും ആസനവും നൽകിയ നിമിഷത്തിൽ, ഇലകൾ പോലും നിശ്ശബ്ദമായി; രാവണൻ തന്റെ ഭീകരരൂപം വെളിപ്പെടുത്തി അവളെ ബലമായി രഥത്തിലേക്കു പിടിച്ചുകയറ്റി.
+
+### S04E05-D — ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും
+
+<tense> ആകാശരഥത്തിലിരുന്ന് സീത നിശ്ശബ്ദയായി കീഴടങ്ങിയില്ല. കാറ്റ് അവളുടെ മുടി പാറിച്ചപ്പോൾ, അവൾ ആഞ്ഞെതിർത്ത് വൃക്ഷങ്ങളോടും ഗോദാവരിനദിയോടും മലമുടികളോടും സാക്ഷിനിൽക്കാൻ ഉച്ചത്തിൽ വിളിച്ചുപറഞ്ഞു. ദൂരെ മരക്കൊമ്പിലിരുന്ന് ആ നിലവിളി കേട്ടുണർന്നത് വൃദ്ധനായ ജടായുവായിരുന്നു. <firm> രാവണനെ ജയിക്കാൻ തനിക്ക് ശക്തി പോരെന്നറിഞ്ഞിട്ടും, ദശരഥനോടുള്ള സൗഹൃദത്തിനും അനീതി തടയാനുള്ള കടമയ്ക്കും വേണ്ടി ജടായു ആകാശത്തേക്കു കുതിച്ചുയർന്നു.
+
+<solemn> പ്രായം എന്റെ ധൈര്യം കളഞ്ഞിട്ടില്ല, ഈ സ്ത്രീയെ ഉടൻ വിട്ടയയ്ക്കൂ എന്ന് ജടായു ഗർജിച്ചു. വാക്കുകൾ കേൾക്കാതിരുന്നപ്പോൾ, പ്രായം തളർത്താത്ത ശൗര്യത്തോടെ അവൻ രാവണന്റെ വില്ല് തകർത്തു, രഥചക്രങ്ങളും സാരഥിയെയും തകർത്തു. എന്നാൽ ഒടുവിൽ രാവണന്റെ ചന്ദ്രഹാസമെന്ന വാൾ ജടായുവിന്റെ ചിറകുകൾ അരിഞ്ഞുവീഴ്ത്തി. ചോരവാർന്ന നിലംപതിച്ച പക്ഷിരാജാവിനെ കടന്ന്, രാവണൻ തെക്കൻ ആകാശത്തേക്കു പറന്നു. പോകുന്ന വഴിയിൽ ഋഷ്യമൂകമലമുകളിൽ അഞ്ചു വാനരന്മാരെ കണ്ട സീത, അടയാളമായി തന്റെ ആഭരണങ്ങൾ ഉടുതുണിയിൽ പൊതിഞ്ഞ് താഴേക്ക് എറിഞ്ഞിട്ടു.
+
+<softly> എന്നിട്ടും ജടായു മരിച്ചില്ല; രാമനോട് കണ്ടതെല്ലാം പറയാൻവേണ്ടി മാത്രം ആ പക്ഷിരാജാവ് തന്റെ പ്രാണനെ പിടിച്ചുനിർത്തി. <pause> ശൂന്യമായ പർണശാല കണ്ട് അലറിവിളിച്ചുകൊണ്ടു തിരഞ്ഞെത്തിയ രാമനും ലക്ഷ്മണനും, കാട്ടുവഴിയിൽ ചിതറിക്കിടന്ന പൂക്കളും ഉലഞ്ഞ മണ്ണും പൊട്ടിയ ആവനാഴികളും പിന്തുടർന്ന് ജടായുവിന്റെ അരികിലെത്തി. ഇടറുന്ന ശബ്ദത്തിൽ രാവണന്റെ പേരും തെക്കൻ ദിശയും പറഞ്ഞുകഴിഞ്ഞതും, രാമന്റെ കാൽക്കൽ കിടന്ന് ആ വീരൻ ശാന്തമായി കണ്ണടച്ചു. സ്വന്തം പിതാവിനു ചെയ്യുംപോലെ രാമൻ ജടായുവിന് അന്ത്യകർമ്മങ്ങൾ നടത്തി. <reflective> ഇനിയുള്ള തിരച്ചിൽ ഒരജ്ഞാതമായ കാണാതാകലല്ല — അപഹർത്താവിന്റെ പേരുള്ള തീവ്രമായ ദൗത്യമായിരുന്നു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ജടായു — Jatayu; test the name in the actual sentence, not in isolation.
-- സീത — Sita; test the name in the actual sentence, not in isolation.
-- രാവണൻ — Ravana; test the name in the actual sentence, not in isolation.
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- ലക്ഷ്മണൻ — Lakshmana; test the name in the actual sentence, not in isolation.
+- ജടായു — Jatayu; audition inside the sentence.
+- സീത — Sita; audition inside the sentence.
+- രാവണൻ — Ravana; audition inside the sentence.
+- രാമൻ — Rama; audition inside the sentence.
+- ലക്ഷ്മണൻ — Lakshmana; audition inside the sentence.
+- Viradha (വിരാധൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Sharabhanga & Sutikshna (ശരഭംഗൻ, സുതീക്ഷ്ണൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Agastya (അഗസ്ത്യൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E05-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S04E05-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E05-SH03 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E05-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E05-SH05 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S04E05-SH06 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E05-A | ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 73–99s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E05-B | ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 68–92s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E05-C | മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 74–100s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E05-D | ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 65–88s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **647** (up from 88 in v0.1). Provisional speech range: **280–379s** (4.7–6.3 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

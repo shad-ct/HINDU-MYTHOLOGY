@@ -1,0 +1,68 @@
+{
+  "episode": "S01E05",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "audio_duration": 65.95,
+  "duration": 66.70833333333333,
+  "audio": "audio/recordings/S01E05-narration-2_47PM-original.wav",
+  "scenes": [
+    {
+      "id": "S01E05-SH01",
+      "start": 0,
+      "image": "assets/S01E05-SH01-v01.png",
+      "description": "Drona listens in stunned close-up; distant war elephant Ashwatthama silhouette separated in dusty haze.",
+      "duration": 10.833333333333334
+    },
+    {
+      "id": "S01E05-SH02",
+      "start": 10.833333333333334,
+      "image": "assets/S01E05-SH02-v01.png",
+      "description": "Drona commands from chariot across golden Kurukshetra dust; Krishna and Yudhishthira confer on opposing side.",
+      "duration": 10.666666666666666
+    },
+    {
+      "id": "S01E05-SH03",
+      "start": 21.5,
+      "image": "assets/S01E05-SH03-v01.png",
+      "description": "Bhima shouts the announcement from afar (no elephant death shown); Drona turns toward Yudhishthira.",
+      "duration": 9.708333333333332
+    },
+    {
+      "id": "S01E05-SH04a",
+      "start": 31.208333333333332,
+      "image": "assets/S01E05-SH04a-v01.png",
+      "description": "Yudhishthira hesitates under the crushing weight of truth, delivering the ambiguous half-truth.",
+      "duration": 6.916666666666668
+    },
+    {
+      "id": "S01E05-SH04b",
+      "start": 38.125,
+      "image": "assets/S01E05-SH04b-v01.png",
+      "description": "Drona's face shatters in hollow grief before the 'elephant' qualification can land.",
+      "duration": 5.416666666666664
+    },
+    {
+      "id": "S01E05-SH05a",
+      "start": 43.541666666666664,
+      "image": "assets/S01E05-SH05a-v01.png",
+      "description": "In profound stillness, Drona lays down his wooden bow and sits disarmed in quiet sorrow on the chariot floor.",
+      "duration": 3.3333333333333357
+    },
+    {
+      "id": "S01E05-SH05b",
+      "start": 46.875,
+      "image": "assets/S01E05-SH05b-v01.png",
+      "description": "Seated disarmed Drona in misty background as Dhrishtadyumna strides resolutely forward; cut before violence.",
+      "duration": 7.625
+    },
+    {
+      "id": "S01E05-SH06",
+      "start": 54.5,
+      "image": "assets/S01E05-SH06-v01.png",
+      "description": "Empty teacher's seat, laid-down bow and rudraksha beads in cooling dusk ash; a lone distant camp lamp glows into night.",
+      "duration": 12.208333333333329
+    }
+  ],
+  "timing_method": "Acoustic MFCC dynamic-time-warping from the earlier local recording/cue plan to the supplied 2_47PM recording. Audio is not stretched; phrase timings remain estimates requiring listening review."
+}

@@ -1,23 +1,29 @@
-# S08E07 — Malayalam publishing and cover draft
+# S08E07 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 കല്ല് വീണ്ടും താഴേക്ക് ഉരുട്ടിയ നാറാണത്തുഭ്രാന്തൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-നാറാണത്തുഭ്രാന്തൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E07-A**: നാറാണത്തുഭ്രാന്തൻ — ഭാഗം A: പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും
+- **S08E07-B**: നാറാണത്തുഭ്രാന്തൻ — ഭാഗം B: രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും
+- **S08E07-C**: നാറാണത്തുഭ്രാന്തൻ — ഭാഗം C: ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും
 
 ## Copyable description
 
 ```text
-ഒരു വലിയ കല്ല് കുന്നിൻമുകളിലെത്തിക്കാൻ പകൽ മുഴുവൻ ശ്രമിച്ചു. പിന്നെ അത് താഴേക്ക് ഉരുട്ടി ചിരിച്ചു. കേരളത്തിന്റെ നാടോടിക്കഥയിലെ നാറാണത്തുഭ്രാന്തനെക്കുറിച്ചാണ് പറയുന്നത്.
+കല്ല് വീണ്ടും താഴേക്ക് ഉരുട്ടിയ നാറാണത്തുഭ്രാന്തൻ — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഇത് പുരാണത്തിലെ യുദ്ധകഥയല്ല; കേരളത്തിന്റെ പ്രാദേശിക കഥാലോകമാണ്. പേരിനെ രോഗനിർണയമാക്കാതെ, പ്രവൃത്തിക്ക് പിന്നിലെ ചോദ്യത്തെ കേൾക്കാം. കല്ല് താഴെയെത്തി; ചോദ്യം നമ്മളോടൊപ്പം നിന്നു.
+സംസ്കൃതപുരാണങ്ങളുടെയും മഹാരാജാക്കന്മാരുടെ യാഗശാലകളുടെയും ലോകത്തുനിന്ന് ഇനി കേരളത്തിന്റെ അസ്തമയചുവപ്പുള്ള ചെമ്മൺപാതകളിലേക്കിറങ്ങാം! നനഞ്ഞ വാഴയിലകളുടെ മണവും, തെങ്ങിൻതോപ്പുകളിലൂടെ വീശുന്ന തണുത്ത സന്ധ്യാക്കാറ്റും, മൺവിളക്കിന്റെ ഇളംവെളിച്ചവും നിറഞ്ഞ നമ്മുടെ സ്വന്തം നാടോടിക്കഥയാണ് നാറാണത്തുഭ്രാന്തൻ! അദ്ദേഹത്തെ ഒറ്റയ്ക്കു നിൽക്കുന്ന, ചിരിയുണർത്തുന്ന ഒരു വിചിത്രമനുഷ്യനായി മാത്രം കണ്ടാൽ വലിയൊരു കേരളീയപാരമ്പര്യം നമ്മൾ നഷ്ടപ്പെടുത്തും. കേരളത്തിന്റെ പ്രിയപ്പെട്ട പറയിപെറ്റ പന്തിരുകുലത്തിലെ പന്ത്രണ്ടു സഹോദരന്മാരിൽ ഒരാളാണ് നാറാണത്ത്! വിക്രമാദിത്യരാജാവിന്റെ തിളങ്ങുന്ന സദസ്സിലെ പ്രശസ്തപണ്ഡിതനായ വരരുചിക്കും, അദ്ദേഹത്തിന്റെ അസാമാന്യമായ വിവേകമുള്ള, ധീരയായ പറയിയായ ഭാര്യയ്ക്കും നീണ്ട തീർത്ഥയാത്രയ്ക്കിടെ പിറന്ന പന്ത്രണ്ടു മക്കളാണ് ഇവർ.
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+വഴിയിലെ ഓരോ ഗ്രാമത്തിലും ഒരു കുഞ്ഞു പിറക്കുമ്പോൾ, തങ്ങളുടെ യാത്ര തുടരുന്നതിനു മുമ്പായി വരരുചി ഒരു കൊച്ചു കടങ്കഥപോലെ ഭാര്യയോട് ചോദിക്കും: വായുണ്ടോ? ആ ചോദ്യത്തിന്റെ ആഴമേറിയ അർത്ഥം മനസ്സിലാക്കി, അവൾ ശാന്തമായ ആത്മവിശ്വാസത്തോടെ മറുപടി നൽകും: ഉണ്ട്; വായ് നൽകിയവൻ അതിനു ഭക്ഷണവും നൽകും! ആ വിശ്വാസത്തോടെ, ഓരോ കുഞ്ഞിനെയും യാത്രയിൽ കണ്ടുമുട്ടിയ വിവിധ ജാതികളിലും തൊഴിലുകളിലുമുള്ള കരുണയുള്ള കുടുംബങ്ങൾ സ്നേഹപൂർവ്വം ഏറ്റെടുത്തു വളർത്തി; ദാരിദ്ര്യമോ ഭയമോ ആ കുഞ്ഞുങ്ങളെ തളർത്തിയില്ല.
+
+എന്നാൽ കാലം കടന്നുപോയിട്ടും ആരും പരസ്പരം മറന്നുപോയില്ല! മൂത്തവനായ മേഴത്തോൾ അഗ്നിഹോത്രിയുടെ ഇല്ലത്ത് വർഷംതോറും നടക്കുന്ന ശ്രാദ്ധസമ്മേളനത്തിൽ, പാക്കനാരും പെരുന്തച്ചനും അകവൂർ ചാത്തനും വായില്ലാക്കുന്നിലപ്പനും അടങ്ങുന്ന ആ പന്ത്രണ്ടുപേരും ഒരു വാഴയിലയ്ക്കരികിൽ സ്നേഹത്തോടെ ഒന്നിച്ചുചേർന്നു! ആ അതുല്യമായ വൈവിധ്യമുള്ള കുടുംബത്തിലെ, നാറാണത്ത് തറവാട്ടിൽ വളർന്നവനായിരുന്നു നമ്മുടെ നാറാണത്തുഭ്രാന്തൻ—വ്യത്യസ്ത ജീവിതങ്ങളെല്ലാം ഒരേ ചോരയുടെയും മനുഷ്യത്വത്തിന്റെയും കണ്ണിയിൽ ചേരുന്നുവെന്ന് കേരളം പാടിപ്പറഞ്ഞ ഓർമ്മ.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-നാറാണത്തുഭ്രാന്തൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+നാറാണത്തുഭ്രാന്തൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **എന്തിന് വീണ്ടും താഴേക്ക്?**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Naranath stands beside a large rock near a Kerala hilltop, smiling thoughtfully as it rests; no dangerous stunt framing. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E07 (നാറാണത്തുഭ്രാന്തൻ). Naranath stands beside a large rock near a Kerala hilltop, smiling thoughtfully as it rests; no dangerous stunt framing. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-07/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-07/PUBLISHING.md).

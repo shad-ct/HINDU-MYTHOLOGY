@@ -1,65 +1,31 @@
-# S04E01 — original episode image specifications
+# S04E01 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor.
 
-## S04E01-SH01 · proposed `S04E01-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/VISUALS.md).
 
-Narrative moment: Empty-looking hermitage doorway with Ahalya suggested by a soft human silhouette, no statue.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E01, shot S04E01-SH01. World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Exact moment: Empty-looking hermitage doorway with Ahalya suggested by a soft human silhouette, no statue. Identity/state anchors: Ahalya: Adult ascetic woman; warm brown skin, fine long face, thoughtful eyes and long tied dark hair. Ash-beige and faded cream drapery, no ornate royal crown. Same body before/after liberation; invisible-state effects and restored visibility separate. No stone statue in the selected Valmiki baseline. Episode state: adult ascetic, unseen presence to visible honoured host. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E01-SH02 · proposed `S04E01-SH02-v01.png`
-
-Narrative moment: Three travellers pause outside the overgrown hermitage.
+## S04E01-A — അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E01, shot S04E01-SH02. World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Exact moment: Three travellers pause outside the overgrown hermitage. Identity/state anchors: Rama: Adult lean athletic prince; natural muted blue-brown skin, long oval face, composed dark eyes, long black hair. Forest state: tied matted knot, ochre wrap and bark-textured drapery, bow and quiver, no crown. Royal state: same face, cream and gold cloth and restrained crown. Resolve, tenderness and grief rather than permanent serenity. Episode state: young prince on Vishwamitra journey. Lakshmana: Young adult athletic brother; warm brown skin, narrow long face, alert eyes and tied black hair. Muted green and ochre exile garments, bow and quiver. Protective vigilance, urgency and sorrow. Shared family brow with Rama but independent face; crown removed in exile. Episode state: young travelling prince. Vishwamitra: Older ascetic; brown skin, broad forehead, intense deep-set eyes, long grey-dark beard and matted hair. Ochre and bark-brown cloth, staff and simple beads. Commanding attention softened by approval; no royal crown in sage state. Episode state: elder guide. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E01-A (അഹല്യ — അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും). World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E01-SH03 · proposed `S04E01-SH03-v01.png`
-
-Narrative moment: Ahalya alone beside old altar; no reenactment of sexual deception.
+## S04E01-B — വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E01, shot S04E01-SH03. World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Exact moment: Ahalya alone beside old altar; no reenactment of sexual deception. Identity/state anchors: Ahalya: Adult ascetic woman; warm brown skin, fine long face, thoughtful eyes and long tied dark hair. Ash-beige and faded cream drapery, no ornate royal crown. Same body before/after liberation; invisible-state effects and restored visibility separate. No stone statue in the selected Valmiki baseline. Episode state: adult ascetic, unseen presence to visible honoured host. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E01-B (അഹല്യ — വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും). World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E01-SH04 · proposed `S04E01-SH04-v01.png`
-
-Narrative moment: Ahalya becomes fully visible through a cut, princes greet with lowered heads.
+## S04E01-C — ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E01, shot S04E01-SH04. World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Exact moment: Ahalya becomes fully visible through a cut, princes greet with lowered heads. Identity/state anchors: Ahalya: Adult ascetic woman; warm brown skin, fine long face, thoughtful eyes and long tied dark hair. Ash-beige and faded cream drapery, no ornate royal crown. Same body before/after liberation; invisible-state effects and restored visibility separate. No stone statue in the selected Valmiki baseline. Episode state: adult ascetic, unseen presence to visible honoured host. Rama: Adult lean athletic prince; natural muted blue-brown skin, long oval face, composed dark eyes, long black hair. Forest state: tied matted knot, ochre wrap and bark-textured drapery, bow and quiver, no crown. Royal state: same face, cream and gold cloth and restrained crown. Resolve, tenderness and grief rather than permanent serenity. Episode state: young prince on Vishwamitra journey. Lakshmana: Young adult athletic brother; warm brown skin, narrow long face, alert eyes and tied black hair. Muted green and ochre exile garments, bow and quiver. Protective vigilance, urgency and sorrow. Shared family brow with Rama but independent face; crown removed in exile. Episode state: young travelling prince. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E01-C (അഹല്യ — ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും). World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E01-SH05 · proposed `S04E01-SH05-v01.png`
-
-Narrative moment: Ahalya offers water; Gautama returns at the threshold, no forced romantic pose.
+## S04E01-D — മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E01, shot S04E01-SH05. World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Exact moment: Ahalya offers water; Gautama returns at the threshold, no forced romantic pose. Identity/state anchors: Ahalya: Adult ascetic woman; warm brown skin, fine long face, thoughtful eyes and long tied dark hair. Ash-beige and faded cream drapery, no ornate royal crown. Same body before/after liberation; invisible-state effects and restored visibility separate. No stone statue in the selected Valmiki baseline. Episode state: adult ascetic, unseen presence to visible honoured host. Gautama: Older sage; deep brown lined face, long dark-silver beard, matted hair. Bark-brown and cream cloth, staff and ritual sticks. Stern restraint, anger and reflective calm; divine impersonation is a separate Indra variant, never a careless face merge. Episode state: sage, final reunion. Rama: Adult lean athletic prince; natural muted blue-brown skin, long oval face, composed dark eyes, long black hair. Forest state: tied matted knot, ochre wrap and bark-textured drapery, bow and quiver, no crown. Royal state: same face, cream and gold cloth and restrained crown. Resolve, tenderness and grief rather than permanent serenity. Episode state: young prince on Vishwamitra journey. Lakshmana: Young adult athletic brother; warm brown skin, narrow long face, alert eyes and tied black hair. Muted green and ochre exile garments, bow and quiver. Protective vigilance, urgency and sorrow. Shared family brow with Rama but independent face; crown removed in exile. Episode state: young travelling prince. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E01-D (അഹല്യ — മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും). World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E01-SH06 · proposed `S04E01-SH06-v01.png`
-
-Narrative moment: Water vessel catches light; match cut to an immense ceremonial bow.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E01, shot S04E01-SH06. World: An apparently deserted hermitage on the route to Mithila; ash-toned ground, old altar and overgrown threshold; sunlight returns as a visual metaphor. Exact moment: Water vessel catches light; match cut to an immense ceremonial bow. Identity/state anchors: Ahalya: Adult ascetic woman; warm brown skin, fine long face, thoughtful eyes and long tied dark hair. Ash-beige and faded cream drapery, no ornate royal crown. Same body before/after liberation; invisible-state effects and restored visibility separate. No stone statue in the selected Valmiki baseline. Episode state: adult ascetic, unseen presence to visible honoured host. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

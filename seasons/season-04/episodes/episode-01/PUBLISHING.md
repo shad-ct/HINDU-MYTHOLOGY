@@ -1,23 +1,32 @@
-# S04E01 — Malayalam publishing and cover draft
+# S04E01 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 അഹല്യയുടെ കാത്തിരിപ്പിന് അവസാനം
 
-## Alternate title
+## Suggested multipart release titles
 
-അഹല്യ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E01-A**: അഹല്യ — ഭാഗം A: അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും
+- **S04E01-B**: അഹല്യ — ഭാഗം B: വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും
+- **S04E01-C**: അഹല്യ — ഭാഗം C: ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും
+- **S04E01-D**: അഹല്യ — ഭാഗം D: മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും
 
 ## Copyable description
 
 ```text
-അഹല്യയെ രാമൻ കല്ലിൽനിന്ന് മോചിപ്പിച്ചുവെന്നാണ് പലരും കേട്ടിട്ടുള്ളത്. പക്ഷേ വാല്മീകിരാമായണത്തിലെ ഈ പതിപ്പിൽ അവളുടെ അവസ്ഥ അദൃശ്യമായ തപോജീവിതമാണ്.
+അഹല്യയുടെ കാത്തിരിപ്പിന് അവസാനം — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവൾ അതിഥികളെ സ്വീകരിച്ചു. ഗൗതമനുമായുള്ള പുനഃസംഗമവും നടന്നു. ശൂന്യമെന്നു കരുതിയ ആശ്രമം വീണ്ടും ബന്ധങ്ങളും സാന്നിധ്യവുമുള്ള ഇടമായി മാറി.
+സരയൂനദിയുടെ തീരത്ത് സ്വർണവെയിൽ വീണുകിടക്കുന്ന അയോധ്യാനഗരം. വീതിയേറിയ വീഥികളും ശാന്തമായ പൂന്തോട്ടങ്ങളും നീതിയുടെ കർശനമായ ചട്ടവട്ടങ്ങളും നിറഞ്ഞ ആ രാജ്യം ഭരിച്ചിരുന്നത് ദശരഥമഹാരാജാവായിരുന്നു. അദ്ദേഹത്തിന് മൂന്ന് രാജ്ഞിമാരുണ്ടായിരുന്നു — കൗസല്യ, കൈകേയി, സുമിത്ര. പക്ഷേ അരമനയിലെ സർവൈശ്വര്യങ്ങൾക്കിടയിലും ഒരൊറ്റ നീറ്റൽ ബാക്കിയായിരുന്നു: ആ വലിയ സിംഹാസനത്തിന് അവകാശിയായൊരു മകനില്ല. ആ വേദന തീർക്കാൻ കുലഗുരുവായ വസിഷ്ഠന്റെ ഉപദേശപ്രകാരം തപസ്വിയായ ഋശ്യശൃംഗമഹർഷിയെ അയോധ്യയിലേക്കു ആദരപൂർവം ക്ഷണിച്ചുവരുത്തി.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പുത്രകാമേഷ്ടിയാഗത്തിന്റെ പവിത്രമായ പുക കൊട്ടാരമുറ്റത്തുനിന്ന് ആകാശത്തേക്കുയർന്നപ്പോൾ, ഹോമാഗ്നിയിൽ നിന്ന് ഉയർന്ന ദിവ്യമായ പായസം മൂന്ന് രാജ്ഞിമാർക്കും നൽകി. അതിന്റെ സാഫല്യമായി നാല് ഉണ്ണികൾ പിറന്നു — കൗസല്യയ്ക്ക് രാമൻ, കൈകേയിക്ക് ഭരതൻ, സുമിത്രയ്ക്ക് ലക്ഷ്മണനും ശത്രുഘ്നനും. വർഷങ്ങൾ കടന്നുപോയപ്പോൾ വേദങ്ങളും ധനുർവിദ്യയും രാജ്യനീതിയും പഠിച്ച് അവർ യൗവനത്തിന്റെ തേജസ്സിലെത്തി. രാമന്റെ സൗമ്യമായ പുഞ്ചിരിയും ലക്ഷ്മണന്റെ നിഴൽപോലെയുള്ള കൂറും കണ്ട് അയോധ്യയിലെ പൗരന്മാർ മുഴുവൻ ആശ്വസിച്ചു.
+
+അങ്ങനെയിരിക്കെ ഒരുനാൾ കൊട്ടാരവാതിൽക്കൽ അഗ്നിപോലെ തിളങ്ങുന്ന കണ്ണുകളുമായി വിശ്വാമിത്രമഹർഷി എത്തി. സന്തോഷത്തോടെ എഴുന്നേറ്റ ദശരഥൻ, അങ്ങേക്ക് വേണ്ടതെന്തും നൽകാമെന്ന് വാക്കുനൽകി. എന്നാൽ മഹർഷിയുടെ ആവശ്യം കേട്ടപാടേ രാജാവിന്റെ നെഞ്ച് പിടഞ്ഞു — കാട്ടിൽ തന്റെ യാഗം മുടക്കുന്ന രാക്ഷസന്മാരെ തടുക്കാൻ രാമനെ വിട്ടുനൽകണം! പതിനാറു വയസ്സുപോലും തികയാത്ത പ്രിയമകനെ ക്രൂരന്മാരായ മായാവികൾക്കു മുന്നിലേക്കെങ്ങനെ അയയ്ക്കും? ഞാൻ സ്വന്തം സൈന്യവുമായി വരാം, രാമനെ മാത്രം വിട്ടുതരാൻ വയ്യെന്ന് ദശരഥൻ ഇടറുന്ന ശബ്ദത്തിൽ അപേക്ഷിച്ചു.
+
+വിശ്വാമിത്രന്റെ മുഖം കോപത്താൽ കടുത്തു; കൊട്ടാരത്തിന്റെ തൂണുകൾ പോലും നിശ്ശബ്ദമായി. അപ്പോഴാണ് വസിഷ്ഠമഹർഷി ശാന്തമായി ഇടപെട്ടത്: മഹാരാജാവേ, നൽകിയ വാക്ക് തെറ്റിക്കുന്നത് ഇക്ഷ്വാകുവംശത്തിന്റെ ധർമ്മത്തിന് ചേർന്നതല്ല; വിശ്വാമിത്രൻ കൈവശമുള്ള ദിവ്യാസ്ത്രങ്ങളെല്ലാം രാമന്റെ ഭാവിക്ക് അദൃശ്യമായ കവചമാകും. ഗുരുവിന്റെ ഉറപ്പിൽ ഒടുവിൽ ഹൃദയം നീറുമ്പോഴും, ലക്ഷ്മണനൊപ്പം രാമനെ ദശരഥൻ വിശ്വാമിത്രനു വിട്ടുകൊടുത്തു. അയോധ്യയുടെ കനകമതിലുകൾ കടന്ന് ആ സഹോദരന്മാർ ആദ്യമായി കാടിന്റെ വിശാലമായ പാതയിലേക്കു ചുവടുവച്ചു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-അഹല്യ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+അഹല്യ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **കല്ലല്ല, ഒരു കാത്തിരിപ്പ്**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Ahalya stands within a quiet hermitage doorway as Rama and Lakshmana arrive with Vishwamitra; light reveals a human presence, no stone statue. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E01 (അഹല്യ). Ahalya stands within a quiet hermitage doorway as Rama and Lakshmana arrive with Vishwamitra; light reveals a human presence, no stone statue. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/PUBLISHING.md).

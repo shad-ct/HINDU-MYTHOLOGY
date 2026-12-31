@@ -1,0 +1,94 @@
+{
+  "episode": "S01E04",
+  "treatment": "Simple cuts with original narration and Malayalam captions only (Episode 4 exception honored).",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "audio_duration": 75.92,
+  "duration": 75.95833333333333,
+  "total_frames": 1823,
+  "audio_source": "Generated Audio December 31, 2026 - 11_20AM.wav",
+  "audio_sha256": "63868e1487bb04856a5ca720ef1a19e5e0059a0eebf3f8e9e7b7e1025be8ed07",
+  "effects_applied": [],
+  "music_applied": false,
+  "sfx_applied": false,
+  "transitions": "hard_cut_only",
+  "grading_applied": false,
+  "decorative_animation": false,
+  "timing_method": "Manual waveform silence-detection and chunk-listened phrase-level mapping against the supplied WAV; not certified word-level forced alignment.",
+  "caption_source_note": "Matches actual spoken narration in AUDIO_TAGGED.txt (SH03 uses കൗരവവീരന്മാർ, matching the recording rather than older CAPTIONS.md draft wording ദുര്യോധനൻ).",
+  "scenes": [
+    {
+      "id": "S01E04-SH01",
+      "start": 0.0,
+      "end": 10.833333,
+      "duration": 10.833333,
+      "frames": 260,
+      "image": "assets/shot-01.png",
+      "description": "Karna holds the single glowing Vasavi Shakti against Ghatotkacha's distant silhouette."
+    },
+    {
+      "id": "S01E04-SH02",
+      "start": 10.833333,
+      "end": 26.083333,
+      "duration": 15.25,
+      "frames": 366,
+      "image": "assets/shot-02.png",
+      "description": "Giant Ghatotkacha emerges through torch haze while Bhima watches from the friendly flank."
+    },
+    {
+      "id": "S01E04-SH03",
+      "start": 26.083333,
+      "end": 39.25,
+      "duration": 13.166667,
+      "frames": 316,
+      "image": "assets/shot-03.png",
+      "description": "Duryodhana urges action toward retreating Kaurava torch lines; Karna hesitates over the single Shakti."
+    },
+    {
+      "id": "S01E04-SH04a",
+      "start": 39.25,
+      "end": 47.666667,
+      "duration": 8.416667,
+      "frames": 202,
+      "image": "assets/shot-04a.png",
+      "description": "Karna releases the single glowing Vasavi Shakti spear upward into the night smoke."
+    },
+    {
+      "id": "S01E04-SH04b",
+      "start": 47.666667,
+      "end": 50.0,
+      "duration": 2.333333,
+      "frames": 56,
+      "image": "assets/shot-04b.png",
+      "description": "Hard cut to Ghatotkacha's reaction facing the incoming golden streak before impact."
+    },
+    {
+      "id": "S01E04-SH05a",
+      "start": 50.0,
+      "end": 55.208333,
+      "duration": 5.208333,
+      "frames": 125,
+      "image": "assets/shot-05a.png",
+      "description": "Bhima grieves as Ghatotkacha's distant shadow falls beyond the ridge into haze."
+    },
+    {
+      "id": "S01E04-SH05b",
+      "start": 55.208333,
+      "end": 62.166667,
+      "duration": 6.958333,
+      "frames": 167,
+      "image": "assets/shot-05b.png",
+      "description": "Krishna, as solemn charioteer, registers the spent weapon's fading trail in the night sky."
+    },
+    {
+      "id": "S01E04-SH06",
+      "start": 62.166667,
+      "end": 75.958333,
+      "duration": 13.791667,
+      "frames": 331,
+      "image": "assets/shot-06.png",
+      "description": "Bhima stands alone in torch haze beside an unoccupied teacher's bow on the earth."
+    }
+  ]
+}

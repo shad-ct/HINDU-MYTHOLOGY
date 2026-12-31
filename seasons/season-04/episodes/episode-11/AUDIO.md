@@ -1,61 +1,71 @@
-# S04E11 — AI Studio audio copy sheet
+# S04E11 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-ഹനുമാന്റെ വാലിൽ തീ കൊളുത്തി അപമാനിക്കാനായിരുന്നു തീരുമാനം. പക്ഷേ അതേ തീ ലങ്കയുടെ മേൽക്കൂരകളിലേക്കെത്തി. ശിക്ഷ തിരിച്ചടിയായി മാറി.
+### S04E11-A — ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-സീതയെ കണ്ടെത്തിയശേഷമുള്ള ഏറ്റുമുട്ടലുകളിൽ ഹനുമാൻ പിടിക്കപ്പെട്ടു. രാവണന്റെ സഭയിൽ എത്തിച്ചു. താൻ രാമന്റെ ദൂതനാണെന്നും സീതയെ മടക്കിനൽകണമെന്നും അറിയിച്ചു.
+<tense> അശോകവനത്തിന്റെ ശാന്തതയെ തകർത്തുകൊണ്ട് കൂറ്റൻ മരങ്ങൾ ഒടിഞ്ഞുവീഴുന്ന ഭയങ്കരശബ്ദം രാത്രിയിലെങ്ങും മുഴങ്ങി. സീത ഇരുന്ന ശിംശപാവൃക്ഷം മാത്രം പോറലേൽക്കാതെ മാറ്റിനിർത്തി, ഉദ്യാനത്തിന്റെ കാവൽസൗധങ്ങളും തൂണുകളും തകർത്തെറിഞ്ഞുകൊണ്ട് ഹനുമാൻ ലങ്കയ്ക്ക് തുറന്ന വെല്ലുവിളി ഉയർത്തി. കാവൽക്കാർ പേടിച്ചോടി കൊട്ടാരത്തിൽ വാർത്തയെത്തിച്ചതോടെ രാവണന്റെ സൈന്യം ഓരോ തിരമാലയായി അവിടേക്കു പാഞ്ഞുവന്നു. കിങ്കരന്മാരുടെ വലിയ സംഘം പിന്നെ ജംബുമാലിയും, പ്രഹസ്തന്റെ മകനും മന്ത്രിപുത്രന്മാരും, ലങ്കയിലെ കരുത്തരായ അഞ്ച് സേനാനായകരും ഹനുമാനെ നേരിടാനെത്തി. <pause> ഓരോ ഏറ്റുമുട്ടലും കടുത്തു; രാത്രിയുടെ ഇരുട്ടിൽ ആയുധങ്ങളുടെ കിലുക്കവും പൊടിപടലങ്ങളും ഉദ്യാനം നിറഞ്ഞു; പല വീരന്മാരും ആ പോരിൽ നിലംപതിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദൂതനെ കൊല്ലരുതെന്ന് വിഭീഷണൻ ഉപദേശിച്ചു. പകരം വാലിൽ തീ കൊളുത്തി നഗരത്തിലൂടെ നടത്താൻ തീരുമാനിച്ചു. സന്ദേശത്തെ അപമാനത്തിലൂടെ അടക്കാനുള്ള ശ്രമം.
+<solemn> വാർത്ത കേട്ട് രാവണന്റെ കണ്ണുകളിൽ ആദ്യമായി അമ്പരപ്പ് മിന്നി. ഒടുവിൽ അവന്റെ തീക്ഷ്ണതേജസ്സുള്ള ഇളയമകൻ അക്ഷകുമാരൻ രഥത്തിലേറി, ആയുധങ്ങളണിഞ്ഞ് അശോകവനത്തിലെത്തി. യുവത്വത്തിന്റെ അസാധാരണവീര്യത്തോടെ അവൻ ഹനുമാനോട് തുറന്ന പോരാട്ടം നടത്തിയെങ്കിലും, ആ കഠിനയുദ്ധത്തിൽ അക്ഷകുമാരൻ ജീവൻ വെടിഞ്ഞു. ഇനിയൊരു കളിയോ കുസൃതിയോ ആയിരുന്നില്ല നടക്കുന്നത്; രക്തവും വേദനയും ജീവഹാനിയും കലർന്ന വലിയ സംഘർഷമായി അത് മാറിക്കഴിഞ്ഞിരുന്നു. പ്രിയപ്പെട്ട മകന്റെ മരണവാർത്ത രാവണന്റെ അഹങ്കാരത്തെ പിളർത്തിയപ്പോൾ, ഒടുവിൽ ജ്യേഷ്ഠപുത്രനായ ഇന്ദ്രജിത്ത് യുദ്ധക്കളത്തിലിറങ്ങി.
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-ഹനുമാൻ ബന്ധനത്തിൽനിന്ന് മോചിതനായി. കെട്ടിടങ്ങൾക്കുമീതെ ചാടി തീ പടർത്തി. നഗരം ഭീതിയിലായി. അപമാനിക്കാൻ തുടങ്ങിയ പ്രവൃത്തി നഗരത്തിന് വലിയ നാശമായി.
+<firm> ആയുധങ്ങൾക്കൊന്നും പിടികിട്ടാത്ത വാനരവീരനെ കീഴടക്കാൻ ഇന്ദ്രജിത്ത് ദിവ്യമായ ബ്രഹ്മാസ്ത്രം പ്രയോഗിച്ചു. തനിക്ക് വേണമെങ്കിൽ ആ ബന്ധനത്തിൽനിന്ന് പുറത്തുകടക്കാനാകുമെന്ന് ഹനുമാന് വ്യക്തമായി അറിയാമായിരുന്നു. <thoughtful> എന്നിട്ടും ബ്രഹ്മദേവന്റെ ആയുധത്തോടുള്ള ആദരവുകൊണ്ടും, ലങ്കാധിപനായ രാവണനെ മുഖത്തുനോക്കി സന്ദേശം എത്തിക്കാനുള്ള അപൂർവഅവസരം ലഭിക്കുമെന്ന കണക്കുകൂട്ടൽകൊണ്ടും ഹനുമാൻ സ്വമനസ്സാലെ കീഴടങ്ങിനിന്നു. ലങ്കയിലെ എല്ലാ പോരാളികളോടും തോറ്റതുകൊണ്ടല്ല ആ ബന്ധനം സംഭവിച്ചത്.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-തീ കണ്ടപ്പോൾ സീതയുടെ സുരക്ഷയെക്കുറിച്ചും അവൻ ആശങ്കപ്പെട്ടു. അവൾ സുരക്ഷിതയാണെന്ന് ഉറപ്പാക്കി. വാർത്തയും ചൂഡാമണിയുമായി മടങ്ങാനുള്ള ദൗത്യം തുടർന്നു.
+<firm> കയറുകളുമായി സ്വർണമയമായ രാജസഭയിൽ എത്തിക്കപ്പെട്ടപ്പോഴും ഹനുമാൻ ഒരല്പംപോലും തലകുനിച്ചില്ല. നിർഭയമായി രാവണന്റെ സിംഹാസനത്തിന് മുന്നിൽ നിവർന്നുനിന്ന്, താൻ രാമന്റെ ദൂതനാണെന്ന് ഉറച്ച ശബ്ദത്തിൽ പ്രഖ്യാപിച്ചു. ദേവന്മാരും അസുരന്മാരും പോലും ധർമം കൈവിട്ട രാജാവിനെ രക്ഷിക്കില്ലെന്ന് മുന്നറിയിപ്പു നൽകി; സീതയെ ആദരവോടെ തിരികെ നൽകി, സ്വന്തം നഗരത്തെയും ജനങ്ങളെയും നാശത്തിൽനിന്ന് രക്ഷിക്കാനുള്ള അവസാനത്തെ സമാധാനആഹ്വാനമായിരുന്നു ആ വാക്കുകൾ.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ലങ്കയിലുണ്ടായത് രാമനറിയേണ്ട വലിയൊരു മുന്നറിയിപ്പായി. അടുത്ത കഥയിൽ, രാവണന്റെ സ്വന്തം സഹോദരൻ ലങ്കവിട്ട് രാമനോട് അഭയം ചോദിക്കുന്നു.
+### S04E11-B — വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും
 
+<tense> സഭയുടെ മധ്യത്തിൽനിന്ന് ഉയർന്ന ആ ധീരമായ മുന്നറിയിപ്പ് രാവണന്റെ അഹങ്കാരത്തിൽ തീപടർത്തി. കോപംകൊണ്ട് കണ്ണുകൾ ചുവന്ന രാജാവ്, ഉടൻതന്നെ ആ ദൂതനെ വധിക്കാൻ കാവൽക്കാരോട് ആക്രോശിച്ചു. <pause> ആയുധങ്ങൾ ഉയരുകയും സഭ ഭയത്തോടെ നിശ്ശബ്ദമാകുകയും ചെയ്ത ആ നിമിഷത്തിൽ, രാവണന്റെ ഇളയസഹോദരനായ വിഭീഷണൻ എഴുന്നേറ്റുനിന്നു. രാജാവിന്റെ കോപം തനിക്കു നേരെയും തിരിയുമെന്ന് വ്യക്തമായി അറിഞ്ഞിട്ടും, വിഭീഷണൻ പ്രാചീനമായ ദൂതധർമം ഓർമിപ്പിച്ചു. ഏതു രാജ്യത്തിന്റെയും നിയമമനുസരിച്ച് ദൂതനെ വധിക്കുന്നത് വലിയ അധർമമാണെന്നും, ദൂതനെ കൊന്നാൽ പിന്നെ ആരാണ് നമ്മുടെ മുന്നറിയിപ്പ് ശത്രുരാജാവിനെ അറിയിക്കുകയെന്നും വിഭീഷണൻ യുക്തിയോടെ വാദിച്ചു. ശിക്ഷിക്കുകയോ അടയാളപ്പെടുത്തുകയോ ചെയ്യാമെങ്കിലും കൊല്ലരുതെന്ന് അവൻ ഉറച്ചു പറഞ്ഞു.
+
+<firm> സഹോദരന്റെ വാക്ക് കേട്ട രാവണൻ വധശിക്ഷ മാറ്റിയെങ്കിലും, അപമാനത്തിലൂടെ രാമനെ വെല്ലുവിളിക്കാൻ കഠിനമായ തീരുമാനമെടുത്തു. വാനരന് വാലാണ് അലങ്കാരമെങ്കിൽ അതിനു തന്നെ തീക്കൊളുത്തി ലങ്കയിലെ തെരുവുകളിലൂടെ നടത്തണമെന്നായിരുന്നു ആജ്ഞ. എണ്ണയിൽ മുക്കിയ തുണികൾ വാലിൽ ചുറ്റി തീക്കൊളുത്തി, ആർപ്പുവിളിക്കുന്ന ആൾക്കൂട്ടത്തിനിടയിലൂടെ അവനെ നടത്തിച്ചു. ആ ഭീകരവാർത്ത അശോകവനത്തിലിരുന്ന സീതയുടെ കാതുകളിലും എത്തി. <softly> ദുഃഖംകൊണ്ട് തളർന്ന അവൾ മനസ്സുരുകി അഗ്നിദേവനോട് പ്രാർത്ഥിച്ചു: തനിക്ക് സത്യവും രാമനോടുള്ള നിഷ്ഠയുമുണ്ടെങ്കിൽ, ആ തീ ഹനുമാന് ചൂടേൽപ്പിക്കാതെ തണുത്ത ശീതളതയായി മാറട്ടെ. ആ പ്രാർത്ഥന ഫലിച്ചു; ആളിക്കത്തുന്ന തീനാളങ്ങൾ വാലിനെ ചുറ്റിയിട്ടും ഹനുമാന് ഒരല്പംപോലും പൊള്ളലേറ്റില്ല.
+
+<solemn> ബന്ധനങ്ങൾ പൊട്ടിച്ചെറിഞ്ഞ് കൊട്ടാരമേൽക്കൂരയിലേക്ക് കുതിച്ച ഹനുമാൻ, നഗരത്തിലെ ഗോപുരങ്ങളിൽനിന്ന് ഗോപുരങ്ങളിലേക്കു ചാടി. ലങ്കയുടെ സ്വർണസൗധങ്ങൾക്കും വാണിജ്യതെരുവുകൾക്കും മീതെ അഗ്നി ആർത്തിരമ്പി പടർന്നുപിടിച്ചു. അത് ആരും താമസിക്കാത്ത ശൂന്യമായ മാതൃകാനഗരത്തിലെ കളിത്തീ ആയിരുന്നില്ല; ഉറങ്ങിയിരുന്ന വീടുകളും ഭയന്നോടിയ സാധാരണക്കാരുടെ ജീവനങ്ങളും ആ തീയിൽ വിറച്ചു, പുകയും കരിയും രാത്രിയെ വിഴുങ്ങി. <reflective> ശിക്ഷയുടെ അഹങ്കാരം എങ്ങനെ ഒരു നഗരത്തിനാകെ നാശമായി തിരിച്ചടിച്ചുവെന്ന ഗൗരവം അവിടെയുണ്ടായിരുന്നു. എങ്കിലും ആ ഭീകരതയ്ക്കിടയിലും, നീതിക്കായി സഭയിൽ നിലകൊണ്ട വിഭീഷണന്റെ ഭവനത്തെ മാത്രം തീ തൊടാതെ മാറിനിന്നു എന്ന വിവരണം, വരാനിരിക്കുന്ന വലിയ വഴിത്തിരിവിന്റെ നിശ്ശബ്ദസൂചനയായി അവശേഷിച്ചു.
+
+### S04E11-C — അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും
+
+<tense> ആകാശമാകെ ചുവപ്പിച്ചുകൊണ്ട് പുകപടലങ്ങളും തീപ്പൊരികളും ഉയർന്നുപൊങ്ങിയപ്പോൾ, ഹനുമാന്റെ മനസ്സിൽ പൊടുന്നനെ തണുത്തൊരു ഭയം കടന്നുകൂടി. കോപത്തിന്റെ വേഗത്തിൽ താൻ കൊളുത്തിയ തീ അശോകവനത്തിലേക്കും പടർന്നുപിടിച്ചിട്ടുണ്ടാകുമോ? ഈ വലിയ ആപത്തിൽ സീതയ്ക്ക് വല്ലതും സംഭവിച്ചിട്ടുണ്ടാകുമോ? <pause> വിജയത്തിന്റെ എല്ലാ ആവേശവും ആ ഒരൊറ്റ ചിന്തയിൽ അലിഞ്ഞുപോയി. പുകയും തീക്കനലുകളും നിറഞ്ഞ ആകാശത്തിലൂടെ ഹനുമാൻ തിടുക്കത്തിൽ കടലിൽ വാൽ അണച്ച് അശോകവനത്തിലേക്ക് മടങ്ങിയെത്തി.
+
+<warm> ശിംശപാവൃക്ഷത്തിനടിയിൽ, ഒരു പോറലുമേൽക്കാതെ ശാന്തയായി, സുരക്ഷിതയായിരിക്കുന്ന സീതയെ കണ്ടപ്പോഴാണ് അവന്റെ ശ്വാസം നേരെ വീണത്. ഒരിക്കൽക്കൂടി അവളുടെ മുന്നിൽ വിനയത്തോടെ നമസ്കരിച്ചപ്പോൾ, താൻ എത്രയോ കാത്തിരുന്ന രാമനെയും ലക്ഷ്മണനെയും വേഗം കൂട്ടിക്കൊണ്ടുവരണമെന്ന് സീത ആർദ്രമായി ഓർമിപ്പിച്ചു; ഒരു ദിവസം പോലും വൈകിയാൽ തന്റെ ജീവൻ കാത്തുവയ്ക്കാൻ കഴിയില്ലെന്ന് അവൾ നിറകണ്ണുകളോടെ മന്ത്രിച്ചു. അവൾക്ക് ഉറപ്പുകൊടുത്തശേഷം ലങ്കയിലെ അരിഷ്ടപർവതത്തിന്റെ ഉയരത്തിൽനിന്ന് ഹനുമാൻ വീണ്ടും സമുദ്രത്തിനു മുകളിലൂടെ വടക്കോട്ട് കുതിച്ചു.
+
+<storytelling> തെക്കേത്തീരത്ത് ആശങ്കയോടെ കാത്തിരുന്ന അങ്കദനും ജാംബവാനും കൂട്ടാളികളും ആകാശത്തുനിന്ന് ഹനുമാൻ ഇറങ്ങുന്നതു കണ്ടപ്പോൾ ആഹ്ലാദത്തോടെ ആർത്തുവിളിച്ചോടിച്ചെന്നു. ഹനുമാൻ സീതയെ കണ്ടു എന്ന ആ ഒരൊറ്റ വാക്ക് പറഞ്ഞ നിമിഷം, മാസങ്ങൾ നീണ്ട നിരാശ പൊടുന്നനെ ഉത്സവമായി മാറി. കിഷ്കിന്ധയിലേക്കുള്ള മടക്കയാത്രയിൽ അവർ സുഗ്രീവന്റെ സംരക്ഷിതമായ മധുവനത്തിൽ കയറി സന്തോഷത്തോടെ തേൻ കുടിച്ചും പാട്ടുപാടിയും ആഘോഷിച്ചു. <warm> കാവൽക്കാരനായ ദധിമുഖൻ ഓടിവന്ന് പരാതി പറഞ്ഞപ്പോൾ, വിജയികളായവർക്കല്ലാതെ മറ്റാർക്കും മധുവനത്തിൽ കൈവയ്ക്കാൻ ധൈര്യമുണ്ടാകില്ലെന്ന സന്തോഷസൂചന സുഗ്രീവന് ഹനുമാൻ എത്തുന്നതിനു മുമ്പേ ലഭിച്ചു.
+
+<solemn> രാമന്റെ മുന്നിലെത്തി, നമസ്കരിച്ച് ഹനുമാൻ ഭക്തിയോടെ ചൂഡാമണി നീട്ടി. ആ ചെറിയ ആഭരണം വിറയ്ക്കുന്ന കൈകളിൽ ചേർത്തുവച്ച്, കാകാസുരന്റെ ഓർമയും സീതയുടെ ധൈര്യവും രാവണന്റെ സമയപരിധിയും കേട്ടപ്പോൾ രാമന്റെ കണ്ണുകൾ നിറഞ്ഞൊഴുകി. മാസങ്ങളായി നെഞ്ചിൽ കനത്തുകിടന്ന സംശയത്തിന്റെ ഭാരം ഒരല്പം അയഞ്ഞെങ്കിലും, യുദ്ധത്തിന്റെ കനത്ത നിഴൽ അപ്പോഴും മുന്നിൽ നിന്നു. <reflective> ഇനി ലക്ഷ്യം അവ്യക്തമല്ല; സീത ലങ്കയിലുണ്ട്, അവൾ ജീവനോടെയുണ്ട്. പക്ഷേ ഒരൊറ്റ വാനരവീരൻ ചാടിക്കടന്ന ആ വിശാലമായ കടലിന് ഇപ്പുറം ഒരു സൈന്യം മുഴുവൻ കാത്തുനിൽക്കുകയാണ്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഹനുമാൻ — Hanuman; test the name in the actual sentence, not in isolation.
-- രാവണൻ — Ravana; test the name in the actual sentence, not in isolation.
-- ഇന്ദ്രജിത്ത് / മേഘനാദൻ — Indrajit; test the name in the actual sentence, not in isolation.
-- വിഭീഷണൻ — Vibhishana; test the name in the actual sentence, not in isolation.
-- സീത — Sita; test the name in the actual sentence, not in isolation.
+- ഹനുമാൻ — Hanuman; audition inside the sentence.
+- രാവണൻ — Ravana; audition inside the sentence.
+- ഇന്ദ്രജിത്ത് / മേഘനാദൻ — Indrajit; audition inside the sentence.
+- വിഭീഷണൻ — Vibhishana; audition inside the sentence.
+- സീത — Sita; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E11-SH01 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E11-SH02 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E11-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E11-SH04 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E11-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S04E11-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E11-A | ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 83–112s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E11-B | വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 84–114s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E11-C | അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 87–117s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 85 (whitespace heuristic). Planning speech range: 37–49 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **585** (up from 85 in v0.1). Provisional speech range: **254–343s** (4.2–5.7 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

@@ -1,18 +1,17 @@
-# S04E14 — six-scene shot board
+# S04E14 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 50s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~376s (6.3 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E14-SH01 | 0–8s | Close / 65mm equivalent | CH-140, CH-070 | Kumbhakarna looks down at Ravana in a private chamber, thoughtful rather than roaring. |
-| S04E14-SH02 | 8–17s | Wide / 28mm equivalent | CH-140 | Giant chamber opens, attendants distant silhouettes, warrior rises with dignity. |
-| S04E14-SH03 | 17–25s | Medium / 40mm equivalent | CH-140, CH-070 | Brothers argue at eye level achieved through stepped architecture, not humiliating low angle. |
-| S04E14-SH04 | 25–33s | Medium close / 50mm equivalent | CH-140, CH-130 | Giant warrior advances in wide frame; Hanuman and troops maintain readable distance. |
-| S04E14-SH05 | 33–43s | Close reaction / 65mm equivalent | CH-109, CH-140, CH-070 | Rama draws; cut to Kumbhakarna’s empty fallen standard and Ravana’s grief, no severed limbs. |
-| S04E14-SH06 | 43–50s | Closing wide / 35mm equivalent | CH-070 | Ravana alone beside giant unused armour; battlefield dawn beyond doorway. |
+| S04E14-A | 0–93s (est.) | 180w | ആദ്യപോരുകളും നാഗപാശവും ഗരുഡന്റെ വരവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E14-B | 93–189s (est.) | 186w | കുംഭകർണ്ണന്റെ ഉണർവ്വും ധർമവും ബന്ധുത്വവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E14-C | 189–280s (est.) | 176w | രാവണന്റെ തകർച്ചയും അതികായന്റെ യുദ്ധവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E14-D | 280–376s (est.) | 187w | ഇന്ദ്രജിത്തിന്റെ മായായുദ്ധവും ദ്രോണഗിരിയും നികുംഭിലയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-14/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-14/SHOT_LIST.md).

@@ -1,0 +1,16 @@
+{
+  "character_id": "CH-099",
+  "name": "Mura",
+  "version": 2,
+  "saved_at": "2026-12-31T01:52:01+05:30",
+  "generation_start": "not separately recorded",
+  "tool": "built-in imagegen edit",
+  "edit_target": "review-sheet-v1.png",
+  "image": "review-sheet-v2.png",
+  "prompt": "review-sheet-v2.prompt.txt",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "20e473a4bfab09212fb02cd2a3ee03e113bd9e43d01f809b94b4985f1f893cca",
+  "approval": "pending user review",
+  "inspection": "Four body views and eight expressions retained; mature masculine jaw, short beard and moustache, thicker neck and flat chest armour visibly replace the ambiguous v1 presentation. Dark blue cloth, shield, spear and material finish retained. Multi-head state remains separate."
+}

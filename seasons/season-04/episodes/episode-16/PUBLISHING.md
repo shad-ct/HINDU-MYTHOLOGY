@@ -1,23 +1,31 @@
-# S04E16 — Malayalam publishing and cover draft
+# S04E16 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 യുദ്ധം കഴിഞ്ഞിട്ടും സീതയുടെ വേദന അവസാനിച്ചില്ല
 
-## Alternate title
+## Suggested multipart release titles
 
-അഗ്നിപരീക്ഷ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E16-A**: അഗ്നിപരീക്ഷ — ഭാഗം A: പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും
+- **S04E16-B**: അഗ്നിപരീക്ഷ — ഭാഗം B: അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും
+- **S04E16-C**: അഗ്നിപരീക്ഷ — ഭാഗം C: തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും
 
 ## Copyable description
 
 ```text
-രാവണൻ വീണു. സീത മോചിതയായി. പക്ഷേ രാമനെ കണ്ട നിമിഷം അവളുടെ ദുരിതം അവസാനിച്ചില്ല. പൊതുസഭയിൽ അവൾക്ക് വീണ്ടും സ്വന്തം നിലപാട് പറയേണ്ടിവന്നു.
+യുദ്ധം കഴിഞ്ഞിട്ടും സീതയുടെ വേദന അവസാനിച്ചില്ല — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അഗ്നിദേവൻ സീതയെ അനർത്ഥമില്ലാതെ തിരികെ നൽകി, അവളുടെ സത്യത്തിന് സാക്ഷ്യം വഹിച്ചുവെന്നാണ് വിവരണം. സംഗമം സാധ്യമായി; അതിലേക്കെത്തിയ വേദനയും കഥയിൽ ശേഷിക്കുന്നു.
+നീണ്ട കാത്തിരിപ്പിനും കഠിനയുദ്ധത്തിനും ഒടുവിൽ, കുളിച്ചു ലളിതമായി അണിഞ്ഞൊരുങ്ങി, വിഭീഷണൻ ഒരുക്കിയ യാത്രാസംവിധാനത്തിൽ സീത പൊതുസഭയിലേക്ക് നടന്നെത്തി. ഒരിക്കൽക്കൂടി രാമന്റെ കണ്ണുകളിൽ നോക്കി പുഞ്ചിരിക്കാമെന്നും, മാസങ്ങളുടെ ഏകാന്തവേദന ആ സ്നേഹത്തിൽ അലിഞ്ഞില്ലാതാകുമെന്നുമാണ് അവൾ ഹൃദയത്തിൽ കരുതിയത്. പക്ഷേ സൈന്യങ്ങളും പ്രമുഖരും ചുറ്റും നോക്കിനിൽക്കെ, രാമന്റെ മുഖത്തു വിരിഞ്ഞത് ഊഷ്മളതയായിരുന്നില്ല; ഭയപ്പെടുത്തുന്ന ഗൗരവവും തണുത്ത അകലവുമായിരുന്നു.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പൊതുവേദിയുടെ മധ്യത്തിൽവച്ച് രാമൻ ഉച്ചരിച്ച വാക്കുകൾ യുദ്ധത്തിലെ ഏത് അസ്ത്രത്തേക്കാളും മൂർച്ചയുള്ളതായിരുന്നു. രാവണന്റെ ഭവനത്തിൽ മാസങ്ങൾ കഴിഞ്ഞ അവളെ എങ്ങനെ പൊതുസമൂഹത്തിന് മുന്നിൽ സ്വീകരിക്കാനാകുമെന്ന് അവൻ ചോദിച്ചു; വേണമെങ്കിൽ മറ്റേതെങ്കിലും സുരക്ഷിതസ്ഥാനത്തേക്ക് പോകാമെന്നുപോലുമുള്ള ആ തണുത്ത വാക്കുകൾ കാറ്റിനെ നിശ്ചലമാക്കി. മറ്റൊരാളുടെ ബലപ്രയോഗത്തിന് ഇരയായതിന്റെ മുറിവ് അവളുടെ തന്നെ സ്വഭാവത്തിന് നേരെയുള്ള സംശയമായി മാറുന്ന കാഴ്ച സഭയെ സ്തംഭിപ്പിച്ചു. ലക്ഷ്മണനും ഹനുമാനും സുഗ്രീവനും നടുക്കത്തോടെ, നിശ്ശബ്ദമായി തലകുനിച്ചുനിന്നു; ആരും ആ വേദനയെ നോക്കാൻ ധൈര്യപ്പെട്ടില്ല.
+
+എന്നാൽ ആ പരസ്യഅപമാനത്തിന് മുന്നിൽ സീത തളർന്നുവീണില്ല; അവളുടെ ശബ്ദം തീക്ഷ്ണമായ അഭിമാനത്തോടും വേദനയോടും കൂടി ഉയർന്നു. താൻ അപമാനിക്കപ്പെടാൻ വേണ്ടിയാണോ ഇത്രയും വലിയൊരു യുദ്ധം കടലുകൾ കടന്ന് നടത്തിയതെന്ന് അവൾ രാമനോടു നേരിട്ടു ചോദിച്ചു. ഹനുമാൻ അശോകവനത്തിൽ എത്തിയപ്പോഴേ തന്റെ മനസ്സിൽ സംശയമുണ്ടെന്നറിഞ്ഞിരുന്നെങ്കിൽ, അന്നുതന്നെ താൻ തന്റെ ദുരിതത്തിന് അറുതി വരുത്തിയേനെയെന്നും, അനേകം യോദ്ധാക്കളുടെ രക്തം പാഴാകുമായിരുന്നില്ലെന്നും അവൾ വേദനയോടെ ഓർമിപ്പിച്ചു.
+
+ശത്രുവിന്റെ ബലത്തിന് മുന്നിൽ നിസ്സഹായയായിപ്പോയ ശരീരമുണ്ടായിരിക്കാം; പക്ഷേ തന്റെ ഹൃദയവും പ്രണയവും ഒരു നിമിഷം പോലും അവനെ വഞ്ചിച്ചിട്ടില്ലെന്ന് സീത അസന്നിഗ്ധമായി പ്രഖ്യാപിച്ചു. ജനകന്റെ മകളെന്ന അഭിമാനത്തെയും, ഭൂമിയിലുള്ള തന്റെ സത്യത്തെയും ഓർമിപ്പിച്ചുകൊണ്ട് അവൾ ഉറച്ചുനിന്നു. മിണ്ടാതെയുള്ളൊരു സഹനമായിരുന്നില്ല ആ രംഗം; യുദ്ധക്കളത്തിലെ ഏത് ശബ്ദത്തെയും കവച്ചുവയ്ക്കുന്ന, മുറിവേറ്റൊരു സ്ത്രീയുടെ ശക്തമായ, ചരിത്രത്തിൽ എന്നും മുഴങ്ങുന്ന മറുപടിയായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-അഗ്നിപരീക്ഷ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+അഗ്നിപരീക്ഷ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **സീതയുടെ ശബ്ദം കേൾക്കണം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Sita upright before symbolic warm firelight, eyes steady; Rama and witnesses distant; no burning body or triumphant flames. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E16 (അഗ്നിപരീക്ഷ). Sita upright before symbolic warm firelight, eyes steady; Rama and witnesses distant; no burning body or triumphant flames. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-16/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-16/PUBLISHING.md).

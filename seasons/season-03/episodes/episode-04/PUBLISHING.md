@@ -1,23 +1,30 @@
-# S03E04 — Malayalam publishing and cover draft
+# S03E04 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 അക്രൂരന്റെ രഥം കൊണ്ടുപോയത് ആരെ?
 
-## Alternate title
+## Suggested multipart release titles
 
-അക്രൂരന്റെ യാത്ര: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E04-A**: അക്രൂരന്റെ യാത്ര — ഭാഗം A: അക്രൂരന്റെ ധർമ്മസങ്കടം
+- **S03E04-B**: അക്രൂരന്റെ യാത്ര — ഭാഗം B: ഒരു രഥവും മൂന്ന് ഹൃദയങ്ങളും
+- **S03E04-C**: അക്രൂരന്റെ യാത്ര — ഭാഗം C: മഥുരയിലെ വഴികളിൽ
+- **S03E04-D**: അക്രൂരന്റെ യാത്ര — ഭാഗം D: കംസന്റെ വീഴ്ചയും തിരികെപ്പോകാനാവാത്ത ദൂരവും
 
 ## Copyable description
 
 ```text
-അക്രൂരൻ വെള്ളത്തിലേക്ക് നോക്കി. അവിടെ കണ്ട ദിവ്യരൂപം അത്ഭുതപ്പെടുത്തി. തിരിഞ്ഞുനോക്കുമ്പോൾ കൃഷ്ണനും ബലരാമനും രഥത്തിൽ ഇരിപ്പുണ്ട്. ഒരേ യാത്രയിലെ രണ്ട് കാഴ്ചകൾ.
+അക്രൂരന്റെ രഥം കൊണ്ടുപോയത് ആരെ? — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-വെള്ളത്തിൽ ദിവ്യദർശനം; കരയിൽ പരിചിതരായ രണ്ടു സഹോദരങ്ങൾ. അക്രൂരന്റെ ഭക്തി കൂടുതൽ ആഴപ്പെട്ടു. പിന്നെ യാത്ര മഥുരയിലേക്കു തുടർന്നു.
+മഥുരയിലെ ഉയർന്ന കൊട്ടാരത്തിൽ കംസന്റെ ഉറക്കം എന്നേക്കുമായി തകർന്നുപോയി. ദേവകിയുടെ എട്ടാമത്തെ കുഞ്ഞ് ജീവനോടെയുണ്ടെന്നും ഗോകുലത്തിൽനിന്നു വൃന്ദാവനത്തിലേക്കു മാറിയ നന്ദന്റെ വീട്ടിൽ വളരുന്ന കൃഷ്ണനാണ് തന്റെ വരാനിരിക്കുന്ന വിധിയെന്നും നാരദമഹർഷിയിലൂടെ അറിഞ്ഞപ്പോൾ, രാജാവ് പരിഭ്രാന്തിയോടെ ഒരു കൊടിയ ചതിക്കൂട് ഒരുക്കി. ധനുര്യാഗത്തിന്റെ പേരിൽ കൃഷ്ണനെയും ബലരാമനെയും മഥുരയിലേക്ക് ആഘോഷപൂർവം ക്ഷണിക്കുക; നഗരവാതിൽക്കൽ കുവലയാപീഡം എന്ന മദയാനയെയും അരങ്ങിൽ ചാണൂരനെയും മുഷ്ടികനെയും പോലുള്ള കൊടിയ മല്ലന്മാരെയും നിർത്തി അവരെ ഇല്ലാതാക്കുക.
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഈ അപകടകരമായ ക്ഷണം വൃന്ദാവനത്തിൽ എത്തിക്കാൻ കംസൻ തിരഞ്ഞെടുത്തത് കൃഷ്ണനോട് അഗാധഭക്തിയുള്ള ബന്ധുവായ അക്രൂരനെയാണ്. അക്രൂരൻ എന്ന വാക്കിനർത്ഥം തന്നെ ക്രൂരനല്ലാത്തവൻ എന്നാണ്. അതുകൊണ്ടുതന്നെ സ്വർണരഥം തെളിച്ച് വൃന്ദാവനത്തിലേക്കു പോകുന്ന നീണ്ട വഴിയിലുടനീളം അയാളുടെ മനസ്സ് രണ്ടായി പിളർന്നുനിൽക്കുകയായിരുന്നു. ഒരുവശത്ത് രാജാവിന്റെ ചതിനിറഞ്ഞ ആജ്ഞ നിറവേറ്റേണ്ട കർത്തവ്യഭാരം; മറുവശത്ത് വർഷങ്ങളായി മനസ്സിൽ പൂജിച്ചിരുന്ന കൃഷ്ണന്റെ മുഖം നേരിട്ടൊന്നു കാണാമെന്ന അതിരറ്റ ആഗ്രഹം! ആ കുഞ്ഞുങ്ങളെ അപകടത്തിലേക്കു നയിക്കുന്ന കാരണക്കാരനാകുമോ ഞാൻ എന്നു ഭയപ്പെട്ടുകൊണ്ടുതന്നെ, കൃഷ്ണന് എല്ലാ കെണികളെയും അതിജീവിക്കാൻ കഴിയുമെന്ന വിശ്വാസത്തോടെ അക്രൂരൻ കുതിരകളെ മുന്നോട്ടു തെളിച്ചു.
+
+സന്ധ്യാസൂര്യന്റെ ചുവന്ന വെളിച്ചം പരന്ന വൃന്ദാവനത്തിന്റെ പൊടിവഴികളിലെത്തിയപ്പോൾ, മണ്ണിൽ പതിഞ്ഞ താമരയും ശംഖും ചക്രവും തെളിഞ്ഞ കുഞ്ഞുകാൽപ്പാടുകൾ കണ്ട അക്രൂരൻ രഥത്തിൽനിന്നിറങ്ങി ആ പൊടിയിൽ വീണു പൊട്ടിക്കരഞ്ഞു. കളി കഴിഞ്ഞ് മടങ്ങിയെത്തിയ രണ്ടു തേജസ്വിയായ സഹോദരന്മാരും ഓടിവന്ന് അവനെ സ്നേഹത്തോടെ ആലിംഗനം ചെയ്തപ്പോൾ അക്രൂരന്റെ വേദനയെല്ലാം അലിഞ്ഞുപോയി. പക്ഷേ അത്താഴത്തിനു ശേഷം വിളക്കിന്റെ വെട്ടത്തിൽ മഥുരയിലെ ക്ഷണത്തിന്റെ വാർത്ത പുറത്തുവന്നതോടെ, സന്തോഷം നിറഞ്ഞ ആ ഗ്രാമത്തിന്റെ മുഖമാകെ വാടിത്തുടങ്ങി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-അക്രൂരന്റെ യാത്ര എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+അക്രൂരന്റെ യാത്ര എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **രഥത്തിലും ജലത്തിലും**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Akrura kneels at Yamuna; reflection hints at a cosmic form while Krishna and Balarama sit on the chariot behind him; gopis remain a farewell memory. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E04 (അക്രൂരന്റെ യാത്ര). Akrura kneels at Yamuna; reflection hints at a cosmic form while Krishna and Balarama sit on the chariot behind him; gopis remain a farewell memory. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-04/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-04/PUBLISHING.md).

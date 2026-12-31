@@ -1,0 +1,17 @@
+{
+  "duration_seconds": 60,
+  "resolution": "1080x1920",
+  "frame_rate": 24,
+  "frames": 1440,
+  "video_codec": "H.264",
+  "audio_codec": "AAC",
+  "audio_sample_rate": 48000,
+  "clean_master_full_decode": "passed",
+  "captioned_video_full_decode": "passed on final 48 kHz export",
+  "caption_text_matches_original": true,
+  "max_caption_lines": 2,
+  "visual_review": "Six encoded samples and cover inspected",
+  "audio_review": "Duration, decode, peak/RMS and silence checks; audio audition unavailable in this session",
+  "source_review": "Existing episode notes retained; no new external source audit",
+  "narration_generated": false
+}

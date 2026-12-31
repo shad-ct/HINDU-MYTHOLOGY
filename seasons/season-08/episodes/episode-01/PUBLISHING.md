@@ -1,23 +1,30 @@
-# S08E01 — Malayalam publishing and cover draft
+# S08E01 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 മരണത്തോട് ചോദ്യംചെയ്ത നചികേതസ്
 
-## Alternate title
+## Suggested multipart release titles
 
-നചികേതസ്: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E01-A**: നചികേതസ് — ഭാഗം A: വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും
+- **S08E01-B**: നചികേതസ് — ഭാഗം B: മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും
+- **S08E01-C**: നചികേതസ് — ഭാഗം C: മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും
+- **S08E01-D**: നചികേതസ് — ഭാഗം D: രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും
 
 ## Copyable description
 
 ```text
-മരണത്തിന് ശേഷം എന്താണ്? ഈ ചോദ്യം യമനോട് നേരിട്ട് ചോദിച്ച ബാലനാണ് നചികേതസ്. മറുപടിക്ക് പകരം ലഭിച്ച ആകർഷണങ്ങൾ അവനെ വഴിതെറ്റിച്ചില്ല.
+മരണത്തോട് ചോദ്യംചെയ്ത നചികേതസ് — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ആത്മാവിനെക്കുറിച്ചുള്ള ഉപദേശത്തിലേക്ക് കഠോപനിഷത്ത് പിന്നെ നീങ്ങുന്നു. ഈ ചെറിയ കഥ അതിന്റെ മുഴുവൻ പഠനമല്ല; സത്യാന്വേഷണം കൈവിടാത്ത ശിഷ്യന്റെ കൂടിക്കാഴ്ചയാണ്.
+ഉപകഥകളുടെയും പ്രാദേശികപാരമ്പര്യങ്ങളുടെയും ഈ എട്ടാം സീസൺ തുടങ്ങുന്നത് കഠോപനിഷത്തിലെ നചികേതസ്സിന്റെ നിശ്ശബ്ദവും എന്നാൽ ശക്തവുമായ ചോദ്യത്തിലാണ്. സന്ധ്യാസമയത്തെ വിശാലമായ യാഗശാലയിൽ ഹോമാഗ്നി ചെഞ്ചോരപോലെ ജ്വലിക്കുന്നു. ചിനങ്ങുന്ന വിറകിൻകണങ്ങളും നെയ്യ് ഉരുകുന്ന ഗന്ധവും വേദമന്ത്രങ്ങളുടെ മുഴക്കവും ചുറ്റുപാടും പടർന്നുനിൽക്കുകയാണ്. വാജശ്രവസ്സ് എന്ന ഉദ്ദാലകൻ, തനിക്കുള്ള സർവസ്വവും ദാനം ചെയ്ത് മഹത്തായ പുണ്യം നേടാൻ വിശ്വജിത്ത് യാഗം നടത്തുകയാണ്. അതിഥികളും പുരോഹിതന്മാരും തിരക്കോടെ നടക്കുന്നു; സ്വർണപ്പാത്രങ്ങളും ദക്ഷിണയ്ക്കുള്ള വസ്തുക്കളും ഒരുക്കിവച്ചിരിക്കുന്നു.
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പക്ഷേ തിരക്കുകൾക്കിടയിൽ പന്തലിന്റെ അരികിൽ നിശ്ശബ്ദനായി നിന്ന ബാലൻ നചികേതസ്സിന്റെ കണ്ണുകൾ ഒരു വേദനിപ്പിക്കുന്ന കാഴ്ചയിൽ ഉടക്കിനിന്നു. പിതാവ് ദക്ഷിണയായി തെളിച്ചുകൊണ്ടുവരുന്നത് പ്രായംകൊണ്ടും ക്ഷീണംകൊണ്ടും തളർന്ന വൃദ്ധപ്പശുക്കളെയാണ്! വെള്ളം കുടിക്കാനും പച്ചപ്പുല്ലു തിന്നാനും പാൽ ചുരത്താനും ഇനി കഴിയാത്ത പശുക്കൾ, മങ്ങിയ കണ്ണുകളോടെ, വിറയ്ക്കുന്ന കാലുകളോടെ മുറ്റത്തുനിന്നു മെല്ലെ നടക്കുകയാണ്. ആ കാഴ്ച അവന്റെ കുഞ്ഞുമനസ്സിൽ ഒരു കനത്ത ചോദ്യം ഉയർത്തി: സ്വന്തം താൽപ്പര്യം മാത്രം നോക്കിയാണോ അച്ഛൻ ഈ മഹായാഗം നടത്തുന്നത്? ഇത്രയും വിലയില്ലാത്തത് കൊടുക്കുന്നത് ധർമ്മമാണോ?
+
+പിതാവിനോടുള്ള അഗാധമായ സ്നേഹത്തിനും ഉള്ളിൽ ജ്വലിച്ച സത്യനിഷ്ഠയ്ക്കും ഇടയിൽനിന്ന്, അവൻ മെല്ലെ വാജശ്രവസ്സിന്റെ അടുത്തെത്തി വിനയത്തോടെ ചോദിച്ചു: അച്ഛാ, സർവസ്വവും നൽകുന്ന ഈ യാഗത്തിൽ എന്നെ ആർക്കാണ് ദാനം ചെയ്യുന്നത്? തിരക്കിൽ മുഴുകിയ അച്ഛൻ ഒന്നും മിണ്ടിയില്ല. അവൻ വീണ്ടും അടുത്തുവന്ന് അതെ ചോദ്യം ആവർത്തിച്ചു. അപ്പോഴും മൗനം മാത്രം. മൂന്നാം തവണയും നചികേതസ്സ് കണ്ണിമയ്ക്കാതെ മുന്നിൽനിന്ന് ചോദിച്ചപ്പോൾ, ക്ഷമകെട്ട വാജശ്രവസ്സ് പെട്ടെന്ന് കോപത്തിൽ വിളിച്ചുപറഞ്ഞു: നിന്നെ മരണത്തിനാണ്, യമനാണ് ഞാൻ നൽകുന്നത്! ഒരൊറ്റ നിമിഷത്തിൽ യാഗശാലയിലെ മന്ത്രങ്ങൾപോലും സ്തംഭിച്ചുനിന്നു; ചുറ്റുമുള്ള പുരോഹിതന്മാരുടെ മുഖം വിളറി. പിന്നീട് വാജശ്രവസ്സിന്റെ കണ്ണുകളിൽ നിശ്ശബ്ദമായ പശ്ചാത്താപം നിറഞ്ഞെങ്കിലും, അച്ഛൻ പറഞ്ഞ വാക്ക് വ്യർത്ഥമാകരുതെന്ന് നചികേതസ്സ് ശാന്തമായി ഉറച്ചു. മരണത്തെ തേടിപ്പോകാൻ കുട്ടികളെ പ്രേരിപ്പിക്കുന്ന കഥയല്ലിത്; ഒരു വാക്കിന്റെ പവിത്രതയും അസത്യത്തിനെതിരായ നിഷ്കളങ്കമായ ചോദ്യവുമാണ് കഠോപനിഷത്ത് ഇവിടെ തുറന്നുവയ്ക്കുന്നത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-നചികേതസ് എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+നചികേതസ് എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **മരണത്തോടൊരു ചോദ്യം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Nachiketas sits upright before Yama in a quiet hall, gifts pushed into soft background, attention on the question. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E01 (നചികേതസ്). Nachiketas sits upright before Yama in a quiet hall, gifts pushed into soft background, attention on the question. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/PUBLISHING.md).

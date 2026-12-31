@@ -1,0 +1,168 @@
+[
+  {
+    "id": "S01E11-SH01",
+    "old_board_estimate": "0–8s",
+    "lens": "Close / 65mm equivalent",
+    "cast_ids": [
+      "CH-026"
+    ],
+    "staging": "Elder Bhishma on a covered arrow bed, breathing visible, no wounds in close view.",
+    "episode": "S01E11",
+    "episode_number": 11,
+    "order": 1,
+    "asset": "production/assets/S01E11-SH01-v02.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH01. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Elder Bhishma on a covered arrow bed, breathing visible, no wounds in close view. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+    ],
+    "status": "correction in progress",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-1831f962-f09a-41eb-9c7a-0bce8ae52813.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2651852,
+    "review_state": "awaiting visual QA",
+    "previous_versions": [
+      {
+        "asset": "production/assets/S01E11-SH01-v01.png",
+        "reason": "Remove young flashback figure from arrow-bed moment"
+      }
+    ]
+  },
+  {
+    "id": "S01E11-SH02",
+    "old_board_estimate": "8–17s",
+    "lens": "Wide / 28mm equivalent",
+    "cast_ids": [
+      "CH-026",
+      "CH-027"
+    ],
+    "staging": "Younger Bhishma takes vow before Shantanu at a riverbank court.",
+    "episode": "S01E11",
+    "episode_number": 11,
+    "order": 2,
+    "asset": "production/assets/S01E11-SH02-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH02. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Younger Bhishma takes vow before Shantanu at a riverbank court. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Shantanu: Mature king; warm brown skin, long nose and brow echoing Bhishma, black hair silvered at temples, short beard. Cream and antique-gold royal cloth, restrained crown. Tenderness and troubled desire; no borrowed actor resemblance. Episode state: father in royal memory. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shantanu/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-95c9b8bc-1590-4004-ad6d-13d7ac9dcbd9.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2885938,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E11-SH03",
+    "old_board_estimate": "17–25s",
+    "lens": "Medium / 40mm equivalent",
+    "cast_ids": [
+      "CH-026",
+      "CH-027"
+    ],
+    "staging": "Shantanu raises a blessing hand; younger Bhishma kneels, earthly rather than glittering immortality.",
+    "episode": "S01E11",
+    "episode_number": 11,
+    "order": 3,
+    "asset": "production/assets/S01E11-SH03-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH03. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Shantanu raises a blessing hand; younger Bhishma kneels, earthly rather than glittering immortality. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Shantanu: Mature king; warm brown skin, long nose and brow echoing Bhishma, black hair silvered at temples, short beard. Cream and antique-gold royal cloth, restrained crown. Tenderness and troubled desire; no borrowed actor resemblance. Episode state: father in royal memory. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shantanu/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-ff44de82-8da5-47df-9f57-d68a15f0eac0.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2964190,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E11-SH04",
+    "old_board_estimate": "25–33s",
+    "lens": "Medium close / 50mm equivalent",
+    "cast_ids": [
+      "CH-025",
+      "CH-003",
+      "CH-026"
+    ],
+    "staging": "Shikhandi and Arjuna in shared battle geography; cut from release to covered arrow bed.",
+    "episode": "S01E11",
+    "episode_number": 11,
+    "order": 4,
+    "asset": "production/assets/S01E11-SH04-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH04. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Shikhandi and Arjuna in shared battle geography; cut from release to covered arrow bed. Identity/state anchors: Shikhandi: Adult male warrior in the war-period design; warm brown skin, long face, direct dark eyes, black hair tied back. Smoky violet and steel-blue protection, bow, straight confident stance. Share a subtle eye motif with prior-life Amba, not an identical costume. Respectful identity; no sensationalised body reveal. Episode state: adult male war state. Arjuna: Adult athletic archer; warm brown skin, long face, straight nose, concentrated eyes, thick black hair tied high. Indigo cloth, muted silver fittings, pale sash, traditional bow. Younger training and mature battlefield variants share the same eye shape; concentrated attention rather than permanent anger. Episode state: adult archer. Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shikhandi/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-469bc246-d81d-4b1e-b379-d9659da37062.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2695789,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E11-SH05",
+    "old_board_estimate": "33–42s",
+    "lens": "Close reaction / 65mm equivalent",
+    "cast_ids": [
+      "CH-017",
+      "CH-026"
+    ],
+    "staging": "Post-war Yudhishthira sits beside elder Bhishma; armour removed, winter light.",
+    "episode": "S01E11",
+    "episode_number": 11,
+    "order": 5,
+    "asset": "production/assets/S01E11-SH05-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH05. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Post-war Yudhishthira sits beside elder Bhishma; armour removed, winter light. Identity/state anchors: Yudhishthira: Mature lean king; brown skin, long balanced face, thoughtful eyes, neatly tied dark hair and restrained beard. Ivory, muted saffron and a narrow gold border. Open hands and deliberative stance. Conflict over truth should show hesitation and shame, not a constantly smiling saint. Episode state: post-war listener, armour set aside. Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-2bed61e9-af05-4320-8783-1ed014bc6cbf.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2637983,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E11-SH06",
+    "old_board_estimate": "42–51s",
+    "lens": "Closing wide / 35mm equivalent",
+    "cast_ids": [
+      "CH-026"
+    ],
+    "staging": "Empty arrow-bed silhouette at dawn; transition to three arrows resting on cloth, no new face yet.",
+    "episode": "S01E11",
+    "episode_number": 11,
+    "order": 6,
+    "asset": "production/assets/S01E11-SH06-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH06. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Empty arrow-bed silhouette at dawn; transition to three arrows resting on cloth, no new face yet. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-f6283dc2-7a37-41a2-bc32-28da36dcf1b0.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2707364,
+    "review_state": "awaiting visual QA"
+  }
+]

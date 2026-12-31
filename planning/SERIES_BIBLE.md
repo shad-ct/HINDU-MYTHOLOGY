@@ -1,6 +1,8 @@
+**Required production order (from episode 2 onward):** Send the complete Malayalam `<expression>`-tagged script in chat first. Use the user’s Google AI Studio recording before generating video or supporting visuals; measure the recording and time the edit around it. No music-only first pass by default. This also applies to trailers. See AGENTS.md and planning/AUDIO_EXPRESSION_STANDARD.md.
+
 # കഥാനേരം — eight-season story and production bible
 
-**Working series scope: eight seasons, 80 episodes, 480 authored scene beats. Editorial draft v0.1.** The latest user instruction authorises complete writing alongside background image creation and explicitly expands beyond the original four-season reference. The original eight-season roadmap provides the scope; no ninth season is invented or implied approved.
+**Working series scope: eight seasons, 80 preserved episode IDs (S01 v0.1: 12 episodes; S02–S08 v0.3 deep storytelling multipart: 68 episodes, 236 named parts = 248 deliverable units, 38,736 Malayalam words).** The user requested full story detail, side characters, subplots and connections from Season 2 onward, explicitly removing the <1-minute / <2-minute runtime cap and authorising multipart episodes (`Part A`–`Part E`). Previous drafts remain preserved in [archive/pre-detail-rewrite](../archive/pre-detail-rewrite/) (v0.1) and [archive/pre-v03-deep-rewrite](../archive/pre-v03-deep-rewrite/) (v0.2).
 
 [All episode packages](WRITING_DASHBOARD.md) · [AI Studio copy index](AUDIO_INDEX.md) · [Source/revision queue](WRITING_RESEARCH.md) · [Character appearances](../characters/EPISODE_APPEARANCES.md) · [Project backlog](../BACKLOG.md)
 
@@ -23,9 +25,10 @@ The project moves between epics, Puranic accounts, Upanishadic encounters and re
 
 ## Format and dramatic structure
 
-The earlier 45–55 second target remains a starting point. Current boards estimate 46–61 seconds from whitespace word counts at an assumed 120 words/minute plus short pauses. Malayalam compounds and expressive delivery make that an unreliable substitute for listening. Keep room below the user's two-minute ceiling, extend where needed and retime only after narration exists. Do not speed up a difficult or painful event merely to meet the first estimate.
+- **Season 1 (v0.1, preserved):** Retains the original 12 six-beat episodes (provisional 45–55s aim, below 2 minutes) alongside its active production batch.
+- **Seasons 2–8 (v0.3 deep storytelling multipart, active):** **No 45–55 second target and no 2-minute ceiling.** Runtime follows the story and measured AI Studio recording. Each preserved episode ID (`S02E01`–`S08E08`) is written as immersive, multi-paragraph Kerala Malayalam storytelling split into named sub-episode parts (`Part A`–`Part E`, 236 parts total; **38,736 spoken Malayalam words**, up from 5,961 words in v0.1 — 6.50× — and 11,489 words in v0.2). Characters are introduced before their decisive actions, backstories/lineages and connected subplots are dramatized directly, and conflicting textual or regional traditions are signalled naturally.
 
-Every episode has six linked scenes:
+Season 1 retains the original six-beat template:
 
 1. Present the problem or extraordinary consequence without giving a misleading factual claim.
 2. Establish who is involved and what they want or fear.
@@ -85,4 +88,6 @@ Begin with S01E01 as the pilot, because the release order is established and a c
 
 In parallel, research the especially uncertain Shaiva/regional episodes and decide new EXP iconography. Written drafts do not need to wait for every image to finish. Final production locks do depend on the sources, language and assets actually used.
 
-A three-per-week proposal would occupy about 27 weeks for 80 episodes in a continuous calendar, or 29 release weeks if each season starts a fresh week. Neither is scheduled. A reliable buffer and measured pilot throughput must precede choosing calendar dates. No upload or release action has been performed.
+Each Season 2–8 episode additionally provides `PARTS.md` plus standalone `parts/part-a.md`..`part-e.md` and `parts/PART_X_TAGGED.txt` recording sheets so each sub-episode can be recorded, timed and released independently (or assembled into a longer episode).
+
+A three-per-week proposal would occupy about 4 weeks for Season 1 (12 episodes) and about 79 weeks for Seasons 2–8 if released one part per slot (236 parts), or fewer weeks at a higher part cadence once measured throughput is known. Neither is scheduled. A reliable buffer and measured pilot throughput must precede choosing calendar dates. No upload or release action has been performed.

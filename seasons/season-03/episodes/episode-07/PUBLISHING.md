@@ -1,23 +1,29 @@
-# S03E07 — Malayalam publishing and cover draft
+# S03E07 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ശിശുപാലന്റെ ക്ഷമയുടെ പരിധി കഴിഞ്ഞപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-ശിശുപാലവധം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E07-A**: ശിശുപാലവധം — ഭാഗം A: രാജസൂയത്തിനുള്ള വഴിയും ശിശുപാലന്റെ ജനനവും
+- **S03E07-B**: ശിശുപാലവധം — ഭാഗം B: നൂറു തെറ്റുകളുടെ വാഗ്ദാനവും സഭയിലെ അപമാനവും
+- **S03E07-C**: ശിശുപാലവധം — ഭാഗം C: പ്രകാശലയനവും മയസഭയിലെ അസൂയയും
 
 ## Copyable description
 
 ```text
-നൂറ് അപരാധങ്ങൾ ക്ഷമിക്കാമെന്ന വാക്ക്. പക്ഷേ ശിശുപാലൻ ആ പരിധി കടന്നു എന്നാണ് പാരമ്പര്യം പറയുന്നത്. അവസാന ഏറ്റുമുട്ടൽ നടന്നത് രാജസൂയസഭയിലാണ്.
+ശിശുപാലന്റെ ക്ഷമയുടെ പരിധി കഴിഞ്ഞപ്പോൾ — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ കൃഷ്ണൻ സുദർശനം പ്രയോഗിച്ചു. ശിശുപാലൻ കൊല്ലപ്പെട്ടു. ഭാഗവതം അവന്റെ അവസാനത്തെ ദൈവിക ലയനവുമായി ബന്ധിപ്പിച്ചും വിവരിക്കുന്നു.
+പാണ്ഡവരുടെ പ്രിയപ്പെട്ട ബന്ധുവും വഴികാട്ടിയുമായിരുന്ന കൃഷ്ണൻ, ധർമ്മപുത്രനായ യുധിഷ്ഠിരൻ നടത്താൻ ഒരുങ്ങിയ മഹത്തായ രാജസൂയയാഗത്തിന് മുന്നോടിയായി ഏറ്റവും വലിയ തടസ്സം നീക്കാൻ മുന്നോട്ടുവന്നു. നിരവധി രാജാക്കന്മാരെ ചങ്ങലകളിലാക്കി ഇരുണ്ട തടവറയിൽ പൂട്ടിയിരുന്ന മഗധയിലെ ജരാസന്ധന്റെ അഹങ്കാരം തകർക്കാതെ രാജസൂയം പൂർണമാകുമായിരുന്നില്ല. കൃഷ്ണനും ഭീമനും അർജുനനും ചേർന്ന് സാധാരണ വേഷത്തിൽ മഗധയിലെത്തി; നീണ്ടതും കഠിനവുമായ ദ്വന്ദ്വയുദ്ധത്തിൽ ഭീമസേനൻ ജരാസന്ധനെ പരാജയപ്പെടുത്തിയതോടെ, വർഷങ്ങളോളം തടവിലായിരുന്ന രാജാക്കന്മാർ സ്വാതന്ത്ര്യത്തിന്റെ വെളിച്ചത്തിലേക്കു നടന്നിറങ്ങി.
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+തുടർന്ന് ഇന്ദ്രപ്രസ്ഥത്തിൽ വിവിധ ദേശങ്ങളിൽനിന്നെത്തിയ മഹാരാജാക്കന്മാരും മഹർഷിമാരും തിങ്ങിനിറഞ്ഞ മഹാസഭ ചേർന്നു. പ്രഭാതവെയിലിൽ തിളങ്ങുന്ന വെണ്ണക്കൽത്തൂണുകൾക്കിടയിൽ, ഈ സഭയിൽ അഗ്രപൂജ അഥവാ ഒന്നാമത്തെ ബഹുമതി ആർക്കു നൽകണമെന്ന നിർണായകമായ ചോദ്യമുയർന്നു. ഭാഗവതത്തിന്റെ വിവരണപ്രകാരം വിവേകിയായ സഹദേവൻ എഴുന്നേറ്റുനിന്നു കൃഷ്ണന്റെ പേരു നിർദേശിച്ചു. സഭയാകെ ആനന്ദത്തോടെ കരഘോഷം മുഴക്കുമ്പോഴാണ്, പീഠത്തിൽനിന്ന് കോപത്തോടെ ഒരു രാജാവ് ചാടിയെഴുന്നേറ്റത് — ചേദിരാജാവായ ശിശുപാലൻ!
+
+ശിശുപാലന്റെ ഈ പക അന്നു പൊട്ടിപ്പുറപ്പെട്ടതല്ലായിരുന്നു; അതിന്റെ വേരുകൾ അവന്റെ ജന്മനാളിൽ തന്നെ ആഴ്ന്നിരുന്നു. മൂന്നു കണ്ണുകളും നാലു കൈകളുമായി ജനിച്ച ആ കുഞ്ഞിനെക്കുറിച്ച് അന്നൊരു വിസ്മയകരമായ പ്രവചനമുണ്ടായി: ആരുടെ മടിയിൽ വയ്ക്കുമ്പോൾ ആ അധികലക്ഷണങ്ങൾ മാഞ്ഞുപോകുന്നുവോ, അയാളായിരിക്കും അവന്റെ മരണകാരണം. കുഞ്ഞിനെ കാണാൻ എത്തിയ ബന്ധുവായ കൃഷ്ണൻ അവനെ വാത്സല്യത്തോടെ മടിയിലെടുത്ത നിമിഷം ആ അധികക്കണ്ണും കൈകളും മാഞ്ഞുപോയി; അതു കണ്ട മാതാവായ ശ്രുതശ്രവസ്സിന്റെ ഹൃദയം അഭിമാനത്തിലല്ല, കൊടിയ ഭയത്തിലാണ് നിറഞ്ഞത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ശിശുപാലവധം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ശിശുപാലവധം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ക്ഷമയ്ക്ക് ഒരു പരിധി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Shishupala stands in dissent while Krishna remains seated in a bright assembly; a single unthrown discus glint hints at consequence. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E07 (ശിശുപാലവധം). Shishupala stands in dissent while Krishna remains seated in a bright assembly; a single unthrown discus glint hints at consequence. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-07/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-07/PUBLISHING.md).

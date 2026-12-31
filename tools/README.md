@@ -1,10 +1,10 @@
 # Episode writing tools — active workflow
 
-`build_episode_packages.py` renders authored `planning/writing/season01.py` through `season08.py` and the individual added-character seeds into 80 episode packages, eight season bibles/cast/audio indexes and writing manifests. It generates documents only. It does not touch the main character registry, review galleries or background render logs. Added EXP records have their own registry.
+- `build_expanded_seasons.py` — **active builder for v0.2 expanded Seasons 2–8.** Compiles `planning/writing/expanded/season02.txt`–`season08.txt` plus metadata from `season02.py`–`season08.py` into 68 expanded episode packages (**219 named parts**, standalone `parts/part-*.md` and `parts/PART_*_TAGGED.txt`), updated season indexes/bibles, and series-level `WRITING_MANIFEST.json`, `WRITING_DASHBOARD.md`, and `AUDIO_INDEX.md`. Leaves Season 1, archives, character registries, and media completely untouched.
+- `build_episode_packages.py` — original v0.1 builder (now guarded so `--refresh` refuses to overwrite v0.2 Seasons 2–8 unless `--allow-overwrite-v02` is explicitly passed).
+- `validate_episode_packages.py` — validates S01 (v0.1, 6 beats, <120s) AND S02–S08 (v0.2 expanded multipart, 219 parts, no 120s cap, clean-audio parity, zero stray Latin outside tags, cast links, local links, `archive/originals/` SHA-256, and `archive/pre-detail-rewrite/` presence).
 
-After the first build it refuses to overwrite unless `--refresh` is explicit. Preserve manual Markdown edits first; edit authored data and rebuild for consistent scripts, audio and prompts. Timestamps record document render time, not elapsed creative hours. Run `python3 tools/validate_episode_packages.py` after edits; the report states structural limits.
-
-Do not rerun `build_season_indexes.py`: it is the old planning-only constructor and would overwrite current script navigation/status. `validate_library.py` remains the original character/render validation tool; it does not validate all eight writing seasons and may be used by the separate image process.
+Run `python3 tools/validate_episode_packages.py` after edits. (The obsolete `build_season_indexes.py` constructor has been removed.)
 
 ---
 

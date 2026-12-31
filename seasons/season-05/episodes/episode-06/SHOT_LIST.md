@@ -1,18 +1,16 @@
-# S05E06 — six-scene shot board
+# S05E06 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~292s (4.9 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E06-SH01 | 0–9s | Close / 65mm equivalent | EXP-006, EXP-001 | Kali before two commander banners, Ambika beyond; no trophies. |
-| S05E06-SH02 | 9–17s | Wide / 28mm equivalent | EXP-010, EXP-011, EXP-006 | Chanda and Munda advance separately, Kali blocks their route. |
-| S05E06-SH03 | 17–25s | Medium / 40mm equivalent | EXP-010, EXP-011, EXP-006 | Alternating separate combat silhouettes, no multi-character contact animation. |
-| S05E06-SH04 | 25–34s | Medium close / 50mm equivalent | EXP-006, EXP-001 | Two standards fall; Kali returns to Ambika with weapon lowered. |
-| S05E06-SH05 | 34–44s | Close reaction / 65mm equivalent | EXP-006, EXP-001 | Same Kali face receives warm light from Ambika; naming card added in edit. |
-| S05E06-SH06 | 44–51s | Closing wide / 35mm equivalent | EXP-001 | Mountain battlefield fades into an unoccupied ritual enclosure. |
+| S05E06-A | 0–99s (est.) | 192w | സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E06-B | 99–196s (est.) | 189w | ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E06-C | 196–292s (est.) | 186w | യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക് | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-06/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-06/SHOT_LIST.md).

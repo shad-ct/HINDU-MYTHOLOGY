@@ -1,57 +1,21 @@
-# S04E08 — animation and economical loop plan
+# S04E08 — animation and effects plan (v0.3 multipart)
 
-**No animation rendered.** These are image-to-video direction drafts tied to shot IDs. Keep speech as voice-over; no lip-sync dependencies. Each motion prompt assumes an inspected input still.
+**Planned only — no video rendered.** Apply subtle character motion, scene-appropriate atmospheric effects (wind, dust, water, fire, divine light, rain only where justified), cinematic grading, and ducked CC0 sound design per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
 
-## S04E08-SH01
+Preserved v0.1 six-scene motion drafts: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-08/ANIMATION.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-08/ANIMATION.md).
 
-```text
-Animate the approved still for S04E08-SH01 for four seconds. Scene: Vali rests against tree, covered wound, looks toward Rama emerging from cover. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S04E08-A — ശക്തിപരീക്ഷണവും ആദ്യ ദ്വന്ദ്വയുദ്ധവും
 
-Assembly: use this shot beneath its own narration segment (0–9s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+Estimated speech window: 72–98s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`storytelling`), keeping Malayalam narration crystal clear.
 
-## S04E08-SH02
+## S04E08-B — മറവിൽനിന്ന അമ്പും വാലിയുടെ ചോദ്യവും
 
-```text
-Animate the approved still for S04E08-SH02 for four seconds. Scene: Rama and Sugriva confer before combat, forest alliance context. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+Estimated speech window: 63–86s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`tense`), keeping Malayalam narration crystal clear.
 
-Assembly: use this shot beneath its own narration segment (9–17s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+## S04E08-C — മഴക്കാലത്തെ കാത്തിരിപ്പും താരയുടെ നയതന്ത്രവും
 
-## S04E08-SH03
+Estimated speech window: 61–83s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`storytelling`), keeping Malayalam narration crystal clear.
 
-```text
-Animate the approved still for S04E08-SH03 for four seconds. Scene: Separate second-duel frame: Sugriva wears identifying garland; Rama behind the tree line. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S04E08-D — നാലു ദിക്കുകളിലേക്കുള്ള തിരച്ചിലും മുദ്രമോതിരവും
 
-Assembly: use this shot beneath its own narration segment (17–26s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S04E08-SH04
-
-```text
-Animate the approved still for S04E08-SH04 for four seconds. Scene: Rama and Vali converse at eye level; Sugriva remains back, no victory pose. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (26–36s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S04E08-SH05
-
-```text
-Animate the approved still for S04E08-SH05 for four seconds. Scene: Tara and Angada mourn beside covered Vali; Sugriva’s crown remains low in frame. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (36–45s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S04E08-SH06
-
-```text
-Animate the approved still for S04E08-SH06 for four seconds. Scene: Kishkindha forest fades to an ocean horizon; no celebratory montage. Slow surface ripples and cloth movement; camera makes a tiny stable push; main pose and scale stay fixed. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (45–54s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## One-loop economy option
-
-Use S04E08-SH01 as a four-second ambient loop with narration and carefully changed crops, plus two static inserts for the decision and consequence from SH04–SH05. This reduces movement cost but retains the story outcome. Do not use a single unchanging loop to imply that unrendered transformations occurred. Choose this edit only after a phone-size readability pass.
-
-Quality gate: inspect first/middle/last frames, face identity, flicker, limb/weapon count, cloth continuity and loop seam. Every generated asset remains pending until it passes.
+Estimated speech window: 60–81s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`storytelling`), keeping Malayalam narration crystal clear.

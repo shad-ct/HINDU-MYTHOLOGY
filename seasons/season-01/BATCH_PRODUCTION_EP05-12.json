@@ -1,0 +1,1288 @@
+{
+  "request": "Episode 5 supplied recording; pre-generate images and silent picture previews for 6–12; individual recording MDs and per-episode order/usage notes",
+  "episode5_recording": "episodes/episode-05/Generated Audio December 31, 2026 - 2_47PM.wav",
+  "future_final_timing": "Await each user recording",
+  "jobs": [
+    {
+      "id": "S01E05-SH01",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 1,
+      "asset": "production/assets/S01E05-SH01-v01.png",
+      "prompt": "Photorealistic 9:16 portrait cinematic film still, fifteenth day of Kurukshetra, late golden-ochre afternoon with drifting battle dust catching low sunlight. Foreground (upper-middle third, lower 25% darker/dusty for captions): tight medium close-up of elderly Dronacharya (angular weathered face, deep furrowed brow, greying hair topknot bun, short white beard, red-and-white vertical tilak, rudraksha beads, undyed ivory cotton and ochre shoulder wrap, worn dark leather archery bracers, wooden bow held upright at shoulder). Expression: stunned alarm and sudden dread, listening intently off-frame. No king's crown. Far background across a hazy dusty plain, unmistakably separated from Drona by distance: lone dark silhouette of the adult Asian war elephant Ashwatthama (small rounded ears, domed head, modest dull-red harness with bronze fittings). 65mm shallow depth of field, warm rim light. No text, borders, watermarks, logos, gore, extra limbs, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dronacharya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/elephant-named-ashwatthama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-547b4df4-956b-4e56-8d83-b3f631752524.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2470636,
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E05-SH02",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 2,
+      "asset": "production/assets/S01E05-SH02-v01.png",
+      "prompt": "Photorealistic 9:16 portrait cinematic wide shot across sun-hazed Kurukshetra filled with golden dust and distant frayed army banners (leave bottom 22% softly shadowed earth for captions). Upper midground across the dust expanse: elderly commander Dronacharya standing upright and formidable on a carved wooden war chariot, drawing his wooden bow, ochre shawl billowing in dry wind. Lower-middle foreground on the opposing side: Krishna (muted deep blue-brown skin, curly dark hair, gold headband with peacock feather, yellow silk dhoti, dark teal-and-gold patterned shoulder drape, NO flute, intense serious strategic gaze — not smiling) speaking quietly beside Yudhishthira (lean mature king, neat dark hair topknot with gold band, trimmed beard, vertical tilak, ivory cotton with muted saffron-and-gold border drape, troubled uneasy brow). 28mm epic realism. No text, borders, watermarks, logos, gore, extra limbs, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dronacharya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-80e4a23c-7b89-4132-bf34-7d1322b6f266.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2565248,
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E05-SH03",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 3,
+      "asset": "production/assets/S01E05-SH03-v01.png",
+      "prompt": "Photorealistic 9:16 portrait medium cinematic shot in golden-dust-choked Kurukshetra afternoon sunlight (faces in upper/middle two-thirds, lower 25% softer dark-ochre ground for captions). Right midground: towering muscular Bhima (deep brown skin, broad jaw, thick brows, tied dark hair topknot, rudraksha beads, lion-head bronze belt buckle, rust-terracotta and forest-green drape, heavy bronze mace grounded beside his leg) shouting boldly across the battlefield. NO dead elephant, NO blood, NO carcass anywhere in frame! Left background across sunlit dust haze: elderly Dronacharya on his wooden chariot turning sharply in sudden alarm past Bhima toward the smaller figure of Yudhishthira standing on the far chariot line. 40mm realism, natural strongman proportions. No text, borders, watermarks, logos, gore, extra limbs, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhima/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dronacharya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-fdc30902-c2f1-4e86-84af-4545d2b4f4af.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2597960,
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E05-SH04a",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 4,
+      "asset": "production/assets/S01E05-SH04a-v01.png",
+      "prompt": "Photorealistic 9:16 portrait intimate 50mm medium close-up of mature King Yudhishthira (lean balanced face, warm brown skin lightly dusted, dark hair in gold-banded topknot, neatly trimmed dark beard, vertical white-and-red tilak, rudraksha beads, ivory cotton with muted saffron-and-gold border). Head and shoulders in upper-middle third, lower 25% shadowed dusty drapery for captions. Deep painful moral hesitation, heavy grief and quiet shame in his dark eyes, brow drawn inward, one open trembling hand slightly raised near chest, lips slightly parted in reluctant subdued speech. Moody side-lighting through thick amber-grey dust, cool slate shadow across half his face symbolizing the half-truth. No text, borders, watermarks, logos, gore, glowing halo, extra fingers, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-4b0abb48-ed26-43a0-a292-037f5794a9fc.png",
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E05-SH04b",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 5,
+      "asset": "production/assets/S01E05-SH04b-v01.png",
+      "prompt": "Photorealistic 9:16 portrait tight 85mm dramatic close-up of elderly Dronacharya (angular weathered face, greying topknot, short white beard, red-and-white vertical tilak, rudraksha beads, ochre shawl slipping slightly off shoulder). Waning golden light turning cold slate-grey with wind-whipped dust. Heartbreaking instant his world collapses: glistening wide eyes stunned with devastation and hollow grief, slightly parted trembling lips, brow broken with despair, grip loosening on wooden bow edge barely visible. Pure sorrow of a father who believes his son died. Lower 25% dark shadow for captions. No text, borders, watermarks, logos, gore, extra limbs, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dronacharya/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-18ff2f91-e7e5-4c4c-99ac-de6a4978547f.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2434091,
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E05-SH05a",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 6,
+      "asset": "production/assets/S01E05-SH05a-v01.png",
+      "prompt": "Photorealistic 9:16 portrait medium shot in quiet sudden stillness over muted ochre-slate Kurukshetra dusk light. Seated elderly Dronacharya sitting calmly cross-legged in dignified grief and surrender on the carved wooden terrace of his war chariot, undyed ivory cotton and ochre shawl, worn leather archery bracers, rudraksha beads, eyes softly closed/lowered, open hands resting quietly on knees. Beside him on the dusty chariot floor lies his unstrung wooden bow and leather quiver of arrows — completely laid down and abandoned. Single cool-amber ray illuminating suspended dust motes. Lower 25% darker weathered chariot floor for captions. No violence, gore, duplicate bows, halos, text, logos, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dronacharya/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-4f3acdde-b8ef-46b5-8ede-2e0b0083120d.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2520568,
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E05-SH05b",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 7,
+      "asset": "production/assets/S01E05-SH05b-v01.png",
+      "prompt": "Photorealistic 9:16 portrait vertical depth shot in fading slate-grey Kurukshetra twilight mist with dying amber horizon (lower 25% shadowed battlefield ground for captions). Midground upper-left, softly backlit in pale haze: elderly disarmed Dronacharya seated peacefully cross-legged in stillness on his chariot floor, bow laid flat beside him, head bowed in solemn resignation. Foreground right (three-quarter back striding purposefully toward chariot): athletic Panchala warrior Dhrishtadyumna (warm brown skin, high cheekbones, swept-back dark hair, red vertical tilak, bronze-trimmed chest leather, red-orange cloth with gold flame textile motifs — NOT real fire, holding a single bronze/steel sword lowered firmly at his side). Resolute grim posture — NO contact, NO swing, NO attack, NO blood, NO gore. 50mm epic cinema aesthetic. No text, borders, watermarks, logos, extra limbs, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dronacharya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dhrishtadyumna/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-1c9225a8-2de0-4885-9c34-41cca962e1c4.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2201025,
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E05-SH06",
+      "episode": "S01E05",
+      "episode_number": 5,
+      "order": 8,
+      "asset": "production/assets/S01E05-SH06-v01.png",
+      "prompt": "Photorealistic 9:16 portrait wide twilight-into-night closing shot across silent emptied Kurukshetra battlefield. NO human figures, NO faces, NO corpses anywhere. Foreground (lower-middle to center): empty weathered wooden seat/platform inside Dronacharya's abandoned war chariot, draped with a dusty ochre cotton shawl, his laid-down curved wooden bow, worn dark leather archery bracer, and wooden rudraksha bead necklace resting quietly in cool grey ash and pale drifting mist. Far background (upper third across dark indigo ridge): one tiny haunting warm amber oil camp lamp flickering alone in darkness, foreshadowing Ashwatthama's nocturnal vengeance in Episode 6. Clean darker space in bottom 25% for captions. No text, borders, watermarks, logos, blood/gore, glowing orbs, or modern objects.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/dronacharya/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-c8aef110-7077-49ed-b75d-dccf262b20ed.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2322668,
+      "review_state": "Visual QA passed: eight-scene contact sheet, coherent identities, safe action, caption space retained."
+    },
+    {
+      "id": "S01E06-SH01",
+      "old_board_estimate": "0–7s",
+      "lens": "Close / 65mm equivalent",
+      "cast_ids": [
+        "CH-021"
+      ],
+      "staging": "Ashwatthama pauses at a dim camp entrance; jewel still present.",
+      "episode": "S01E06",
+      "episode_number": 6,
+      "order": 1,
+      "asset": "production/assets/S01E06-SH01-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E06, shot S01E06-SH01. World: After the main battle, night in the Pandava camp; low lamps, abandoned shields, then dawn reckoning outside the camp. No reuse of heroic battle lighting for the massacre. Exact moment: Ashwatthama pauses at a dim camp entrance; jewel still present. Identity/state anchors: Ashwatthama: Adult warrior; warm brown skin, long severe face, intense eyes, dark hair in high knot, short beard. Dark ochre and iron-grey cloth; forehead jewel belongs only to the selected pre-curse state. Grief develops into fury and exhaustion. Post-curse state removes jewel; no infected wound spectacle. Episode state: adult warrior; rage, jewel intact then removed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ashwatthama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-342902a6-27a0-46e2-a83d-0a0dd9a48829.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2213975,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E06-SH02",
+      "old_board_estimate": "7–16s",
+      "lens": "Wide / 28mm equivalent",
+      "cast_ids": [
+        "CH-021",
+        "CH-022",
+        "CH-023"
+      ],
+      "staging": "Three distinct warriors against low lamps; tents show sleeping camp, no active battle formation.",
+      "episode": "S01E06",
+      "episode_number": 6,
+      "order": 2,
+      "asset": "production/assets/S01E06-SH02-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E06, shot S01E06-SH02. World: After the main battle, night in the Pandava camp; low lamps, abandoned shields, then dawn reckoning outside the camp. No reuse of heroic battle lighting for the massacre. Exact moment: Three distinct warriors against low lamps; tents show sleeping camp, no active battle formation. Identity/state anchors: Ashwatthama: Adult warrior; warm brown skin, long severe face, intense eyes, dark hair in high knot, short beard. Dark ochre and iron-grey cloth; forehead jewel belongs only to the selected pre-curse state. Grief develops into fury and exhaustion. Post-curse state removes jewel; no infected wound spectacle. Episode state: adult warrior; rage, jewel intact then removed. Kripacharya: Older wiry teacher; brown skin, narrow lined face, small white beard, silver hair tied back. Ash-beige and faded blue cloth with simple archery gear. Measured guarded concern; distinguish from Drona through shorter beard and narrower build. Episode state: night-camp companion, not identical to Drona. Kritavarma: Adult Yadava commander; brown skin, broad nose, clipped beard, compact muscular frame. Dark olive and dull bronze, low helmet or tied hair depending on scene. Watchful practical restraint, morally uneasy silence; avoid duplicating Duryodhana's face. Episode state: night-camp companion, distinct armour. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ashwatthama/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kripacharya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kritavarma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-0f9bacb7-f089-4594-92d9-8c56b12c9fd6.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2281059,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E06-SH03",
+      "old_board_estimate": "16–25s",
+      "lens": "Medium / 40mm equivalent",
+      "cast_ids": [
+        "CH-020"
+      ],
+      "staging": "Five small extinguished lamps; at dawn Draupadi faces the silent tents.",
+      "episode": "S01E06",
+      "episode_number": 6,
+      "order": 3,
+      "asset": "production/assets/S01E06-SH03-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E06, shot S01E06-SH03. World: After the main battle, night in the Pandava camp; low lamps, abandoned shields, then dawn reckoning outside the camp. No reuse of heroic battle lighting for the massacre. Exact moment: Five small extinguished lamps; at dawn Draupadi faces the silent tents. Identity/state anchors: Draupadi: Adult queen; deep brown skin, long expressive eyes, strong straight nose, thick black wavy hair. Deep indigo and crimson drapery, dignified gold jewellery. Regal self-possession, anger and grief given equal weight; never a passive decorative figure. Episode state: mourning mother at dawn. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/draupadi/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-0e308876-ca2d-473f-8b49-432c69aa7a14.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2228337,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E06-SH04",
+      "old_board_estimate": "25–33s",
+      "lens": "Medium close / 50mm equivalent",
+      "cast_ids": [
+        "CH-021",
+        "CH-003",
+        "CH-079"
+      ],
+      "staging": "Arjuna and Ashwatthama face distant converging light; Krishna stands between narrative planes; no womb image.",
+      "episode": "S01E06",
+      "episode_number": 6,
+      "order": 4,
+      "asset": "production/assets/S01E06-SH04-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E06, shot S01E06-SH04. World: After the main battle, night in the Pandava camp; low lamps, abandoned shields, then dawn reckoning outside the camp. No reuse of heroic battle lighting for the massacre. Exact moment: Arjuna and Ashwatthama face distant converging light; Krishna stands between narrative planes; no womb image. Identity/state anchors: Ashwatthama: Adult warrior; warm brown skin, long severe face, intense eyes, dark hair in high knot, short beard. Dark ochre and iron-grey cloth; forehead jewel belongs only to the selected pre-curse state. Grief develops into fury and exhaustion. Post-curse state removes jewel; no infected wound spectacle. Episode state: adult warrior; rage, jewel intact then removed. Arjuna: Adult athletic archer; warm brown skin, long face, straight nose, concentrated eyes, thick black hair tied high. Indigo cloth, muted silver fittings, pale sash, traditional bow. Younger training and mature battlefield variants share the same eye shape; concentrated attention rather than permanent anger. Episode state: warrior at confrontation. Krishna: Adult base: muted deep blue-brown skin with natural texture, oval face, large dark eyes, gentle curved smile and curly black hair. Yellow silk, restrained gold, peacock-feather detail only in selected pastoral/ceremonial states. Infant, child, adolescent pastoral, royal adult and charioteer variants mandatory. Flute is not automatically present in a battlefield scene. Episode state: adult; calm judgment. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ashwatthama/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-035ba3b0-65e1-45d9-8e72-3545b89450ac.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2318311,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E06-SH05",
+      "old_board_estimate": "33–41s",
+      "lens": "Close reaction / 65mm equivalent",
+      "cast_ids": [
+        "CH-021"
+      ],
+      "staging": "Jewel rests on cloth; Ashwatthama walks away without it, battlefield colour drained.",
+      "episode": "S01E06",
+      "episode_number": 6,
+      "order": 5,
+      "asset": "production/assets/S01E06-SH05-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E06, shot S01E06-SH05. World: After the main battle, night in the Pandava camp; low lamps, abandoned shields, then dawn reckoning outside the camp. No reuse of heroic battle lighting for the massacre. Exact moment: Jewel rests on cloth; Ashwatthama walks away without it, battlefield colour drained. Identity/state anchors: Ashwatthama: Adult warrior; warm brown skin, long severe face, intense eyes, dark hair in high knot, short beard. Dark ochre and iron-grey cloth; forehead jewel belongs only to the selected pre-curse state. Grief develops into fury and exhaustion. Post-curse state removes jewel; no infected wound spectacle. Episode state: adult warrior; rage, jewel intact then removed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ashwatthama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-737efffa-734b-438c-9a2f-592bfb7ee92b.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 1995883,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E06-SH06",
+      "old_board_estimate": "41–50s",
+      "lens": "Closing wide / 35mm equivalent",
+      "cast_ids": [
+        "CH-021"
+      ],
+      "staging": "Lone retreating figure dissolves to a still forest lake; next story is an earlier exile event.",
+      "episode": "S01E06",
+      "episode_number": 6,
+      "order": 6,
+      "asset": "production/assets/S01E06-SH06-v02.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E06, shot S01E06-SH06. World: After the main battle, night in the Pandava camp; low lamps, abandoned shields, then dawn reckoning outside the camp. No reuse of heroic battle lighting for the massacre. Exact moment: Lone retreating figure dissolves to a still forest lake; next story is an earlier exile event. Identity/state anchors: Ashwatthama: Adult warrior; warm brown skin, long severe face, intense eyes, dark hair in high knot, short beard. Dark ochre and iron-grey cloth; forehead jewel belongs only to the selected pre-curse state. Grief develops into fury and exhaustion. Post-curse state removes jewel; no infected wound spectacle. Episode state: adult warrior; rage, jewel intact then removed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ashwatthama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-c9b50b2a-9dab-4d31-8075-94bbe71597a8.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2043057,
+      "review_state": "awaiting visual QA",
+      "previous_versions": [
+        {
+          "asset": "production/assets/S01E06-SH06-v01.png",
+          "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-5be0bed2-730c-4938-846e-954e9d86cea5.png",
+          "reason": "Forehead jewel incorrectly present after surrender"
+        }
+      ]
+    },
+    {
+      "id": "S01E07-SH01",
+      "old_board_estimate": "0–8s",
+      "lens": "Close / 65mm equivalent",
+      "cast_ids": [
+        "CH-017",
+        "CH-018",
+        "CH-019",
+        "CH-003",
+        "CH-013"
+      ],
+      "staging": "Yudhishthira kneels; four distinct motionless brothers spaced around shaded lake.",
+      "episode": "S01E07",
+      "episode_number": 7,
+      "order": 1,
+      "asset": "production/assets/S01E07-SH01-v02.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E07, shot S01E07-SH01. World: An earlier forest-exile episode, not after the war; still lake, shaded bank, reflected branches. Yaksha starts as an unseen voice; physical manifestation occurs only after the choice. Exact moment: Yudhishthira kneels; four distinct motionless brothers spaced around shaded lake. Identity/state anchors: Yudhishthira: Mature lean king; brown skin, long balanced face, thoughtful eyes, neatly tied dark hair and restrained beard. Ivory, muted saffron and a narrow gold border. Open hands and deliberative stance. Conflict over truth should show hesitation and shame, not a constantly smiling saint. Episode state: forest-exile robes, no war crown. Nakula: Young adult athletic prince; warm brown skin, fine cheekbones, clear dark eyes, smooth jaw, shoulder-length tied hair. Pale blue and steel-grey with restrained ornament. Outwardly attentive and poised; family resemblance to Sahadeva but distinct eyebrow arc and hair fastening. Episode state: exile; motionless then revived. Sahadeva: Young adult athletic prince; warm brown skin, fine cheekbones shared with Nakula, slightly narrower eyes and quieter mouth, hair in lower knot. Sage green and ivory. Reflective listening, restrained sorrow and steady determination. Do not imply prophetic powers without selecting a source. Episode state: exile; motionless then revived. Arjuna: Adult athletic archer; warm brown skin, long face, straight nose, concentrated eyes, thick black hair tied high. Indigo cloth, muted silver fittings, pale sash, traditional bow. Younger training and mature battlefield variants share the same eye shape; concentrated attention rather than permanent anger. Episode state: exile; motionless then revived. Bhima: Large muscular adult; deep brown skin, broad rounded jaw, thick brows, short tied dark hair. Rust and forest-green cloth, broad simple belt, weighty mace as a separate prop. Warm family affection as credible as fury; natural strongman proportions, not inflated anatomy. Episode state: exile; motionless then revived. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nakula/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sahadeva/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhima/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-4ac8940d-02e8-4ed1-bf43-77f9ba2f6ade.png",
+      "dimensions": [
+        941,
+        1671
+      ],
+      "size_bytes": 2866378,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E07-SH02",
+      "old_board_estimate": "8–17s",
+      "lens": "Wide / 28mm equivalent",
+      "cast_ids": [
+        "CH-018"
+      ],
+      "staging": "Earlier insert of Nakula reaching toward still water; unseen voice has no human lip sync.",
+      "episode": "S01E07",
+      "episode_number": 7,
+      "order": 2,
+      "asset": "production/assets/S01E07-SH02-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E07, shot S01E07-SH02. World: An earlier forest-exile episode, not after the war; still lake, shaded bank, reflected branches. Yaksha starts as an unseen voice; physical manifestation occurs only after the choice. Exact moment: Earlier insert of Nakula reaching toward still water; unseen voice has no human lip sync. Identity/state anchors: Nakula: Young adult athletic prince; warm brown skin, fine cheekbones, clear dark eyes, smooth jaw, shoulder-length tied hair. Pale blue and steel-grey with restrained ornament. Outwardly attentive and poised; family resemblance to Sahadeva but distinct eyebrow arc and hair fastening. Episode state: exile; motionless then revived. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nakula/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-68c8d621-d996-4af1-9234-fdd9f5b6ad08.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2451917,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E07-SH03",
+      "old_board_estimate": "17–26s",
+      "lens": "Medium / 40mm equivalent",
+      "cast_ids": [
+        "CH-017"
+      ],
+      "staging": "Yudhishthira sits with empty hands before water; reflection ripples without revealing a face.",
+      "episode": "S01E07",
+      "episode_number": 7,
+      "order": 3,
+      "asset": "production/assets/S01E07-SH03-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E07, shot S01E07-SH03. World: An earlier forest-exile episode, not after the war; still lake, shaded bank, reflected branches. Yaksha starts as an unseen voice; physical manifestation occurs only after the choice. Exact moment: Yudhishthira sits with empty hands before water; reflection ripples without revealing a face. Identity/state anchors: Yudhishthira: Mature lean king; brown skin, long balanced face, thoughtful eyes, neatly tied dark hair and restrained beard. Ivory, muted saffron and a narrow gold border. Open hands and deliberative stance. Conflict over truth should show hesitation and shame, not a constantly smiling saint. Episode state: forest-exile robes, no war crown. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-db2b43c0-916c-46cc-8904-8ff7a73110a9.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2546010,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E07-SH04",
+      "old_board_estimate": "26–36s",
+      "lens": "Medium close / 50mm equivalent",
+      "cast_ids": [
+        "CH-017"
+      ],
+      "staging": "Hold on listening face and reflected sky; no illustrative funeral montage.",
+      "episode": "S01E07",
+      "episode_number": 7,
+      "order": 4,
+      "asset": "production/assets/S01E07-SH04-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E07, shot S01E07-SH04. World: An earlier forest-exile episode, not after the war; still lake, shaded bank, reflected branches. Yaksha starts as an unseen voice; physical manifestation occurs only after the choice. Exact moment: Hold on listening face and reflected sky; no illustrative funeral montage. Identity/state anchors: Yudhishthira: Mature lean king; brown skin, long balanced face, thoughtful eyes, neatly tied dark hair and restrained beard. Ivory, muted saffron and a narrow gold border. Open hands and deliberative stance. Conflict over truth should show hesitation and shame, not a constantly smiling saint. Episode state: forest-exile robes, no war crown. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-fab05a5d-7f00-44c3-a004-90eaf3f77191.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2428419,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E07-SH05",
+      "old_board_estimate": "36–45s",
+      "lens": "Close reaction / 65mm equivalent",
+      "cast_ids": [
+        "CH-017",
+        "CH-018",
+        "CH-050"
+      ],
+      "staging": "Yudhishthira gestures to Nakula, not the strongest warrior; Yaksha presence begins as soft backlight.",
+      "episode": "S01E07",
+      "episode_number": 7,
+      "order": 5,
+      "asset": "production/assets/S01E07-SH05-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E07, shot S01E07-SH05. World: An earlier forest-exile episode, not after the war; still lake, shaded bank, reflected branches. Yaksha starts as an unseen voice; physical manifestation occurs only after the choice. Exact moment: Yudhishthira gestures to Nakula, not the strongest warrior; Yaksha presence begins as soft backlight. Identity/state anchors: Yudhishthira: Mature lean king; brown skin, long balanced face, thoughtful eyes, neatly tied dark hair and restrained beard. Ivory, muted saffron and a narrow gold border. Open hands and deliberative stance. Conflict over truth should show hesitation and shame, not a constantly smiling saint. Episode state: forest-exile robes, no war crown. Nakula: Young adult athletic prince; warm brown skin, fine cheekbones, clear dark eyes, smooth jaw, shoulder-length tied hair. Pale blue and steel-grey with restrained ornament. Outwardly attentive and poised; family resemblance to Sahadeva but distinct eyebrow arc and hair fastening. Episode state: exile; motionless then revived. Yaksha / Dharma: Mature enigmatic guardian; deep brown skin, broad calm face, dark hair with silver strands. Bark-brown and muted teal drapery with minimal ornaments. Quiet penetrating attention. Unseen lake voice and revealed guardian are separate scene states; relationship to Yama/Dharma requires episode-level source selection, not an automatic face merge. Episode state: unseen questioner, final luminous but restrained reveal. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nakula/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yaksha-dharma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-f501bc60-a838-4516-8129-7920569bc7dd.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2477351,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E07-SH06",
+      "old_board_estimate": "45–55s",
+      "lens": "Closing wide / 35mm equivalent",
+      "cast_ids": [
+        "CH-017",
+        "CH-018",
+        "CH-019",
+        "CH-003",
+        "CH-013",
+        "CH-050"
+      ],
+      "staging": "All four brothers rise and meet Yudhishthira; restrained Dharma reveal behind water.",
+      "episode": "S01E07",
+      "episode_number": 7,
+      "order": 6,
+      "asset": "production/assets/S01E07-SH06-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E07, shot S01E07-SH06. World: An earlier forest-exile episode, not after the war; still lake, shaded bank, reflected branches. Yaksha starts as an unseen voice; physical manifestation occurs only after the choice. Exact moment: All four brothers rise and meet Yudhishthira; restrained Dharma reveal behind water. Identity/state anchors: Yudhishthira: Mature lean king; brown skin, long balanced face, thoughtful eyes, neatly tied dark hair and restrained beard. Ivory, muted saffron and a narrow gold border. Open hands and deliberative stance. Conflict over truth should show hesitation and shame, not a constantly smiling saint. Episode state: forest-exile robes, no war crown. Nakula: Young adult athletic prince; warm brown skin, fine cheekbones, clear dark eyes, smooth jaw, shoulder-length tied hair. Pale blue and steel-grey with restrained ornament. Outwardly attentive and poised; family resemblance to Sahadeva but distinct eyebrow arc and hair fastening. Episode state: exile; motionless then revived. Sahadeva: Young adult athletic prince; warm brown skin, fine cheekbones shared with Nakula, slightly narrower eyes and quieter mouth, hair in lower knot. Sage green and ivory. Reflective listening, restrained sorrow and steady determination. Do not imply prophetic powers without selecting a source. Episode state: exile; motionless then revived. Arjuna: Adult athletic archer; warm brown skin, long face, straight nose, concentrated eyes, thick black hair tied high. Indigo cloth, muted silver fittings, pale sash, traditional bow. Younger training and mature battlefield variants share the same eye shape; concentrated attention rather than permanent anger. Episode state: exile; motionless then revived. Bhima: Large muscular adult; deep brown skin, broad rounded jaw, thick brows, short tied dark hair. Rust and forest-green cloth, broad simple belt, weighty mace as a separate prop. Warm family affection as credible as fury; natural strongman proportions, not inflated anatomy. Episode state: exile; motionless then revived. Yaksha / Dharma: Mature enigmatic guardian; deep brown skin, broad calm face, dark hair with silver strands. Bark-brown and muted teal drapery with minimal ornaments. Quiet penetrating attention. Unseen lake voice and revealed guardian are separate scene states; relationship to Yama/Dharma requires episode-level source selection, not an automatic face merge. Episode state: unseen questioner, final luminous but restrained reveal. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nakula/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sahadeva/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhima/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yaksha-dharma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-012cea53-708b-41b0-b272-027d17a60eff.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2995498,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E08-SH01",
+      "old_board_estimate": "0–8s",
+      "lens": "Close / 65mm equivalent",
+      "cast_ids": [
+        "CH-036",
+        "CH-035"
+      ],
+      "staging": "Damayanti watches Bahuka arrive with a chariot; no miraculous reveal yet.",
+      "episode": "S01E08",
+      "episode_number": 8,
+      "order": 1,
+      "asset": "production/assets/S01E08-SH01-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH01. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Damayanti watches Bahuka arrive with a chariot; no miraculous reveal yet. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-3c18da24-3f89-4460-8add-e84af66a08dc.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2510584,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E08-SH02",
+      "old_board_estimate": "8–16s",
+      "lens": "Wide / 28mm equivalent",
+      "cast_ids": [
+        "CH-035",
+        "CH-036",
+        "CH-038"
+      ],
+      "staging": "Gaming pieces fall beside an empty throne; dissolve to couple in worn forest cloth.",
+      "episode": "S01E08",
+      "episode_number": 8,
+      "order": 2,
+      "asset": "production/assets/S01E08-SH02-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH02. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Gaming pieces fall beside an empty throne; dissolve to couple in worn forest cloth. Identity/state anchors: King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. Pushkara: Adult prince; medium brown skin, rounder face than Nala, thick brows, short dark beard. Ochre and dull plum royal cloth, dice as separate prop. Competitive satisfaction and later discomfort; no grotesque body used to signal vice. Episode state: gambling opponent at court. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/pushkara/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-3aefd7c1-b348-4bb2-ac28-50147e713415.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2458405,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E08-SH03",
+      "old_board_estimate": "16–25s",
+      "lens": "Medium / 40mm equivalent",
+      "cast_ids": [
+        "CH-036"
+      ],
+      "staging": "Damayanti wakes in an empty forest clearing; no romantic moonlit abandonment.",
+      "episode": "S01E08",
+      "episode_number": 8,
+      "order": 3,
+      "asset": "production/assets/S01E08-SH03-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH03. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Damayanti wakes in an empty forest clearing; no romantic moonlit abandonment. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-cadb913f-433d-46e1-8f9c-84e59d4dd20b.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2571496,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E08-SH04",
+      "old_board_estimate": "25–33s",
+      "lens": "Medium close / 50mm equivalent",
+      "cast_ids": [
+        "CH-035",
+        "CH-040"
+      ],
+      "staging": "Bahuka tends chariot at Rituparna’s court; a messenger scroll is an anonymous prop.",
+      "episode": "S01E08",
+      "episode_number": 8,
+      "order": 4,
+      "asset": "production/assets/S01E08-SH04-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH04. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Bahuka tends chariot at Rituparna’s court; a messenger scroll is an anonymous prop. Identity/state anchors: King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. King Rituparna: Mature king; brown skin, slender long face, fine dark beard streaked grey, neat hair. Muted green and pale gold royal drapery. Observant thoughtful gaze; dice knowledge and chariot sequences require independent prop planning. Episode state: royal passenger/employer. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-rituparna/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-d899730d-2657-455c-a444-9918cc66c6bf.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2649463,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E08-SH05",
+      "old_board_estimate": "33–43s",
+      "lens": "Close reaction / 65mm equivalent",
+      "cast_ids": [
+        "CH-036",
+        "CH-035"
+      ],
+      "staging": "Damayanti questions Bahuka at eye level; recognisable hand movement, creative continuity motif.",
+      "episode": "S01E08",
+      "episode_number": 8,
+      "order": 5,
+      "asset": "production/assets/S01E08-SH05-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH05. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Damayanti questions Bahuka at eye level; recognisable hand movement, creative continuity motif. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-31038fc7-9025-431a-846b-9f1b0ecdee96.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2593411,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E08-SH06",
+      "old_board_estimate": "43–53s",
+      "lens": "Closing wide / 35mm equivalent",
+      "cast_ids": [
+        "CH-036",
+        "CH-035"
+      ],
+      "staging": "Couple reunited without erasing worn clothing; recovered royal seal in background marks later restoration.",
+      "episode": "S01E08",
+      "episode_number": 8,
+      "order": 6,
+      "asset": "production/assets/S01E08-SH06-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH06. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Couple reunited without erasing worn clothing; recovered royal seal in background marks later restoration. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-73137e44-a5ff-4ecc-93ad-24275973b5ff.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2653781,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E09-SH01",
+      "old_board_estimate": "0–8s",
+      "lens": "Close / 65mm equivalent",
+      "cast_ids": [
+        "CH-042",
+        "CH-044"
+      ],
+      "staging": "Savitri follows Yama along a dusk-lit forest path; respectful distance between them.",
+      "episode": "S01E09",
+      "episode_number": 9,
+      "order": 1,
+      "asset": "production/assets/S01E09-SH01-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH01. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Savitri follows Yama along a dusk-lit forest path; respectful distance between them. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-b570f98d-37c4-4339-824f-8839cee09cc0.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2587976,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E09-SH02",
+      "old_board_estimate": "8–16s",
+      "lens": "Wide / 28mm equivalent",
+      "cast_ids": [
+        "CH-042",
+        "CH-043",
+        "CH-047"
+      ],
+      "staging": "Earlier hermitage moment with Narada; Savitri and Satyavan listen together.",
+      "episode": "S01E09",
+      "episode_number": 9,
+      "order": 2,
+      "asset": "production/assets/S01E09-SH02-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH02. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Earlier hermitage moment with Narada; Savitri and Satyavan listen together. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Satyavan: Young adult forest-dwelling prince; brown skin, soft square face, dark wavy hair, lean working build. Faded green and raw cotton, modest belt and separate woodcutting tool. Gentle affection and fatigue; dignified simple living. Episode state: adult forest-dweller; resting then revived. Narada: Ageless mature sage; brown skin, long lively face, alert eyes, hair in traditional high knot. Saffron and pale cream, simple beads, separate veena. Curious, compassionate and occasionally playful; no comic buffoon caricature. Instrument design is visual only, no song reconstruction. Episode state: prophecy scene, optional inset. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyavan/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/narada/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-305f82fc-4a7e-49de-ad22-3f6ba5c3f089.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2528063,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E09-SH03",
+      "old_board_estimate": "16–24s",
+      "lens": "Medium / 40mm equivalent",
+      "cast_ids": [
+        "CH-042",
+        "CH-043",
+        "CH-044"
+      ],
+      "staging": "Satyavan rests in Savitri’s lap; Yama appears at a respectful distance, no extracted soul anatomy.",
+      "episode": "S01E09",
+      "episode_number": 9,
+      "order": 3,
+      "asset": "production/assets/S01E09-SH03-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH03. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Satyavan rests in Savitri’s lap; Yama appears at a respectful distance, no extracted soul anatomy. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Satyavan: Young adult forest-dwelling prince; brown skin, soft square face, dark wavy hair, lean working build. Faded green and raw cotton, modest belt and separate woodcutting tool. Gentle affection and fatigue; dignified simple living. Episode state: adult forest-dweller; resting then revived. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyavan/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-2bbcd913-a1da-4f69-8d27-339aa30c8fbe.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2569304,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E09-SH04",
+      "old_board_estimate": "24–33s",
+      "lens": "Medium close / 50mm equivalent",
+      "cast_ids": [
+        "CH-042",
+        "CH-044"
+      ],
+      "staging": "Yama turns to listen, Savitri upright with open hands.",
+      "episode": "S01E09",
+      "episode_number": 9,
+      "order": 4,
+      "asset": "production/assets/S01E09-SH04-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH04. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Yama turns to listen, Savitri upright with open hands. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-ebaddb7b-1c9f-47a3-b5ae-37b78a121bc6.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2723262,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E09-SH05",
+      "old_board_estimate": "33–43s",
+      "lens": "Close reaction / 65mm equivalent",
+      "cast_ids": [
+        "CH-042",
+        "CH-044"
+      ],
+      "staging": "Two figures face each other at the path’s threshold; light returns toward the forest clearing.",
+      "episode": "S01E09",
+      "episode_number": 9,
+      "order": 5,
+      "asset": "production/assets/S01E09-SH05-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH05. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Two figures face each other at the path’s threshold; light returns toward the forest clearing. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-006d74a6-7851-4d33-849e-1b1cb8bf1d08.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2618332,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E09-SH06",
+      "old_board_estimate": "43–53s",
+      "lens": "Closing wide / 35mm equivalent",
+      "cast_ids": [
+        "CH-042",
+        "CH-043"
+      ],
+      "staging": "Return to original tree; Satyavan sits up and Savitri holds his hand.",
+      "episode": "S01E09",
+      "episode_number": 9,
+      "order": 6,
+      "asset": "production/assets/S01E09-SH06-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH06. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Return to original tree; Satyavan sits up and Savitri holds his hand. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Satyavan: Young adult forest-dwelling prince; brown skin, soft square face, dark wavy hair, lean working build. Faded green and raw cotton, modest belt and separate woodcutting tool. Gentle affection and fatigue; dignified simple living. Episode state: adult forest-dweller; resting then revived. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyavan/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-7e9ce98c-6c4e-4f47-b7d4-e916cc9cd2d1.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2680741,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E10-SH01",
+      "old_board_estimate": "0–8s",
+      "lens": "Close / 65mm equivalent",
+      "cast_ids": [
+        "CH-025",
+        "CH-003",
+        "CH-026"
+      ],
+      "staging": "Shikhandi stands in front of Arjuna; Bhishma lowers his gaze across the battlefield.",
+      "episode": "S01E10",
+      "episode_number": 10,
+      "order": 1,
+      "asset": "production/assets/S01E10-SH01-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E10, shot S01E10-SH01. World: Kashi wedding assembly, Shalva’s austere court, forest penance and Kurukshetra front line. Clear intertitles separate an earlier life from the later warrior. Exact moment: Shikhandi stands in front of Arjuna; Bhishma lowers his gaze across the battlefield. Identity/state anchors: Shikhandi: Adult male warrior in the war-period design; warm brown skin, long face, direct dark eyes, black hair tied back. Smoky violet and steel-blue protection, bow, straight confident stance. Share a subtle eye motif with prior-life Amba, not an identical costume. Respectful identity; no sensationalised body reveal. Episode state: adult male warrior in Kurukshetra; distinct stable face. Arjuna: Adult athletic archer; warm brown skin, long face, straight nose, concentrated eyes, thick black hair tied high. Indigo cloth, muted silver fittings, pale sash, traditional bow. Younger training and mature battlefield variants share the same eye shape; concentrated attention rather than permanent anger. Episode state: adult warrior behind Shikhandi. Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: younger abductor then elder war commander. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shikhandi/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-3beee5f6-7fcf-4047-b30a-e13fb53780cc.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2593678,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E10-SH02",
+      "old_board_estimate": "8–17s",
+      "lens": "Wide / 28mm equivalent",
+      "cast_ids": [
+        "CH-029",
+        "CH-026"
+      ],
+      "staging": "Amba speaks in Bhishma’s court; abduction conveyed by an abandoned wedding garland, not romantic imagery.",
+      "episode": "S01E10",
+      "episode_number": 10,
+      "order": 2,
+      "asset": "production/assets/S01E10-SH02-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E10, shot S01E10-SH02. World: Kashi wedding assembly, Shalva’s austere court, forest penance and Kurukshetra front line. Clear intertitles separate an earlier life from the later warrior. Exact moment: Amba speaks in Bhishma’s court; abduction conveyed by an abandoned wedding garland, not romantic imagery. Identity/state anchors: Amba: Adult princess; warm brown skin, long face, dark intense eyes, braided black hair. Early amber and deep rose royal drapery; later austere ochre with minimal ornaments. Resolve grows from hurt and refusal. Distinct from Ambika and Ambalika and from Shikhandi's later-life body. Episode state: adult princess, then ascetic penance; never swap name onto warrior costume. Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: younger abductor then elder war commander. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/amba/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-0472dc62-b6fd-4420-8040-487a41c9ce29.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2468413,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E10-SH03",
+      "old_board_estimate": "17–26s",
+      "lens": "Medium / 40mm equivalent",
+      "cast_ids": [
+        "CH-029",
+        "CH-032"
+      ],
+      "staging": "Amba stands at Shalva’s court threshold; reverse to her leaving alone.",
+      "episode": "S01E10",
+      "episode_number": 10,
+      "order": 3,
+      "asset": "production/assets/S01E10-SH03-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E10, shot S01E10-SH03. World: Kashi wedding assembly, Shalva’s austere court, forest penance and Kurukshetra front line. Clear intertitles separate an earlier life from the later warrior. Exact moment: Amba stands at Shalva’s court threshold; reverse to her leaving alone. Identity/state anchors: Amba: Adult princess; warm brown skin, long face, dark intense eyes, braided black hair. Early amber and deep rose royal drapery; later austere ochre with minimal ornaments. Resolve grows from hurt and refusal. Distinct from Ambika and Ambalika and from Shikhandi's later-life body. Episode state: adult princess, then ascetic penance; never swap name onto warrior costume. King Shalva: Adult king; warm brown skin, long angular face, arched brows, dark moustache and beard. Slate-blue and bronze royal garments. Pride, uncertainty and refusal expressed by posture. Distinguish this Amba-story king from unrelated similarly named figures. Episode state: adult king refusing her return. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/amba/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-shalva/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-25756924-71c6-4450-a093-948fb3c2cc23.png",
+      "dimensions": [
+        940,
+        1672
+      ],
+      "size_bytes": 2394866,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E10-SH04",
+      "old_board_estimate": "26–34s",
+      "lens": "Medium close / 50mm equivalent",
+      "cast_ids": [
+        "CH-029",
+        "CH-055"
+      ],
+      "staging": "Amba in forest penance before Shiva’s restrained presence; cut before any death depiction.",
+      "episode": "S01E10",
+      "episode_number": 10,
+      "order": 4,
+      "asset": "production/assets/S01E10-SH04-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E10, shot S01E10-SH04. World: Kashi wedding assembly, Shalva’s austere court, forest penance and Kurukshetra front line. Clear intertitles separate an earlier life from the later warrior. Exact moment: Amba in forest penance before Shiva’s restrained presence; cut before any death depiction. Identity/state anchors: Amba: Adult princess; warm brown skin, long face, dark intense eyes, braided black hair. Early amber and deep rose royal drapery; later austere ochre with minimal ornaments. Resolve grows from hurt and refusal. Distinct from Ambika and Ambalika and from Shikhandi's later-life body. Episode state: adult princess, then ascetic penance; never swap name onto warrior costume. Shiva: Ageless mature ascetic deity; brown skin under subtle pale ash, angular face, compassionate dark eyes, vertical third eye, long matted hair with crescent. Muted ochre animal-pattern wrap, rudraksha beads, serpent, separate trident and damaru. Calm immense presence. Neelakantha blue throat and hunter disguise are separate states, never full neon-blue skin by default. Hunter variant: Variant of Shiva, not a separate identity. Adult forest hunter with the same underlying face, natural brown skin, tied dark hair, practical ochre-brown woven cloth and bow. No crescent, trident or glowing third eye in concealed state. Respectful regional research before specific community adornments; never a primitive caricature. Episode state: boon scene; restrained luminous presence. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/amba/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-ee9c7491-e737-4c73-ad09-f330e2d23955.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2502179,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E10-SH05",
+      "old_board_estimate": "34–43s",
+      "lens": "Close reaction / 65mm equivalent",
+      "cast_ids": [
+        "CH-025",
+        "CH-003",
+        "CH-026"
+      ],
+      "staging": "Shikhandi upright in male warrior presentation; Arjuna releases from behind, impact off screen.",
+      "episode": "S01E10",
+      "episode_number": 10,
+      "order": 5,
+      "asset": "production/assets/S01E10-SH05-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E10, shot S01E10-SH05. World: Kashi wedding assembly, Shalva’s austere court, forest penance and Kurukshetra front line. Clear intertitles separate an earlier life from the later warrior. Exact moment: Shikhandi upright in male warrior presentation; Arjuna releases from behind, impact off screen. Identity/state anchors: Shikhandi: Adult male warrior in the war-period design; warm brown skin, long face, direct dark eyes, black hair tied back. Smoky violet and steel-blue protection, bow, straight confident stance. Share a subtle eye motif with prior-life Amba, not an identical costume. Respectful identity; no sensationalised body reveal. Episode state: adult male warrior in Kurukshetra; distinct stable face. Arjuna: Adult athletic archer; warm brown skin, long face, straight nose, concentrated eyes, thick black hair tied high. Indigo cloth, muted silver fittings, pale sash, traditional bow. Younger training and mature battlefield variants share the same eye shape; concentrated attention rather than permanent anger. Episode state: adult warrior behind Shikhandi. Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: younger abductor then elder war commander. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shikhandi/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-1a551c04-d882-448a-8627-1104104b38be.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2684056,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E10-SH06",
+      "old_board_estimate": "43–52s",
+      "lens": "Closing wide / 35mm equivalent",
+      "cast_ids": [
+        "CH-026",
+        "CH-025"
+      ],
+      "staging": "Bhishma on a symbolic arrow bed seen in silhouette; Shikhandi remains upright, no triumphant sneer.",
+      "episode": "S01E10",
+      "episode_number": 10,
+      "order": 6,
+      "asset": "production/assets/S01E10-SH06-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E10, shot S01E10-SH06. World: Kashi wedding assembly, Shalva’s austere court, forest penance and Kurukshetra front line. Clear intertitles separate an earlier life from the later warrior. Exact moment: Bhishma on a symbolic arrow bed seen in silhouette; Shikhandi remains upright, no triumphant sneer. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: younger abductor then elder war commander. Shikhandi: Adult male warrior in the war-period design; warm brown skin, long face, direct dark eyes, black hair tied back. Smoky violet and steel-blue protection, bow, straight confident stance. Share a subtle eye motif with prior-life Amba, not an identical costume. Respectful identity; no sensationalised body reveal. Episode state: adult male warrior in Kurukshetra; distinct stable face. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shikhandi/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-ce246415-fed0-4c7c-b7ac-baca00c84267.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2186488,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E11-SH01",
+      "old_board_estimate": "0–8s",
+      "lens": "Close / 65mm equivalent",
+      "cast_ids": [
+        "CH-026"
+      ],
+      "staging": "Elder Bhishma on a covered arrow bed, breathing visible, no wounds in close view.",
+      "episode": "S01E11",
+      "episode_number": 11,
+      "order": 1,
+      "asset": "production/assets/S01E11-SH01-v02.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH01. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Elder Bhishma on a covered arrow bed, breathing visible, no wounds in close view. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+      ],
+      "status": "correction in progress",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-1831f962-f09a-41eb-9c7a-0bce8ae52813.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2651852,
+      "review_state": "awaiting visual QA",
+      "previous_versions": [
+        {
+          "asset": "production/assets/S01E11-SH01-v01.png",
+          "reason": "Remove young flashback figure from arrow-bed moment"
+        }
+      ]
+    },
+    {
+      "id": "S01E11-SH02",
+      "old_board_estimate": "8–17s",
+      "lens": "Wide / 28mm equivalent",
+      "cast_ids": [
+        "CH-026",
+        "CH-027"
+      ],
+      "staging": "Younger Bhishma takes vow before Shantanu at a riverbank court.",
+      "episode": "S01E11",
+      "episode_number": 11,
+      "order": 2,
+      "asset": "production/assets/S01E11-SH02-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH02. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Younger Bhishma takes vow before Shantanu at a riverbank court. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Shantanu: Mature king; warm brown skin, long nose and brow echoing Bhishma, black hair silvered at temples, short beard. Cream and antique-gold royal cloth, restrained crown. Tenderness and troubled desire; no borrowed actor resemblance. Episode state: father in royal memory. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shantanu/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-95c9b8bc-1590-4004-ad6d-13d7ac9dcbd9.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2885938,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E11-SH03",
+      "old_board_estimate": "17–25s",
+      "lens": "Medium / 40mm equivalent",
+      "cast_ids": [
+        "CH-026",
+        "CH-027"
+      ],
+      "staging": "Shantanu raises a blessing hand; younger Bhishma kneels, earthly rather than glittering immortality.",
+      "episode": "S01E11",
+      "episode_number": 11,
+      "order": 3,
+      "asset": "production/assets/S01E11-SH03-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH03. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Shantanu raises a blessing hand; younger Bhishma kneels, earthly rather than glittering immortality. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Shantanu: Mature king; warm brown skin, long nose and brow echoing Bhishma, black hair silvered at temples, short beard. Cream and antique-gold royal cloth, restrained crown. Tenderness and troubled desire; no borrowed actor resemblance. Episode state: father in royal memory. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shantanu/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-ff44de82-8da5-47df-9f57-d68a15f0eac0.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2964190,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E11-SH04",
+      "old_board_estimate": "25–33s",
+      "lens": "Medium close / 50mm equivalent",
+      "cast_ids": [
+        "CH-025",
+        "CH-003",
+        "CH-026"
+      ],
+      "staging": "Shikhandi and Arjuna in shared battle geography; cut from release to covered arrow bed.",
+      "episode": "S01E11",
+      "episode_number": 11,
+      "order": 4,
+      "asset": "production/assets/S01E11-SH04-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH04. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Shikhandi and Arjuna in shared battle geography; cut from release to covered arrow bed. Identity/state anchors: Shikhandi: Adult male warrior in the war-period design; warm brown skin, long face, direct dark eyes, black hair tied back. Smoky violet and steel-blue protection, bow, straight confident stance. Share a subtle eye motif with prior-life Amba, not an identical costume. Respectful identity; no sensationalised body reveal. Episode state: adult male war state. Arjuna: Adult athletic archer; warm brown skin, long face, straight nose, concentrated eyes, thick black hair tied high. Indigo cloth, muted silver fittings, pale sash, traditional bow. Younger training and mature battlefield variants share the same eye shape; concentrated attention rather than permanent anger. Episode state: adult archer. Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shikhandi/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-469bc246-d81d-4b1e-b379-d9659da37062.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2695789,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E11-SH05",
+      "old_board_estimate": "33–42s",
+      "lens": "Close reaction / 65mm equivalent",
+      "cast_ids": [
+        "CH-017",
+        "CH-026"
+      ],
+      "staging": "Post-war Yudhishthira sits beside elder Bhishma; armour removed, winter light.",
+      "episode": "S01E11",
+      "episode_number": 11,
+      "order": 5,
+      "asset": "production/assets/S01E11-SH05-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH05. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Post-war Yudhishthira sits beside elder Bhishma; armour removed, winter light. Identity/state anchors: Yudhishthira: Mature lean king; brown skin, long balanced face, thoughtful eyes, neatly tied dark hair and restrained beard. Ivory, muted saffron and a narrow gold border. Open hands and deliberative stance. Conflict over truth should show hesitation and shame, not a constantly smiling saint. Episode state: post-war listener, armour set aside. Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-2bed61e9-af05-4320-8783-1ed014bc6cbf.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2637983,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E11-SH06",
+      "old_board_estimate": "42–51s",
+      "lens": "Closing wide / 35mm equivalent",
+      "cast_ids": [
+        "CH-026"
+      ],
+      "staging": "Empty arrow-bed silhouette at dawn; transition to three arrows resting on cloth, no new face yet.",
+      "episode": "S01E11",
+      "episode_number": 11,
+      "order": 6,
+      "asset": "production/assets/S01E11-SH06-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH06. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Empty arrow-bed silhouette at dawn; transition to three arrows resting on cloth, no new face yet. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-f6283dc2-7a37-41a2-bc32-28da36dcf1b0.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2707364,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E12-SH01",
+      "old_board_estimate": "0–9s",
+      "lens": "Close / 65mm equivalent",
+      "cast_ids": [
+        "CH-048"
+      ],
+      "staging": "Barbarika beside exactly three arrows on a cloth; tradition label is added in edit.",
+      "episode": "S01E12",
+      "episode_number": 12,
+      "order": 1,
+      "asset": "production/assets/S01E12-SH01-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH01. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Barbarika beside exactly three arrows on a cloth; tradition label is added in edit. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/barbarika/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-36109ad7-6c9b-48aa-9d1f-223d292bf2f4.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2817306,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E12-SH02",
+      "old_board_estimate": "9–19s",
+      "lens": "Wide / 28mm equivalent",
+      "cast_ids": [
+        "CH-048"
+      ],
+      "staging": "Barbarika on road above two distant army lines; no mother identity shown.",
+      "episode": "S01E12",
+      "episode_number": 12,
+      "order": 2,
+      "asset": "production/assets/S01E12-SH02-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH02. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Barbarika on road above two distant army lines; no mother identity shown. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/barbarika/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-f5a48541-a696-4827-9689-ab4630516ba4.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2881677,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E12-SH03",
+      "old_board_estimate": "19–29s",
+      "lens": "Medium / 40mm equivalent",
+      "cast_ids": [
+        "CH-048"
+      ],
+      "staging": "Two abstract troop groups change visual balance while Barbarika remains centred; no literal moving miniature battle.",
+      "episode": "S01E12",
+      "episode_number": 12,
+      "order": 3,
+      "asset": "production/assets/S01E12-SH03-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH03. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Two abstract troop groups change visual balance while Barbarika remains centred; no literal moving miniature battle. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/barbarika/previews/review-sheet-v1.png"
+      ],
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-c7d0f5f0-c178-4923-a8d8-19e33c7f8ed2.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "size_bytes": 2487554,
+      "review_state": "awaiting visual QA"
+    },
+    {
+      "id": "S01E12-SH04",
+      "old_board_estimate": "29–39s",
+      "lens": "Medium close / 50mm equivalent",
+      "cast_ids": [
+        "CH-048",
+        "CH-079"
+      ],
+      "staging": "Visitor Krishna and Barbarika face each other; bow is lowered; fade to an empty cloth, sacrifice never shown.",
+      "episode": "S01E12",
+      "episode_number": 12,
+      "order": 4,
+      "asset": "production/assets/S01E12-SH04-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH04. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Visitor Krishna and Barbarika face each other; bow is lowered; fade to an empty cloth, sacrifice never shown. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Krishna: Adult base: muted deep blue-brown skin with natural texture, oval face, large dark eyes, gentle curved smile and curly black hair. Yellow silk, restrained gold, peacock-feather detail only in selected pastoral/ceremonial states. Infant, child, adolescent pastoral, royal adult and charioteer variants mandatory. Flute is not automatically present in a battlefield scene. Episode state: first a Brahmin visitor disguise, then divine identity. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/barbarika/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "S01E12-SH05",
+      "old_board_estimate": "39–48s",
+      "lens": "Close reaction / 65mm equivalent",
+      "cast_ids": [
+        "CH-079"
+      ],
+      "staging": "Distant battlefield seen from hill; warm light on a devotional cloth, no severed head.",
+      "episode": "S01E12",
+      "episode_number": 12,
+      "order": 5,
+      "asset": "production/assets/S01E12-SH05-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH05. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Distant battlefield seen from hill; warm light on a devotional cloth, no severed head. Identity/state anchors: Krishna: Adult base: muted deep blue-brown skin with natural texture, oval face, large dark eyes, gentle curved smile and curly black hair. Yellow silk, restrained gold, peacock-feather detail only in selected pastoral/ceremonial states. Infant, child, adolescent pastoral, royal adult and charioteer variants mandatory. Flute is not automatically present in a battlefield scene. Episode state: first a Brahmin visitor disguise, then divine identity. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "S01E12-SH06",
+      "old_board_estimate": "48–57s",
+      "lens": "Closing wide / 35mm equivalent",
+      "cast_ids": [
+        "CH-048"
+      ],
+      "staging": "Three arrows at rest under a quiet sky; dissolve to a lamp beside a Shiva linga.",
+      "episode": "S01E12",
+      "episode_number": 12,
+      "order": 6,
+      "asset": "production/assets/S01E12-SH06-v01.png",
+      "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH06. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Three arrows at rest under a quiet sky; dissolve to a lamp beside a Shiva linga. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/barbarika/previews/review-sheet-v1.png"
+      ],
+      "status": "queued"
+    }
+  ]
+}

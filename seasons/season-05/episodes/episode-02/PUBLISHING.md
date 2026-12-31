@@ -1,23 +1,31 @@
-# S05E02 — Malayalam publishing and cover draft
+# S05E02 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 യോഗനിദ്രയിൽനിന്ന് വിഷ്ണു ഉണർന്നപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-മധുകൈടഭന്മാർ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E02-A**: മധുകൈടഭന്മാർ — ഭാഗം A: പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും
+- **S05E02-B**: മധുകൈടഭന്മാർ — ഭാഗം B: അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും
+- **S05E02-C**: മധുകൈടഭന്മാർ — ഭാഗം C: ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും
 
 ## Copyable description
 
 ```text
-സൃഷ്ടിയുടെ തുടക്കത്തിൽ ബ്രഹ്മാവിന് മുന്നിൽ രണ്ടു ഭീഷണികൾ: മധുവും കൈടഭനും. വിഷ്ണു യോഗനിദ്രയിൽ. സഹായത്തിനായി ബ്രഹ്മാവ് ദേവിയെ സ്തുതിച്ചു.
+യോഗനിദ്രയിൽനിന്ന് വിഷ്ണു ഉണർന്നപ്പോൾ — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ മധുവും കൈടഭനും വധിക്കപ്പെട്ടു. ബ്രഹ്മാവിന്റെ ഭീഷണി മാറി. ദേവിയുടെ മായാശക്തിയും വിഷ്ണുവിന്റെ ഇടപെടലും ചേർന്നാണ് ഈ പതിപ്പ് പരിഹാരം വിവരിക്കുന്നത്.
+ദേവീമാഹാത്മ്യത്തിലെ ആദ്യചരിത്രത്തിലേക്കാണ് നമ്മളിപ്പോൾ ശാന്തമായി മടങ്ങുന്നത്. അതിപുരാതനമായ ഒരു കൽപ്പാവസാനത്തിലെ മഹാപ്രളയകാലം. സൂര്യനില്ല, ചന്ദ്രനില്ല, നക്ഷത്രങ്ങളോ കരയോ കാറ്റോ ഒന്നുമില്ല — അറ്റമില്ലാത്ത നീലക്കറുത്ത പ്രളയജലം മാത്രം സർവ്വത്ര നിശ്ചലമായി വ്യാപിച്ചുകിടക്കുന്നു. ആ അനന്തമായ ജലപ്പരപ്പിൽ, ആയിരം തലകളുള്ള അനന്തനാഗത്തിന്റെ മടിത്തട്ടിൽ മഹാവിഷ്ണു ഗാഢമായ യോഗനിദ്രയിലാണ്. പ്രപഞ്ചത്തിന്റെ മുഴുവൻ ചുമതലയും തന്റെ ഉള്ളിൽ അടക്കി ഉറങ്ങുന്ന ആ നിശ്ശബ്ദതയിൽ, സൃഷ്ടികർത്താവായ ബ്രഹ്മാവ് വിഷ്ണുവിന്റെ നാഭിയിൽനിന്നുയർന്ന സ്വർണ്ണത്താമരയിൽ ഇരുന്ന് പുതിയൊരു ലോകത്തെ സ്വപ്നം കാണുകയായിരുന്നു.
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ ആദിമമായ ആ പ്രശാന്തതയിലാണ് ആദ്യത്തെ ഇരുണ്ട ഭീഷണി ഉണർന്നത്. പുരാണകഥയുടെ ഗാംഭീര്യമാർന്ന ഭാഷയിൽ പറഞ്ഞാൽ, നിദ്രയിലായിരുന്ന വിഷ്ണുവിന്റെ ചെവിയിലെ മാലിന്യത്തിൽനിന്ന്, ആദികാലത്തെ തമസ്സും അഹന്തയും ഉറഞ്ഞുകൂടിയതുപോലെ രണ്ട് ഭീമാകാരരായ അസുരന്മാർ ഉയർന്നുവന്നു — മധുവും കൈടഭനും! ഇരുളിന്റെ വലിയ തിരകളെപ്പോലെ ജലത്തിനു മുകളിലൂടെ നടന്നെത്തിയ അവർ, നാഭികമലത്തിൽ തനിച്ചിരുന്ന ബ്രഹ്മാവിനെ കണ്ട് കൊല്ലാനായി പാഞ്ഞടുത്തു. അവരുടെ കാൽച്ചുവട്ടിൽ പ്രളയജലം വിറച്ചു; ഭയപ്പെടുത്തുന്ന അട്ടഹാസം അന്ധകാരത്തിൽ അലയടിച്ചു.
+
+ആയുധമില്ല, സഹായിക്കാൻ ആരുമില്ല; തൊട്ടരികെ കിടക്കുന്ന മഹാവിഷ്ണുവാകട്ടെ ആഴമേറിയ നിദ്രയിൽനിന്ന് ഉണരുന്നുമില്ല. ഒരു നിമിഷത്തിനുള്ളിൽ തന്റെ സൃഷ്ടി സ്വപ്നങ്ങളെല്ലാം ഇരുട്ടിൽ മാഞ്ഞുപോകുമെന്നറിഞ്ഞ നിസ്സഹായതയുടെ ആ അങ്ങേയറ്റത്താണ് ബ്രഹ്മാവ് തന്റെ കണ്ണുകൾ അടച്ചത്. വിഷ്ണുവിന്റെ ഇമകളിൽ ഉറങ്ങിയിരുന്ന ആ പരമശക്തിയെ അദ്ദേഹം നേരിട്ട് വിളിച്ചു — യോഗനിദ്രാദേവിയെ!
+
+ഭയത്തിൽനിന്ന് ഉദിച്ച, എക്കാലത്തെയും മഹത്തായ പ്രാർത്ഥനയായിരുന്നു അത്: സ്വാഹയും സ്വധയും പ്രപഞ്ചമാതാവുമായ മഹാമായയേ, സൃഷ്ടിയും സ്ഥിതിയും സംഹാരവും നടത്തുന്ന വിശ്വേശ്വരിയേ, നീയാണ് ഈ ജഗന്നാഥനെപ്പോലും നിദ്രയിലാഴ്ത്തിയത്; ഈ പ്രപഞ്ചത്തിന്റെ തുടർച്ച കാക്കാൻ നീ സൗമ്യമായി പിന്മാറി, ആ പ്രഭുവിനെ ഉണർത്തി അസുരന്മാരെ കീഴടക്കൂ എന്നായിരുന്നു ബ്രഹ്മാവിന്റെ വികാരഭരിതമായ സ്തുതി. അളക്കാനാവാത്ത ആ ഇരുട്ടിന്റെ കടലിന് നടുവിൽ, ബ്രഹ്മാവിന്റെ ഓരോ വാക്കും ഓരോ ദീപനാളംപോലെ പ്രകാശിച്ച് മുകളിലേക്കുയർന്നു. കാറ്റില്ലാത്ത ആ പ്രളയരാത്രിയിൽ, ജഗത്തിന്റെ അമ്മയുടെ കാതുകളിലേക്ക് ആ ആർദ്രമായ വിളി ഒടുവിൽ എത്തുകതന്നെ ചെയ്തു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-മധുകൈടഭന്മാർ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+മധുകൈടഭന്മാർ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഉണർത്തിയ ശക്തി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Brahma on lotus calls toward a goddess light as Vishnu rests beyond, two distinct asuras approaching over cosmic water. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E02 (മധുകൈടഭന്മാർ). Brahma on lotus calls toward a goddess light as Vishnu rests beyond, two distinct asuras approaching over cosmic water. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-02/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-02/PUBLISHING.md).

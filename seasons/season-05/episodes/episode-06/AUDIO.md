@@ -1,60 +1,72 @@
-# S05E06 — AI Studio audio copy sheet
+# S05E06 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ചാമുണ്ഡ എന്ന പേരിൽ രണ്ടു അസുരന്മാരുടെ ഓർമ്മയുണ്ട്: ചണ്ഡനും മുണ്ഡനും. അവരെ നേരിട്ട കാളിക്ക് ലഭിച്ച നാമമാണ് ദേവീമാഹാത്മ്യം ഇവിടെ വിവരിക്കുന്നത്.
+### S05E06-A — സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദേവിയെ പിടിച്ചുകൊണ്ടുവരാനുള്ള ഉദ്ദേശ്യത്തോടെ അവർ ആക്രമിച്ചു. സൈന്യത്തിന്റെ വലുപ്പം വിജയമുറപ്പാക്കുമെന്ന് കരുതി. പക്ഷേ മുന്നിൽ നിന്നത് കാളിയുടെ ഉഗ്രശക്തിയായിരുന്നു.
+<storytelling> അതേ കാറ്റടിക്കുന്ന ഹിമാലയച്ചരിവിലാണ് ചണ്ഡമുണ്ഡന്മാരുടെ അവസാന അങ്കം അരങ്ങേറുന്നത്. കഴിഞ്ഞ നിമിഷത്തിൽ കണ്ട അതേ ഉഗ്രയായ കാളിയാണ് അപ്പോഴും മുന്നിൽ നിൽക്കുന്നത്; ഇവിടെ മറ്റൊരു പുതിയ അവതാരമോ രണ്ടാമത്തെ യുദ്ധമോ അല്ല. <tense> സ്വന്തം സൈന്യം തകർന്നടിഞ്ഞ് നാല് ദിക്കിലേക്കും ചിതറിയോടുന്നത് കണ്ടിട്ടും ചണ്ഡനും മുണ്ഡനും പിന്മാറാൻ തയ്യാറായില്ല. ദേവി സ്വമനസ്സാലെ കീഴടങ്ങാത്തതിനാൽ അവളെ ബലമായി പിടിച്ചുകൊണ്ടുപോകണമെന്ന ശുംഭന്റെ കല്പന നടപ്പാക്കാനായിരുന്നു അവരുടെ ഭ്രാന്തമായ വാശി.
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-ചണ്ഡൻ ചെറുത്തു. മുണ്ഡനും പോരാട്ടത്തിൽ ഇറങ്ങി. ഇരുവരുടെയും ആക്രമണം കാളി മറികടന്നു. അധികാരത്തിന്റെ കല്പനയ്ക്ക് മുന്നിൽ ദേവി കീഴടങ്ങിയില്ല.
+<tense> നിമിഷനേരംകൊണ്ട് ചണ്ഡൻ തീപ്പൊരി ചിതറുന്ന അസ്ത്രങ്ങളുടെ ഒരു കൂരതന്നെ കാളിയുടെ നേരെ വർഷിച്ചു; മുണ്ഡൻ ആയിരക്കണക്കിന് ചക്രങ്ങളുമായി ഇരുവശത്തുനിന്നും വളഞ്ഞാക്രമിച്ചു. കാളിയുടെ മേനിയിലേക്ക് പാഞ്ഞുവന്ന ആയുധങ്ങളെല്ലാം, വലിയ പാറക്കല്ലിൽ അടിച്ചുതകരുന്ന കടൽത്തിരകളെപ്പോലെ നിഷ്ഫലമായി താഴെവീണു. <pause> ആ നിമിഷത്തിൽ, കടുത്ത കണ്ണുകളുമായി തൊട്ടരികെ നിന്ന അംബികയുടെ സിംഹവും കൊടുങ്കാറ്റിനെപ്പോലെ മുഴങ്ങുന്ന സിംഹനാദത്തോടെ യുദ്ധത്തിലേക്കിറങ്ങി, ശേഷിച്ച അസുരഭടന്മാരെ ചിതറിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഒടുവിൽ രണ്ടു സേനാനായകരും വധിക്കപ്പെട്ടു. അവർ കൊണ്ടുവന്ന ഭീഷണി അവസാനിച്ചു. ആ യുദ്ധഫലം കാളി അംബികയെ അറിയിച്ചു എന്നാണ് കഥ.
+<firm> ആകാശവും മഞ്ഞുമലകളും കാളിയുടെ അട്ടഹാസത്തിലും സിംഹത്തിന്റെ ഗർജനത്തിലും ഒരേപോലെ പ്രകമ്പനം കൊണ്ടു. അകലെ മരക്കൊമ്പുകളിൽനിന്ന് മഞ്ഞ് പൊഴിഞ്ഞുവീണു; പാറയിടുക്കുകളിൽ കാറ്റ് നിന്നു. <reflective> അഹങ്കാരത്തിനും ബലപ്രയോഗത്തിനും മുന്നിൽ ഒരിഞ്ച് പോലും കുലുങ്ങാത്ത ഒരൊറ്റ പ്രതിരോധനിരയായി അംബികയും കാളിയും സിംഹവും അവിടെ ചേർന്നുനിന്നു. ചണ്ഡന്റെ അസ്ത്രങ്ങളും മുണ്ഡന്റെ ചക്രങ്ങളും ഒടുങ്ങാൻ തുടങ്ങിയപ്പോൾ, ഇരുവരുടെയും മുഖത്ത് ആദ്യമായി തോൽവിയുടെ നിഴൽ വീഴാൻ തുടങ്ങി.
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-ചണ്ഡനെയും മുണ്ഡനെയും വീഴ്ത്തിയതിനാൽ ചാമുണ്ഡ എന്ന പേര് ലഭിച്ചു. ചാമുണ്ഡ എന്നത് പുതിയൊരു ബന്ധമില്ലാത്ത ദേവിയല്ല; ഇവിടെ ഇതേ കാളീരൂപത്തിന് ലഭിച്ച വിശേഷണമാണ്.
+<storytelling> സ്വന്തം യജമാനനായ ശുംഭനോട് എന്ത് ഉത്തരം പറയുമെന്ന ഭീതിയും, സ്വന്തം അഭിമാനത്തെ തോൽപ്പിക്കാൻ മടിക്കുന്ന വാശിയും അവരുടെ മനസ്സിനെ അപ്പോഴും കത്തിക്കുകയായിരുന്നു. വെറും ഒരു പടയാളിയെപ്പോലെയല്ല, അധീശത്വത്തിന്റെ മുഴുവൻ ഭാരവും ചുമന്ന രണ്ട് നായകന്മാരെയാണ് കാളി അവിടെ തടുത്തത്. തണുത്ത മഞ്ഞുകാറ്റ് വീണ്ടും ശക്തിപ്രാപിച്ചു; മലഞ്ചരിവിലെ പാറകൾക്കിടയിലൂടെ കാഹളങ്ങളുടെ അവസാനത്തെ വിറയൽ അകന്നുപോയി. <tense> ഇനിയുള്ള നിമിഷം അസ്ത്രങ്ങളുടേതല്ല, നേർക്കുനേരെയുള്ള അവസാന ഏറ്റുമുട്ടലിന്റേതായിരുന്നു; ആകാശത്തുനിന്ന് ദേവന്മാർ പോലും ആരവമില്ലാതെ താഴേക്ക് നോക്കിനിന്നു. പർവതത്തിലെ എല്ലാ കാഹളങ്ങളും പെരുമ്പറകളും ഒരേസമയം നിശ്ചലമായപ്പോൾ, ആയുധങ്ങളുടെ തിളക്കവും നിശ്വാസങ്ങളുടെ ശബ്ദവും മാത്രമാണ് ആ മഞ്ഞുമലയിൽ അവശേഷിച്ചത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-യുദ്ധകഥയിലെ ഈ അധ്യായം അവസാനിക്കുന്നു. അടുത്തത് മറ്റൊരു ശൈവപാരമ്പര്യത്തിലേക്ക്: സതിയും ദക്ഷയാഗവും, അപമാനം വിതച്ച ദുരന്തവും.
+### S05E06-B — ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം
 
+<tense> അസ്ത്രങ്ങളും ചക്രങ്ങളും പരാജയപ്പെട്ടതോടെ, ചണ്ഡൻ ഭാരമേറിയ വാളുമായി നേരെ മുന്നിലേക്ക് കുതിച്ചു; പിന്നാലെ മുണ്ഡനും ഗദയുയർത്തി പാഞ്ഞടുത്തു. കയ്പ്പേറിയ ആ അവസാന ഏറ്റുമുട്ടലിൽ, ശരീരവിച്ഛേദത്തിന്റെയോ രക്തത്തിന്റെയോ ഭീകരവിവരണങ്ങളൊന്നുമില്ലാതെ തന്നെ വിജയത്തിന്റെ തീർപ്പ് തെളിഞ്ഞുകാണാം — കാളിയുടെ മിന്നൽവേഗമുള്ള പ്രഹരത്തിനുമുന്നിൽ രണ്ടു സേനാനായകരുടെയും കരുത്ത് നിമിഷനേരംകൊണ്ട് തകർന്നു. <pause> അവരുടെ വാളുകളും ഗദകളും നിലംപതിച്ചു; അസുരപടയുടെ രണ്ടു കൊടിമരങ്ങളും ഒരേപോലെ താഴെവീണു; കാറ്റിൽ പൊടിയും പുകയും അടങ്ങിത്തുടങ്ങി.
+
+<reverent> യുദ്ധഭൂമിയിലെ ആ കൊടുങ്കാറ്റ് ശാന്തമായപ്പോൾ, തിളങ്ങുന്ന മുഖത്തോടെ കാളി അംബികയുടെ മുന്നിലെത്തി ആ വിജയവാർത്ത സവിനയം അറിയിച്ചു. അപ്പോൾ പ്രഭാതസൂര്യനെപ്പോലെ പ്രകാശിക്കുന്ന കരുണയോടുകൂടി അംബിക അവളെ അനുഗ്രഹിച്ചു: <warm> ചണ്ഡനെയും മുണ്ഡനെയും നീ ഈ മഹാപോരാട്ടത്തിൽ കീഴടക്കിയതിനാൽ, ഇന്ന് മുതൽ മൂന്ന് ലോകങ്ങളിലും നീ ചാമുണ്ഡ എന്ന പേരിൽ എന്നെന്നും അറിയപ്പെടും!
+
+<thoughtful> ചാമുണ്ഡ എന്നത് വേറൊരു അപരിചിതയായ ദേവിയല്ല; അഹങ്കാരത്തിനെതിരെ ജ്വലിച്ചുയർന്ന അതേ കാളി, തന്റെ വീരപ്രവൃത്തിയുടെ അനശ്വരമുദ്രയായി അണിഞ്ഞ പവിത്രനാമമാണത്. പേരുകൾ ചിലപ്പോൾ വെറും വിശേഷണങ്ങളല്ല; ധർമ്മത്തിനു വേണ്ടിയുള്ള ഒരൊറ്റ പോരാട്ടത്തിന്റെ നിത്യസ്മാരകങ്ങളാകാറുണ്ട്. <reflective> ഈ വിജയത്തിന് ശേഷമാണ് നമ്മൾ നേരത്തെ കണ്ട രക്തബീജന്റെ പോരാട്ടവും, നിശുംഭശുംഭന്മാരുടെ വീഴ്ചയും, ആശ്രമത്തിൽ സുരഥനും സമാധിയും നടത്തിയ ആരാധനയുമെല്ലാം സംഭവിക്കുന്നത്. ഇപ്പോൾ ആ മഹായുദ്ധത്തിലെ ഓരോ കഷണവും കൃത്യമായ സ്ഥാനത്ത് തെളിഞ്ഞുകഴിഞ്ഞു.
+
+<softly> ആകാശത്തുനിന്ന് ഇറങ്ങിവന്ന നേരിയ മഞ്ഞുതുള്ളികൾ യുദ്ധഭൂമിയിലെ ചൂട് കെടുത്തി. കാളിയുടെ കരുണാർദ്രമായ ഉഗ്രരൂപവും, അംബികയുടെ ശാന്തമായ മന്ദഹാസവും, അവരെ അനുഗമിച്ച സിംഹത്തിന്റെ ഗാംഭീര്യവും ഒരൊറ്റ നിമിഷത്തിൽ ദേവന്മാരുടെ ഹൃദയങ്ങളിൽ നിത്യമായ ആശ്വാസമായി പതിഞ്ഞു. ആപത്തിന്റെ സമയത്ത് ഒരു നാമം വിളിച്ചാൽ മതി, തങ്ങൾക്കായി അഭയമുണ്ട് എന്ന പ്രത്യാശയാണ് ചാമുണ്ഡ എന്ന ആ അനുഗ്രഹത്തിൽനിന്ന് ലോകത്തിന് ലഭിച്ചത്. ആ വിജയത്തിന്റെ മന്ത്രം ഇപ്പോഴും ഭക്തരുടെ നാവുകളിൽ തുടിച്ചുകൊണ്ടിരിക്കുകയാണ്. അങ്ങനെ ഇരുണ്ട പർവതനിരകളിൽ പിറന്ന ആ പേര്, കാലത്തിന്റെ ഒഴുക്കിലും മായാത്ത കാവൽശക്തിയായി എക്കാലത്തെയും ഹൃദയങ്ങളിൽ വിളങ്ങിനിന്നു.
+
+### S05E06-C — യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക്
+
+<softly> ഇതോടെ ദേവീമാഹാത്മ്യത്തിലെ മഹത്തായ യുദ്ധചക്രം ഇവിടെ ശാന്തമായി അടയുകയാണ്. പ്രളയജലത്തിൽ വിഷ്ണുവിനെ ഉണർത്തിയ യോഗനിദ്രാദേവി മുതൽ, മഹിഷാസുരമർദ്ദിനിയും കാളിയും ചാമുണ്ഡയും മാതൃകകളും നാരായണീദേവിയും വരെ, ഒരേ പരമശക്തിയുടെ വിവിധ മുഖങ്ങളാണ് ഈ അധ്യായങ്ങളിൽ നമ്മൾ കണ്ടത്. ഇരുട്ടിന്റെ ഓരോ തിരമാലയെയും നേരിട്ടപ്പോൾ, ആ ഒരേയൊരു പ്രകാശം പല പേരുകളിലും രൂപങ്ങളിലുമായി ലോകത്തിന് മുന്നിൽ നിന്നു.
+
+<pause> എന്നാൽ ഇനി മുന്നോട്ട് കടക്കുമ്പോൾ കഥയുടെ ലോകവും പാരമ്പര്യവും മണ്ണും മാറുകയാണ്! അംബികയുടെ യുദ്ധം കഴിഞ്ഞ പിറ്റേന്നല്ല ദക്ഷയാഗം നടന്നത്; അത് വേറൊരു പുരാണത്തിന്റെ, വേറൊരു ആത്മാവിന്റെ തുടക്കമാണ്. രണഭൂമിയിലെ കാഹളങ്ങൾ അകന്നുപോകുകയാണ്; പകരം മഞ്ഞുവിഴുന്ന ദേവദാരുമരങ്ങളുടെ നിശ്ശബ്ദതയും, ഗൃഹത്തിന്റെ സ്നേഹവും, മുറിവേറ്റ അഭിമാനത്തിന്റെ തീയും നിറഞ്ഞ മറ്റൊരു ലോകം മുന്നിൽ തുറക്കുകയാണ്.
+
+<reflective> ഇനി അസുരപ്പടയുടെ പൊടിപടലങ്ങളല്ല; മറിച്ച് ശിവപുരാണത്തിലെ മഞ്ഞുമൂടിയ കൈലാസവും, ഹോമകുണ്ഡങ്ങൾ എരിയുന്ന ഒരു യാഗശാലയുടെ പ്രൗഢിയും, സ്വന്തം പിതാവിന്റെ അവഹേളനത്തിൽ തകർന്നുപോയ ഒരു മകളുടെ ആഴമേറിയ വേദനയുമാണ് കാത്തിരിക്കുന്നത്. <whispering> ആ ശാന്തമായ മഞ്ഞുമലകളിൽ, സ്നേഹപൂർവ്വം വിരിഞ്ഞതും അഹങ്കാരംമൂലം ഉലഞ്ഞതുമായ സതിയുടെ ഹൃദയസ്പർശിയായ കഥയിലേക്ക് നമുക്കിനി സാവധാനം കടക്കാം. സഭയിലെ പ്രൗഢിയും കാട്ടിലെ ലാളിത്യവും തമ്മിൽ ഇടയുമ്പോൾ എന്ത് സംഭവിക്കുമെന്ന് നോക്കാം.
+
+<warm> ഒരു ഗ്രന്ഥത്തിൽനിന്ന് മറ്റൊരു ഗ്രന്ഥത്തിലേക്കുള്ള ഈ യാത്ര, നദി ഒരു താഴ്വര കടന്ന് മറ്റൊരു വിശാലമായ സമതലത്തിലേക്ക് ഒഴുകുന്നതുപോലെയാണ്. <reverent> യുദ്ധവിജയത്തിന്റെ ആരവങ്ങളെ ഇവിടെ മൃദുലമായി മാറ്റിവച്ച്, സ്നേഹത്തിന്റെയും ആത്മാഭിമാനത്തിന്റെയും വിലയറിയുന്ന ആ പുരാതന കുടുംബദുരന്തത്തിന് മുന്നിൽ നമുക്ക് ശാന്തമായി കാതോർക്കാം. ദേവീമാഹാത്മ്യത്തിലെ വിളിയിൽനിന്ന്, ഇനി കൈലാസത്തിന്റെ വെളുത്ത മഞ്ഞുകാറ്റിലൂടെ സതിയുടെയും ശിവന്റെയും ലോകം തുറക്കുകയായി. ആ മഞ്ഞുമലയുടെ ശാന്തതയിൽനിന്ന് ഇനി ഉയരാൻ പോകുന്നത് ആയുധങ്ങളുടെ ശബ്ദമല്ല; സ്വന്തം പിതാവിന്റെ സഭയിൽ ഒറ്റപ്പെട്ടുപോയ ഒരു മകളുടെ ആഴമുള്ള നെടുവീർപ്പും, അഹങ്കാരത്തിനെതിരെ മുഴങ്ങുന്ന പ്രപഞ്ചനാഥന്റെ അദമ്യമായ വേദനയുമാണ്. ആ പുതിയ അധ്യായത്തിലേക്ക് നമ്മൾ ഇനി പ്രവേശിക്കുകയായി.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- കാളി / ചാമുണ്ഡ — Kali / Chamunda; test the name in the actual sentence, not in isolation.
-- ദുർഗ്ഗ / ചണ്ഡിക — Durga / Chandika / Ambika; test the name in the actual sentence, not in isolation.
-- ചണ്ഡൻ — Chanda; test the name in the actual sentence, not in isolation.
-- മുണ്ഡൻ — Munda; test the name in the actual sentence, not in isolation.
+- കാളി / ചാമുണ്ഡ — Kali / Chamunda; audition inside the sentence.
+- ദുർഗ്ഗ / ചണ്ഡിക — Durga / Chandika / Ambika; audition inside the sentence.
+- ചണ്ഡൻ — Chanda; audition inside the sentence.
+- മുണ്ഡൻ — Munda; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S05E06-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E06-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E06-SH03 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E06-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E06-SH05 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E06-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S05E06-A | സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 83–113s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S05E06-B | ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 82–111s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S05E06-C | യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക് | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 81–109s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **567** (up from 88 in v0.1). Provisional speech range: **246–333s** (4.1–5.5 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

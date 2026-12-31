@@ -1,0 +1,148 @@
+{
+  "duration": 34.0,
+  "voice_duration": 33.21,
+  "voice_speed": 1,
+  "timing_method": "Phrase estimates guided by detected pauses; not word-perfect alignment",
+  "shots": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "duration": 3.625,
+      "image": "opening-ekalavya.png"
+    },
+    {
+      "index": 1,
+      "start": 3.625,
+      "duration": 2.458333333333333,
+      "image": "season-01.png"
+    },
+    {
+      "index": 2,
+      "start": 6.083333333333333,
+      "duration": 1.958333333333333,
+      "image": "season-02.png"
+    },
+    {
+      "index": 3,
+      "start": 8.041666666666666,
+      "duration": 2.125,
+      "image": "season-03.png"
+    },
+    {
+      "index": 4,
+      "start": 10.166666666666666,
+      "duration": 1.5,
+      "image": "season-04.png"
+    },
+    {
+      "index": 5,
+      "start": 11.666666666666666,
+      "duration": 1.5,
+      "image": "season-05.png"
+    },
+    {
+      "index": 6,
+      "start": 13.166666666666666,
+      "duration": 1.333333333333334,
+      "image": "season-06.png"
+    },
+    {
+      "index": 7,
+      "start": 14.5,
+      "duration": 1.25,
+      "image": "season-08.png"
+    },
+    {
+      "index": 8,
+      "start": 15.75,
+      "duration": 2.75,
+      "image": "season-07.png"
+    },
+    {
+      "index": 9,
+      "start": 18.5,
+      "duration": 2.125,
+      "image": "season-04.png"
+    },
+    {
+      "index": 10,
+      "start": 20.625,
+      "duration": 2.541666666666668,
+      "image": "season-08.png"
+    },
+    {
+      "index": 11,
+      "start": 23.166666666666668,
+      "duration": 2.458333333333332,
+      "image": "season-01.png"
+    },
+    {
+      "index": 12,
+      "start": 25.625,
+      "duration": 8.375,
+      "image": "end-card-narrated.jpg"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.61,
+      "text": "ഒരു തീരുമാനത്തിന് ഒരു ലോകത്തെ മാറ്റാൻ കഴിയുമോ?"
+    },
+    {
+      "start": 4.44,
+      "end": 6.08,
+      "text": "ത്യാഗത്തിന്റെ വില."
+    },
+    {
+      "start": 6.08,
+      "end": 8.05,
+      "text": "ഭക്തിയുടെ കരുത്ത്."
+    },
+    {
+      "start": 8.05,
+      "end": 10.17,
+      "text": "സ്നേഹത്തിന്റെ ആഴം."
+    },
+    {
+      "start": 10.17,
+      "end": 13.18,
+      "text": "ധർമ്മവും ശക്തിയും."
+    },
+    {
+      "start": 13.18,
+      "end": 15.76,
+      "text": "ജ്ഞാനവും അന്വേഷണവും."
+    },
+    {
+      "start": 16.79,
+      "end": 20.61,
+      "text": "മഹാഭാരതം മുതൽ കേരളത്തിന്റെ നാട്ടുകഥകൾ വരെ..."
+    },
+    {
+      "start": 21.51,
+      "end": 25.63,
+      "text": "ഓരോ കഥയ്ക്കുള്ളിലും, നമ്മളെ കാത്തിരിക്കുന്ന ഒരു ചോദ്യം."
+    },
+    {
+      "start": 26.55,
+      "end": 27.82,
+      "text": "കഥാനേരം."
+    },
+    {
+      "start": 28.0,
+      "end": 30.78,
+      "text": "മലയാളത്തിൽ, പുതിയൊരു കാഴ്ചയിൽ."
+    },
+    {
+      "start": 31.34,
+      "end": 32.3,
+      "text": "ഉടൻ വരുന്നു."
+    },
+    {
+      "start": 32.3,
+      "end": 33.21,
+      "text": "കൂടെ ചേരൂ."
+    }
+  ]
+}

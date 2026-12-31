@@ -1,23 +1,29 @@
-# S04E07 — Malayalam publishing and cover draft
+# S04E07 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഹനുമാന്റെ വാക്കുകളിൽ രാമൻ കണ്ട വിശ്വാസം
 
-## Alternate title
+## Suggested multipart release titles
 
-ഹനുമാനും രാമനും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E07-A**: ഹനുമാനും രാമനും — ഭാഗം A: ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും
+- **S04E07-B**: ഹനുമാനും രാമനും — ഭാഗം B: ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും
+- **S04E07-C**: ഹനുമാനും രാമനും — ഭാഗം C: മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും
 
 ## Copyable description
 
 ```text
-രാമൻ ഹനുമാനെ ആദ്യം കണ്ടപ്പോൾ, മുന്നിൽ നിന്നത് സൈന്യവുമായി വന്ന യോദ്ധാവായിരുന്നില്ല. ശ്രദ്ധയോടെ സംസാരിക്കുന്ന ഒരു ദൂതനായിരുന്നു. ആ വാക്കുകളിൽ വിശ്വാസം തുടങ്ങി.
+ഹനുമാന്റെ വാക്കുകളിൽ രാമൻ കണ്ട വിശ്വാസം — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഹനുമാൻ അവരെ സുഗ്രീവനരികിലേക്ക് കൊണ്ടുപോയി. ആ കൂടിക്കാഴ്ച സഖ്യമായി വളർന്നു. പിന്നീട് ലങ്കയിലേക്കെത്തുന്ന ദൗത്യത്തിന്റെ ആദ്യ ബന്ധം അവിടെയായിരുന്നു.
+ഋഷ്യമൂകപർവതത്തിന് ഒരു വലിയ രഹസ്യമുണ്ടായിരുന്നു. പണ്ട് ദുന്ദുഭിയെന്ന ഭീമൻ രാക്ഷസനെ വധിച്ചതിന്റെ അഹങ്കാരത്തിൽ വാലി എറിഞ്ഞ അവന്റെ വലിയ ശരീരം ഒരു യോജന അകലെ വീണു; അതിൽനിന്ന് തെറിച്ച ചോരത്തുള്ളികൾ ഈ മലമുകളിലെ മതംഗമുനിയുടെ ആശ്രമഭൂമിയെ അശുദ്ധമാക്കി. കോപിച്ച മുനി ശപിച്ചു: ഈ പർവതത്തിൽ കാലുകുത്തിയാൽ വാലിയുടെ തല പിളർന്നുപോകും. ആ ഒരൊറ്റ ശാപമാണ് പുറത്താക്കപ്പെട്ട സുഗ്രീവന് അവിടെ ഭയമില്ലാതൊരു അഭയം നൽകിയത്.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പക്ഷേ വാലി മറ്റാരെയെങ്കിലും അയച്ചോ എന്ന ഭയത്തിലാണ് സുഗ്രീവൻ ഹനുമാനെ അയച്ചത്. സാധാരണ സന്യാസിയുടെ വേഷത്തിൽ, അല്പവും ധിക്കാരമില്ലാതെ സമീപിച്ച ഹനുമാൻ രാമന്റെ ശാന്തമായ ഭാവവും ലക്ഷ്മണന്റെ ജാഗ്രതയും ശ്രദ്ധിച്ചശേഷം കുശലമന്വേഷിച്ചു: മുനികളെപ്പോലെ മരവുരിയും, വീരന്മാരെപ്പോലെ ദിവ്യവില്ലുകളും; ആരാണ് നിങ്ങൾ? എന്തിനാണ് ഈ ദുർഘടകാട്ടിൽ അലയുന്നത്? ആ വാക്കുകൾ കേട്ടുനിന്ന രാമന്റെ മുഖത്ത് ആദ്യമായി ഒരൽപം പ്രകാശം പടർന്നു. രാമൻ ലക്ഷ്മണനോട് ശാന്തമായി പറഞ്ഞു: ഈ ദൂതന്റെ ഭാഷയിലെ ശുദ്ധിയും ശബ്ദത്തിന്റെ മധുരതയും തെളിഞ്ഞ യുക്തിയും നോക്കൂ; ഋഗ്-യജുർ-സാമവേദങ്ങളും വ്യാകരണവും ആഴത്തിൽ പഠിക്കാത്ത ആർക്കും ഒരു തെറ്റുമില്ലാതെ ഇത്ര ഭംഗിയായി സംസാരിക്കാൻ കഴിയില്ല!
+
+വിശ്വാസം മുളപൊട്ടിയപ്പോൾ ലക്ഷ്മണൻ തങ്ങളുടെ മുഴുവൻ കഥയും തുറന്നുപറഞ്ഞു — അയോധ്യയിലെ വനവാസവും, പഞ്ചവടിയിലെ ദുരന്തവും, സീതയുടെ അപഹരണവും, കബന്ധന്റെ വാക്കുകളും. തന്റെ രാജാവായ സുഗ്രീവനും ഇതേ ദുഃഖത്തിലാണെന്ന് അറിഞ്ഞ ഹനുമാൻ, സ്വന്തം വാനരരൂപം വെളിപ്പെടുത്തി ആദരത്തോടെ അവരെ സുഗ്രീവന്റെ സന്നിധിയിലേക്കു നയിച്ചു. അത് ഒറ്റനോട്ടത്തിലുള്ള അന്ധവിശ്വാസമായിരുന്നില്ല — തികഞ്ഞ ബുദ്ധിശക്തിയും നയതന്ത്രവും പരസ്പരമുള്ള ആദരവും ചേർന്നൊരു അപൂർവസംഗമമായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ഹനുമാനും രാമനും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഹനുമാനും രാമനും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ആദ്യ വാക്കിൽ വിശ്വാസം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Hanuman in envoy/ascetic state greets Rama and Lakshmana beside a rocky path; recognition carried by faces, not immediate battle pose. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E07 (ഹനുമാനും രാമനും). Hanuman in envoy/ascetic state greets Rama and Lakshmana beside a rocky path; recognition carried by faces, not immediate battle pose. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/PUBLISHING.md).

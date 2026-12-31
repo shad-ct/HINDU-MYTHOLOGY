@@ -1,45 +1,45 @@
-# S08E01 — episode casting and state manifest
+# S08E01 — episode casting and state manifest (v0.3)
 
-Shot assignment is authoritative for this draft. A contextual/optional cast entry is not automatically a required on-screen asset. Existing previews are proposals and may not match the required age/costume. No approvals inferred.
+Preserves existing registered CH/EXP identities from v0.1 without modifying the background render queue. v0.2 expanded narration foregrounds additional backstory figures listed below; review and assign permanent character IDs before visual generation.
 
-| ID | Character | Episode state | Assigned shots / role |
+| ID | Character | Episode state (from v0.1 baseline) | Notes |
 | --- | --- | --- | --- |
-| EXP-051 | [നചികേതസ് / Nachiketas](../../../../characters/nachiketas/DESIGN.md) | young seeker, dignified and curious | S08E01-SH01, S08E01-SH02, S08E01-SH03, S08E01-SH04, S08E01-SH05, S08E01-SH06 |
-| EXP-052 | [വാജശ്രവസൻ / Vajashravasa](../../../../characters/vajashravasa/DESIGN.md) | adult father, regret and impatience in context | S08E01-SH02 |
-| CH-044 | [യമധർമ്മൻ / Yama](../../../../characters/yama/DESIGN.md) | reuse existing dignified cosmic judge, now teacher | S08E01-SH01, S08E01-SH03, S08E01-SH04, S08E01-SH05 |
+| EXP-051 | [നചികേതസ് / Nachiketas](../../../../characters/nachiketas/DESIGN.md) | young seeker, dignified and curious | Existing CH/EXP design record |
+| EXP-052 | [വാജശ്രവസൻ / Vajashravasa](../../../../characters/vajashravasa/DESIGN.md) | adult father, regret and impatience in context | Existing CH/EXP design record |
+| CH-044 | [യമധർമ്മൻ / Yama](../../../../characters/yama/DESIGN.md) | reuse existing dignified cosmic judge, now teacher | Existing CH/EXP design record |
 
-## Character-specific reference needs
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- No separate new named figures beyond the base cast table above; expand state variants (ages, emotional states, companions) per part after recording.
+
+## Character-specific reference anchors
 
 ### EXP-051 — നചികേതസ്
 
 Young seeker with slim healthy build, oval brown face, short dark hair and plain pale-yellow student cloth. Thoughtful eyes, patient seated posture; not a dead child or ghost.
 
-Required episode state: young seeker, dignified and curious.
+Required state: young seeker, dignified and curious.
 
-[Design](../../../../characters/nachiketas/DESIGN.md) · [Angles](../../../../characters/nachiketas/TURNAROUND.md) · [Expressions](../../../../characters/nachiketas/EXPRESSIONS.md) · [Reference prompts](../../../../characters/nachiketas/PROMPTS.md)
+[Design](../../../../characters/nachiketas/DESIGN.md) · [Angles](../../../../characters/nachiketas/TURNAROUND.md) · [Expressions](../../../../characters/nachiketas/EXPRESSIONS.md) · [Prompts](../../../../characters/nachiketas/PROMPTS.md)
 
 ### EXP-052 — വാജശ്രവസൻ
 
 Adult ritual householder, greying beard, lined brow, cream-and-rust cloth. Impatience and later regret; no automatic demon styling.
 
-Required episode state: adult father, regret and impatience in context.
+Required state: adult father, regret and impatience in context.
 
-[Design](../../../../characters/vajashravasa/DESIGN.md) · [Angles](../../../../characters/vajashravasa/TURNAROUND.md) · [Expressions](../../../../characters/vajashravasa/EXPRESSIONS.md) · [Reference prompts](../../../../characters/vajashravasa/PROMPTS.md)
+[Design](../../../../characters/vajashravasa/DESIGN.md) · [Angles](../../../../characters/vajashravasa/TURNAROUND.md) · [Expressions](../../../../characters/vajashravasa/EXPRESSIONS.md) · [Prompts](../../../../characters/vajashravasa/PROMPTS.md)
 
 ### CH-044 — യമധർമ്മൻ
 
 Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton.
 
-Required episode state: reuse existing dignified cosmic judge, now teacher.
+Required state: reuse existing dignified cosmic judge, now teacher.
 
-[Design](../../../../characters/yama/DESIGN.md) · [Angles](../../../../characters/yama/TURNAROUND.md) · [Expressions](../../../../characters/yama/EXPRESSIONS.md) · [Reference prompts](../../../../characters/yama/PROMPTS.md)
+[Design](../../../../characters/yama/DESIGN.md) · [Angles](../../../../characters/yama/TURNAROUND.md) · [Expressions](../../../../characters/yama/EXPRESSIONS.md) · [Prompts](../../../../characters/yama/PROMPTS.md)
 
 ## Lock checklist
 
-- Match the same ID, face and scale across shots and seasons.
-- Resolve every adult/child, disguise, armour, wound, transformation or divine-form state before animation.
-- Treat ensemble members as distinct people; group registry entries are not permission to clone one face.
-- Add a new design record before featuring an unlisted named character in a revised shot.
-- Check off-screen mentions against source notes; no unnecessary render required.
-
 No instruction for a child to seek death. Do not conflate Yama’s teaching with Savitri’s life-restoration tale. No verbatim mantra or copyrighted translation copied.
+
+Archived v0.1 cast assignment: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/CAST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/CAST.md).

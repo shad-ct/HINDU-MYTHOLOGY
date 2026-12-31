@@ -1,77 +1,92 @@
-# Season 02 — narrative and production bible
+# Season 02 — narrative and production bible (v0.3 deep storytelling)
 
-Devotion before death → misuse of a boon → accepting cosmic danger → moderating a river → humility in combat → pride at Kailasa → repentance → the cost of deception. Stories are an anthology of different textual traditions.
+Deep v0.3 multipart anthology (8 episodes, 27 parts). Full immersive Malayalam storytelling with parental origins, divine-boon setup, generational links, and natural source boundaries: Markandeya’s parents → Vrikasura (Bhagavata, distinct from Bhasmasura/Mohini) → ocean churning & Parvati’s witness → Sagara–Amshuman–Dilipa–Bhagiratha & Jahnu → Arjuna’s exile & Kirata → Ravana at Kailasa & Nandi’s curse → Andhaka’s birth, error & repentance → Jalandhara, Shukra & Vrinda’s perspective.
 
-## Episode-by-episode purpose and continuity
+## Episode-by-episode expanded structure
 
-### [S02E01 — മാർക്കണ്ഡേയൻ](episodes/episode-01/STORY.md)
+### [S02E01 — മാർക്കണ്ഡേയൻ](episodes/episode-01/STORY.md) (3 parts, 628w)
 
 An explicitly labelled Shaiva devotional account centres a young devotee confronting the foretold end of his life. Divine protection is a narrative event, not a guarantee about real illness or death.
 
-World: A small forest shrine with a stone linga, oil lamp and doorway open to wind; parental concern is an optional memory, not an extended origin scene.
+- **S02E01-A**: മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും (219w, ~95–128s)
+- **S02E01-B**: സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും (210w, ~91–124s)
+- **S02E01-C**: കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും (199w, ~86–117s)
 
 Research/continuity issue: The sixteen-year lifespan and linga/noose motif vary in retellings; currently used as a labelled traditional draft, not a verified verse rendering. Omit the age number and Yama’s destruction/resurrection mechanism.
 
-### [S02E02 — വൃകാസുരൻ](episodes/episode-02/STORY.md)
+### [S02E02 — വൃകാസുരൻ](episodes/episode-02/STORY.md) (3 parts, 604w)
 
 Use Bhagavata 10.88: Vishnu appears as a young brahmachari and provokes a self-test. This is not the Mohini dance story.
 
-World: An austere boon-granting grove, a chase suggested by changing rock silhouettes, then a calm path where a young student questions the fleeing asura.
+- **S02E02-A**: നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും (209w, ~91–122s)
+- **S02E02-B**: വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും (183w, ~80–109s)
+- **S02E02-C**: ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും (212w, ~92–125s)
 
 Research/continuity issue: Keep Vrikasura distinct from a merged Bhasmasura/Mohini performance. Self-destruction shown only through a cutaway and extinguished light. No instructional injury staging.
 
-### [S02E03 — നീലകണ്ഠൻ](episodes/episode-03/STORY.md)
+### [S02E03 — നീലകണ്ഠൻ](episodes/episode-03/STORY.md) (3 parts, 542w)
 
 The churning first yields danger rather than reward; Shiva accepts the poison for others’ sake. Use Bhagavata 8.7 and avoid silently importing the throat-grasping variant.
 
-World: Cosmic ocean as a mythic landscape, Mandara as churn, Vasuki as rope; move from vast scale to a quiet foreground decision between Shiva and Parvati.
+- **S02E03-A**: ക്ഷീണിച്ച ദേവലോകവും കടലിലെ ഒരുമയും (180w, ~78–106s)
+- **S02E03-B**: ഹാലാഹലത്തിന്റെ കാർമേഘവും പാർവതിയുടെ സമ്മതവും (179w, ~78–105s)
+- **S02E03-C**: വിഷത്തിൽനിന്ന് അമൃതത്തിലേക്കുള്ള പാലം (183w, ~79–107s)
 
 Research/continuity issue: Parvati holding the throat is not inserted into the selected Bhagavata staging without a separate variant decision. Not a safe-ingestion metaphor. No real poison preparation or medical inference.
 
-### [S02E04 — ഗംഗാവതരണം](episodes/episode-04/STORY.md)
+### [S02E04 — ഗംഗാവതരണം](episodes/episode-04/STORY.md) (4 parts, 638w)
 
 Bhagiratha’s sustained effort brings the river, but its force must be moderated. Use a selected Ramayana descent account rather than a collage of every Jahnu and Sagara variant.
 
-World: Dry ancestral landscape, Bhagiratha’s penance ground, high mountain summit and branching river channel; water direction is consistently top-right to lower-left.
+- **S02E04-A**: സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും (166w, ~72–98s)
+- **S02E04-B**: തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം (155w, ~67–92s)
+- **S02E04-C**: സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ (152w, ~66–90s)
+- **S02E04-D**: ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും (165w, ~71–96s)
 
 Research/continuity issue: Do not portray Kapila as maliciously murdering pilgrims. Keep ancestors’ story brief. Jahnu detour omitted openly for duration. Mythic descent is not a geological reconstruction.
 
-### [S02E05 — കിരാതാർജുനീയം](episodes/episode-05/STORY.md)
+### [S02E05 — കിരാതാർജുനീയം](episodes/episode-05/STORY.md) (4 parts, 575w)
 
 Arjuna’s pursuit of an exceptional weapon leads to an encounter with Shiva as a hunter. Show recognition and restraint rather than the suggestion that any weapon can be casually used.
 
-World: Mountain forest during Pandava exile; austere practice ground and one wild-boar encounter. A handmade shrine marks Arjuna’s worship; no arena crowd.
+- **S02E05-A**: വനവാസത്തിലെ ആശങ്കയും ഇന്ദ്രകീലത്തിലെ തപസ്സും (141w, ~61–83s)
+- **S02E05-B**: മൂകന്റെ ആക്രമണവും ഒരുപോലെ പതിച്ച രണ്ട് അമ്പുകളും (155w, ~67–92s)
+- **S02E05-C**: വില്ലൊടിഞ്ഞ പോരാട്ടവും തകർന്ന അഹങ്കാരവും (139w, ~61–82s)
+- **S02E05-D**: കൈവന്ന പാശുപതവും നിയന്ത്രണത്തിന്റെ മുന്നറിയിപ്പും (140w, ~60–82s)
 
 Research/continuity issue: Boar struck by both arrows; no precision gore. Hunter costume is a dignified creative proposal. Verify recognition motif and weapon-use restrictions; do not claim an exact flower miracle without passage check.
 
-### [S02E06 — രാവണനും കൈലാസവും](episodes/episode-06/STORY.md)
+### [S02E06 — രാവണനും കൈലാസവും](episodes/episode-06/STORY.md) (3 parts, 433w)
 
 Ravana’s attempt to move the mountain turns pride into helplessness and supplication. Do not quote or reconstruct a musical Shiva Tandava performance.
 
-World: Kailasa foothills, rocky underside and Shiva/Parvati summit; use a clear vertical geography so toe, mountain and trapped hands are coherent.
+- **S02E06-A**: പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും (137w, ~60–81s)
+- **S02E06-B**: വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും (143w, ~62–85s)
+- **S02E06-C**: സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും (153w, ~66–89s)
 
 Research/continuity issue: No song, chant transcription or recognisable tune. Narration may say he praised Shiva, but does not assert every popular composition’s authorship. Avoid graphic crushed hands.
 
-### [S02E07 — അന്ധകാസുരൻ](episodes/episode-07/STORY.md)
+### [S02E07 — അന്ധകാസുരൻ](episodes/episode-07/STORY.md) (3 parts, 430w)
 
 Select Shiva Purana’s repentance and gana-status ending. Do not merge in an unverified blood-replication choreography or portray blindness as evil.
 
-World: A rocky Shaiva battlefield outside a sacred mountain abode; conflict narrows from an army’s ambition to an individual’s acknowledgment of wrongdoing.
+- **S02E07-A**: ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും (143w, ~62–84s)
+- **S02E07-B**: അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും (136w, ~59–81s)
+- **S02E07-C**: തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും (151w, ~66–89s)
 
 Research/continuity issue: Do not conflate him with Raktabija. Blood-multiplication mechanism and attendant goddesses omitted until a version is verified. Repentance does not excuse his attempted coercion.
 
-### [S02E08 — ജലന്ധരൻ](episodes/episode-08/STORY.md)
+### [S02E08 — ജലന്ധരൻ](episodes/episode-08/STORY.md) (4 parts, 500w)
 
 Acknowledge the ethical cost of Vishnu’s deception of Vrinda while recounting Jalandhara’s defeat. Avoid treating a woman’s violated trust as a clever celebratory trick.
 
-World: Ocean-born king’s fortified court, a distant Shaiva battlefield and Vrinda’s private courtyard; the deception remains a non-explicit identity scene with a clear aftermath.
+- **S02E08-A**: അഗ്നിയിൽനിന്ന് ഉദിച്ച കടൽമകനും വൃന്ദയും (128w, ~55–75s)
+- **S02E08-B**: അമൃതത്തർക്കവും നീണ്ടുനിന്ന കൈലാസയുദ്ധവും (116w, ~51–69s)
+- **S02E08-C**: വഞ്ചനയുടെ നിഴലും തകർന്ന വിശ്വാസവും (123w, ~54–73s)
+- **S02E08-D**: വൃന്ദയുടെ ശാപവും വിജയത്തിന്റെ മറുവശവും (133w, ~57–78s)
 
 Research/continuity issue: No explicit sexual staging. Name deception and loss of consent without euphemistic victory framing. Do not silently swap Vrinda and Tulasi stories; the plant-origin ending is outside this short. Exact boon mechanics pending.
 
-## Production identity
+## Production & post-production standard
 
-One warm Malayalam narrator; English staging instructions; realistic cinematic portrait imagery; optional quiet ambience-only mix. Resolve each scene’s faces, age, form and props before motion. All narration and scene imagery in this bible are proposals until reviewed.
-
-## Source method
-
-Episode SOURCES.md files carry actual retrieval states. Opening an index is not verification of every chapter. Newly authored scenes, camera positions and original paraphrases must remain distinguishable from textual assertions.
+Audio-first workflow (`<expression>`-tagged Malayalam script → AI Studio recording → measured picture/caption timing). Apply scene-appropriate animation, cinematic grading, atmospheric effects, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../planning/POST_PRODUCTION_STANDARD.md). No short-runtime ceiling applies from Season 2 onward.

@@ -1,23 +1,31 @@
-# S04E12 — Malayalam publishing and cover draft
+# S04E12 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ശത്രുവിന്റെ സഹോദരന് രാമൻ അഭയം നൽകിയപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-വിഭീഷണന്റെ ശരണാഗതി: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E12-A**: വിഭീഷണന്റെ ശരണാഗതി — ഭാഗം A: രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം
+- **S04E12-B**: വിഭീഷണന്റെ ശരണാഗതി — ഭാഗം B: തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും
+- **S04E12-C**: വിഭീഷണന്റെ ശരണാഗതി — ഭാഗം C: ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും
 
 ## Copyable description
 
 ```text
-രാവണന്റെ സഹോദരൻ രാമന്റെ പാളയത്തിലെത്തി. കൂട്ടാളികൾ സംശയിച്ചു: ശത്രുവിന്റെ ചാരനാണോ? പക്ഷേ വിഭീഷണൻ ചോദിച്ചത് അഭയമായിരുന്നു.
+ശത്രുവിന്റെ സഹോദരന് രാമൻ അഭയം നൽകിയപ്പോൾ — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-വിഭീഷണൻ സ്വീകരിക്കപ്പെട്ടു. ലങ്കയുടെ ഭാവി ഭരണത്തെക്കുറിച്ചുള്ള വാഗ്ദാനവും ലഭിച്ചു. ബന്ധുത്വത്തിനപ്പുറം മനസ്സാക്ഷിക്കൊപ്പം നിൽക്കാനുള്ള തീരുമാനം അവന്റെ ജീവിതം മാറ്റി.
+കത്തിയമർന്ന ഗോപുരങ്ങളുടെ പുകമണം അടങ്ങുന്നതിനുമുമ്പ്, രാവണന്റെ രാജസഭയിൽ യുദ്ധത്തിനായുള്ള ആലോചനകൾ മുറുകി. സഭയിൽ നിറഞ്ഞിരുന്ന പ്രഹസ്തനും മഹാപാർശ്വനും മറ്റു സേനാനായകരും സ്തുതിപാഠകരും രാജാവിന്റെ പഴയ വിജയങ്ങളും ദേവന്മാരെ തോൽപ്പിച്ച വീര്യവും വാഴ്ത്തിപ്പറഞ്ഞുകൊണ്ടിരുന്നു. അശോകവനത്തിലെ നാശവും ലങ്കാദഹനവും ഒരു നിസ്സാരവാനരന്റെ ഭാഗ്യമായി തള്ളിക്കളഞ്ഞും, രാമലക്ഷ്മണന്മാരെ പുച്ഛിച്ചും അവർ രാവണന്റെ അഹങ്കാരത്തിന് ചൂടുപകർന്നു. ആ പൊള്ളയായ ആർപ്പുവിളികൾക്കിടയിലൂടെ സത്യത്തിന്റെ കയ്പേറിയ വാക്കുകൾ പറയാൻ ധൈര്യപ്പെട്ടത് ഒരാൾ മാത്രമായിരുന്നു; രാവണന്റെ ഇളയസഹോദരൻ വിഭീഷണൻ.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ലങ്കയിലെ ദുഃശ്ശകുനങ്ങളെ ഓർമിപ്പിച്ചുകൊണ്ട് വിഭീഷണൻ എഴുന്നേറ്റുനിന്നു. സീതയെ അപഹരിച്ചത് ധർമത്തിനെതിരായ വലിയ തെറ്റാണെന്നും, അവൾ ലങ്കയിൽ ഒരു തീക്കൊള്ളിയായി മാറിയിരിക്കുകയാണെന്നും അവൻ തുറന്നുപറഞ്ഞു. അവളെ ആദരവോടെ തിരികെ നൽകുന്നത് പരാജയമോ ഭീരുത്വമോ അല്ല, മറിച്ച് ലങ്കയെയും അതിലെ അനേകം കുടുംബങ്ങളെയും സഹോദരന്മാരെയും രക്ഷിക്കാനുള്ള വിവേകമാണെന്ന് അവൻ ശാന്തമായി അപേക്ഷിച്ചു. പക്ഷേ സഹോദരന്റെ ആ കരുതലുള്ള വാക്ക് രാവണന്റെ ചെവികളിൽ വിഷമായിട്ടാണ് പതിച്ചത്.
+
+സിംഹാസനത്തിൽനിന്ന് ചാടിയെഴുന്നേറ്റ രാവണൻ, നിറഞ്ഞ സഭയ്ക്കു മുന്നിൽവച്ച് വിഭീഷണനെ ക്രൂരമായി അധിക്ഷേപിച്ചു. ബന്ധുക്കളായാൽപ്പോലും തന്റെ വളർച്ചയിലും പ്രതാപത്തിലും അസൂയപ്പെടുന്ന ഭീരുവും ചതിയനുമാണ് വിഭീഷണനെന്ന് അവൻ ആക്രോശിച്ചു; തന്നെ ഉപദേശിക്കാൻ വന്നവൻ ഒരു നിമിഷം പോലും ഇവിടെ നിൽക്കാതെ കൊട്ടാരം വിട്ടുപോകണമെന്നും അലറി. ജ്യേഷ്ഠന്റെ ആ തീക്ഷ്ണമായ വാക്കുകൾ സഭയിലെ സ്തുതിപാഠകരുടെ കരഘോഷത്തിൽ മുഴങ്ങിക്കേട്ടു.
+
+ഹൃദയം നുറുങ്ങിയെങ്കിലും തന്റെ മനസ്സാക്ഷിയെ വിൽക്കാൻ വിഭീഷണൻ തയ്യാറായില്ല. ഇനിയൊന്നും പറയാൻ ബാക്കിയില്ലെന്ന വേദനയോടെ, സഹോദരനോട് പകയോ ശത്രുതയോ വളർത്താതെ, ഇപ്പോഴെങ്കിലും ജ്യേഷ്ഠന് വിവേകം തെളിയട്ടെ എന്നു മാത്രം ആഗ്രഹിച്ചുകൊണ്ട് അവൻ കൊട്ടാരം വിട്ടിറങ്ങി. ജനിച്ചുവളർന്ന മണ്ണും, അമ്മയുടെ ഓർമകളും, കുടുംബബന്ധങ്ങളും പിന്നിലുപേക്ഷിക്കുകയെന്നത് എളുപ്പമുള്ള കാര്യമായിരുന്നില്ല. വിശ്വസ്തരായ നാലു സഹായികളോടൊപ്പം വിഭീഷണൻ ലങ്കയുടെ കോട്ടമതിലുകൾ കടന്ന് ആകാശമാർഗേണ തെക്കൻ കടലിനു മുകളിലൂടെ പറന്നു. ഒരു രാജ്യത്തിന്റെ കിരീടമോ സമ്പത്തോ ആയിരുന്നില്ല അവന്റെ കൈയിലുണ്ടായിരുന്നത്; അനീതിക്കൊപ്പം നിൽക്കാൻ കഴിയാത്ത ഒരു സഹോദരന്റെ പൊള്ളുന്ന സത്യസന്ധത മാത്രമായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-വിഭീഷണന്റെ ശരണാഗതി എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+വിഭീഷണന്റെ ശരണാഗതി എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അഭയം ചോദിച്ച സഹോദരൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Vibhishana waits with empty hands at camp edge as Rama extends welcome; Sugriva watches cautiously. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E12 (വിഭീഷണന്റെ ശരണാഗതി). Vibhishana waits with empty hands at camp edge as Rama extends welcome; Sugriva watches cautiously. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/PUBLISHING.md).

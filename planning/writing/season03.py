@@ -1,4 +1,4 @@
-"""Season 3: authored Malayalam narration and original staging."""
+"""Season 3 v0.1 metadata source; active v0.2 expanded multipart scripts are in planning/writing/expanded/season03.txt (built via tools/build_expanded_seasons.py)."""
 EPISODES = [
  dict(n=1,topic='പൂതനാവധം',title='പൂതനയുടെ കൈകളിലെ കുഞ്ഞുകൃഷ്ണൻ',
  premise='A threatening disguise fails against infant Krishna; retain the Bhagavata’s surprising grace ending without implying harmful intent is harmless.',

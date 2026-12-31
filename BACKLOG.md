@@ -1,4 +1,43 @@
+# v0.3 Deep storytelling rewrite — Seasons 2–8 (2026-12-31)
+
+Upgraded Seasons 2–8 from v0.2 summary expansions (**11,489 words, 219 parts**) to **v0.3 deep, immersive Malayalam storytelling scripts** (**38,736 spoken words across 68 episodes and 236 named parts — 6.50× v0.1, 3.37× v0.2**), with multi-paragraph pacing for AI Studio, vivid sensory scenes, side-character introductions, paraphrased dialogue beats, and no dry editorial nagging inside narration.
+
+- v0.2 scripts preserved at [archive/pre-v03-deep-rewrite](archive/pre-v03-deep-rewrite/); v0.1 + original root `season2–6.md` preserved at [archive/pre-detail-rewrite](archive/pre-detail-rewrite/).
+- Season 6 now includes the *Brahmanda Purana* Parashurama/Ekadanta broken-tusk story as **`S06E05-D`** (kept cleanly distinct from the Mahabharata scribe appendix in `A`–`C`).
+- Fixed stray English inside `S06E06-B`, merged `season04.txt` (17 episodes, 59 parts, 10,207 words), rebuilt all 68 episode packages + 236 standalone part sheets via [build_expanded_seasons.py](tools/build_expanded_seasons.py), removed the 12 redundant root `.md` files (`01.md`, `02.md`, `characters.md`, `characters2.md`, `season1.md`–`season8.md`, all preserved in `archive/` or `seasons/`), removed `__pycache__/` dirs and obsolete `tools/build_season_indexes.py`, and validated with zero S02–S08 errors.
+
+# v0.2 Detail rewrite — Seasons 2–8 expanded multipart (2026-12-31)
+
+Completed full narrative expansion across **Seasons 2–8** (68 preserved episode IDs → **219 named sub-episode parts**, **5,961 → 11,489 spoken Malayalam words, 1.93×**) removing the <1-min / <2-min runtime limit from Season 2 onward:
+
+- Previous agent drafted `planning/writing/expanded/season02.txt`–`season06.txt` (50 episodes, 155 parts) and backed up v0.1 under [archive/pre-detail-rewrite](archive/pre-detail-rewrite/).
+- Continued and completed `season07.txt` (10 episodes, 36 parts, 1,915 words) and `season08.txt` (8 episodes, 28 parts, 1,611 words), with source checks for Bhagavata 9.3, Bhagavata 4.10–12, Mahabharata Adi Parva (Ruru/Dundubha), and Periya Puranam (Kannappa/Thinnan).
+- Built `tools/build_expanded_seasons.py` to compile all 68 episodes with standalone `PARTS.md`, `parts/part-*.md`, and `parts/PART_*_TAGGED.txt` recording sheets, version history tables, and updated season/series docs while guarding `tools/build_episode_packages.py` against accidentally overwriting v0.2.
+- Backed up pre-update root `season2.md`–`season6.md` to [archive/pre-detail-rewrite/root-seasons](archive/pre-detail-rewrite/root-seasons/), regenerated root `season2.md`–`season6.md` and created `season7.md`–`season8.md` as full v0.2 master season documents (with preserved notes for Devi Mahatmya battle chronology and Season 6's Brahmanda Purana Parashurama/Ekadanta variant), added v0.2 pointers to `planning/writing/season02.py`–`season08.py`, and validated **15,038** local links with zero S02–S08 errors.
+- Season 1, existing demos/trailer/batch renders, `characters/registry.json`, `characters/EXPANSION_REGISTRY.json`, `archive/originals/`, and `archive/pre-detail-rewrite/` remain untouched.
+- Open gates remain: primary-verse verification, native Malayalam read-aloud, registry review for newly foregrounded v0.2 characters (listed in each episode's `CAST.md`), AI Studio recording (audio-first), and post-recording timed visuals/effects/CC0 SFX/captions.
+
+# Audio-first workflow update
+
+User explicitly requires tagged Malayalam script in chat first, then their AI Studio recording, then visual generation and audio-led picture/caption timing. Applies from S01E02 onward and to new trailers. The supplied trailer recording is being integrated without speeding or trimming it. AGENTS.md and the audio standard govern this order; no extra approval gate is introduced.
+
 # Series work log and backlog
+
+## Audio-first workflow instruction
+
+The user now requires the complete inline-tagged Malayalam script to be sent in chat before video and supporting visual generation. Record this in AGENTS.md and the audio/production standards. The supplied trailer recording `Generated Audio December 31, 2026 - 10_04AM.wav` is available in Downloads (33.21 seconds, mono, 24 kHz); this preference-update turn does not edit or render media.
+
+## Audio format correction
+
+Applied the user’s inline `<expression>` tag convention to all 80 episode AUDIO.md expressive blocks and added AUDIO_TAGGED.txt copies. Spoken Malayalam is unchanged; clean scripts remain intact. Updated the package generator, project audio decisions, and S01E01 demo handoff. [Format standard](planning/AUDIO_EXPRESSION_STANDARD.md).
+
+
+## Current delivery — 2026-12-31T01:52:31+05:30
+
+**Base character preview coverage complete: 154/154 actual renders.** Preserved the original eight and generated the other 146 with built-in imagegen. All current subjects have a saved PNG, exact prompt and generation log. Full decoding, unique image checksums and local links passed validation. [Delivery timeline](planning/CHARACTER_RENDER_DELIVERY.md) records actual start/save events and limits. [Offline gallery](characters/REVIEW.html) and [Markdown gallery](characters/REVIEW.md) cover the full roster.
+
+CHAR-003 is complete for base review sheets. CHAR-004 remains partial for detailed visual review; CHAR-005 user approval and CHAR-006 alternate states/extra views remain pending. No scripts, voice, animation or final videos were generated by this task. Earlier entries below are retained as chronological history and may describe earlier partial coverage.
+
 
 **Active scope: eight seasons, 80 complete written draft packages, while character images continue in the background.** The latest user instruction explicitly expanded beyond Seasons 1–4 and requested Malayalam AI Studio text with expressions for every episode. The older character-first writing hold is superseded; no final source, language, asset or publication approval is inferred.
 

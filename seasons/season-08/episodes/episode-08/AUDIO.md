@@ -1,59 +1,78 @@
-# S08E08 — AI Studio audio copy sheet
+# S08E08 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ആചാരങ്ങളുടെ ഭാഷ പഠിച്ചിട്ടില്ലാത്ത വേട്ടക്കാരൻ. പക്ഷേ ശിവനെ സ്നേഹത്തോടെ പരിപാലിക്കാൻ അറിയാമായിരുന്നു. തമിഴ് ഭക്തിപാരമ്പര്യത്തിലെ കണ്ണപ്പനായനാരുടെ കഥയാണ് ഈ സീസണിന്റെ അവസാനം.
+### S08E08-A — വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-കാട്ടിലെ ശിവലിംഗത്തെ കണ്ടപ്പോൾ കണ്ണപ്പൻ സ്വന്തം പരിചയത്തിലുള്ള രീതിയിൽ ആരാധിച്ചു. വെള്ളവും പൂക്കളും കരുതലും കൊണ്ടുവന്നു. പതിവ് ആചാരത്തിൽനിന്ന് വ്യത്യസ്തമായിരുന്നു ആ സമീപനം.
+<storytelling> ചന്ദനത്തെന്നലും കാട്ടുപൂക്കളുടെ ഗന്ധവും വീശുന്ന തമിഴ്നാട്ടിലെ കാളഹസ്തി കുന്നുകളിലേക്കാണ് നമ്മൾ എത്തിച്ചേരുന്നത്: സേക്കിഴാരുടെ അനശ്വരമായ പെരിയപുരാണത്തിലെ അറുപത്തിമൂന്ന് നായനാർമാരിൽ ഏറ്റവും സ്നേഹനിർഭരമായി ഓർമ്മിക്കപ്പെടുന്ന കണ്ണപ്പനായനാരുടെ കഥ! ഉടുപ്പൂരിലെ വേട്ടക്കാരൻ മൂപ്പനായ നാഗന്റെ തന്റേടമുള്ള, കരുണയുള്ള മകനായി വളർന്ന തിണ്ണൻ എന്ന യുവാവായിരുന്നു അദ്ദേഹം. ചെറുപ്പംതൊട്ടേ കാടും കുന്നും കാറ്റും ചെന്നായ്ക്കളുടെ ഓരിയിടലുമായിരുന്നു അവന്റെ പരിചിതലോകം. <warm> കൂട്ടുകാരായ നാണനോടും കാടനോടും കൂടി പച്ചപ്പിടിച്ച കാട്ടിലൂടെ മഞ്ഞുപൊഴിയുന്ന പുലരിയിൽ നായാട്ടിനു പോയപ്പോഴാണ്, വള്ളിപ്പടർപ്പുകൾക്കിടയിൽ ശാന്തമായി ഇരിക്കുന്ന പുരാതനമായ കുടുമിത്തേവർ എന്ന ശിവലിംഗത്തെ തിണ്ണൻ ആദ്യമായി കണ്ടത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഇത് കണ്ട പുരോഹിതന് ആശയക്കുഴപ്പമായി. പക്ഷേ കണ്ണപ്പന്റെ പ്രവൃത്തിക്ക് പിന്നിൽ അപമാനമല്ല, സ്നേഹമാണെന്ന് കഥ ക്രമേണ വെളിപ്പെടുത്തുന്നു. രണ്ടുവിധ ആരാധനകൾ നേർക്കുനേർ വന്നു.
+<softly> ആ നിമിഷംതന്നെ, വേദങ്ങളോ ആഗമമന്ത്രങ്ങളോ ഒന്നും പഠിച്ചിട്ടില്ലാത്ത ആ വേട്ടക്കാരന്റെ നെഞ്ചിൽ, വാക്കുകൾക്കതീതമായ ഒരു സ്നേഹപ്രവാഹം പൊട്ടിപ്പുറപ്പെട്ടു! ഓടിപ്പോയി നാണനും കാടനും വിളിച്ചിട്ടും അവന്റെ കണ്ണുകൾ ആ കൽവിഗ്രഹത്തിൽനിന്ന് മാറിയില്ല. ഈ തണുത്ത കാട്ടിൽ ഇനി ഈ തമ്പുരാനെ തനിയെ വിട്ടുപോകാൻ അവനു മനസ്സുവന്നില്ല! തനിക്കറിയാവുന്ന ഏറ്റവും ശുദ്ധമായ, നിഷ്കളങ്കമായ കരുതലോടെ അവൻ അരുവിയിലെ തണുത്ത വെള്ളം കൊണ്ടുവന്ന് ലിംഗത്തെ കുളിപ്പിച്ചു; കാട്ടിലെ സുഗന്ധമുള്ള പൂക്കൾ ശേഖരിച്ച് വാത്സല്യത്തോടെ ചാർത്തി.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-ദൈവത്തിന്റെ കണ്ണിൽ പരിക്കുണ്ടെന്നു തോന്നിയ പരീക്ഷയിൽ സ്വന്തം കണ്ണ് നൽകാൻ കണ്ണപ്പൻ തയ്യാറായെന്നാണ് ഭക്തകഥ. സ്വന്തം വേദനയ്ക്കുമപ്പുറം ആരാധ്യന്റെ വേദന കണ്ട കരുതലായാണ് പാരമ്പര്യം ആ നിമിഷത്തെ വിവരിക്കുന്നത്.
+<pause> <reverent> തനിക്ക് ഏറ്റവും പ്രിയപ്പെട്ടതും വിലപ്പെട്ടതുമായി തോന്നിയ വേട്ടക്കാരന്റെ കാട്ടുഭക്ഷണസമർപ്പണവും അവൻ അഗാധമായ സ്നേഹത്തോടെ അർപ്പിച്ചു. പാരമ്പര്യത്തിലെ ഈ വേട്ടഭക്ഷണവിശദാംശത്തെ അപമാനിക്കാതെയും പരിഹസിക്കാതെയും, ഞെട്ടിപ്പിക്കുന്ന ആഘാതമാക്കാതെയും, ഒരു മനുഷ്യന്റെ ആത്മാർത്ഥമായ സ്നേഹസമ്മാനമായി ആദരവോടെയാണ് നമ്മൾ സ്മരിക്കുന്നത്. <softly> രാത്രിയുടെ കനത്ത ഇരുട്ടിൽ വന്യമൃഗങ്ങളിൽനിന്ന് തന്റെ ദൈവത്തെ കാക്കാൻ, വില്ലും അരികിൽവച്ച് അവൻ കണ്ണിമയ്ക്കാതെ ഉറങ്ങാതെ കാവലിരുന്നു!
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ശിവൻ ഇടപെട്ട് ഭക്തനെ സംരക്ഷിച്ചുവെന്നാണ് അവസാനം. കണ്ണപ്പൻ ഭക്തനായനാരായി ആദരിക്കപ്പെട്ടു. അനുകരിക്കേണ്ട ശരീരപീഡനമല്ല, സ്നേഹത്തെ അംഗീകരിക്കുന്ന പൗരാണിക അത്ഭുതമാണ് ഇത്.
+### S08E08-B — ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-എട്ട് സീസണുകളിലൂടെ നമ്മൾ കണ്ടത് ശക്തി മാത്രമല്ല, മനുഷ്യരുടെ തിരഞ്ഞെടുപ്പുകളും ദുഃഖവും സ്നേഹവുമാണ്. ഓരോ പാരമ്പര്യത്തെയും അതിന്റെ പേരിൽ കേൾക്കാനുള്ള യാത്ര ഇവിടെ ഒരു ഘട്ടം പൂർത്തിയാക്കുന്നു.
+<storytelling> എന്നാൽ ആ മലമുകളിലെ ശിവലിംഗത്തിന് വർഷങ്ങളായി ആഗമനിയമപ്രകാരം നിഷ്ഠയോടെ പൂജചെയ്യുന്ന ശിവഗോചാര്യർ എന്നൊരു പുരോഹിതനുണ്ടായിരുന്നു. എല്ലാ പ്രഭാതത്തിലും മഞ്ഞുപൊഴിയുന്ന കൽപ്പടവുകൾ കയറി, പൂജാദ്രവ്യങ്ങളും വിളക്കുമേന്തി എത്തുമ്പോൾ, താൻ വൃത്തിയാക്കി പൂജിച്ചുവച്ച പീഠത്തിൽ കാട്ടുപൂക്കളും ചിതറിയ ലളിതസമർപ്പണങ്ങളും കണ്ട് അദ്ദേഹത്തിന്റെ ഹൃദയം വല്ലാതെ വേദനിച്ചു! ഇതാരാണ് ഇവിടെ ആചാരലംഘനവും അശുദ്ധിയും കാണിക്കുന്നത് എന്ന ആശങ്കയോടെ, കണ്ണീരണിഞ്ഞ് അദ്ദേഹം വീണ്ടും ശുദ്ധീകരിച്ച് തന്റെ പൂജ തുടർന്നു.
 
+<thoughtful> ഇവിടെ ശിവഗോചാര്യരെ ദുഷ്ടനായ വില്ലനായി ഒരിക്കലും കാണാൻ പാടില്ല. അച്ചടക്കവും നിഷ്ഠയും നിറഞ്ഞ തന്റെ ആചാരവിശ്വാസത്തിലൂടെ ദൈവത്തെ ആഴത്തിൽ സ്നേഹിച്ച നിഷ്കളങ്കനായ ഒരു ഭക്തൻതന്നെയായിരുന്നു അദ്ദേഹവും; അനിശ്ചിതത്വത്തിലും ആശങ്കയിലും അദ്ദേഹം ദൈവത്തോട് കണ്ണീരോടെ സങ്കടം ഉണർത്തിച്ചു: ഭഗവാനേ, ഈ കാട്ടിലെ അനീതിയെ ഞാൻ എങ്ങനെ തടയും? അങ്ങയുടെ അടുക്കൽ ആരാണ് ഇങ്ങനെയെല്ലാം ചെയ്യുന്നത്? <softly> ആ സത്യസന്ധമായ വേദന ദൈവം നിസ്സാരമായി കണ്ടില്ല; ആ രാത്രിയിലെ നിശ്ശബ്ദതയിൽ ഉത്തരം തെളിഞ്ഞുവന്നു.
+
+<pause> <reverent> അന്നത്തെ രാത്രിയിൽ, സാക്ഷാൽ ശിവൻതന്നെ ശിവഗോചാര്യരുടെ സ്വപ്നത്തിൽ പ്രത്യക്ഷപ്പെട്ട് മൃദുവായ, സ്നേഹപൂർണമായ സ്വരത്തിൽ സംസാരിച്ചു: അവിടെ നീ കാണുന്നത് നിന്ദയല്ല, ആചാരനിയമങ്ങൾക്കും അപ്പുറത്തേക്ക് ഒഴുകുന്ന സ്നേഹത്തിന്റെ ഉന്നതിയാണ്. അവൻ എനിക്കു നൽകുന്ന പൂക്കളും അരുവിവെള്ളവും അവന്റെ ഹൃദയത്തിലെ ആർദ്രതയും എനിക്ക് അത്രമേൽ പ്രിയപ്പെട്ടതാണ്. നിന്റെ സംശയം തീരാൻ, നാളെ പുലർച്ചെ മറഞ്ഞുനിന്ന് ആ ഭക്തി നീ നേരിട്ട് കാണുക! <warm> ചിട്ടപ്പെടുത്തിയ ആചാരത്തിന്റെ നദിയും, അതിർവരമ്പുകളില്ലാത്ത സ്നേഹത്തിന്റെ കടലും അടുത്ത പ്രഭാതത്തിൽ ഒരുമിച്ച് കണ്ടുമുട്ടാനിരിക്കുകയായിരുന്നു.
+
+### S08E08-C — പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും
+
+<solemn> അടുത്ത പുലർച്ചെ, കൽമണ്ഡപത്തിന്റെ തണൽമറവിൽ ശിവഗോചാര്യർ ശ്വാസമടക്കി മറഞ്ഞുനിന്നു. കാട്ടിലൂടെ കിളികൾ പാടിത്തുടങ്ങിയപ്പോൾ, കാട്ടുപൂക്കളും നിറഞ്ഞ സ്നേഹവുമായി ഓടിവന്ന തിണ്ണൻ കോവിലിൻപടിയിൽ പെട്ടെന്ന് സ്തംഭിച്ചുനിന്നു! ആ ശിവലിംഗത്തിന്റെ ഒരു കണ്ണിൽനിന്ന് രക്തം കിനിഞ്ഞൊഴുകുന്നതായി തോന്നുന്ന ആഴമേറിയ ദിവ്യപരീക്ഷ നടക്കുകയാണ്. <tense> വെപ്രാളത്തോടെ നിലവിളിച്ച് ഓടിയെത്തിയ തിണ്ണൻ തന്റെ പരിചയത്തിലുള്ള എല്ലാ കാട്ടുപച്ചിലകളും ഔഷധങ്ങളും പുരട്ടി നോക്കി; ഒരു കുറവുമില്ല! കാട്ടിൽ തനിച്ചു കഴിയുന്ന തന്റെ പ്രിയദൈവത്തിന് എന്തുപറ്റി എന്ന വേദനയിൽ അവന്റെ ശ്വാസം നിലച്ചതുപോലെയായി. <pause> ആ നിമിഷം സ്വന്തം വേദനയെക്കുറിച്ചോ ജീവിതത്തെക്കുറിച്ചോ അവൻ ഒരക്ഷരംപോലും ചിന്തിച്ചില്ല. ആരാധ്യന്റെ വേദന മാറ്റാൻ, തന്റെ ആരോഗ്യമുള്ള സ്വന്തം കണ്ണുതന്നെ അർപ്പിക്കാൻ തിണ്ണൻ മടിച്ചില്ല.
+
+<whispering> ഈ രംഗത്ത് സ്വയംപരിക്കിന്റെ ഭീകരദൃശ്യമോ, ആരും അനുകരിക്കേണ്ടുന്ന രീതിയോ ഒട്ടുംതന്നെ വേണ്ട; മനുഷ്യഹൃദയത്തിലെ സ്നേഹത്തിന് എത്താൻ കഴിയുന്ന ആ പരമോന്നത ത്യാഗത്തിന്റെ നിശ്ശബ്ദഗാംഭീര്യം മാത്രം മതി! ആ സ്നേഹത്തിന്റെ മുന്നിൽ ലോകത്തിലെ സകല നിയമങ്ങളും തലകുനിച്ചുനിൽക്കുകയാണ്.
+
+<solemn> അല്പനേരം കഴിഞ്ഞ് രണ്ടാമത്തെ കണ്ണിലും അതേ പരീക്ഷ കണ്ടുതുടങ്ങിയ നിമിഷത്തിൽ, ഇനി ഒട്ടും കാത്തിരിക്കാതെ സാക്ഷാൽ ശിവൻ കരുണയോടെ പ്രത്യക്ഷപ്പെട്ട് തിണ്ണന്റെ കൈ മുറുകെ പിടിച്ചു തടഞ്ഞു: നിൽക്കൂ, കണ്ണപ്പാ! <reverent> മൂന്നു തവണ ആ സ്നേഹവിളി കാളഹസ്തിയിലെ കുന്നുകളിൽ മുഴങ്ങി! തിണ്ണന്റെ കണ്ണുകൾ പൂർണമായി സുരക്ഷിതമായി നിലനിർത്തി ശിവൻ നൽകിയ ആ പേര് കേട്ട്, മറഞ്ഞുനിന്ന ശിവഗോചാര്യർ ആനന്ദക്കണ്ണീരോടെ സാഷ്ടാംഗം നമസ്കരിച്ചു; ആ രണ്ടു ഭക്തരുടെയും ഹൃദയം ഒരേ വെളിച്ചത്തിൽ അലിഞ്ഞുചേർന്നു.
+
+### S08E08-D — എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും
+
+<warm> കാളഹസ്തിയിലെ ആ ശാന്തമായ വിളക്കുവെളിച്ചത്തിൽ നാം കാണുന്നത്, ആചാരനിഷ്ഠയും ലളിതസ്നേഹവും ഒരിക്കലും ശത്രുക്കളല്ല, ആത്മാർത്ഥതയിലാണ് ഒന്നിക്കുന്നതെന്ന പെരിയപുരാണത്തിന്റെ നിത്യസത്യമാണ്! പുരോഹിതനും വേട്ടക്കാരനും ഒരുപോലെ തലകുനിച്ച ആ മലമുകളിൽ, കണ്ണപ്പന്റെ സുരക്ഷിതമായ കരങ്ങളിൽ ശിവന്റെ സ്പർശം നിലനിൽക്കുമ്പോൾ, നമ്മുടെ എട്ട് വലിയ സീസണുകളുടെ മഹത്തായ യാത്ര ഇവിടെയൊരു പൂർണവൃത്തം തീർക്കുകയാണ്.
+
+<storytelling> ഒന്നു തിരിഞ്ഞുനോക്കൂ, നമ്മൾ ഒരുമിച്ച് നടന്ന ദൂരം എത്ര വിശാലമാണ്! ആദ്യസീസണിലെ മഹാഭാരതത്തിന്റെ കഠിനമായ തിരഞ്ഞെടുപ്പുകളും മുറിഞ്ഞുപോയ വാക്കുകളും, രണ്ടാംസീസണിലെ ശിവന്റെ വരങ്ങളും അതിരറ്റ കരുണയും, മൂന്നാംസീസണിലെ കൃഷ്ണന്റെ ബാല്യവും പ്രവാസവും ആഴമേറിയ സൗഹൃദവും, നാലാംസീസണിലെ രാമായണത്തിന്റെ കടമകളും മുറിവുകളും അഭിമാനവും നമ്മൾ ശ്വാസമടക്കി കേട്ടു. <softly> പിന്നെ അഞ്ചാംസീസണിലെ ദേവിയുടെ പ്രപഞ്ചശക്തിയും വാത്സല്യവും, ആറാംസീസണിലെ ഗണേശ-കാർത്തികേയരുടെ സഹോദരസ്നേഹവും രചനയും, ഏഴാംസീസണിലെ വിഷ്ണുവിന്റെ യുഗാന്തരരക്ഷകളും കടന്ന്, ഇതാ എട്ടാംസീസണിൽ ഉപനിഷത്തിന്റെ സത്യവും കേരളത്തിന്റെ കുന്നിൻപുറത്തെ ചിരിയും തമിഴ്ഭക്തിയുടെ ആർദ്രതയും ഒരേ ഹൃദയത്തിൽ ഒന്നിച്ചുചേരുകയാണ്!
+
+<pause> <reflective> ഓരോ പാരമ്പര്യത്തിനും അതിന്റേതായ പേരും ശബ്ദവും സ്രോതസ്സും നൽകിക്കൊണ്ട് കേൾക്കുമ്പോഴാണ്, ഈ വിശാലമായ കഥാലോകം സത്യസന്ധമായും ജീവനോടെയും നമ്മളോടു സംസാരിക്കുന്നത്. ഒരു കഥയും മറ്റൊന്നിനെ മായ്ച്ചുകളയുന്നില്ല; എല്ലാം ചേർന്നാണ് ഈ മനുഷ്യയാത്രയെ കൂടുതൽ ആഴമുള്ളതാക്കുന്നത്. <warm> ഈ എട്ട് സീസണുകളിൽ നിങ്ങളുടെ ഹൃദയത്തെ ഏറ്റവും ആഴത്തിൽ സ്പർശിച്ച പാരമ്പര്യം ഏതായിരുന്നു? ഇനിയും നമ്മൾ ഒരുമിച്ച് കേൾക്കേണ്ട കഥകൾ ഏതൊക്കെയാണ്? സ്നേഹത്തോടെ പങ്കുവയ്ക്കാം—കാരണം സത്യാന്വേഷണത്തിന്റെയും കഥകളുടെയും യാത്ര ഒരിക്കലും അവസാനിക്കുന്നില്ല.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- കണ്ണപ്പനായനാർ — Kannappa Nayanar; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- കണ്ണപ്പകഥയിലെ പുരോഹിതൻ — Priest in Kannappa tradition; test the name in the actual sentence, not in isolation.
+- കണ്ണപ്പനായനാർ — Kannappa Nayanar; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- കണ്ണപ്പകഥയിലെ പുരോഹിതൻ — Priest in Kannappa tradition; audition inside the sentence.
+- Nagan (നാഗൻ — father of Thinnan) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Nanan & Kadan (നാണൻ, കാടൻ — hunter companions) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Sivagochariar (ശിവഗോചാര്യർ — priest name from Periya Puranam) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Sekkizhar (സേക്കിഴാർ — author reference) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S08E08-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S08E08-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E08-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E08-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E08-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E08-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S08E08-A | വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 64–87s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E08-B | ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 64–86s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E08-C | പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 64–87s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E08-D | എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 61–84s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 106 (whitespace heuristic). Planning speech range: 46–61 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **581** (up from 106 in v0.1). Provisional speech range: **253–344s** (4.2–5.7 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

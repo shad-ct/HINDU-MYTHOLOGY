@@ -1,62 +1,70 @@
-# S04E13 — AI Studio audio copy sheet
+# S04E13 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സമുദ്രത്തിനപ്പുറം ലങ്ക. സൈന്യത്തിന് പോകാൻ വഴിയില്ല. ആ തടസ്സം മാറിയത് ഒരാളുടെ ചാട്ടത്തിലൂടെയല്ല, അനേകം കൈകൾ ചേർന്ന നിർമ്മാണത്തിലൂടെയാണ്.
+### S04E13-A — മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-രാമൻ സമുദ്രത്തോട് വഴി തേടി. തുടർന്ന് പാലനിർമ്മാണത്തിലേക്കാണ് നീങ്ങിയത്. നളൻ എന്ന വാനരശില്പിയുടെ കഴിവ് ഇവിടെ നിർണായകമായി.
+<storytelling> തെക്കൻ കടൽത്തീരത്ത് കാറ്റുവീശുന്ന മണലിൽ ദർഭപ്പുല്ല് വിരിച്ച്, രാമൻ സമുദ്രത്തിലേക്ക് മുഖം തിരിച്ച് ശാന്തനായി ഇരുന്നു. കൈയിലുള്ള അസ്ത്രങ്ങളുടെ ബലംകൊണ്ടല്ല, മറിച്ച് വിനയത്തോടെയും ആദരവോടെയും സമുദ്രത്തോട് വഴി ചോദിക്കാനായിരുന്നു ആ വ്രതം. സൈന്യം മുഴുവൻ അവിടെത്തന്നെ ആദരവോടെ കാത്തിരുന്നു. <pause> ഒരു പകൽ കഴിഞ്ഞു, ഇരുട്ടു വീണു, വീണ്ടും സൂര്യനുദിച്ചു. അങ്ങനെ മൂന്നു നീണ്ട പകലുകളും രാത്രികളും കഴിഞ്ഞിട്ടും തിരമാലകൾ ആർദ്രതയില്ലാതെ, നിസ്സംഗമായി തീരത്ത് തല്ലിമറിയുക മാത്രമാണ് ചെയ്തത്. സീതയുടെ സമയപരിധി ഓരോ നിമിഷവും ചുരുങ്ങുന്നതോർത്തപ്പോൾ, രാമന്റെ ക്ഷമയുടെ അറ്റം പൊട്ടി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വാനരർ മരങ്ങളും വലിയ കല്ലുകളും എത്തിച്ചു. ചിലർ വലിച്ചു; ചിലർ ചുമന്നു; ചിലർ വഴിയൊരുക്കി. സൈന്യം ഒരു നിർമ്മാണസംഘമായി മാറി.
+<tense> എഴുന്നേറ്റുനിന്ന രാമന്റെ കണ്ണുകളിൽ അപൂർവമായ കോപം തിളങ്ങി. വില്ല് ഉയർത്തി ഞാൺ വലിച്ചപ്പോൾ, ആകാശം ഇരുളുകയും കടൽവെള്ളം ഭയത്തോടെ ഉലയുകയും ചെയ്തു. തിരമാലകൾക്കിടയിലെ പക്ഷികൾ അകന്നുപറന്നു; കനത്ത കാറ്റടങ്ങി; കടലിലെ ജീവികൾ പരിഭ്രാന്തിയോടെ അകത്തേക്ക് നീങ്ങി. ആകാശത്തോളം ഉയർന്ന ജലത്തിരകൾക്കു നടുവിൽനിന്ന് സമുദ്രദേവൻ വിനയത്തോടെ ഉയർന്നുവന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വാല്മീകിയുടെ വിവരണത്തെ ആധാരമാക്കുന്ന ഈ പതിപ്പിൽ നാമമെഴുതിയ കല്ലുകളുടെ അത്ഭുതം ചേർക്കുന്നില്ല. ആ പ്രസിദ്ധമായ ചിത്രം മറ്റു ഭക്തിപാരമ്പര്യങ്ങളുമായി ബന്ധപ്പെട്ടതാണ്.
+<reverent> കൈകൾ കൂപ്പി, ആദരവോടെ ശിരസ്സുകുനിച്ച് സമുദ്രദേവൻ ശാന്തമായി സംസാരിച്ചു: ആഴവും ചലനവും ഒഴുക്കും തന്റെ സ്വഭാവത്തിന്റെ അവിഭാജ്യഭാഗമാണെന്നും, വെറുമൊരു ആജ്ഞയാൽ കടലിന് പ്രകൃതിനിയമം മാറ്റാനാവില്ലെന്നും അവൻ അറിയിച്ചു. സമുദ്രം വറ്റിച്ചു മുന്നോട്ടുപോകുന്നത് ലോകക്രമത്തിന് തന്നെ വിരുദ്ധമാണ്. പക്ഷേ ആ വിനയപൂർണമായ വാക്കുകളിൽ പ്രതീക്ഷയുടെ വലിയൊരു വെളിച്ചമുണ്ടായിരുന്നു. <warm> വാനരസേനയ്ക്കിടയിൽ തന്നെ അതിനുള്ള അപൂർവകഴിവുള്ള ഒരു ശില്പി നിൽക്കുന്നുണ്ട്; ദേവശില്പിയായ വിശ്വകർമാവിന്റെ പുത്രനായ നളൻ. നളന്റെ നേതൃത്വത്തിൽ കടലിനു മുകളിലൂടെ ഉറപ്പുള്ള ഒരു പാത നിർമിക്കാനാകുമെന്ന ആ വാർത്ത രാമന്റെ കോപത്തെ തണുപ്പിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഒടുവിൽ കടക്കാനുള്ള വഴി തയ്യാറായി. രാമന്റെ സൈന്യം ലങ്കയിലേക്കു നീങ്ങി. അസാധ്യമായി തോന്നിയ ദൂരം, ക്രമീകരിച്ച കൂട്ടായ പ്രവർത്തനത്തിലൂടെ മറികടന്നു എന്നാണ് കഥ.
+<reflective> പ്രകൃതിയുടെ നിയമങ്ങളെ തകർത്തുകൊണ്ടല്ല, മറിച്ച് അറിവും കൂട്ടായ്മയും കഠിനാധ്വാനവും ചേർത്ത് മറികടന്നുകൊണ്ടാണ് മുന്നോട്ടുള്ള യാത്ര തുറന്നത്. വില്ലു താഴെ വച്ച രാമന്റെ മുഖത്ത് വീണ്ടും ആ പഴയ ശാന്തമായ നിശ്ചയദാർഢ്യം തെളിഞ്ഞു; കടൽത്തീരത്ത് കാത്തുനിന്ന വാനരസേനയിൽ ആവേശത്തിന്റെ തിരമാലകൾ ഉയർന്നുപൊങ്ങി. പ്രഭാതവെളിച്ചത്തിൽ നളൻ കടലിന്റെ ആഴവും ഒഴുക്കും അളന്നുതുടങ്ങി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സമുദ്രം കടന്നു. പക്ഷേ യുദ്ധത്തിലെ ഏറ്റവും വലിയ എതിരാളികളിൽ ഒരാൾ ഇനിയും ഉണർന്നിട്ടില്ല. അടുത്തത്, ഉറക്കത്തിൽനിന്ന് വിളിച്ചുണർത്തിയ കുംഭകർണ്ണൻ.
+### S04E13-B — നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും
 
+<storytelling> സമുദ്രദേവന്റെ നിർദേശത്തിനു പിന്നാലെ ആ വിജനമായ കടൽത്തീരം മഹത്തായ ഒരു നിർമാണശാലയായി മാറി. നളന്റെ കൃത്യമായ മേൽനോട്ടത്തിലും നീലന്റെ സഹായത്തോടെയും വാനരസേന മുഴുവൻ അണിനിരന്നു. വൻമരങ്ങൾ, ഭാരമേറിയ പാറക്കല്ലുകൾ, മണ്ണും വേരുകളും വള്ളികളും ചുമന്നുകൊണ്ടുവരുന്ന ശബ്ദം കടലിന്റെ ഇരമ്പലിനെ മറികടന്നു. സുഗ്രീവനും ഹനുമാനും മുതൽ സാധാരണ വാനരന്മാർ വരെ തോളോടുതോൾ ചേർന്ന്, കയറുകളും തടിയും ഉപയോഗിച്ച് പാറകൾ അളന്നു നിരത്തി, ഓരോ ഘട്ടവും ഉറപ്പിച്ചുകൊണ്ട് മുന്നോട്ടുനീങ്ങി. <pause> വാല്മീകിരാമായണത്തിൽ ഈ സേതു കൂട്ടായ അധ്വാനത്തിന്റെയും ശില്പവിദ്യയുടെയും വിജയമാണ്; കല്ലുകളിൽ രാമനാമം എഴുതി പൊക്കിയെടുക്കുന്ന ഭക്തിപാരമ്പര്യത്തിൽനിന്ന് വ്യത്യസ്തമായൊരു ചിത്രമാണ് നമുക്കിവിടെ കാണാനാകുന്നത്. രാമൻ ഒറ്റയ്ക്കല്ല, അനേകം കൈകളുടെ ഒരുമയാണ് ആ വഴി പണിതത്.
+
+<tense> ഈ വലിയ പണി പുരോഗമിക്കുന്നതിനിടെ ലങ്കയും നിശ്ശബ്ദമായിരിക്കുകയായിരുന്നില്ല. രാവണൻ അയച്ച ശുകനും സാരണനും വാനരന്മാരുടെ വേഷം ധരിച്ച് സേനയുടെ ബലവും ഘടനയും അളക്കാൻ രഹസ്യമായി കടന്നുകൂടി. പക്ഷേ വിഭീഷണന്റെ കൂർമദൃഷ്ടി അവരുടെ ഭാവമാറ്റത്തിൽനിന്ന് അവരെ തിരിച്ചറിഞ്ഞു പിടികൂടി. ഭയന്നുവിറച്ച ആ ചാരന്മാരെ വധിക്കാൻ വാനരന്മാർ ഒരുങ്ങിയെങ്കിലും, രാമൻ അവരെ ശിക്ഷിക്കാതെ മോചിപ്പിച്ചു. <firm> ഇവിടെ ഒളിഞ്ഞിരിക്കുന്നതൊന്നുമില്ലെന്നും, കണ്ട കാഴ്ചകളെല്ലാം ഒരു ഭയവുമില്ലാതെ, സീതയെ വിട്ടുനൽകാതിരുന്നാൽ ഏത് സൈന്യത്തെയാണ് നേരിടേണ്ടിവരുകയെന്ന് രാവണനോട് സത്യസന്ധമായി പറയാൻ രാമൻ അവരെ തിരിച്ചയച്ചു. അങ്ങനെ വിവരയുദ്ധത്തിലും രാമന്റെ ആത്മവിശ്വാസം ലങ്കയിലെ കൊട്ടാരത്തെ വിറപ്പിച്ചു.
+
+<warm> ദിവസങ്ങൾക്കുള്ളിൽ അസാധ്യമെന്നു കരുതിയ ആ കടൽദൂരത്തിനു മുകളിലൂടെ വിശാലമായ സേതു ഉയർന്നുനിന്നു. കരയിലെ മണ്ണിൽനിന്ന് കടലിന്റെ നീലിമയിലൂടെ നീണ്ടുപോയ ആ പാതയിൽ സൈനികരുടെ ഓരോ ചുവടുവയ്പും മുഴങ്ങി. ഒടുവിൽ ലങ്കയുടെ തീരത്ത് കടന്ന സേന സുവേലപർവതത്തിനു മുകളിൽ പാളയമടിച്ചു. <reflective> അസ്തമയസൂര്യന്റെ ചുവപ്പുനിറത്തിൽ ദൂരെ മിന്നുന്ന ലങ്കയുടെ സ്വർണമതിലുകളും കൊട്ടാരഗോപുരങ്ങളും കണ്ടപ്പോൾ, യുദ്ധത്തിന്റെ വാതിൽ തുറന്നുകഴിഞ്ഞെന്ന് എല്ലാവർക്കും വ്യക്തമായി മനസ്സിലായി. കടൽ കടന്നത് വിജയമല്ലായിരുന്നു; വലിയ പരീക്ഷയുടെ തുടക്കം മാത്രമായിരുന്നു.
+
+### S04E13-C — അങ്കദന്റെ അവസാന സമാധാനദൂത്
+
+<warm> സുവേലപർവതത്തിന്റെ ഉയരങ്ങളിൽനിന്ന് താഴെയുള്ള ലങ്കാനഗരം കാണുമ്പോൾ രാമന്റെ മനസ്സിൽ യുദ്ധത്തിന്റെ ലഹരിയല്ല, മറിച്ച് വരാനിരിക്കുന്ന വലിയ നാശത്തെയും നിരപരാധികളുടെ ജീവനെയും കുറിച്ചുള്ള ദുഃഖമാണ് ഉയർന്നത്. സമുദ്രം കടന്ന് ലങ്കയുടെ മുറ്റത്തെത്തിക്കഴിഞ്ഞിട്ടും, അനാവശ്യമായ രക്തച്ചൊരിച്ചിൽ ഒഴിവാക്കാൻ രാമൻ ഒരിക്കൽക്കൂടി സമാധാനത്തിന്റെ വാതിൽ തുറന്നിട്ടു. <pause> അതിനുള്ള അവസാനദൂതനായി തിരഞ്ഞെടുത്തത് വാലിയുടെ പുത്രനും കിഷ്കിന്ധയിലെ യുവരാജാവുമായ അങ്കദനെയാണ്.
+
+<solemn> പിതാവിന്റെ വിയോഗത്തിന്റെ വേദന താങ്ങി വളർന്ന അങ്കദന്റെ ചുമലുകളിൽ, ഇപ്പോൾ ഒരു വലിയ സഖ്യത്തിന്റെയും ഭാവിയുടെയും ഉത്തരവാദിത്തമാണ് ഉണ്ടായിരുന്നത്. പഴയ കുടുംബദുഃഖം മനസ്സിൽ സൂക്ഷിച്ചിട്ടും, പുതിയ ദൗത്യത്തോട് അചഞ്ചലമായ ആത്മാർത്ഥതയോടെ അവൻ പറന്നുയർന്നു. <firm> പതറാതെ, ധീരമായി പറന്നെത്തിയ അങ്കദൻ രാവണന്റെ സ്വർണസഭയിൽ ഇറങ്ങി. പത്തു തലകളോടും അളവറ്റ ശക്തിയോടും സിംഹാസനത്തിലിരിക്കുന്ന ലങ്കാധിപനെ നോക്കി, അങ്കദൻ രാമന്റെ വാക്കുകൾ ശാന്തമായും കടുപ്പത്തിലും മുഴക്കി. സീതയെ ആദരവോടെ മടക്കിനൽകി സ്വന്തം രാജ്യത്തെയും മക്കളെയും ജനങ്ങളെയും നാശത്തിൽനിന്ന് രക്ഷിക്കണമെന്നായിരുന്നു ആ അവസാനത്തെ മുന്നറിയിപ്പ്. അല്ലെങ്കിൽ ലങ്കയുടെ കൊട്ടാരമതിലുകൾ നിലംപതിക്കുകയും നിന്റെ അഹങ്കാരം മണ്ണടിയുകയും ചെയ്യുന്ന ദിവസം അടുത്താണെന്ന് അവൻ വ്യക്തമാക്കി.
+
+<tense> സമാധാനത്തിനു പകരം രാവണൻ കോപത്തോടെ അങ്കദനെ പിടിച്ചുകെട്ടാൻ ആജ്ഞാപിച്ചു. നാലു ഭടന്മാർ ചാടിവീണ് കൈകളിൽ പിടിച്ചെങ്കിലും, അങ്കദൻ അവരെയും വഹിച്ചുകൊണ്ട് ആകാശത്തേക്ക് ഉയർന്ന് കൊട്ടാരഗോപുരത്തിന്റെ മുകളിലേക്ക് കുതിച്ചു. അവരെ താഴെ കുടഞ്ഞെറിഞ്ഞ്, തകർന്ന ഗോപുരമകുടത്തിനു മുകളിൽനിന്ന് ലങ്കയ്ക്ക് രാമന്റെ വരവിന്റെ മാറ്റൊലി കേൾപ്പിച്ചശേഷം അവൻ സുരക്ഷിതമായി സുവേലപർവതത്തിലേക്ക് മടങ്ങി. അവന്റെ ധീരമായ വാക്കുകൾ അന്നു രാത്രി ലങ്കയിലെ ഓരോ തെരുവിലും മുഴങ്ങിക്കേട്ടു. <reflective> സമാധാനത്തിന്റെ എല്ലാ വാതിലുകളിലും മുട്ടിവിളിച്ചുകഴിഞ്ഞു; രാവണൻ എല്ലാം അഹങ്കാരത്തോടെ അടച്ചുകളഞ്ഞു. ഇരുട്ടുവീഴാൻ തുടങ്ങിയ ആ സായാഹ്നത്തിൽ സമാധാനത്തിന്റെ അവസാനദീപവും അണഞ്ഞു; ലങ്കയുടെ കനത്ത കവാടങ്ങൾക്കപ്പുറം കൊടുംയുദ്ധത്തിന്റെ പെരുമ്പറകൾ മുഴങ്ങിത്തുടങ്ങി, കടൽത്തീരം പോർക്കളമായി മാറി.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- നളൻ — വാനരശില്പി — Nala (Vanara engineer); test the name in the actual sentence, not in isolation.
-- നീലൻ — Nila; test the name in the actual sentence, not in isolation.
-- ഹനുമാൻ — Hanuman; test the name in the actual sentence, not in isolation.
-- സുഗ്രീവൻ — Sugriva; test the name in the actual sentence, not in isolation.
-- സമുദ്രദേവൻ — Samudra Deva; test the name in the actual sentence, not in isolation.
+- രാമൻ — Rama; audition inside the sentence.
+- നളൻ — വാനരശില്പി — Nala (Vanara engineer); audition inside the sentence.
+- നീലൻ — Nila; audition inside the sentence.
+- ഹനുമാൻ — Hanuman; audition inside the sentence.
+- സുഗ്രീവൻ — Sugriva; audition inside the sentence.
+- സമുദ്രദേവൻ — Samudra Deva; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E13-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S04E13-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E13-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E13-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E13-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S04E13-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E13-A | മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 79–107s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E13-B | നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 79–106s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E13-C | അങ്കദന്റെ അവസാന സമാധാനദൂത് | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 76–102s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **537** (up from 88 in v0.1). Provisional speech range: **234–315s** (3.9–5.2 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

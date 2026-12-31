@@ -1,39 +1,39 @@
-# Season 04 — രാമായണം — കഥകളും തീരുമാനങ്ങളും
+# Season 04 — രാമായണം — കഥകളും തീരുമാനങ്ങളും (v0.3 Deep Storytelling Multipart)
 
-**17 complete written episode packages, editorial draft v0.1.** Source checking, native Malayalam review, asset approval, audio and video production remain open.
+**17 episode IDs expanded into 59 named sub-episode parts (10207 Malayalam words, up from 1505 in v0.1).** No 1-minute or 2-minute ceiling applies. Earlier short drafts are preserved in [archive/pre-detail-rewrite/seasons/season-04](../../archive/pre-detail-rewrite/seasons/season-04/README.md).
 
 [Series bible](../../planning/SERIES_BIBLE.md) · [Backlog](BACKLOG.md) · [Story bible](STORY_BIBLE.md) · [Season cast](CAST.md) · [Audio index](AUDIO_INDEX.md)
 
 ## Narrative flow
 
-Recognition and marriage → exile and delegated rule → loss and hospitality → alliance and a disputed killing → ocean mission and discovery → war preparations → battle → Sita’s painful testimony → a qualified return and coronation.
+Deep v0.3 multipart narrative (17 episodes, 59 parts). Full Valmiki Ramayana arc plus separately framed Uttara Kanda: Ayodhya/Vishvamitra/Ahalya → Janaka/four weddings/Parashurama → Manthara/exile/Dasharatha’s curse → Bharata’s refusal & paduka rule → Dandaka/Shurpanakha/Maricha/Jatayu → Kabandha/Shabari/Pampa → Rishyamuka/Sugriva/cave misunderstanding → Vali’s challenge & monsoon delay → Sampati/Mainaka/Surasa/Simhika/Lankini → Trijata/Ashokavana/proofs → Akshakumara/Indrajit/Vibhishana → Lanka council & refuge → sea/Nala’s bridge/Angada → Kumbhakarna/Indrajit/Nikumbhila/medicine mountain → Ravana’s final battle & Mandodari → Agni testimony → Pushpaka/coronation & Uttara Kanda (Lava-Kusha, earth refuge, Lakshmana & Sarayu).
 
-## Episode packages
+## Expanded episodes and parts
 
-| Episode | Topic | Main story / production choice | Script | Audio |
-| --- | --- | --- | --- | --- |
-| S04E01 | [അഹല്യ](episodes/episode-01/README.md) | Choose Valmiki’s invisible ascetic Ahalya, not the stone-transformation variant; restoration is return to recognition and welcome. | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
-| S04E02 | [ശിവധനുസ്സും സീതാസ്വയംവരവും](episodes/episode-02/README.md) | Rama’s handling of the bow fulfils Janaka’s stated condition; Sita’s future matters, so do not turn her into a prize object. | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
-| S04E03 | [കൈകേയിയുടെ രണ്ട് വരങ്ങൾ](episodes/episode-03/README.md) | Show a political and family crisis, with Kaikeyi responsible for her demand without reducing her or Manthara to a misogynistic caricature. | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
-| S04E04 | [ഭരതന്റെ ത്യാഗം](episodes/episode-04/README.md) | Bharata refuses the benefit of an injustice and governs as a trustee; he does not simply abandon the people or stop administration. | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
-| S04E05 | [ജടായുവിന്റെ പോരാട്ടം](episodes/episode-05/README.md) | An elder defender intervenes despite unequal strength; Sita resists and calls out, rather than being a silent object. | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
-| S04E06 | [ശബരിയുടെ കാത്തിരിപ്പ്](episodes/episode-06/README.md) | Choose Valmiki’s hospitable ascetic Shabari and explicitly leave the tasted-berries motif to other traditions. | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
-| S04E07 | [ഹനുമാനും രാമനും](episodes/episode-07/README.md) | The alliance starts with careful speech and mutual recognition; Hanuman first approaches as Sugriva’s envoy, not a random follower who has always travelled with Rama. | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
-| S04E08 | [വാലിവധം](episodes/episode-08/README.md) | Let Vali’s objection and Rama’s justification both be heard. Do not pretend the ethical controversy disappears after a single sentence. | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
-| S04E09 | [ഹനുമാന്റെ ലങ്കായാത്ര](episodes/episode-09/README.md) | The leap is a search mission, not a random display of strength. Compress the obstacles but distinguish assistance, a test and an actual attack. | [Script](episodes/episode-09/SCRIPT.md) | [Audio](episodes/episode-09/AUDIO.md) |
-| S04E10 | [അശോകവനത്തിലെ സീത](episodes/episode-10/README.md) | Sita assesses the messenger and chooses how to respond. Her refusal of an immediate carry-back is considered agency, not passive helplessness. | [Script](episodes/episode-10/SCRIPT.md) | [Audio](episodes/episode-10/AUDIO.md) |
-| S04E11 | [ലങ്കാദഹനം](episodes/episode-11/README.md) | Ravana’s humiliating punishment becomes a reversal, while fire in a populated city remains serious. Finish by checking Sita’s safety and returning with information. | [Script](episodes/episode-11/SCRIPT.md) | [Audio](episodes/episode-11/AUDIO.md) |
-| S04E12 | [വിഭീഷണന്റെ ശരണാഗതി](episodes/episode-12/README.md) | Rama hears counsel and grants refuge. Vibhishana’s conscience and the camp’s reasonable security concern both receive space. | [Script](episodes/episode-12/SCRIPT.md) | [Audio](episodes/episode-12/AUDIO.md) |
-| S04E13 | [രാമസേതു](episodes/episode-13/README.md) | The bridge is coordinated collective work under Nala’s expertise; distinguish the chosen Valmiki account from name-bearing floating-stone retellings. | [Script](episodes/episode-13/SCRIPT.md) | [Audio](episodes/episode-13/AUDIO.md) |
-| S04E14 | [കുംഭകർണ്ണൻ](episodes/episode-14/README.md) | A warrior criticises his brother’s conduct yet chooses family loyalty and dies fighting; do not simplify him into a hungry comic monster. | [Script](episodes/episode-14/SCRIPT.md) | [Audio](episodes/episode-14/AUDIO.md) |
-| S04E15 | [രാവണവധം](episodes/episode-15/README.md) | An extended war culminates in Rama’s victory and Ravana’s death; allow Mandodari’s grief and the dignity of funerary treatment before moving to Sita. | [Script](episodes/episode-15/SCRIPT.md) | [Audio](episodes/episode-15/AUDIO.md) |
-| S04E16 | [അഗ്നിപരീക്ഷ](episodes/episode-16/README.md) | Centre Sita’s testimony and pain. Explain the chosen Valmiki episode without presenting a fire ordeal as a moral demand on real people. | [Script](episodes/episode-16/SCRIPT.md) | [Audio](episodes/episode-16/AUDIO.md) |
-| S04E17 | [രാമപട്ടാഭിഷേകം](episodes/episode-17/README.md) | Conclude the selected exile-and-return arc with reunion and coronation. Do not claim this erases earlier suffering or covers every later Ramayana episode. | [Script](episodes/episode-17/SCRIPT.md) | [Audio](episodes/episode-17/AUDIO.md) |
+| Episode | Topic | Parts | Words (v0.1 → v0.3) | Parts index | Script | Audio |
+| --- | --- | --- | --- | --- | --- | --- |
+| S04E01 | [അഹല്യ](episodes/episode-01/README.md) | 4 (`A`–`D`) | 85 → **738** | [PARTS](episodes/episode-01/PARTS.md) | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
+| S04E02 | [ശിവധനുസ്സും സീതാസ്വയംവരവും](episodes/episode-02/README.md) | 3 (`A`–`C`) | 87 → **543** | [PARTS](episodes/episode-02/PARTS.md) | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
+| S04E03 | [കൈകേയിയുടെ രണ്ട് വരങ്ങൾ](episodes/episode-03/README.md) | 4 (`A`–`D`) | 89 → **680** | [PARTS](episodes/episode-03/PARTS.md) | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
+| S04E04 | [ഭരതന്റെ ത്യാഗം](episodes/episode-04/README.md) | 3 (`A`–`C`) | 90 → **509** | [PARTS](episodes/episode-04/PARTS.md) | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
+| S04E05 | [ജടായുവിന്റെ പോരാട്ടം](episodes/episode-05/README.md) | 4 (`A`–`D`) | 88 → **647** | [PARTS](episodes/episode-05/PARTS.md) | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
+| S04E06 | [ശബരിയുടെ കാത്തിരിപ്പ്](episodes/episode-06/README.md) | 3 (`A`–`C`) | 93 → **434** | [PARTS](episodes/episode-06/PARTS.md) | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
+| S04E07 | [ഹനുമാനും രാമനും](episodes/episode-07/README.md) | 3 (`A`–`C`) | 90 → **451** | [PARTS](episodes/episode-07/PARTS.md) | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
+| S04E08 | [വാലിവധം](episodes/episode-08/README.md) | 4 (`A`–`D`) | 94 → **596** | [PARTS](episodes/episode-08/PARTS.md) | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
+| S04E09 | [ഹനുമാന്റെ ലങ്കായാത്ര](episodes/episode-09/README.md) | 4 (`A`–`D`) | 82 → **613** | [PARTS](episodes/episode-09/PARTS.md) | [Script](episodes/episode-09/SCRIPT.md) | [Audio](episodes/episode-09/AUDIO.md) |
+| S04E10 | [അശോകവനത്തിലെ സീത](episodes/episode-10/README.md) | 3 (`A`–`C`) | 94 → **658** | [PARTS](episodes/episode-10/PARTS.md) | [Script](episodes/episode-10/SCRIPT.md) | [Audio](episodes/episode-10/AUDIO.md) |
+| S04E11 | [ലങ്കാദഹനം](episodes/episode-11/README.md) | 3 (`A`–`C`) | 85 → **585** | [PARTS](episodes/episode-11/PARTS.md) | [Script](episodes/episode-11/SCRIPT.md) | [Audio](episodes/episode-11/AUDIO.md) |
+| S04E12 | [വിഭീഷണന്റെ ശരണാഗതി](episodes/episode-12/README.md) | 3 (`A`–`C`) | 84 → **564** | [PARTS](episodes/episode-12/PARTS.md) | [Script](episodes/episode-12/SCRIPT.md) | [Audio](episodes/episode-12/AUDIO.md) |
+| S04E13 | [രാമസേതു](episodes/episode-13/README.md) | 3 (`A`–`C`) | 88 → **537** | [PARTS](episodes/episode-13/PARTS.md) | [Script](episodes/episode-13/SCRIPT.md) | [Audio](episodes/episode-13/AUDIO.md) |
+| S04E14 | [കുംഭകർണ്ണൻ](episodes/episode-14/README.md) | 4 (`A`–`D`) | 84 → **729** | [PARTS](episodes/episode-14/PARTS.md) | [Script](episodes/episode-14/SCRIPT.md) | [Audio](episodes/episode-14/AUDIO.md) |
+| S04E15 | [രാവണവധം](episodes/episode-15/README.md) | 3 (`A`–`C`) | 87 → **527** | [PARTS](episodes/episode-15/PARTS.md) | [Script](episodes/episode-15/SCRIPT.md) | [Audio](episodes/episode-15/AUDIO.md) |
+| S04E16 | [അഗ്നിപരീക്ഷ](episodes/episode-16/README.md) | 3 (`A`–`C`) | 92 → **516** | [PARTS](episodes/episode-16/PARTS.md) | [Script](episodes/episode-16/SCRIPT.md) | [Audio](episodes/episode-16/AUDIO.md) |
+| S04E17 | [രാമപട്ടാഭിഷേകം](episodes/episode-17/README.md) | 5 (`A`–`E`) | 93 → **880** | [PARTS](episodes/episode-17/PARTS.md) | [Script](episodes/episode-17/SCRIPT.md) | [Audio](episodes/episode-17/AUDIO.md) |
 
 ## Character scope
 
-35 cast records including optional/context mentions; [CAST.md](CAST.md) distinguishes exact episode roles. Reuse existing CH identities across seasons; added EXP identities are separately tracked without changing the background render queue.
+35 registered CH/EXP cast records (plus additional newly foregrounded v0.3 figures listed in [CAST.md](CAST.md) pending registry review).
 
-## Release proposal
+## Release planning
 
-At three releases/week, this season occupies about 6 weeks. This is a scheduling proposal, not booked publication. Script/voice/source and media approvals must precede any launch. No exact dates selected.
+At 3 part-releases/week, these **59 parts** span roughly **20 weeks** (provisional proposal only; no dates booked). Previous v0.1 packages remain preserved under `archive/pre-detail-rewrite/`.

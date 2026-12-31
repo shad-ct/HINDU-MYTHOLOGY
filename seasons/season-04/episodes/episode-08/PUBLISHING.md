@@ -1,23 +1,30 @@
-# S04E08 — Malayalam publishing and cover draft
+# S04E08 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 വാലിയുടെ അവസാന ചോദ്യം
 
-## Alternate title
+## Suggested multipart release titles
 
-വാലിവധം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E08-A**: വാലിവധം — ഭാഗം A: ശക്തിപരീക്ഷണവും ആദ്യ ദ്വന്ദ്വയുദ്ധവും
+- **S04E08-B**: വാലിവധം — ഭാഗം B: മറവിൽനിന്ന അമ്പും വാലിയുടെ ചോദ്യവും
+- **S04E08-C**: വാലിവധം — ഭാഗം C: മഴക്കാലത്തെ കാത്തിരിപ്പും താരയുടെ നയതന്ത്രവും
+- **S04E08-D**: വാലിവധം — ഭാഗം D: നാലു ദിക്കുകളിലേക്കുള്ള തിരച്ചിലും മുദ്രമോതിരവും
 
 ## Copyable description
 
 ```text
-എന്നോട് നേരിട്ട് പോരാടാതെ എന്തിന് അമ്പെയ്തു? വീണ വാലിയുടെ ചോദ്യം രാമായണത്തിലെ എളുപ്പമല്ലാത്ത നിമിഷമാണ്. ഇവിടെ ഉത്തരത്തോടൊപ്പം എതിർചോദ്യവും കേൾക്കണം.
+വാലിയുടെ അവസാന ചോദ്യം — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-വാലി മരിച്ചു. താരയ്ക്കും അങ്കദനും വലിയ നഷ്ടം. സുഗ്രീവൻ രാജാവായി. ഒരു സഖ്യത്തിന് വഴിതുറന്ന സംഭവം, മറ്റൊരു കുടുംബത്തിന് ദുഃഖമായി.
+നിന്റെ ധൈര്യത്തിൽ എനിക്ക് വിശ്വാസമുണ്ട്, പക്ഷേ വാലിയുടെ ബലം എനിക്ക് നേരിട്ടറിയാമെന്നു സുഗ്രീവൻ രാമനോട് സത്യസന്ധമായി പറഞ്ഞു. കടലിലെ തിരമാലകളെ ഇളക്കുന്ന വാലിയെ ഈ മനുഷ്യരാജകുമാരന് വീഴ്ത്താനാകുമോ? ആ സംശയം മാറ്റാൻ സുഗ്രീവൻ, വാലി മുമ്പ് വധിച്ച ദുന്ദുഭിയുടെ വെളുത്തുണങ്ങിയ ഭീമമായ അസ്ഥികൂടം കാണിച്ചു. രാമൻ ചെറിയൊരു പുഞ്ചിരിയോടെ കാൽവിരൽകൊണ്ട് തട്ടിയപ്പോൾ, ആ അസ്ഥികൂടം പത്തു യോജന അകലേക്ക് പറന്നുവീണു! അപ്പോഴും സംശയം തീരാതെ, പണ്ട് മാംസവും ജീവനുമുള്ളപ്പോഴുള്ള ശക്തി വ്യത്യസ്തമാണല്ലോ എന്നു പറഞ്ഞ് ഏഴ് ഭീമൻ സാലവൃക്ഷങ്ങളെ ഒറ്റ അമ്പുകൊണ്ട് പിളർക്കാൻ സുഗ്രീവൻ അഭ്യർത്ഥിച്ചു. രാമന്റെ അമ്പ് ഏഴ് മരങ്ങളും ഭൂമിയും തുളച്ച് വീണ്ടും ആവനാഴിയിലെത്തിയപ്പോൾ സുഗ്രീവൻ ആശ്വാസത്തോടെ സഖ്യം ഉറപ്പിച്ചു.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+കിഷ്കിന്ധയുടെ കവാടത്തിലെത്തി സുഗ്രീവൻ ഉച്ചത്തിൽ വാലിയെ വെല്ലുവിളിച്ചു. ഇടിമുഴക്കംപോലെ പാഞ്ഞെത്തിയ വാലിയും സുഗ്രീവനും രണ്ട് മലകൾ തമ്മിലിടിക്കുംപോലെ ഏറ്റുമുട്ടി; ചുറ്റുമുള്ള മരങ്ങൾ ഉലഞ്ഞുപോയി. പക്ഷേ മരങ്ങൾക്കിടയിൽ മറഞ്ഞുനിന്ന രാമന്റെ അമ്പ് ആ ആദ്യയുദ്ധത്തിൽ ഉയർന്നില്ല. ഒരേ രൂപവും ഉയരവും ശബ്ദവുമുള്ള ആ സഹോദരന്മാരിൽ ആരാണ് സുഗ്രീവനെന്നു വേർതിരിച്ചറിയാൻ രാമനു കഴിഞ്ഞില്ല; ഒരു തെറ്റായ അമ്പ് സ്വന്തം മിത്രത്തെ വീഴ്ത്തിയെങ്കിലോ? ചോരയൊലിച്ചു തളർന്ന് മടങ്ങിയെത്തിയ സുഗ്രീവന്റെ മുഖത്ത് കടുത്ത നിരാശയും പരിഭവവും നിറഞ്ഞിരുന്നു.
+
+കാരണം തുറന്നുപറഞ്ഞപ്പോൾ സുഗ്രീവന്റെ മനസ്സു തെളിഞ്ഞു. തിരിച്ചറിയാനായി ലക്ഷ്മണൻ ഒരു ഗജപുഷ്പമാല സുഗ്രീവന്റെ കഴുത്തിലിട്ട് വീണ്ടും അയച്ചു. രണ്ടാം തവണയും സുഗ്രീവൻ അലറിവിളിച്ചപ്പോൾ, വാലിയുടെ ബുദ്ധിമതിയായ ഭാര്യ താര വഴി തടഞ്ഞുനിർത്തി: പൊടുന്നനെ തല്ലുകൊണ്ടോടിയവൻ വീണ്ടും അലറിവിളിക്കണമെങ്കിൽ, അവനു പിന്നിൽ വലിയൊരു സഹായമുണ്ടാകണം! അല്പം നിർത്തി അന്വേഷിക്കൂ! പക്ഷേ അഭിമാനത്തിന്റെ ലഹരിയിൽ വാലി, താരയുടെ ആ ഉചിതമായ രാഷ്ട്രീയമുന്നറിയിപ്പ് അവഗണിച്ച് പോരാട്ടത്തിനിറങ്ങി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-വാലിവധം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+വാലിവധം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **മറവിൽനിന്നൊരു അമ്പ്**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Vali turns toward hidden Rama after the duel, Sugriva beyond; arrow impact outside frame; question in Vali’s expression. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E08 (വാലിവധം). Vali turns toward hidden Rama after the duel, Sugriva beyond; arrow impact outside frame; question in Vali’s expression. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-08/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-08/PUBLISHING.md).

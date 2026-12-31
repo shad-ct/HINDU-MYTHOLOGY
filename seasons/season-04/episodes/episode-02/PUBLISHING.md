@@ -1,23 +1,31 @@
-# S04E02 — Malayalam publishing and cover draft
+# S04E02 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ശിവധനുസ്സ് ഒടിഞ്ഞ ആ നിമിഷം
 
-## Alternate title
+## Suggested multipart release titles
 
-ശിവധനുസ്സും സീതാസ്വയംവരവും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E02-A**: ശിവധനുസ്സും സീതാസ്വയംവരവും — ഭാഗം A: ഭൂമിപുത്രിയായ സീതയും ശിവധനുസ്സും
+- **S04E02-B**: ശിവധനുസ്സും സീതാസ്വയംവരവും — ഭാഗം B: വില്ല് ഒടിഞ്ഞ നിമിഷവും മിഥിലയിലെ ദൂതന്മാരും
+- **S04E02-C**: ശിവധനുസ്സും സീതാസ്വയംവരവും — ഭാഗം C: നാല് വിവാഹങ്ങളും പരശുരാമന്റെ വെല്ലുവിളിയും
 
 ## Copyable description
 
 ```text
-പല വീരന്മാർക്കും വഴങ്ങാത്ത ശിവധനുസ്സ്. രാമൻ അത് ഉയർത്തി ഞാൺ കയറ്റാൻ ശ്രമിച്ചപ്പോൾ, വില്ല് വലിയ ശബ്ദത്തോടെ ഒടിഞ്ഞു. മിഥില നിശ്ചലമായി.
+ശിവധനുസ്സ് ഒടിഞ്ഞ ആ നിമിഷം — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-സീതയുടെയും രാമന്റെയും വിവാഹത്തിലേക്കുള്ള വഴി തുറന്നു. കുടുംബങ്ങൾ ഒന്നിക്കുന്ന സന്തോഷത്തിന്റെ തുടക്കമായിരുന്നു അത്. പക്ഷേ അവരുടെ ജീവിതം കൊട്ടാരത്തിൽ മാത്രം ഒതുങ്ങാനിരുന്നില്ല.
+മിഥിലയിലെ കൊട്ടാരമണ്ഡപം രാജകീയമായ ഗാംഭീര്യത്തോടൊപ്പം ശാന്തമായ ആതിഥ്യവും നിറഞ്ഞതായിരുന്നു. വിശ്വാമിത്രനൊപ്പം എത്തിയ ആ രണ്ടു സഹോദരന്മാരെ കണ്ടപ്പോൾ തന്നെ ജനകമഹാരാജാവിന്റെ കണ്ണുകളിൽ ഒരു പ്രത്യേക വെളിച്ചം ഉണർന്നു. ആരാണ് ഈ ധീരകുമാരന്മാർ, സിംഹങ്ങളുടെ നടപ്പും തപസ്വികളുടെ തെളിമയുമുള്ള ഇവരിൽ അസാധാരണമായൊരു തേജസ്സുണ്ടല്ലോ എന്ന് ജനകൻ ആദരത്തോടെ ചോദിച്ചു. മറുപടിയായി വിശ്വാമിത്രൻ രാമലക്ഷ്മണന്മാരെ പരിചയപ്പെടുത്തി, മിഥിലയിലെ പ്രസിദ്ധമായ ശിവധനുസ്സ് കാണാൻ ആഗ്രഹവും അറിയിച്ചു.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+അപ്പോൾ ജനകൻ, തന്റെ മനസ്സിന്റെ ആഴത്തിൽ സൂക്ഷിച്ച മകളുടെ കഥ തുറന്നുപറഞ്ഞു. പണ്ടൊരു വലിയ യാഗത്തിനായി നിലം ഉഴുതപ്പോൾ, കലപ്പമുന തെളിഞ്ഞ ഉഴവുചാലിൽ നിന്ന് അദ്ദേഹത്തിന് ഒരു പെൺകുഞ്ഞിനെ ലഭിച്ചു. ഭൂമിയുടെ മകളായി പിറന്ന ആ കുഞ്ഞിന് സീത എന്ന് പേരിട്ടു. കൊട്ടാരത്തിൽ സ്നേഹവും അറിവും അന്തസ്സും നേടി വളർന്ന അവളെ വിവാഹം കഴിക്കാൻ നാനാദിക്കുകളിൽ നിന്നുള്ള രാജാക്കന്മാർ മിഥിലയിലേക്കൊഴുകി.
+
+എന്നാൽ സീതയെ വെറുമൊരു രാഷ്ട്രീയസഖ്യത്തിനോ അഹങ്കാരത്തിനോ കൈമാറാൻ ജനകൻ തയ്യാറായിരുന്നില്ല. പണ്ട് ശിവൻ മിഥിലയുടെ പൂർവികനായ ദേവരാതനു നൽകിയ ആ മഹാവില്ല് ഉയർത്തി ഞാൺ കയറ്റുന്ന വീരനു മാത്രമേ മകളെ നൽകൂ എന്ന നിബന്ധന അദ്ദേഹം വച്ചു. ആ ഭീമൻ വില്ല് അനക്കാൻപോലും കഴിയാതെ അനേകം രാജാക്കന്മാർ അപമാനത്തോടെ മടങ്ങി; ചിലർ കോപത്താൽ മിഥിലയെ ഉപരോധിച്ചു ഭീഷണിപ്പെടുത്തുകപോലും ചെയ്തു. ആ സമ്മർദങ്ങൾക്കു മുന്നിൽ സമാധാനവും മകളുടെ അന്തസ്സും കാക്കുകയായിരുന്നു ജനകന്റെ വലിയ വെല്ലുവിളി.
+
+മഹർഷിയുടെ ആവശ്യപ്രകാരം നൂറുകണക്കിനു ഭടന്മാർ വിയർത്തുചുമന്ന് എട്ടുചക്രങ്ങളുള്ള ഒരു വലിയ ഇരുമ്പുപെട്ടി സഭാമണ്ഡപത്തിലേക്ക് ഉരുട്ടിക്കൊണ്ടുവന്നു. ചക്രങ്ങളുടെ കനത്ത മുഴക്കം സദസ്സിലെങ്ങും പടർന്നു. അരമനയുടെ മേടയിലിരുന്ന് ആത്മവിശ്വാസത്തോടെയും ഗാംഭീര്യത്തോടെയും സീത ആ രംഗം കാണുന്നുണ്ടായിരുന്നു. ലക്ഷ്മണൻ സഹോദരന്റെ ചാരത്തുനിന്നു. വിശ്വാമിത്രൻ ശാന്തമായൊരു പുഞ്ചിരിയോടെ രാമനെ നോക്കി ആജ്ഞാപിച്ചു — പ്രിയമകനേ, ഈ വില്ല് ഒന്ന് കാണൂ; നിനക്കു കഴിയുമെങ്കിൽ ഒന്ന് ഞാൺ കയറ്റുകയും ചെയ്യൂ.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-ശിവധനുസ്സും സീതാസ്വയംവരവും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ശിവധനുസ്സും സീതാസ്വയംവരവും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ആരും വഴക്കാത്ത വില്ല്**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Rama holds the enormous bow at the moment before it breaks; Sita and Janaka in the assembly, faces readable. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E02 (ശിവധനുസ്സും സീതാസ്വയംവരവും). Rama holds the enormous bow at the moment before it breaks; Sita and Janaka in the assembly, faces readable. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-02/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-02/PUBLISHING.md).

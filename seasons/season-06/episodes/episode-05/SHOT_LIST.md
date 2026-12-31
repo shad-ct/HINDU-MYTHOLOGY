@@ -1,18 +1,17 @@
-# S06E05 — six-scene shot board
+# S06E05 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 50s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~310s (5.2 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S06E05-SH01 | 0–8s | Close / 65mm equivalent | EXP-027, EXP-020 | Vyasa and Ganesha face each other across blank palm leaves. |
-| S06E05-SH02 | 8–17s | Wide / 28mm equivalent | EXP-027, EXP-020 | Ganesha takes stylus while Vyasa prepares to dictate, no frantic movement. |
-| S06E05-SH03 | 17–26s | Medium / 40mm equivalent | EXP-020, EXP-027 | Ganesha listens before touching stylus to leaf, Vyasa watches attentively. |
-| S06E05-SH04 | 26–35s | Medium close / 50mm equivalent | EXP-020, EXP-027 | Quiet thinking pause, lamp steady, separate prepared leaves beside Vyasa. |
-| S06E05-SH05 | 35–44s | Close reaction / 65mm equivalent | EXP-020, EXP-027 | Both look at completed unreadable leaf texture, no fake scripture close-up. |
-| S06E05-SH06 | 44–50s | Closing wide / 35mm equivalent | EXP-020 | Lamp becomes a cluster of six soft lights, no new faces yet. |
+| S06E05-A | 0–80s (est.) | 154w | മഹാകാവ്യത്തിന് ഒരു എഴുത്തുകാരനെ തേടി | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E05-B | 80–154s (est.) | 143w | കുരുക്കഴിഞ്ഞ കൂടശ്ലോകങ്ങളുടെ ബുദ്ധിയുദ്ധം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E05-C | 154–219s (est.) | 125w | ഓർമയും എഴുത്തും തുടങ്ങുന്ന പുണ്യമുഹൂർത്തം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E05-D | 219–310s (est.) | 177w | പരശുരാമന്റെ കോടാലിയും ഏകദന്തന്റെ മഹിമയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-05/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-05/SHOT_LIST.md).

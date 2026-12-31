@@ -1,65 +1,25 @@
-# S08E05 — original episode image specifications
+# S08E05 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake.
 
-## S08E05-SH01 · proposed `S08E05-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/VISUALS.md).
 
-Narrative moment: Ruru holds staff lowered near a small harmless snake, no striking motion.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E05, shot S08E05-SH01. World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Exact moment: Ruru holds staff lowered near a small harmless snake, no striking motion. Identity/state anchors: Ruru: Young adult forest-dweller, long warm brown face, wavy tied hair, short beard, moss-and-ochre cloth and a plain staff. Grief to anger to attentive restraint. Episode state: young adult seeker, grief to indiscriminate anger to restraint. Dundubha / Sahasrapada in selected telling: Small nonvenomous brown snake with smooth scales; sage identity is an optional separate elder reference. Never reuse venomous Kaliya hood design. Exact alias to verify. Episode state: nonvenomous snake form then sage identity; distinct from Karkotaka. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E05-SH02 · proposed `S08E05-SH02-v01.png`
-
-Narrative moment: Pramadvara’s resting cloth and Ruru’s grief, bite/death not shown.
+## S08E05-A — സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E05, shot S08E05-SH02. World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Exact moment: Pramadvara’s resting cloth and Ruru’s grief, bite/death not shown. Identity/state anchors: Pramadvara: Adult forest heroine with rounded cheeks, thoughtful eyes, black braid and pale plum-and-ivory cloth. Alive and restored states only; no corpse glamour. Episode state: adult partner, alive/restored state without corpse spectacle. Ruru: Young adult forest-dweller, long warm brown face, wavy tied hair, short beard, moss-and-ochre cloth and a plain staff. Grief to anger to attentive restraint. Episode state: young adult seeker, grief to indiscriminate anger to restraint. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E05-A (രുരുവും പ്രമദ്വരയും — സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും). World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E05-SH03 · proposed `S08E05-SH03-v01.png`
-
-Narrative moment: Messenger listens to Ruru; cut to restored Pramadvara seated safely.
+## S08E05-B — പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E05, shot S08E05-SH03. World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Exact moment: Messenger listens to Ruru; cut to restored Pramadvara seated safely. Identity/state anchors: Divine messenger, Ruru story: Adult non-specific envoy, calm and androgynous presentation, warm brown skin, unadorned ivory cloth and soft light. No invented deity name or European angel wings. Episode state: adult non-specific envoy in restoration scene. Ruru: Young adult forest-dweller, long warm brown face, wavy tied hair, short beard, moss-and-ochre cloth and a plain staff. Grief to anger to attentive restraint. Episode state: young adult seeker, grief to indiscriminate anger to restraint. Pramadvara: Adult forest heroine with rounded cheeks, thoughtful eyes, black braid and pale plum-and-ivory cloth. Alive and restored states only; no corpse glamour. Episode state: adult partner, alive/restored state without corpse spectacle. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E05-B (രുരുവും പ്രമദ്വരയും — പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും). World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E05-SH04 · proposed `S08E05-SH04-v01.png`
-
-Narrative moment: Ruru sees a snake on a path, staff in hand, no killings depicted.
+## S08E05-C — ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E05, shot S08E05-SH04. World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Exact moment: Ruru sees a snake on a path, staff in hand, no killings depicted. Identity/state anchors: Ruru: Young adult forest-dweller, long warm brown face, wavy tied hair, short beard, moss-and-ochre cloth and a plain staff. Grief to anger to attentive restraint. Episode state: young adult seeker, grief to indiscriminate anger to restraint. Dundubha / Sahasrapada in selected telling: Small nonvenomous brown snake with smooth scales; sage identity is an optional separate elder reference. Never reuse venomous Kaliya hood design. Exact alias to verify. Episode state: nonvenomous snake form then sage identity; distinct from Karkotaka. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E05-C (രുരുവും പ്രമദ്വരയും — ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും). World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E05-SH05 · proposed `S08E05-SH05-v01.png`
-
-Narrative moment: Snake speaks as unseen voice, Ruru kneels and sets staff aside.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E05, shot S08E05-SH05. World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Exact moment: Snake speaks as unseen voice, Ruru kneels and sets staff aside. Identity/state anchors: Ruru: Young adult forest-dweller, long warm brown face, wavy tied hair, short beard, moss-and-ochre cloth and a plain staff. Grief to anger to attentive restraint. Episode state: young adult seeker, grief to indiscriminate anger to restraint. Dundubha / Sahasrapada in selected telling: Small nonvenomous brown snake with smooth scales; sage identity is an optional separate elder reference. Never reuse venomous Kaliya hood design. Exact alias to verify. Episode state: nonvenomous snake form then sage identity; distinct from Karkotaka. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E05-SH06 · proposed `S08E05-SH06-v01.png`
-
-Narrative moment: Ruru and Pramadvara together, harmless snake leaves safely; dissolve to ritual smoke.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E05, shot S08E05-SH06. World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Exact moment: Ruru and Pramadvara together, harmless snake leaves safely; dissolve to ritual smoke. Identity/state anchors: Ruru: Young adult forest-dweller, long warm brown face, wavy tied hair, short beard, moss-and-ochre cloth and a plain staff. Grief to anger to attentive restraint. Episode state: young adult seeker, grief to indiscriminate anger to restraint. Pramadvara: Adult forest heroine with rounded cheeks, thoughtful eyes, black braid and pale plum-and-ivory cloth. Alive and restored states only; no corpse glamour. Episode state: adult partner, alive/restored state without corpse spectacle. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

@@ -1,30 +1,30 @@
-# Season 05 — ദേവീകഥകൾ
+# Season 05 — ദേവീകഥകൾ (v0.3 Deep Storytelling Multipart)
 
-**8 complete written episode packages, editorial draft v0.1.** Source checking, native Malayalam review, asset approval, audio and video production remain open.
+**8 episode IDs expanded into 28 named sub-episode parts (5360 Malayalam words, up from 691 in v0.1).** No 1-minute or 2-minute ceiling applies. Earlier short drafts are preserved in [archive/pre-detail-rewrite/seasons/season-05](../../archive/pre-detail-rewrite/seasons/season-05/README.md).
 
 [Series bible](../../planning/SERIES_BIBLE.md) · [Backlog](BACKLOG.md) · [Story bible](STORY_BIBLE.md) · [Season cast](CAST.md) · [Audio index](AUDIO_INDEX.md)
 
 ## Narrative flow
 
-Preserve the supplied eight-topic release order. Mahisha, Madhu-Kaitabha and the Shumbha-cycle topics are thematic excerpts, not a continuous timeline. E05–06 revisit earlier events of E04’s war. Sati and Parvati then shift to Shaiva sources.
+Deep v0.3 multipart anthology (8 episodes, 28 parts). Full Devi Mahatmya framing (Suratha, Samadhi & Medhas) and three-charita sweep before switching transparently to Shaiva sources: Mahisha’s full war → return to first charita (Madhu-Kaitabha) → Raktabija in context → Shumbha-Nishumbha & Narayani Stuti → Kali’s emergence (distinct from stepping-on-Shiva motif) → Chanda-Munda & Chamunda name → Sati & Daksha (Shaiva) → Parvati, Kamadeva, Rati & marriage.
 
-## Episode packages
+## Expanded episodes and parts
 
-| Episode | Topic | Main story / production choice | Script | Audio |
-| --- | --- | --- | --- | --- |
-| S05E01 | [മഹിഷാസുരമർദ്ദിനി](episodes/episode-01/README.md) | The devas’ loss leads to Devi’s manifestation and an extended confrontation with Mahisha. Establish a sovereign goddess, not a decorative helper. | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
-| S05E02 | [മധുകൈടഭന്മാർ](episodes/episode-02/README.md) | Devi’s Yogamaya/Yoganidra role is the structural centre of this Vishnu battle; distinguish the story from other cosmic origin accounts. | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
-| S05E03 | [രക്തബീജൻ](episodes/episode-03/README.md) | A reproducing adversary requires a change of strategy. Keep Kali’s intervention distinct from generic gore and from Andhaka variants. | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
-| S05E04 | [ശുംഭനും നിശുംഭനും](episodes/episode-04/README.md) | The brothers’ coercive claim meets Devi’s autonomy. End with the final battle, then explicitly signal the next episode revisits an earlier manifestation. | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
-| S05E05 | [കാളിയുടെ ജനനം](episodes/episode-05/README.md) | Focus on manifestation in Devi Mahatmya chapter 7; do not import the separate Shiva-underfoot story as the same event. | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
-| S05E06 | [ചണ്ഡനും മുണ്ഡനും](episodes/episode-06/README.md) | Resolve the two commanders’ attack and the naming of Chamunda. It is the same Kali identity under an epithet, not a newly unrelated face. | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
-| S05E07 | [സതിയും ദക്ഷയാഗവും](episodes/episode-07/README.md) | Family contempt toward Sati and Shiva leads to death and destructive retaliation. Do not glorify Sati’s self-destruction or give procedural fire detail. | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
-| S05E08 | [പാർവതിയുടെ തപസ്സ്](episodes/episode-08/README.md) | Parvati’s agency and disciplined commitment lead toward union with Shiva; avoid implying that self-neglect is a relationship prescription. | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
+| Episode | Topic | Parts | Words (v0.1 → v0.3) | Parts index | Script | Audio |
+| --- | --- | --- | --- | --- | --- | --- |
+| S05E01 | [മഹിഷാസുരമർദ്ദിനി](episodes/episode-01/README.md) | 4 (`A`–`D`) | 77 → **782** | [PARTS](episodes/episode-01/PARTS.md) | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
+| S05E02 | [മധുകൈടഭന്മാർ](episodes/episode-02/README.md) | 3 (`A`–`C`) | 90 → **571** | [PARTS](episodes/episode-02/PARTS.md) | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
+| S05E03 | [രക്തബീജൻ](episodes/episode-03/README.md) | 3 (`A`–`C`) | 83 → **586** | [PARTS](episodes/episode-03/PARTS.md) | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
+| S05E04 | [ശുംഭനും നിശുംഭനും](episodes/episode-04/README.md) | 4 (`A`–`D`) | 85 → **767** | [PARTS](episodes/episode-04/PARTS.md) | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
+| S05E05 | [കാളിയുടെ ജനനം](episodes/episode-05/README.md) | 3 (`A`–`C`) | 90 → **578** | [PARTS](episodes/episode-05/PARTS.md) | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
+| S05E06 | [ചണ്ഡനും മുണ്ഡനും](episodes/episode-06/README.md) | 3 (`A`–`C`) | 88 → **567** | [PARTS](episodes/episode-06/PARTS.md) | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
+| S05E07 | [സതിയും ദക്ഷയാഗവും](episodes/episode-07/README.md) | 4 (`A`–`D`) | 86 → **755** | [PARTS](episodes/episode-07/PARTS.md) | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
+| S05E08 | [പാർവതിയുടെ തപസ്സ്](episodes/episode-08/README.md) | 4 (`A`–`D`) | 92 → **754** | [PARTS](episodes/episode-08/PARTS.md) | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
 
 ## Character scope
 
-26 cast records including optional/context mentions; [CAST.md](CAST.md) distinguishes exact episode roles. Reuse existing CH identities across seasons; added EXP identities are separately tracked without changing the background render queue.
+26 registered CH/EXP cast records (plus additional newly foregrounded v0.3 figures listed in [CAST.md](CAST.md) pending registry review).
 
-## Release proposal
+## Release planning
 
-At three releases/week, this season occupies about 3 weeks. This is a scheduling proposal, not booked publication. Script/voice/source and media approvals must precede any launch. No exact dates selected.
+At 3 part-releases/week, these **28 parts** span roughly **10 weeks** (provisional proposal only; no dates booked). Previous v0.1 packages remain preserved under `archive/pre-detail-rewrite/`.

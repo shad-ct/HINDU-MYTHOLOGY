@@ -1,0 +1,195 @@
+{
+  "skill": "sound-effects (~/.gemini/config/skills/sound-effects)",
+  "ambience": {
+    "source": "../../../../demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.wav",
+    "segments_used_sec": [[0.0, 20.5], [49.5, 61.8]],
+    "note": "Project's own generated outdoor Kurukshetra wind and cloth flutter ambience; bow snap excluded. Dynamically shaped across acts, dropping steeply to near-stillness when Drona lays down his bow."
+  },
+  "cues": [
+    {
+      "id": "C01_opening_shock",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 0.04,
+      "align_mode": "onset",
+      "gain_db": -12.0,
+      "lowpass_hz": 1600,
+      "fade_out_sec": 2.4,
+      "desc": "Grave opening weight right under 'അശ്വത്ഥാമാവ് മരിച്ചു.'"
+    },
+    {
+      "id": "C02_sh01_reveal_pulse",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 8.28,
+      "align_mode": "onset",
+      "gain_db": -15.0,
+      "lowpass_hz": 320,
+      "desc": "Low pulse in the breath before 'അതേ പേരുള്ള ആനയായിരുന്നു.'"
+    },
+    {
+      "id": "C03_sh02_dust_sweep",
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "anchor_sec": 11.12,
+      "align_mode": "peak",
+      "trim_start": 1.2,
+      "trim_end": 3.85,
+      "gain_db": -12.5,
+      "lowpass_hz": 1550,
+      "desc": "Dusty battlefield wind sweep dissolving into SH02"
+    },
+    {
+      "id": "C04_sh02_strategy_weight",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 15.10,
+      "align_mode": "onset",
+      "gain_db": -16.5,
+      "lowpass_hz": 280,
+      "desc": "Uneasy low weight as the stratagem is raised"
+    },
+    {
+      "id": "C05_sh03_whip_sweep",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 21.20,
+      "align_mode": "peak",
+      "gain_db": -12.5,
+      "lowpass_hz": 1700,
+      "desc": "Horizontal wind-haze whip dissolve into Bhima's announcement"
+    },
+    {
+      "id": "C06_sh03_announcement_thud",
+      "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
+      "anchor_sec": 24.75,
+      "align_mode": "onset",
+      "gain_db": -13.5,
+      "lowpass_hz": 380,
+      "desc": "Heavy distant thud in breath before Bhima calls the name aloud"
+    },
+    {
+      "id": "C07_sh03_turn_riser",
+      "file": "riser/fs-685256-riser-sound-effect-short-wav.ogg",
+      "anchor_sec": 31.04,
+      "align_mode": "end",
+      "trim_start": 0.4,
+      "trim_end": 2.42,
+      "gain_db": -15.5,
+      "lowpass_hz": 1400,
+      "fade_out_sec": 0.35,
+      "desc": "Restrained dread swelling as Drona turns toward Yudhishthira"
+    },
+    {
+      "id": "C08_sh04a_silence_drop",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 31.08,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.85,
+      "gain_db": -14.5,
+      "lowpass_hz": 880,
+      "fade_out_sec": 2.4,
+      "desc": "Heavy moral stillness entering Yudhishthira's confession"
+    },
+    {
+      "id": "C09_sh04a_hesitation_riser",
+      "file": "riser/fs-464250-echo-chromatic-riser-wav.ogg",
+      "anchor_sec": 38.12,
+      "align_mode": "end",
+      "trim_start": 0.5,
+      "trim_end": 4.3,
+      "gain_db": -12.8,
+      "lowpass_hz": 1900,
+      "fade_out_sec": 0.38,
+      "desc": "Haunting chromatic dread rising to the half-truth impact cut"
+    },
+    {
+      "id": "C10_sh04b_heartbreak_hit",
+      "file": "impact/fs-347561-micheal-bay-hit.ogg",
+      "anchor_sec": 38.16,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.95,
+      "gain_db": -10.5,
+      "lowpass_hz": 1200,
+      "fade_out_sec": 2.4,
+      "desc": "Muffled devastating realization hitting Drona on sharp cut"
+    },
+    {
+      "id": "C11_sh04b_sub_hollow",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 38.18,
+      "align_mode": "peak",
+      "gain_db": -11.5,
+      "lowpass_hz": 240,
+      "fade_out_sec": 1.9,
+      "desc": "Hollow sub drop beneath heartbreak impact"
+    },
+    {
+      "id": "C12_sh05a_bow_laid_down",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 43.16,
+      "align_mode": "onset",
+      "gain_db": -14.5,
+      "lowpass_hz": 440,
+      "desc": "Quiet wooden thump as Drona sets down his bow into stillness"
+    },
+    {
+      "id": "C13_sh05b_mist_shift",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 46.92,
+      "align_mode": "peak",
+      "gain_db": -15.0,
+      "lowpass_hz": 1150,
+      "desc": "Somber cool mist sweep as Dhrishtadyumna strides forward"
+    },
+    {
+      "id": "C14_sh05b_offscreen_step",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 48.20,
+      "align_mode": "onset",
+      "gain_db": -18.5,
+      "lowpass_hz": 260,
+      "desc": "Subtle heavy approaching stride pulse"
+    },
+    {
+      "id": "C15_sh05b_funeral_thud",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 50.02,
+      "align_mode": "onset",
+      "gain_db": -14.0,
+      "lowpass_hz": 500,
+      "fade_out_sec": 2.4,
+      "desc": "Low distant funeral thud in silence pause after 'അദ്ദേഹത്തെ വധിച്ചു.'"
+    },
+    {
+      "id": "C16_sh06_epilogue_resonance",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 54.52,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.85,
+      "gain_db": -13.5,
+      "lowpass_hz": 980,
+      "fade_out_sec": 2.6,
+      "desc": "Solemn resonance emerging out of black into empty chariot"
+    },
+    {
+      "id": "C17_sh06_halftruth_pulse",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 59.16,
+      "align_mode": "onset",
+      "gain_db": -17.0,
+      "lowpass_hz": 250,
+      "desc": "Subtle chilling heartbeat before 'യഥാർത്ഥ അശ്വത്ഥാമാവ് ജീവനോടെയുണ്ടായിരുന്നു.'"
+    },
+    {
+      "id": "C18_outro_revenge_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 66.15,
+      "align_mode": "end",
+      "trim_start": 0.0,
+      "trim_end": 2.15,
+      "gain_db": -13.8,
+      "lowpass_hz": 1480,
+      "fade_out_sec": 0.90,
+      "desc": "Ominous rising teaser into Episode 6 (Ashwatthama's nocturnal vengeance)"
+    }
+  ]
+}

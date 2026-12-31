@@ -1,23 +1,32 @@
-# S07E05 — Malayalam publishing and cover draft
+# S07E05 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 മൂന്ന് അടിയിൽ മഹാബലി നൽകിയ വാക്ക്
 
-## Alternate title
+## Suggested multipart release titles
 
-വാമനനും മഹാബലിയും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E05-A**: വാമനനും മഹാബലിയും — ഭാഗം A: പ്രഹ്ലാദന്റെ പൗത്രനും അദിതിയുടെ വ്രതവും
+- **S07E05-B**: വാമനനും മഹാബലിയും — ഭാഗം B: നർമദയിലെ യാഗശാലയും മൂന്നടി അപേക്ഷയും
+- **S07E05-C**: വാമനനും മഹാബലിയും — ഭാഗം C: ത്രിവിക്രമരൂപവും വിന്ധ്യാവലിയുടെ നിലപാടും
+- **S07E05-D**: വാമനനും മഹാബലിയും — ഭാഗം D: സുതലത്തിന്റെ സമ്മാനവും കേരളത്തിന്റെ ഓണമോർമ്മയും
 
 ## Copyable description
 
 ```text
-മൂന്ന് അടി ഭൂമി മാത്രം ചോദിച്ച അതിഥി. മഹാബലി സമ്മതിച്ചു. പക്ഷേ ആ മൂന്ന് അടിയുടെ അളവ് രാജാവ് കരുതിയ ലോകത്തെക്കാൾ വലുതായിരുന്നു.
+മൂന്ന് അടിയിൽ മഹാബലി നൽകിയ വാക്ക് — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവന് സുതലത്തിലെ സ്ഥാനം ലഭിച്ചു; വിഷ്ണുവിന്റെ സംരക്ഷണവുമായി കഥ തുടർന്നു. മഹാബലിയെ സ്നേഹത്തോടെ ഓർക്കുന്ന കേരളപാരമ്പര്യത്തിന് സ്വന്തം ഭാവവും ഉണ്ട്.
+നരസിംഹത്തിന്റെ പാദങ്ങളിൽ പ്രാർത്ഥിച്ച കുഞ്ഞുപ്രഹ്ലാദന്റെ വംശം തുടർന്നത് കരുത്തിന്റെ അഹങ്കാരത്തിലല്ല; ദാനത്തിന്റെയും വാക്കിന്റെയും അസാധാരണമായ മഹിമയിലാണ്. പ്രഹ്ലാദന്റെ പുത്രനായ വിരോചനന്റെ മകനായി പിറന്ന മഹാബലി, ഗുരുവായ ശുക്രാചാര്യരുടെ വഴികാട്ടലിലൂടെയും ന്യായമായ യുദ്ധത്തിലൂടെയും ഇന്ദ്രനെ പരാജയപ്പെടുത്തി മൂന്നു ലോകങ്ങളുടെയും ഭരണം ഏറ്റെടുത്തു. എന്നാൽ വിജയത്തിനുശേഷം പ്രജകളെ അടിച്ചമർത്തുകയല്ല അദ്ദേഹം ചെയ്തത്; കള്ളവും ദാരിദ്ര്യവും വേദനയുമില്ലാത്ത, ആരുടെയും കൈ ഒഴിഞ്ഞുപോകാത്ത ഒരു സുവർണരാജ്യമാണ് മഹാബലി പടുത്തുയർത്തിയത്.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ സ്വർഗത്തിലെ ആ മാറ്റത്തിന് മറ്റൊരു മുഖവുമുണ്ടായിരുന്നു. അധികാരവും പ്രകാശവും നഷ്ടപ്പെട്ട് അലയുന്ന സ്വന്തം മക്കളെ കണ്ടു ദേവമാതാവായ അദിതി ഹൃദയം നൊന്ത് കരഞ്ഞു. കൊട്ടാരത്തിലെ നിശ്ശബ്ദമായ രാത്രികളിൽ അവളുടെ ദുഃഖം കണ്ട ഭർത്താവായ കശ്യപമഹർഷി, വിഷ്ണുവിനെ പ്രീതിപ്പെടുത്താനുള്ള പയോവ്രതമെന്ന നിഷ്ഠയുള്ള വ്രതം അവൾക്ക് ഉപദേശിച്ചുകൊടുത്തു. പന്ത്രണ്ട് ദിവസം പാൽ മാത്രം കഴിച്ച്, നിശ്ശബ്ദമായ ത്യാഗത്തോടും അഗാധമായ മാതൃസ്നേഹത്തോടുംകൂടി അദിതി ഭഗവാനെ ധ്യാനിച്ചു.
+
+ആ അമ്മയുടെ ഉള്ളുരുകിയ പ്രാർത്ഥന കേട്ടു പ്രസന്നനായ വിഷ്ണു, അവളുടെ മുന്നിൽ പ്രകാശമായി തെളിഞ്ഞുനിന്നു. ദുഃഖിക്കേണ്ട അദിതീ, ദേവന്മാരുടെ തേജസ്സ് ഞാൻ തിരികെ കൊണ്ടുവരും എന്നുറപ്പു നൽകിയ ഭഗവാൻ, ഇന്ദ്രന്റെ അനുജനായി — ഉപേന്ദ്രനായി — അവളുടെ ഉദരത്തിൽ ജനിക്കാൻ തീരുമാനിച്ചു. അങ്ങനെയാണ് തിരുവോണത്തിന്റെ ഓർമകളിൽ എന്നും തെളിയുന്ന വാമനനെന്ന ചെറിയ ബ്രഹ്മചാരിയുടെ അവതാരം ഭൂമിയിൽ പിറക്കുന്നത്.
+
+അതുകൊണ്ട് ഈ കഥ വെറുമൊരു ക്രൂരനായ അസുരനെതിരെ ഇറങ്ങിവന്ന വീരകഥയല്ല; സത്യസന്ധനായ ഒരു ദാനശീലനായ രാജാവും, മക്കളുടെ വേദന കണ്ട ഒരമ്മയും, വാക്കു പാലിക്കുന്ന ധർമവും തമ്മിലുള്ള അതിലോലമായ സംഗമമാണ്. ഇവിടെ ആരും വെറുക്കപ്പെടുന്നില്ല; ഓരോരുത്തരുടെയും കടമകൾ തമ്മിൽ ഏറ്റുമുട്ടുമ്പോൾ മനുഷ്യമനസ്സ് എങ്ങനെ വിനയത്താൽ ഉയരുന്നു എന്നാണ് നാം കാണാനിരിക്കുന്നത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-വാമനനും മഹാബലിയും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+വാമനനും മഹാബലിയും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **മൂന്ന് അടിയുടെ അർത്ഥം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Bali pours water to grant a small visitor’s request, huge cosmic footprint hinted in sky; king retains dignity. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E05 (വാമനനും മഹാബലിയും). Bali pours water to grant a small visitor’s request, huge cosmic footprint hinted in sky; king retains dignity. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-05/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-05/PUBLISHING.md).

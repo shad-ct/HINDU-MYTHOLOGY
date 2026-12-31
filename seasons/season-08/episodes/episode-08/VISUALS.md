@@ -1,65 +1,31 @@
-# S08E08 — original episode image specifications
+# S08E08 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm.
 
-## S08E08-SH01 · proposed `S08E08-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/VISUALS.md).
 
-Narrative moment: Kannappa at a small Shiva linga with water and flowers, both eyes intact.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E08, shot S08E08-SH01. World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Exact moment: Kannappa at a small Shiva linga with water and flowers, both eyes intact. Identity/state anchors: Kannappa Nayanar: Adult hunter devotee, strong warm brown face, tied coarse curls, practical brown-green forest cloth, water vessel and simple flowers. Both eyes intact in every planned image. Episode state: adult hunter/devotee, practical forest clothing, dignity and warmth. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E08-SH02 · proposed `S08E08-SH02-v01.png`
-
-Narrative moment: Hunter arranges simple offerings, clothing practical, no parody of ritual.
+## S08E08-A — വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E08, shot S08E08-SH02. World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Exact moment: Hunter arranges simple offerings, clothing practical, no parody of ritual. Identity/state anchors: Kannappa Nayanar: Adult hunter devotee, strong warm brown face, tied coarse curls, practical brown-green forest cloth, water vessel and simple flowers. Both eyes intact in every planned image. Episode state: adult hunter/devotee, practical forest clothing, dignity and warmth. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E08-A (കണ്ണപ്പനായനാർ — വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും). World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E08-SH03 · proposed `S08E08-SH03-v01.png`
-
-Narrative moment: Priest observes from doorway, puzzled rather than cruel, Kannappa attentive to shrine.
+## S08E08-B — ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E08, shot S08E08-SH03. World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Exact moment: Priest observes from doorway, puzzled rather than cruel, Kannappa attentive to shrine. Identity/state anchors: Priest in Kannappa tradition: Adult temple priest, calm long face, tied dark hair, simple ivory dhoti and modest ritual marks. Puzzlement to respect, never a sneering institutional villain. Episode state: adult priest witness, puzzled to respectful; not a villain. Kannappa Nayanar: Adult hunter devotee, strong warm brown face, tied coarse curls, practical brown-green forest cloth, water vessel and simple flowers. Both eyes intact in every planned image. Episode state: adult hunter/devotee, practical forest clothing, dignity and warmth. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E08-B (കണ്ണപ്പനായനാർ — ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും). World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E08-SH04 · proposed `S08E08-SH04-v01.png`
-
-Narrative moment: Kannappa’s concerned face with both eyes intact; cut to lamp before any injury.
+## S08E08-C — പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E08, shot S08E08-SH04. World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Exact moment: Kannappa’s concerned face with both eyes intact; cut to lamp before any injury. Identity/state anchors: Kannappa Nayanar: Adult hunter devotee, strong warm brown face, tied coarse curls, practical brown-green forest cloth, water vessel and simple flowers. Both eyes intact in every planned image. Episode state: adult hunter/devotee, practical forest clothing, dignity and warmth. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E08-C (കണ്ണപ്പനായനാർ — പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും). World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E08-SH05 · proposed `S08E08-SH05-v01.png`
-
-Narrative moment: Shiva’s protective presence beside unharmed Kannappa, priest watches with respect.
+## S08E08-D — എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E08, shot S08E08-SH05. World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Exact moment: Shiva’s protective presence beside unharmed Kannappa, priest watches with respect. Identity/state anchors: Shiva: Ageless mature ascetic deity; brown skin under subtle pale ash, angular face, compassionate dark eyes, vertical third eye, long matted hair with crescent. Muted ochre animal-pattern wrap, rudraksha beads, serpent, separate trident and damaru. Calm immense presence. Neelakantha blue throat and hunter disguise are separate states, never full neon-blue skin by default. Hunter variant: Variant of Shiva, not a separate identity. Adult forest hunter with the same underlying face, natural brown skin, tied dark hair, practical ochre-brown woven cloth and bow. No crescent, trident or glowing third eye in concealed state. Respectful regional research before specific community adornments; never a primitive caricature. Episode state: linga presence then protective manifestation. Kannappa Nayanar: Adult hunter devotee, strong warm brown face, tied coarse curls, practical brown-green forest cloth, water vessel and simple flowers. Both eyes intact in every planned image. Episode state: adult hunter/devotee, practical forest clothing, dignity and warmth. Priest in Kannappa tradition: Adult temple priest, calm long face, tied dark hair, simple ivory dhoti and modest ritual marks. Puzzlement to respect, never a sneering institutional villain. Episode state: adult priest witness, puzzled to respectful; not a villain. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E08-D (കണ്ണപ്പനായനാർ — എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും). World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E08-SH06 · proposed `S08E08-SH06-v01.png`
-
-Narrative moment: Quiet shrine lamp, no crowded all-character montage; hold a peaceful final frame.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E08, shot S08E08-SH06. World: Tamil forest shrine and recurring visits, contrasting ritual habit with the hunter’s care; final divine intervention shown in light, not bodily harm. Exact moment: Quiet shrine lamp, no crowded all-character montage; hold a peaceful final frame. Identity/state anchors: Kannappa Nayanar: Adult hunter devotee, strong warm brown face, tied coarse curls, practical brown-green forest cloth, water vessel and simple flowers. Both eyes intact in every planned image. Episode state: adult hunter/devotee, practical forest clothing, dignity and warmth. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

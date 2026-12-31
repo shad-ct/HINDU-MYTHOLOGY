@@ -1,0 +1,22 @@
+S01E04 Enhanced Sound Credits & Licence Log
+============================================
+Narration: User-supplied Malayalam recording (preserved unmodified).
+Outdoor Wind Bed: Project's own S01E03 Sound-generated wind/cloth stem (segments 0.0-20.5s and 49.5-61.8s; bow snap excluded).
+
+Bundled CC0 SFX used (via sound-effects skill; CC0 requires no credit, kept for provenance):
+- [impact/fs-222517-dramatic-hit.ogg] qubodup via Freesound (CC0; credit optional) https://freesound.org/people/qubodup/sounds/222517/
+- [whoosh/fs-264777-swoosh.ogg] Shinplaster via Freesound (CC0; credit optional) https://freesound.org/people/Shinplaster/sounds/264777/
+- [impact/kenney-sci-lowfrequency-explosion-000.ogg] Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/sci-fi-sounds
+- [impact/kenney-impact-impactsoft-heavy-000.ogg] Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [impact/kenney-impact-impactsoft-heavy-001.ogg] Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [whoosh/fs-169867-swoosh.ogg] Halgrimm via Freesound (CC0; credit optional) https://freesound.org/people/Halgrimm/sounds/169867/
+- [transition/fs-683096-woosh.ogg] florianreichelt via Freesound (CC0; credit optional) https://freesound.org/people/florianreichelt/sounds/683096/
+- [impact/kenney-impact-impactpunch-heavy-000.ogg] Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [kit/whoosh.ogg] "Whoosh" by qubodup (https://freesound.org/people/qubodup/sounds/60013/), CC0 https://freesound.org/people/qubodup/sounds/60013/
+- [riser/fs-464250-echo-chromatic-riser-wav.ogg] DylanTheFish via Freesound (CC0; credit optional) https://freesound.org/people/DylanTheFish/sounds/464250/
+- [whoosh/fs-127197-fast-simple-chop-5-aif.ogg] dave.des via Freesound (CC0; credit optional) https://freesound.org/people/dave.des/sounds/127197/
+- [transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg] Sadiquecat via Freesound (CC0; credit optional) https://freesound.org/people/Sadiquecat/sounds/816262/
+- [kit/riser.ogg] "Cinematic Riser #3 subtle" by BeaconStudio (https://freesound.org/people/BeaconStudio/sounds/859482/), CC0 https://freesound.org/people/BeaconStudio/sounds/859482/
+- [impact/fs-347561-micheal-bay-hit.ogg] Kinoton via Freesound (CC0; credit optional) https://freesound.org/people/Kinoton/sounds/347561/
+- [impact/fs-177242-cinematic-impact.ogg] deleted_user_3277771 via Freesound (CC0; credit optional) https://freesound.org/people/deleted_user_3277771/sounds/177242/
+- [impact/kenney-sci-lowfrequency-explosion-001.ogg] Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/sci-fi-sounds

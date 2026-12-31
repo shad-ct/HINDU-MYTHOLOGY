@@ -1,18 +1,16 @@
-# S05E02 — six-scene shot board
+# S05E02 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 52s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~294s (4.9 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E02-SH01 | 0–8s | Close / 65mm equivalent | CH-074, EXP-004, EXP-005, CH-061 | Brahma on lotus above cosmic water, Madhu and Kaitabha distant, Vishnu resting beyond. |
-| S05E02-SH02 | 8–16s | Wide / 28mm equivalent | EXP-003, CH-061 | Mahadevi as soft departing radiance above Vishnu, no literal sleeping person shaking. |
-| S05E02-SH03 | 16–25s | Medium / 40mm equivalent | CH-061, EXP-004, EXP-005 | Vishnu faces two distinct warriors over mythic ocean, weapons separated. |
-| S05E02-SH04 | 25–34s | Medium close / 50mm equivalent | CH-061, EXP-004, EXP-005 | Two warriors hesitate as Vishnu remains calm; no invented direct Sanskrit quote. |
-| S05E02-SH05 | 34–43s | Close reaction / 65mm equivalent | CH-061, CH-074, EXP-003 | Ocean settles around Brahma’s lotus; Vishnu upright, weapons lowered. |
-| S05E02-SH06 | 43–52s | Closing wide / 35mm equivalent | EXP-003 | Cosmic water becomes a dark battlefield droplet motif, no blood close-up. |
+| S05E02-A | 0–99s (est.) | 192w | പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E02-B | 99–196s (est.) | 188w | അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E02-C | 196–294s (est.) | 191w | ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-02/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-02/SHOT_LIST.md).

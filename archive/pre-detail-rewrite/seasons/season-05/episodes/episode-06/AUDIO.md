@@ -1,0 +1,54 @@
+# S05E06 — AI Studio audio copy sheet
+
+**Written audio plan only. No audio generated or auditioned.** Section 2 is the primary copy-ready Malayalam script with inline English <expression> tags. Tags are performance instructions, not spoken words. [Plain tagged copy](AUDIO_TAGGED.txt) · [Project format standard](../../../../planning/AUDIO_EXPRESSION_STANDARD.md). AUDIO_CLEAN.md is the untagged companion; tag handling depends on the selected voice tool.
+
+## 1. Copy into the voice direction/instruction field
+
+```text
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+```
+
+## 2. Complete Malayalam narration with expression cues
+
+```text
+<thoughtful> ചാമുണ്ഡ എന്ന പേരിൽ രണ്ടു അസുരന്മാരുടെ ഓർമ്മയുണ്ട്: ചണ്ഡനും മുണ്ഡനും. <pause> അവരെ നേരിട്ട കാളിക്ക് ലഭിച്ച നാമമാണ് ദേവീമാഹാത്മ്യം ഇവിടെ വിവരിക്കുന്നത്.
+
+<thoughtful> ദേവിയെ പിടിച്ചുകൊണ്ടുവരാനുള്ള ഉദ്ദേശ്യത്തോടെ അവർ ആക്രമിച്ചു. <pause> സൈന്യത്തിന്റെ വലുപ്പം വിജയമുറപ്പാക്കുമെന്ന് കരുതി. <pause> പക്ഷേ മുന്നിൽ നിന്നത് കാളിയുടെ ഉഗ്രശക്തിയായിരുന്നു.
+
+<firm> ചണ്ഡൻ ചെറുത്തു. <pause> മുണ്ഡനും പോരാട്ടത്തിൽ ഇറങ്ങി. <pause> ഇരുവരുടെയും ആക്രമണം കാളി മറികടന്നു. <pause> അധികാരത്തിന്റെ കല്പനയ്ക്ക് മുന്നിൽ ദേവി കീഴടങ്ങിയില്ല.
+
+<thoughtful> ഒടുവിൽ രണ്ടു സേനാനായകരും വധിക്കപ്പെട്ടു. <pause> അവർ കൊണ്ടുവന്ന ഭീഷണി അവസാനിച്ചു. <pause> ആ യുദ്ധഫലം കാളി അംബികയെ അറിയിച്ചു എന്നാണ് കഥ.
+
+<reverent> ചണ്ഡനെയും മുണ്ഡനെയും വീഴ്ത്തിയതിനാൽ ചാമുണ്ഡ എന്ന പേര് ലഭിച്ചു. <pause> ചാമുണ്ഡ എന്നത് പുതിയൊരു ബന്ധമില്ലാത്ത ദേവിയല്ല; ഇവിടെ ഇതേ കാളീരൂപത്തിന് ലഭിച്ച വിശേഷണമാണ്.
+
+<thoughtful> യുദ്ധകഥയിലെ ഈ അധ്യായം അവസാനിക്കുന്നു. <pause> അടുത്തത് മറ്റൊരു ശൈവപാരമ്പര്യത്തിലേക്ക്: സതിയും ദക്ഷയാഗവും, അപമാനം വിതച്ച ദുരന്തവും.
+
+```
+
+## 3. Clean copy and segment workflow
+
+[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+
+## Pronunciation audition list
+
+- കാളി / ചാമുണ്ഡ — Kali / Chamunda; test the name in the actual sentence, not in isolation.
+- ദുർഗ്ഗ / ചണ്ഡിക — Durga / Chandika / Ambika; test the name in the actual sentence, not in isolation.
+- ചണ്ഡൻ — Chanda; test the name in the actual sentence, not in isolation.
+- മുണ്ഡൻ — Munda; test the name in the actual sentence, not in isolation.
+
+## Scene sound and delivery plan
+
+| Shot | Narration delivery | Planned ambience/effects |
+| --- | --- | --- |
+| S05E06-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S05E06-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S05E06-SH03 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S05E06-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S05E06-SH05 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S05E06-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+
+## Mix and validation
+
+Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+
+Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.

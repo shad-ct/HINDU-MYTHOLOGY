@@ -1,61 +1,50 @@
-# S02E07 — story, world and continuity
+# S02E07 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-07/STORY.md)
 
 Select Shiva Purana’s repentance and gana-status ending. Do not merge in an unverified blood-replication choreography or portray blindness as evil.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Shiva Purana, Rudra-samhita, Yuddha-khanda, Andhaka cycle; chapter 49 inspected for repentance and gana outcome; preceding battle passages still to check.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 A rocky Shaiva battlefield outside a sacred mountain abode; conflict narrows from an army’s ambition to an individual’s acknowledgment of wrongdoing.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S02E07-A — ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും
 
-### 1. S02E07-SH01
+അന്ധകനെക്കുറിച്ച് പുരാണങ്ങളിൽ പല വിവരണങ്ങളുണ്ടെങ്കിലും, ശിവപുരാണത്തിലെ ഈ കഥാശാഖ തുടങ്ങുന്നത് കൈലാസത്തിലെ ഒരു പ്രശാന്തമായ സായാഹ്നത്തിലാണ്. മഞ്ഞിൽ സൂര്യകിരണങ്ങൾ സ്വർണം വിരിക്കുന്ന ആ സമയത്ത്, ധ്യാനത്തിൽ ഇരുന്ന ശിവന്റെ പിന്നിലൂടെ മെല്ലെ നടന്നുവന്ന പാർവതി, സ്നേഹവും കുസൃതിയും കലർത്തി തന്റെ മൃദുവായ കൈപ്പത്തികൾകൊണ്ട് അദ്ദേഹത്തിന്റെ കണ്ണുകൾ പൊത്തിപ്പിടിച്ചു. ഒരൊറ്റ നിമിഷം കൊണ്ട് സൂര്യനും ചന്ദ്രനും നക്ഷത്രങ്ങളും അണഞ്ഞുപോയി; പ്രപഞ്ചമാകെ ശ്വാസം മുട്ടിക്കുന്ന കടുത്ത ഇരുട്ടിൽ മുങ്ങിപ്പോയി. ആ അഗാധമായ അന്ധകാരത്തിൽനിന്ന് ഒരു വിചിത്രമായ ശിശു ഉടലെടുത്തു — അന്ധകൻ!
 
-ശിവനെ നേരിട്ട അസുരന്റെ കഥ എല്ലായ്പ്പോഴും മരണത്തിൽ അവസാനിക്കണമെന്നില്ല. ശിവപുരാണത്തിലെ അന്ധകന്റെ കഥയിൽ പശ്ചാത്താപത്തിനും ഒരു സ്ഥാനമുണ്ട്.
+അക്കാലത്ത് സന്താനമില്ലാതെ ആഴത്തിൽ ദുഃഖിച്ചിരുന്ന അസുരരാജാവായ ഹിരണ്യാക്ഷൻ, കഠിനമായ തപസ്സുചെയ്ത് ശിവനോട് ഒരു മകനെ അപേക്ഷിച്ചപ്പോൾ, ഭഗവാൻ ഈ അന്ധനായ കുഞ്ഞിനെ അദ്ദേഹത്തിന്റെ കരങ്ങളിലേക്ക് നൽകി. രാജകൊട്ടാരത്തിലെ തണുത്ത കൽത്തൂണുകൾക്കിടയിൽ വളർന്ന അന്ധകന് വലിയ ബുദ്ധിശക്തിയും മനസ്സിൽ തീക്ഷ്ണമായ അഭിമാനവും ഉണ്ടായിരുന്നു; പക്ഷേ കൊട്ടാരത്തിലെ മറ്റു കുട്ടികളുടെയും മുതിർന്നവരുടെയും പരിഹാസവും അവഗണനയും അവന്റെ മനസ്സിനെ പലപ്പോഴും ആഴത്തിൽ മുറിവേൽപ്പിച്ചു.
 
-Staging: Andhaka kneels with weapon lowered; Shiva stands beyond, Parvati visible at equal dignity.
+ഇവിടെ വളരെ വ്യക്തമായി മനസ്സിലാക്കേണ്ട ഒരു സത്യമുണ്ട്: ജന്മത്തിലെ അന്ധതയായിരുന്നില്ല അവന്റെ പിൽക്കാലതെറ്റുകൾക്ക് കാരണം. തന്നെ ചെറുതായി കാണുന്ന ലോകത്തിനു മുന്നിൽ അമിതമായ ശക്തിയും അംഗീകാരവും പിടിച്ചെടുക്കണമെന്ന അടങ്ങാത്ത വാശിയായിരുന്നു ഉള്ളിൽ വളർന്നത്. ഒടുവിൽ കൊട്ടാരം വിട്ട് ഘോരവനത്തിൽ പോയി കഠിനമായ തപസ്സിലൂടെ അവൻ ബ്രഹ്മാവിൽനിന്ന് കാഴ്ചശക്തിയും തോൽപ്പിക്കാനാവാത്ത വലിയ വരവും നേടിയെടുത്തു; ആ ശക്തി അവനെ അഹങ്കാരിയായ ഒരു അസുരരാജാവാക്കി ഉയർത്തി.
 
-### 2. S02E07-SH02
+### S02E07-B — അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും
 
-ലഭിച്ച ശക്തിയും വരങ്ങളും അന്ധകനെ അതിരില്ലാത്ത ആഗ്രഹങ്ങളിലേക്കു നയിച്ചു. മറ്റുള്ളവരുടെ സ്വാതന്ത്ര്യം മാനിക്കാതെ പാർവതിയെയും സ്വന്തമാക്കാമെന്ന് അവൻ കരുതി.
+സിംഹാസനത്തിലേറിയ അന്ധകൻ ദേവന്മാരെയും ദിക്കുകളെയും കീഴടക്കി വലിയ വിജയങ്ങൾ നേടി. കൊട്ടാരത്തിൽ രാത്രിയും പകലും വിജയപ്പെരുമ്പറകൾ മുഴങ്ങി; സ്തുതിപാഠകർ അവനെ പ്രശംസിച്ചുകൊണ്ട് ചുറ്റും നിന്നു. പക്ഷേ പുറത്തേക്കു കാഴ്ച ലഭിച്ചപ്പോഴേക്കും അവന്റെ മനസ്സിന്റെ ഉള്ളിലെ വെളിച്ചം പൂർണമായും അണഞ്ഞുപോയിരുന്നു! ഒരിക്കൽ ദൂതന്മാരിൽനിന്ന് കൈലാസത്തിലുള്ള പാർവതിയുടെ അതുല്യമായ തേജസ്സിനെക്കുറിച്ച് കേട്ടപ്പോൾ, അന്ധകന്റെ ഉള്ളിൽ അനുചിതമായ ഒരു മോഹം ഉണർന്നു. ആ വലിയ വിരോധാഭാസം അവൻ ഒട്ടും അറിഞ്ഞില്ല: താൻ സ്വന്തമാക്കാൻ ആഗ്രഹിക്കുന്നത് തന്റെ ജന്മത്തിന് തന്നെ കാരണമായ ആ മാതൃശക്തിയെയാണ് എന്ന സത്യം അവനിൽനിന്ന് പൂർണമായും മറഞ്ഞുകിടക്കുകയായിരുന്നു.
 
-Staging: Andhaka commands distant troops toward sacred mountain; Parvati remains composed, never framed as an object.
+പാർവതി ആരുടെയും വിജയസമ്മാനമോ പിടിച്ചെടുക്കാവുന്ന വസ്തുവോ അല്ല. മറ്റൊരാളുടെ സ്വാതന്ത്ര്യത്തെ അംഗീകരിക്കാൻ വിസമ്മതിച്ച അന്ധകന്റെ തീരുമാനത്തിനെതിരെ, ശുക്രാചാര്യരുടെ സാന്നിധ്യത്തിലും ഉപദേശത്തിലും പോലും ഉയർന്ന മുന്നറിയിപ്പുകൾ നിഷ്ഫലമായി. അധികാരം കയ്യിലുണ്ടെങ്കിൽ എല്ലാം നേടാമെന്ന ആ ധിക്കാരം വലിയൊരു യുദ്ധത്തിന് തിരികൊളുത്തി.
 
-### 3. S02E07-SH03
+കൈലാസത്തിന്റെ താഴ്വരയിൽ ശിവന്റെ ഗണങ്ങളും അന്ധകന്റെ അസുരസേനയും നേർക്കുനേർ ഏറ്റുമുട്ടി. ആയുധങ്ങളുടെ കിലുക്കവും പൊടിപടലങ്ങളും ആകാശം നിറച്ചു; ദീർഘമായ ആ പോരാട്ടം കാലങ്ങളോളം നീണ്ടുനിന്നു. ഈ ശിവപുരാണശാഖയിലെ ആ യുദ്ധത്തിന്റെ കാതൽ അദ്ഭുതങ്ങളല്ല, വലിയൊരു അജ്ഞതയുടെ തകർച്ചയാണ്: വരത്തെ അജയ്യതയായി തെറ്റിദ്ധരിച്ച ഒരു രാജാവ്, സ്വന്തം അന്ധതയ്ക്കും ധിക്കാരത്തിനും നേരെ തന്നെ നടന്നുനീങ്ങുകയായിരുന്നു. ഒടുവിൽ ശിവൻ തന്നെ ശാന്തനും ഉറച്ചവനുമായി ആ മകന്റെ വഴിമുടക്കാൻ മുന്നോട്ടുവന്നു.
 
-അതോടെ ശിവനുമായി യുദ്ധമായി. ആയുധബലംകൊണ്ട് എല്ലാം നേടാമെന്ന വിശ്വാസം അന്ധകനെ കൂടുതൽ വലിയ ഏറ്റുമുട്ടലിലേക്കാണ് കൊണ്ടുപോയത്.
+### S02E07-C — തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും
 
-Staging: Shiva and Andhaka face across a rocky battlefield; one trident, weapons held at distance.
+പൊടിപടലങ്ങൾക്കിടയിൽ ശിവന്റെ ശാന്തമായ കരുത്തിന് മുന്നിൽ അന്ധകന്റെ സൈന്യവും ആയുധബലവും ഒടുവിൽ തകർന്നുവീണു. ആയുധം താഴെ വീണ ആ പരാജയനിമിഷത്തിൽ, കടുത്ത രക്തച്ചൊരിച്ചിൽ ദൃശ്യങ്ങളല്ല, അഹങ്കാരത്തിന്റെ ഒരു കോട്ടയുടെ തകർച്ചയാണ് ഇവിടെ പ്രധാനം. തളർന്നുകിടന്ന ആ നിമിഷത്തിൽ, അനേകകാലമായി അവന്റെ ബുദ്ധിയെ മൂടിയിരുന്ന ഇരുട്ടിന്റെ മൂടൽമഞ്ഞ് മെല്ലെ നീങ്ങിപ്പോയി. മുകളിൽ ശാന്തമായും നേർത്ത വേദനയോടെയും നോക്കുന്ന ശിവനെയും, അരികിൽ ഒരൽപ്പവും ഉലയാത്ത മഹത്വത്തോടെ നിൽക്കുന്ന പാർവതിയെയും കണ്ടപ്പോൾ അന്ധകന് തന്റെ തെറ്റിന്റെ ആഴം ബോധ്യപ്പെട്ടു. താൻ ആരെയാണ് നേരിട്ടതെന്നും, എന്തായിരുന്നു തന്റെ ധിക്കാരമെന്നും അവന്റെ മനസ്സ് തിളക്കത്തോടെ തിരിച്ചറിഞ്ഞു.
 
-### 4. S02E07-SH04
+കേവലം ജീവൻ രക്ഷിക്കാൻ പറഞ്ഞ വെറും വാചകങ്ങളായിരുന്നില്ല അവന്റെ പ്രാർത്ഥന. ഉള്ളിൽനിന്നുയർന്ന അഗാധമായ പശ്ചാത്താപത്തോടെ, ആ പഴയ തെറ്റായ മോഹം പൂർണമായും ഉപേക്ഷിച്ച് അവൻ ശിവപാർവതിമാരുടെ മുന്നിൽ സാഷ്ടാംഗം നമസ്കരിച്ചു; കണ്ണീരോടെ തന്റെ അറിവില്ലായ്മയ്ക്ക് മാപ്പിരന്നു. ആ യഥാർഥമായ മനസ്സുമാറ്റം കണ്ട് ശിവൻ അവനെ ക്ഷമിച്ച് തന്റെ വിശ്വസ്തരായ ഗണങ്ങളുടെ ഇടയിൽ സ്ഥാനം നൽകി.
 
-പക്ഷേ ശിവന്റെ മുന്നിൽ ആ ബലം നിലനിന്നില്ല. പരാജയത്തിനിടയിൽ അന്ധകൻ തന്റെ തെറ്റിനെ തിരിച്ചറിയുന്ന വഴിയിലേക്കു തിരിഞ്ഞു എന്നാണ് ഈ പതിപ്പ് പറയുന്നത്.
+എന്നാൽ ഇവിടെയൊരു വലിയ മൂല്യമുണ്ട്: പാർവതിയെ സ്വന്തമാക്കണമെന്ന ആഗ്രഹം അംഗീകരിച്ചിട്ടല്ല ആ ക്ഷമ ലഭിച്ചത്; ആ തെറ്റ് പൂർണമായും കൈവിട്ടതിനു ശേഷമാണ്. അതൊരു സമ്മാനമല്ല, മാറിയ ഒരു ഹൃദയത്തിന് ലഭിച്ച പുതിയ ജീവിതമായിരുന്നു. അന്ധകൻ തോറ്റപ്പോൾ കീഴടങ്ങിയത് അവന്റെ ശരീരം മാത്രമല്ല, അഹങ്കാരവുമായിരുന്നു. ഇനി, രണ്ടാം സീസണിന്റെ അവസാനകഥയിലേക്ക് — ശിവന്റെ സ്വന്തം അഗ്നിയിൽനിന്ന് ജനിച്ച ജലന്ധരനും, യുദ്ധത്തിനിടയിൽ വിശ്വാസം തകർന്ന വൃന്ദയുടെ കണ്ണീരുമാണ് അവിടെ നമുക്ക് കേൾക്കാനുള്ളത്.
 
-Staging: Andhaka disarmed amid settling dust; camera holds his expression, no impalement.
-
-### 5. S02E07-SH05
-
-അവൻ ശിവനെ സ്തുതിച്ച് അഭയം തേടി. പശ്ചാത്താപം സ്വീകരിച്ച ശിവൻ അവന് ഗണങ്ങളിൽ സ്ഥാനം നൽകി. മാറ്റത്തിന് അവസരം ലഭിച്ചു; ചെയ്ത തെറ്റ് അതുകൊണ്ട് ശരിയായില്ല.
-
-Staging: Andhaka offers empty hands; Shiva receives him, Parvati watches without forced smile.
-
-### 6. S02E07-SH06
-
-ഈ കഥയിൽ അവസാനം കീഴടങ്ങിയത് ശരീരം മാത്രമല്ല, അഹങ്കാരവുമാണ്. അടുത്തത്, ജലന്ധരന്റെ യുദ്ധത്തിനിടയിൽ വൃന്ദ നേരിട്ട വഞ്ചനയുടെ ദുഃഖം.
-
-Staging: Lowered weapon on stone, three figures separated respectfully; fade toward an ocean horizon.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 Do not conflate him with Raktabija. Blood-multiplication mechanism and attendant goddesses omitted until a version is verified. Repentance does not excuse his attempted coercion.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 89 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-07/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-07/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 430 words** (4.83×), removing the earlier <1-min / <2-min ceiling.

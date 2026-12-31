@@ -1,18 +1,17 @@
-# S05E04 — six-scene shot board
+# S05E04 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 50s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~393s (6.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E04-SH01 | 0–8s | Close / 65mm equivalent | EXP-001 | Durga stands alone in clear light, opposing banners distant. |
-| S05E04-SH02 | 8–17s | Wide / 28mm equivalent | EXP-008, EXP-009 | Two distinct brothers in court receive reports; no voyeuristic goddess portrait. |
-| S05E04-SH03 | 17–25s | Medium / 40mm equivalent | EXP-001, EXP-008, EXP-009 | Durga faces an advancing army across open ground; no romantic standoff. |
-| S05E04-SH04 | 25–34s | Medium close / 50mm equivalent | EXP-001, EXP-008, EXP-009, EXP-006 | Distinct goddess radiances converge around Durga, Shumbha watches; no face melting. |
-| S05E04-SH05 | 34–42s | Close reaction / 65mm equivalent | EXP-001, EXP-008, CH-062 | Shumbha’s banner falls; Durga remains upright, devas at respectful distance. |
-| S05E04-SH06 | 42–50s | Closing wide / 35mm equivalent | EXP-001 | Hold Durga’s face; transition to earlier battle with an editorial earlier-event card. |
+| S05E04-A | 0–100s (est.) | 196w | വിവാഹനിർദേശവും ദേവിയുടെ ഉറച്ച പ്രതിജ്ഞയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E04-B | 100–201s (est.) | 196w | നിശുംഭന്റെ അന്ത്യവും ഹൃദയത്തിൽനിന്നുയർന്ന യോദ്ധാവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E04-C | 201–295s (est.) | 182w | ഇവയെല്ലാം എന്റെ രൂപങ്ങൾ തന്നെ | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E04-D | 295–393s (est.) | 193w | നാരായണീസ്തുതിയും രണ്ടു വ്യത്യസ്ത വരങ്ങളും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-04/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-04/SHOT_LIST.md).

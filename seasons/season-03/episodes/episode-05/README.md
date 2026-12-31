@@ -1,10 +1,10 @@
-# S03E05 — ഉദ്ധവനും ഗോപികമാരും
+# S03E05 — ഉദ്ധവനും ഗോപികമാരും (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
+**Status: v0.3 deep storytelling draft (3 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
-[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md)
+[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/README.md)
 
-[STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
+[PARTS](PARTS.md) · [STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
 
 ## Episode purpose
 
@@ -12,18 +12,28 @@ The messenger discovers the depth of the community’s devotion. Do not claim hi
 
 World: Vrindavan after Krishna’s departure; familiar empty lanes and grove, one dusk conversation circle, morning departure. Krishna appears only in a separate Mathura message scene.
 
-Proposed video title: **ഉദ്ധവന്റെ സന്ദേശം തീർക്കാത്ത വിരഹം**
+Proposed base title: **ഉദ്ധവന്റെ സന്ദേശം തീർക്കാത്ത വിരഹം** (multipart release titles in [PUBLISHING.md](PUBLISHING.md))
 
-Six authored scenes; 90 whitespace-separated Malayalam words; planning board 52 seconds at a provisional 120 words/minute plus pauses. This is not a measured audio runtime. The original 45–55 second aim is retained where practical; use up to 119 seconds when needed, or edit after listening.
+## v0.3 deep storytelling summary
 
-## Story and production status
+- Preserved episode ID: `S03E05` (linked to the original roadmap and character registry)
+- Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
+- Spoken Malayalam words: **475 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/README.md), 5.28×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **205–278s total** (3.4–4.6 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
-The complete voice-over is in SCRIPT.md; AI Studio copy blocks are in AUDIO.md and AUDIO_CLEAN.md. CAST.md distinguishes on-screen shot assignments from optional/context roles. No thumbnail, episode image, animation, narration or music is asserted to exist.
+## Parts overview
 
-## Immediate research issue
+| Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
+| --- | --- | --- | --- | --- |
+| S03E05-A | [സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും](parts/part-a.md) | 170 | 73–99s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S03E05-B | [ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം](parts/part-b.md) | 155 | 67–91s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S03E05-C | [ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക്](parts/part-c.md) | 150 | 65–88s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+
+## Immediate research / tradition issue
 
 Radha is not added by name to this Bhagavata-based script. No claim that devotional longing is a psychiatric diagnosis. Original Malayalam paraphrases are clearly adaptation, not sacred quotations.
 
 ## Next action
 
-Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.

@@ -1,21 +1,23 @@
-# Season 04 — Malayalam audio copy index
+# Season 04 — Malayalam audio copy index (v0.3 deep storytelling multipart)
 
-| Episode | Expressive script and direction | Narration only |
-| --- | --- | --- |
-| S04E01: അഹല്യ | [AUDIO](episodes/episode-01/AUDIO.md) | [CLEAN](episodes/episode-01/AUDIO_CLEAN.md) |
-| S04E02: ശിവധനുസ്സും സീതാസ്വയംവരവും | [AUDIO](episodes/episode-02/AUDIO.md) | [CLEAN](episodes/episode-02/AUDIO_CLEAN.md) |
-| S04E03: കൈകേയിയുടെ രണ്ട് വരങ്ങൾ | [AUDIO](episodes/episode-03/AUDIO.md) | [CLEAN](episodes/episode-03/AUDIO_CLEAN.md) |
-| S04E04: ഭരതന്റെ ത്യാഗം | [AUDIO](episodes/episode-04/AUDIO.md) | [CLEAN](episodes/episode-04/AUDIO_CLEAN.md) |
-| S04E05: ജടായുവിന്റെ പോരാട്ടം | [AUDIO](episodes/episode-05/AUDIO.md) | [CLEAN](episodes/episode-05/AUDIO_CLEAN.md) |
-| S04E06: ശബരിയുടെ കാത്തിരിപ്പ് | [AUDIO](episodes/episode-06/AUDIO.md) | [CLEAN](episodes/episode-06/AUDIO_CLEAN.md) |
-| S04E07: ഹനുമാനും രാമനും | [AUDIO](episodes/episode-07/AUDIO.md) | [CLEAN](episodes/episode-07/AUDIO_CLEAN.md) |
-| S04E08: വാലിവധം | [AUDIO](episodes/episode-08/AUDIO.md) | [CLEAN](episodes/episode-08/AUDIO_CLEAN.md) |
-| S04E09: ഹനുമാന്റെ ലങ്കായാത്ര | [AUDIO](episodes/episode-09/AUDIO.md) | [CLEAN](episodes/episode-09/AUDIO_CLEAN.md) |
-| S04E10: അശോകവനത്തിലെ സീത | [AUDIO](episodes/episode-10/AUDIO.md) | [CLEAN](episodes/episode-10/AUDIO_CLEAN.md) |
-| S04E11: ലങ്കാദഹനം | [AUDIO](episodes/episode-11/AUDIO.md) | [CLEAN](episodes/episode-11/AUDIO_CLEAN.md) |
-| S04E12: വിഭീഷണന്റെ ശരണാഗതി | [AUDIO](episodes/episode-12/AUDIO.md) | [CLEAN](episodes/episode-12/AUDIO_CLEAN.md) |
-| S04E13: രാമസേതു | [AUDIO](episodes/episode-13/AUDIO.md) | [CLEAN](episodes/episode-13/AUDIO_CLEAN.md) |
-| S04E14: കുംഭകർണ്ണൻ | [AUDIO](episodes/episode-14/AUDIO.md) | [CLEAN](episodes/episode-14/AUDIO_CLEAN.md) |
-| S04E15: രാവണവധം | [AUDIO](episodes/episode-15/AUDIO.md) | [CLEAN](episodes/episode-15/AUDIO_CLEAN.md) |
-| S04E16: അഗ്നിപരീക്ഷ | [AUDIO](episodes/episode-16/AUDIO.md) | [CLEAN](episodes/episode-16/AUDIO_CLEAN.md) |
-| S04E17: രാമപട്ടാഭിഷേകം | [AUDIO](episodes/episode-17/AUDIO.md) | [CLEAN](episodes/episode-17/AUDIO_CLEAN.md) |
+Record per part (recommended) or full episode using inline `<expression>` tags in Google AI Studio before generating visuals/video. **No short-runtime cap applies.**
+
+| Episode | Topic | Full episode | Individual parts (tagged copy sheets) |
+| --- | --- | --- | --- |
+| S04E01 | അഹല്യ | [AUDIO](episodes/episode-01/AUDIO.md) · [TAGGED](episodes/episode-01/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-01/AUDIO_CLEAN.md) | [A](episodes/episode-01/parts/part-a.md) · [B](episodes/episode-01/parts/part-b.md) · [C](episodes/episode-01/parts/part-c.md) · [D](episodes/episode-01/parts/part-d.md) |
+| S04E02 | ശിവധനുസ്സും സീതാസ്വയംവരവും | [AUDIO](episodes/episode-02/AUDIO.md) · [TAGGED](episodes/episode-02/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-02/AUDIO_CLEAN.md) | [A](episodes/episode-02/parts/part-a.md) · [B](episodes/episode-02/parts/part-b.md) · [C](episodes/episode-02/parts/part-c.md) |
+| S04E03 | കൈകേയിയുടെ രണ്ട് വരങ്ങൾ | [AUDIO](episodes/episode-03/AUDIO.md) · [TAGGED](episodes/episode-03/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-03/AUDIO_CLEAN.md) | [A](episodes/episode-03/parts/part-a.md) · [B](episodes/episode-03/parts/part-b.md) · [C](episodes/episode-03/parts/part-c.md) · [D](episodes/episode-03/parts/part-d.md) |
+| S04E04 | ഭരതന്റെ ത്യാഗം | [AUDIO](episodes/episode-04/AUDIO.md) · [TAGGED](episodes/episode-04/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-04/AUDIO_CLEAN.md) | [A](episodes/episode-04/parts/part-a.md) · [B](episodes/episode-04/parts/part-b.md) · [C](episodes/episode-04/parts/part-c.md) |
+| S04E05 | ജടായുവിന്റെ പോരാട്ടം | [AUDIO](episodes/episode-05/AUDIO.md) · [TAGGED](episodes/episode-05/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-05/AUDIO_CLEAN.md) | [A](episodes/episode-05/parts/part-a.md) · [B](episodes/episode-05/parts/part-b.md) · [C](episodes/episode-05/parts/part-c.md) · [D](episodes/episode-05/parts/part-d.md) |
+| S04E06 | ശബരിയുടെ കാത്തിരിപ്പ് | [AUDIO](episodes/episode-06/AUDIO.md) · [TAGGED](episodes/episode-06/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-06/AUDIO_CLEAN.md) | [A](episodes/episode-06/parts/part-a.md) · [B](episodes/episode-06/parts/part-b.md) · [C](episodes/episode-06/parts/part-c.md) |
+| S04E07 | ഹനുമാനും രാമനും | [AUDIO](episodes/episode-07/AUDIO.md) · [TAGGED](episodes/episode-07/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-07/AUDIO_CLEAN.md) | [A](episodes/episode-07/parts/part-a.md) · [B](episodes/episode-07/parts/part-b.md) · [C](episodes/episode-07/parts/part-c.md) |
+| S04E08 | വാലിവധം | [AUDIO](episodes/episode-08/AUDIO.md) · [TAGGED](episodes/episode-08/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-08/AUDIO_CLEAN.md) | [A](episodes/episode-08/parts/part-a.md) · [B](episodes/episode-08/parts/part-b.md) · [C](episodes/episode-08/parts/part-c.md) · [D](episodes/episode-08/parts/part-d.md) |
+| S04E09 | ഹനുമാന്റെ ലങ്കായാത്ര | [AUDIO](episodes/episode-09/AUDIO.md) · [TAGGED](episodes/episode-09/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-09/AUDIO_CLEAN.md) | [A](episodes/episode-09/parts/part-a.md) · [B](episodes/episode-09/parts/part-b.md) · [C](episodes/episode-09/parts/part-c.md) · [D](episodes/episode-09/parts/part-d.md) |
+| S04E10 | അശോകവനത്തിലെ സീത | [AUDIO](episodes/episode-10/AUDIO.md) · [TAGGED](episodes/episode-10/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-10/AUDIO_CLEAN.md) | [A](episodes/episode-10/parts/part-a.md) · [B](episodes/episode-10/parts/part-b.md) · [C](episodes/episode-10/parts/part-c.md) |
+| S04E11 | ലങ്കാദഹനം | [AUDIO](episodes/episode-11/AUDIO.md) · [TAGGED](episodes/episode-11/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-11/AUDIO_CLEAN.md) | [A](episodes/episode-11/parts/part-a.md) · [B](episodes/episode-11/parts/part-b.md) · [C](episodes/episode-11/parts/part-c.md) |
+| S04E12 | വിഭീഷണന്റെ ശരണാഗതി | [AUDIO](episodes/episode-12/AUDIO.md) · [TAGGED](episodes/episode-12/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-12/AUDIO_CLEAN.md) | [A](episodes/episode-12/parts/part-a.md) · [B](episodes/episode-12/parts/part-b.md) · [C](episodes/episode-12/parts/part-c.md) |
+| S04E13 | രാമസേതു | [AUDIO](episodes/episode-13/AUDIO.md) · [TAGGED](episodes/episode-13/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-13/AUDIO_CLEAN.md) | [A](episodes/episode-13/parts/part-a.md) · [B](episodes/episode-13/parts/part-b.md) · [C](episodes/episode-13/parts/part-c.md) |
+| S04E14 | കുംഭകർണ്ണൻ | [AUDIO](episodes/episode-14/AUDIO.md) · [TAGGED](episodes/episode-14/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-14/AUDIO_CLEAN.md) | [A](episodes/episode-14/parts/part-a.md) · [B](episodes/episode-14/parts/part-b.md) · [C](episodes/episode-14/parts/part-c.md) · [D](episodes/episode-14/parts/part-d.md) |
+| S04E15 | രാവണവധം | [AUDIO](episodes/episode-15/AUDIO.md) · [TAGGED](episodes/episode-15/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-15/AUDIO_CLEAN.md) | [A](episodes/episode-15/parts/part-a.md) · [B](episodes/episode-15/parts/part-b.md) · [C](episodes/episode-15/parts/part-c.md) |
+| S04E16 | അഗ്നിപരീക്ഷ | [AUDIO](episodes/episode-16/AUDIO.md) · [TAGGED](episodes/episode-16/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-16/AUDIO_CLEAN.md) | [A](episodes/episode-16/parts/part-a.md) · [B](episodes/episode-16/parts/part-b.md) · [C](episodes/episode-16/parts/part-c.md) |
+| S04E17 | രാമപട്ടാഭിഷേകം | [AUDIO](episodes/episode-17/AUDIO.md) · [TAGGED](episodes/episode-17/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-17/AUDIO_CLEAN.md) | [A](episodes/episode-17/parts/part-a.md) · [B](episodes/episode-17/parts/part-b.md) · [C](episodes/episode-17/parts/part-c.md) · [D](episodes/episode-17/parts/part-d.md) · [E](episodes/episode-17/parts/part-e.md) |

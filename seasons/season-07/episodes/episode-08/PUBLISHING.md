@@ -1,23 +1,30 @@
-# S07E08 — Malayalam publishing and cover draft
+# S07E08 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 അപമാനത്തിൽനിന്ന് ധ്രുവന്റെ യാത്ര
 
-## Alternate title
+## Suggested multipart release titles
 
-ധ്രുവൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E08-A**: ധ്രുവൻ — ഭാഗം A: ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും
+- **S07E08-B**: ധ്രുവൻ — ഭാഗം B: മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും
+- **S07E08-C**: ധ്രുവൻ — ഭാഗം C: വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും
+- **S07E08-D**: ധ്രുവൻ — ഭാഗം D: യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും
 
 ## Copyable description
 
 ```text
-അപമാനിക്കപ്പെട്ട ഒരു ബാലൻ കാട്ടിലേക്കുപോയി. രാജ്യം ചോദിക്കാനാരംഭിച്ച തിരച്ചിൽ, അതിനപ്പുറമുള്ള തിരിച്ചറിവിലേക്കെത്തി. ആ ബാലനാണ് ധ്രുവൻ.
+അപമാനത്തിൽനിന്ന് ധ്രുവന്റെ യാത്ര — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവന് പ്രത്യേക സ്ഥാനം അനുഗ്രഹമായി ലഭിച്ചു. ധ്രുവനക്ഷത്രവുമായി അവന്റെ പേര് ബന്ധിപ്പിക്കപ്പെടുന്നു. അപമാനത്തിന് മറുപടി മറ്റുള്ളവരെ അപമാനിക്കുന്നതായിരുന്നില്ല.
+അപമാനത്തിന്റെ കടുത്ത വേദനയിൽനിന്ന് ആകാശത്തിലെ നക്ഷത്രങ്ങളുടെ നിശ്ചലമായ വെളിച്ചത്തിലേക്കു നടന്ന ഒരു അഞ്ചുവയസ്സുകാരന്റെ കഥയാണ് ധ്രുവന്റേത്. സ്വായംഭുവമനുവിന്റെ മകനായ ഉത്താനപാദരാജാവിന് രണ്ട് രാജ്ഞിമാരുണ്ടായിരുന്നു: ശാന്തയും എളിയവളും, എന്നാൽ രാജാവിനാൽ അവഗണിക്കപ്പെട്ടവളുമായ മൂത്തരാജ്ഞി സുനീതിയും; രാജാവിന്റെ സർവപ്രീതിയും അധികാരവും സ്വന്തമാക്കിയ ഇളയരാജ്ഞി സുരുചിയും. ഒരു ദിവസം കൊട്ടാരമുറ്റത്തെ സിംഹാസനത്തിൽ, സുരുചിയുടെ മകനായ ഉത്തമൻ അച്ഛന്റെ മടിയിൽ ഇരുന്ന് സന്തോഷത്തോടെ പൊട്ടിച്ചിരിക്കുന്നത് കണ്ട്, കൊച്ചുധ്രുവനും അതേ സ്നേഹം കൊതിച്ചുകൊണ്ട് അങ്ങോട്ടോടിച്ചെന്നു.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ സുരുചിയുടെ രൂക്ഷമായ നോട്ടത്തെ ഭയന്ന് ഉത്താനപാദൻ സ്വന്തം മകനെ എടുക്കാൻ മടിച്ചുനിന്നു. നിശ്ശബ്ദമായ ആ സഭയിൽ സുരുചിയുടെ തണുത്ത, ക്രൂരമായ വാക്കുകൾ അസ്ത്രംപോലെ പതിച്ചു: നിനക്ക് അച്ഛന്റെ മടിയിലോ സിംഹാസനത്തിലോ ഇരിക്കാൻ യാതൊരു അർഹതയുമില്ല! ആ മോഹമുണ്ടെങ്കിൽ അടുത്ത ജന്മത്തിൽ എന്റെ ഗർഭത്തിൽ ജനിച്ചുവരൂ!
+
+ആ കൊച്ചുഹൃദയം തകർന്നുപോയി. കണ്ണുനീരിന്റെ ചുട്ടുപൊള്ളുന്ന പാടുകളുമായി ധ്രുവൻ നേരെ അമ്മ സുനീതിയുടെ ചെറിയ മുറിയിലേക്ക് ഓടിച്ചെന്ന് അവളുടെ മടിയിൽ വീണുകരഞ്ഞു. പക്ഷേ ആ അമ്മ സ്വന്തം വേദന മറന്ന്, മകന്റെ മനസ്സിൽ വിദ്വേഷത്തിന്റെയോ പകയുടെയോ വിത്ത് വിതച്ചില്ല. ചുട്ടുനീറുന്ന അവന്റെ കവിളുകൾ മൃദുവായി തുടച്ചുകൊണ്ട് സുനീതി പറഞ്ഞു: മകനേ, ആരെയും ശപിക്കേണ്ട, ആരോടും വെറുപ്പും വയ്ക്കേണ്ട; നിന്നെ ആർക്കും മാറ്റിനിർത്താനാവാത്ത നാരായണന്റെ പാദങ്ങളിൽ നിന്റെ അഭയം കണ്ടെത്തൂ!
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-ധ്രുവൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ധ്രുവൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വേദനയിൽനിന്ന് തിരച്ചിൽ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Dhruva looks toward a steady star through forest trees, mother’s cloth detail retained, Vishnu’s presence suggested. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E08 (ധ്രുവൻ). Dhruva looks toward a steady star through forest trees, mother’s cloth detail retained, Vishnu’s presence suggested. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-08/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-08/PUBLISHING.md).

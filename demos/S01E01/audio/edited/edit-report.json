@@ -1,0 +1,84 @@
+{
+  "source": "seasons/season-01/episodes/episode-01/Generated Audio December 31, 2026 - 2_18AM.wav",
+  "source_duration_seconds": 82.43,
+  "silence_threshold_db": -42,
+  "minimum_silence_seconds": 0.65,
+  "retained_internal_pause_seconds": 0.36,
+  "silence_sections_shortened": 17,
+  "silence_removed_seconds": 8.780125,
+  "speed_factor": 1.1,
+  "pitch_preserved": true,
+  "edited_duration_seconds": 66.952958,
+  "cut_intervals_source_seconds": [
+    [
+      3.2019583333333332,
+      3.664
+    ],
+    [
+      8.406666666666666,
+      9.439625
+    ],
+    [
+      10.956125,
+      11.388791666666666
+    ],
+    [
+      12.496791666666667,
+      13.072208333333334
+    ],
+    [
+      18.5545,
+      19.084333333333333
+    ],
+    [
+      22.339041666666667,
+      22.833875
+    ],
+    [
+      26.018458333333335,
+      26.357291666666665
+    ],
+    [
+      29.6595,
+      30.129833333333334
+    ],
+    [
+      33.989333333333335,
+      34.42225
+    ],
+    [
+      45.008833333333335,
+      45.762208333333334
+    ],
+    [
+      51.002583333333334,
+      51.43445833333333
+    ],
+    [
+      55.85075,
+      56.292625
+    ],
+    [
+      58.310291666666664,
+      59.268
+    ],
+    [
+      61.92633333333333,
+      62.397375
+    ],
+    [
+      64.55825,
+      64.84991666666667
+    ],
+    [
+      70.366875,
+      70.67929166666667
+    ],
+    [
+      77.62570833333334,
+      77.97604166666666
+    ]
+  ],
+  "review": "Automated silence and decode checks; audio listening unavailable in this session.",
+  "video_status": "Integrated in exports/S01E01-narrated.mp4; picture and captions retimed to edited narration"
+}

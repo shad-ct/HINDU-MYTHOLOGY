@@ -1,62 +1,72 @@
-# S04E15 — AI Studio audio copy sheet
+# S04E15 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദീർഘമായ യുദ്ധത്തിനൊടുവിൽ രാമനും രാവണനും നേർക്കുനേർ. ലങ്കയുടെ ഭാവിയും സീതയുടെ മോചനവും ആ ഏറ്റുമുട്ടലിന്റെ ഫലവുമായി ബന്ധപ്പെട്ടു. പക്ഷേ വിജയം മാത്രം കഥയുടെ അവസാനം അല്ല.
+### S04E15-A — മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-യുദ്ധം പല ഘട്ടങ്ങൾ കടന്നിരുന്നു. ഇന്ദ്രന്റെ സാരഥിയായ മാതലി രാമന് രഥവുമായി എത്തി. രാവണൻ ശേഷിച്ച മുഴുവൻ ശക്തിയുമായി ചെറുത്തുനിന്നു.
+<solemn> കുംഭകർണ്ണനും അതികായനും ഒടുവിൽ ഇന്ദ്രജിത്തും വീണതോടെ, ലങ്കയിലെ കൊട്ടാരഇടനാഴികളിൽ ഭയപ്പെടുത്തുന്ന ശൂന്യത തങ്ങിനിന്നു. മകന്റെ മരണത്തിൽ അലമുറയിട്ടു കരഞ്ഞ രാവണൻ, നിമിഷങ്ങൾക്കകം ഭ്രാന്തമായ കോപത്താൽ വിറച്ചു. യുദ്ധം ഇനി ഒരു രാജാവിന്റെ അഭിമാനത്തിന്റെ മാത്രം പോരായിരുന്നില്ല; ഉറ്റവരെയെല്ലാം നഷ്ടപ്പെട്ട ഒരാളുടെ മുറിഞ്ഞ ഹൃദയത്തിന്റെയും അവസാനത്തെ പിടിവാശിയുടെയും ഭാരമായിരുന്നു അതിൽ. <softly> തളർന്ന രാവണന്റെ മുന്നിലെത്തി രാജ്ഞിയായ മണ്ഡോദരി വീണ്ടും കേണപേക്ഷിച്ചു; ശേഷിച്ച ജനങ്ങളെയെങ്കിലും രക്ഷിക്കാൻ സീതയെ മടക്കിനൽകണമെന്നും, നഷ്ടപ്പെട്ട മക്കളെ ഓർത്തെങ്കിലും ഈ ഭ്രാന്തിൽനിന്ന് മടങ്ങണമെന്നും അവൾ കരഞ്ഞുപറഞ്ഞു. പക്ഷേ നിരാശയിലും കോപത്തിലും കുരുങ്ങിയ രാവണൻ അവളുടെ ഉപദേശത്തെ കൈകൊണ്ടു തട്ടിമാറ്റി അവസാനയുദ്ധത്തിലേക്കിറങ്ങി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അസ്ത്രങ്ങൾ ഏറ്റുമുട്ടി. ഒടുവിൽ രാമന്റെ നിർണായകമായ അമ്പ് രാവണനെ വീഴ്ത്തി. ഇവിടെ സ്വീകരിക്കുന്ന വാല്മീകിപതിപ്പിൽ നാഭിയിലെ അമൃതത്തിന്റെ രഹസ്യം ചേർക്കുന്നില്ല.
+<reflective> മറുവശത്തും വിജയം ഒട്ടും അനായാസമായിരുന്നില്ല. രാമന്റെ പാളയത്തിലും അനേകം വാനരന്മാർ മരിച്ചുവീഴുകയും പരിക്കേൽക്കുകയും ചെയ്തിരുന്നു; രാവണൻ ലക്ഷ്മണനെ ഗുരുതരമായി മുറിവേൽപ്പിച്ചപ്പോൾ സുശേണന്റെ ചികിത്സയാൽ ജീവൻ തിരിച്ചുകിട്ടിയ ആശ്വാസം മാത്രമാണ് അവരെ പിടിച്ചുനിർത്തിയത്. <pause> ഏറെനാളത്തെ ക്ഷീണവും മുറിവുകളും ഓരോ യോദ്ധാവിന്റെയും മുഖത്ത് നിഴലിച്ചിരുന്നു; അടുത്ത സൂര്യോദയത്തിലേക്ക് എല്ലാവരും പ്രാർത്ഥനയോടെ നോക്കിനിന്നു.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-രാവണൻ മരിച്ചു. യുദ്ധത്തിന് അവസാനം വന്നു. പക്ഷേ മണ്ഡോദരിയുടെ ദുഃഖവും വിഭീഷണന്റെ വേദനയും ആ വിജയത്തിനരികിൽ തന്നെയുണ്ടായിരുന്നു.
+<warm> നിർണായകമായ അന്തിമയുദ്ധത്തിന് മുമ്പ്, സ്വർഗലോകത്തുനിന്ന് ഇന്ദ്രന്റെ ദിവ്യരഥവുമായി സാരഥിയായ മാതലി രാമന്റെ മുന്നിലെത്തി. നിലത്തുനിന്ന് പോരാടി ക്ഷീണിച്ചിരുന്ന രാമന്, രാവണനു തുല്യമായ വേഗവും ഉയരവും ഉറപ്പും ആ രഥം നൽകി; ചക്രങ്ങളുടെ ശബ്ദം പാളയത്തിൽ പുതിയ പ്രതീക്ഷ പകർന്നു. <reverent> ആ നിമിഷത്തിലാണ് മഹർഷിയായ അഗസ്ത്യൻ യുദ്ധഭൂമിയിലെത്തി രാമനോട് ആദിത്യഹൃദയത്തിന്റെ ഉപദേശം നൽകിയത്. ഇവിടെ ആ സ്തോത്രഗാനം അതേപടി പാടുകയല്ല, അതിന്റെ കഥാപങ്കാണ് ഓർക്കുന്നത്; സംശയങ്ങളാൽ അലയുന്ന മനസ്സിനെ ശാന്തമാക്കി, തളർന്ന ശരീരത്തിൽ ഏകാഗ്രതയും ഉള്ളിലെ ധൈര്യവും സൂര്യനെപ്പോലെ നിറച്ചുകൊണ്ട് അഗസ്ത്യൻ രാമനെ അടുത്ത വലിയ പോരിലേക്ക് കൈപിടിച്ചുയർത്തി. <softly> നീണ്ടൊരു യുദ്ധത്തിന്റെ അവസാനനിമിഷത്തിലേക്ക് ഇനി ശേഷിക്കുന്നത് രണ്ടു പേർ മാത്രമായിരുന്നു; രാമനും രാവണനും.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ശത്രുത മരണത്തോടെ അവസാനിക്കണമെന്ന് രാമൻ ഓർമ്മിപ്പിച്ചു. രാവണന് അന്ത്യകർമ്മങ്ങൾ നടന്നു. ലങ്കയുടെ പുതിയ ചുമതല വിഭീഷണനിലേക്കെത്തി.
+### S04E15-B — അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സീതയ്ക്ക് മോചനവാർത്ത എത്തി. പക്ഷേ പ്രതീക്ഷിച്ച സംഗമം അവൾക്ക് മറ്റൊരു കഠിനനിമിഷമായി. അടുത്തത്, അഗ്നിപരീക്ഷയിലെ സീതയുടെ ശബ്ദം.
+<tense> സൂര്യോദയത്തിന്റെ ചുവന്ന വെളിച്ചം പൊടിപടലങ്ങളെ തുളച്ചുകയറിയപ്പോൾ, രാമനും രാവണനും അന്തിമപോരാട്ടത്തിൽ നേർക്കുനേർ നിന്നു. ഒരു നിമിഷംകൊണ്ട് തീർന്ന ഏറ്റുമുട്ടലായിരുന്നില്ല അത്; പകലും രാത്രിയും കടന്നുപോയ, രഥചക്രങ്ങളുടെ ഇരമ്പലും ഞാൺമുഴക്കവും ആകാശം നിറച്ച ഉഗ്രമായ ദ്വന്ദ്വമായിരുന്നു. <pause> ഓരോ അസ്ത്രത്തിനും മറ്റൊരസ്ത്രംകൊണ്ടായിരുന്നു മറുപടി; കൊടിക്കൂറകൾ കീറിപ്പറന്നു, പത്തു ദിക്കുകളും ഇരുളുകയും തെളിയുകയും ചെയ്തു. രാവണന്റെ അളവറ്റ ആയുധപരിചയത്തിനും കരുത്തിനും മുന്നിൽ രണ്ടു സൈന്യങ്ങളും ശ്വാസമടക്കി സ്തംഭിച്ചുനിന്നു; ആകാശവും ഭൂമിയും ആ ഘർഷണത്തിൽ വിറച്ചു.
 
+<firm> ഒടുവിൽ രാമന്റെ തുടരെയുള്ള അസ്ത്രപ്രഹരങ്ങളിൽ രാവണൻ തളർന്ന് ബോധംകെട്ടുവീണപ്പോൾ, അവന്റെ സാരഥി പെട്ടെന്നു വിവേകം കാട്ടി രഥത്തെ യുദ്ധക്കളത്തിൽനിന്ന് പിറകോട്ട് മാറ്റിക്കൊണ്ടുപോയി. ബോധം തെളിഞ്ഞയുടൻ സാരഥിയോട് പൊട്ടിത്തെറിച്ച രാവണൻ, ശത്രുവിന്റെ മുന്നിൽ ഭീരുവായി തന്നെ കാണിക്കരുതെന്ന കർശനമായ ശകാരത്തോടെ രഥം വീണ്ടും നേരെ പായിപ്പിച്ചു. ആ തിരിച്ചുവരവ് രാവണന്റെ തളരാത്ത വീര്യം തന്നെയാണ് കാണിക്കുന്നത്; എതിരാളിയുടെ വലിയ ശക്തിയെ അംഗീകരിച്ചുകൊണ്ടേ ആ പതനത്തിന്റെ ഗൗരവം മനസ്സിലാക്കാനാകൂ; വെറും പത്തു തലകളുടെ ചിത്രത്തിൽ ആ പോരിന്റെ ക്രമം ഒതുക്കാനാവില്ല.
+
+<solemn> അങ്ങനെ നീണ്ട പകലുകൾ മാറി, ക്ഷീണം ഇരുവരുടെയും കണ്ണുകളിൽ നിഴലിച്ചപ്പോഴാണ് മാതലി പതിയെ രാമന്റെ തോളരികിൽ നിന്ന് ഓർമിപ്പിച്ചത്: ഇനി നീട്ടിക്കൊണ്ടുപോകരുത്, അഗസ്ത്യനിൽനിന്ന് ലഭിച്ച ആ പരമമായ ബ്രഹ്മാസ്ത്രം പ്രയോഗിക്കേണ്ട നിമിഷമെത്തിയിരിക്കുന്നു; ലോകം മുഴുവൻ ആ അസ്ത്രത്തിനായി കാത്തിരിക്കുകയാണ്. <tense> മറ്റുചില പാരമ്പര്യങ്ങളിൽ പ്രചാരമുള്ള നാഭിയിലെ അമൃതരഹസ്യമല്ല വാല്മീകിരാമായണത്തിലെ ഈ നിർണായകനിമിഷം. <reverent> രാമൻ ഏകാഗ്രതയോടെ ബ്രഹ്മാസ്ത്രത്തെ മന്ത്രപൂർവം തൊടുത്തുവിട്ടു; ഞാൺമുഴക്കം ദിക്കുകളിൽ മാറ്റൊലിക്കൊണ്ടു. ആകാശത്തിലൂടെ മിന്നിപ്പായുന്ന ആ ഒറ്റ പ്രകാശരേഖയ്ക്കു പിന്നാലെ, നീണ്ട യുദ്ധത്തിന്റെ പെരുമ്പറകൾ പൊടുന്നനെ നിശ്ശബ്ദമായി. രാവണന്റെ വലിയ കൊടിക്കൂറ പൊടിയിലേക്കു താഴ്ന്നു; ലങ്കയെ വിറപ്പിച്ച ആ മഹാരാജാവ് യുദ്ധഭൂമിയിൽ അവസാനശ്വാസമെടുത്തു. കാറ്റ് പോലും ഒരു നിമിഷം സ്തംഭിച്ചുനിന്നു.
+
+### S04E15-C — മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും
+
+<solemn> കൊടിയ യുദ്ധത്തിന്റെ ഒച്ചയൊതുങ്ങിയപ്പോൾ, വിജയാഘോഷത്തേക്കാൾ ഉയർന്നുകേട്ടത് ഹൃദയം നുറുങ്ങുന്ന വിലാപങ്ങളായിരുന്നു. മുടിയിഴകൾ അഴിഞ്ഞുവീണ്, നഗ്നപാദയായി മണ്ഡോദരി യുദ്ധഭൂമിയിലേക്ക് ഓടിയെത്തി. രാവണന്റെ അനിതരസാധാരണമായ പാണ്ഡിത്യവും തേജസ്സും ലോകജയിയായ പ്രതാപവും ഓർമിച്ചുകൊണ്ട്, ഒരൊറ്റ അനീതിയും അഹങ്കാരവും അവനെ എത്രത്തോളം താഴേക്ക് വലിച്ചിട്ടുവെന്ന് പറഞ്ഞ് അവൾ പൊട്ടിക്കരഞ്ഞു. <pause> വിഭീഷണനും സഹോദരന്റെ നിശ്ചലമായ മുഖത്തിനരികിൽ തളർന്നുനിന്നു; ധർമത്തിന്റെ പക്ഷം പിടിച്ചെങ്കിലും രക്തബന്ധത്തിന്റെ നോവ് അവന്റെ ഉള്ളം കീറുകയായിരുന്നു; ഒരു നിമിഷത്തേക്ക് അവന് രാജാധികാരത്തിന്റെ ഭാരം പോലും മറന്നുപോയി.
+
+<warm> ആ നിമിഷത്തിലാണ് രാമൻ യുദ്ധാനന്തരധർമത്തിന്റെ ഏറ്റവും മഹത്തായ വാക്കുകൾ ഉച്ചരിച്ചത്. വൈരം മരണത്തോടെ അവസാനിക്കണം; ഇപ്പോൾ രാവണൻ നമ്മുടെ ശത്രുവല്ല, നമ്മളുടേതുപോലെ തന്നെ ആദരവ് അർഹിക്കുന്ന നിങ്ങളുടെ സഹോദരനും ഒരു മഹാരാജാവുമാണ്. അതിനാൽ രാജകീയമായ മുഴുവൻ ആദരവോടും കൂടി അവന്റെ അന്ത്യകർമങ്ങൾ നടത്തണമെന്ന് രാമൻ വിഭീഷണനോടു നിർദേശിച്ചു. ദുഃഖത്തിനിടയിൽ കടമ ഏറ്റെടുത്ത വിഭീഷണൻ അന്ത്യകർമങ്ങൾ പൂർത്തിയാക്കി, തുടർന്ന് ലങ്കയുടെ പുതിയ രാജാവായി കിരീടധാരണം ചെയ്യപ്പെട്ടു. യുദ്ധത്തിന്റെ വിജയം ആ നഗരത്തിലെ എല്ലാവർക്കും ഒരേപോലെ ആശ്വാസമായിരുന്നില്ല.
+
+<softly> യുദ്ധം കഴിഞ്ഞിട്ടും ആ വിജയത്തിന്റെ യഥാർത്ഥ അർത്ഥം അശോകവനത്തിലേക്ക് എത്താനിരിക്കുകയായിരുന്നു. സന്തോഷവാർത്ത അറിയിക്കാൻ രാമൻ ഹനുമാനെ സീതയുടെ അടുത്തേക്കയച്ചു. മാസങ്ങൾ നീണ്ട ദുരിതവും കാത്തിരിപ്പും അവസാനിച്ചുവെന്ന വാർത്ത കേട്ട് സീത നിശ്ശബ്ദമായി മിഴികൾ അടച്ചു; ആ വാക്കിനു മുന്നിൽ ഒരു നിമിഷം അവളുടെ ശബ്ദം പോലും മുറിഞ്ഞുപോയി.
+
+<reflective> തന്നെ ദ്രോഹിച്ച കാവൽക്കാരികളെ ശിക്ഷിക്കാമെന്ന് ഹനുമാൻ മുന്നോട്ടുവന്നപ്പോൾ, സീത ശാന്തമായി, ഉറപ്പോടെ അത് നിരസിച്ചു. യജമാനന്റെ ആജ്ഞ അനുസരിച്ചവരാണ് അവർ; അവരോട് പ്രതികാരം ചെയ്യുന്നത് കരുണയല്ലെന്നും, ദുഃഖിക്കുന്നവരിൽ വീണ്ടും വേദന പടർത്തരുതെന്നും, സജ്ജനങ്ങളുടെ മനസ്സ് പകയിൽ വളരരുതെന്നും അവൾ പറഞ്ഞു. <warm> യുദ്ധാനന്തരനീതിയുടെ ആദ്യത്തെ മഹത്തായ ഉത്തരം വന്നത് വിജയിച്ച രാജാവിൽനിന്നല്ല, തടവറയിൽ കഴിഞ്ഞ സീതയുടെ കരുണയുള്ള ഹൃദയത്തിൽനിന്നായിരുന്നു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- രാവണൻ — Ravana; test the name in the actual sentence, not in isolation.
-- മാതലി — Matali; test the name in the actual sentence, not in isolation.
-- വിഭീഷണൻ — Vibhishana; test the name in the actual sentence, not in isolation.
-- മണ്ഡോദരി — Mandodari; test the name in the actual sentence, not in isolation.
-- ഹനുമാൻ — Hanuman; test the name in the actual sentence, not in isolation.
+- രാമൻ — Rama; audition inside the sentence.
+- രാവണൻ — Ravana; audition inside the sentence.
+- മാതലി — Matali; audition inside the sentence.
+- വിഭീഷണൻ — Vibhishana; audition inside the sentence.
+- മണ്ഡോദരി — Mandodari; audition inside the sentence.
+- ഹനുമാൻ — Hanuman; audition inside the sentence.
+- Matali (മാതലി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Agastya (അഗസ്ത്യൻ — Aditya Hridaya context) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E15-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S04E15-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S04E15-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E15-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E15-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E15-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E15-A | മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 75–101s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E15-B | അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 76–104s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E15-C | മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 78–105s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 87 (whitespace heuristic). Planning speech range: 38–50 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **527** (up from 87 in v0.1). Provisional speech range: **229–310s** (3.8–5.2 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

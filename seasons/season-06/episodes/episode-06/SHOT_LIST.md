@@ -1,18 +1,16 @@
-# S06E06 — six-scene shot board
+# S06E06 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 50s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~208s (3.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S06E06-SH01 | 0–9s | Close / 65mm equivalent | EXP-021, EXP-024 | Six distinct caregivers around one safely supported infant in reeds. |
-| S06E06-SH02 | 9–17s | Wide / 28mm equivalent | CH-055 | Shiva in meditation, symbolic light travels toward a river landscape. |
-| S06E06-SH03 | 17–27s | Medium / 40mm equivalent | CH-153, CH-028 | Agni as light carrier, Ganga as river presence in separate keyframes. |
-| S06E06-SH04 | 27–35s | Medium close / 50mm equivalent | CH-056, EXP-021, EXP-024 | Parvati meets caregivers holding infant, all faces distinct and respectful. |
-| S06E06-SH05 | 35–44s | Close reaction / 65mm equivalent | EXP-021 | Young Kartikeya in a stable deity portrait, vel not yet used in combat. |
-| S06E06-SH06 | 44–50s | Closing wide / 35mm equivalent | EXP-021 | Young deity looks toward a distant army banner, not an infant with adult weapon. |
+| S06E06-A | 0–72s (est.) | 138w | ശരവണപ്പൊയ്കയിലെ തേജസ്സ് | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E06-B | 72–141s (est.) | 132w | കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E06-C | 141–208s (est.) | 129w | ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക് | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-06/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-06/SHOT_LIST.md).

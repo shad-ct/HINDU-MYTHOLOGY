@@ -1,18 +1,16 @@
-# S02E07 — six-scene shot board
+# S02E07 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 52s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~222s (3.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S02E07-SH01 | 0–8s | Close / 65mm equivalent | CH-072, CH-055, CH-056 | Andhaka kneels with weapon lowered; Shiva stands beyond, Parvati visible at equal dignity. |
-| S02E07-SH02 | 8–16s | Wide / 28mm equivalent | CH-072, CH-056, CH-063 | Andhaka commands distant troops toward sacred mountain; Parvati remains composed, never framed as an object. |
-| S02E07-SH03 | 16–23s | Medium / 40mm equivalent | CH-055, CH-072 | Shiva and Andhaka face across a rocky battlefield; one trident, weapons held at distance. |
-| S02E07-SH04 | 23–33s | Medium close / 50mm equivalent | CH-072, CH-055 | Andhaka disarmed amid settling dust; camera holds his expression, no impalement. |
-| S02E07-SH05 | 33–44s | Close reaction / 65mm equivalent | CH-072, CH-055, CH-056 | Andhaka offers empty hands; Shiva receives him, Parvati watches without forced smile. |
-| S02E07-SH06 | 44–52s | Closing wide / 35mm equivalent | CH-072, CH-055 | Lowered weapon on stone, three figures separated respectfully; fade toward an ocean horizon. |
+| S02E07-A | 0–73s (est.) | 143w | ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E07-B | 73–144s (est.) | 136w | അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E07-C | 144–222s (est.) | 151w | തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-07/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-07/SHOT_LIST.md).

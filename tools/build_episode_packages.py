@@ -80,6 +80,23 @@ def cue(delivery):
  if any(v in d for v in ['firm','resolve','authority','purpose']):return 'ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.'
  return 'ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.'
 
+def expressive_line(delivery, text):
+ """User's project format: inline English <expression> tags, Malayalam words intact."""
+ d=delivery.lower()
+ if any(w in d for w in ['grief','solemn','sober','grave','sorrow']): tag='solemn'
+ elif any(w in d for w in ['reflective','question']): tag='reflective'
+ elif any(w in d for w in ['unease','uneasy']): tag='uneasy'
+ elif any(w in d for w in ['warm','tender','affection','gentle','relief']): tag='warm'
+ elif any(w in d for w in ['awe','reverent','wonder','devotional']): tag='reverent'
+ elif any(w in d for w in ['curious','intrigue','puzzle']): tag='curious'
+ elif any(w in d for w in ['tension','urgent','action','sharp','energetic']): tag='tense'
+ elif any(w in d for w in ['firm','resolve','authority','purpose']): tag='firm'
+ else: tag='thoughtful'
+ # Pauses sit within the spoken paragraph; tags are performance cues, not words.
+ text=text.replace('. ', '. <pause> ').replace('? ', '? <pause> ')
+ if 'low voice' in d: return '<'+tag+'> <softly> '+text
+ return '<'+tag+'> '+text
+
 def source_rows(e):
  rows=EXACT.get((e['s'],e['n']))
  if rows:return rows
@@ -155,14 +172,15 @@ def episode_package(e,chars,stamp):
  script=[f'# {code} — complete Malayalam voice-over','', '**One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.','',f'Provisional board length: {total}s. Native-language polish, pronunciation audition and measured TTS timing remain open.','']
  for b in beats:script += [f'## {b["id"]} · {b["start"]:02}–{b["end"]:02}s (estimate)','',f'Performance: {b["delivery"]}.','',f'മലയാളം ഭാവനിർദേശം: {cue(b["delivery"])}','',b['vo'],'']
  write(folder/'SCRIPT.md','\n'.join(script))
- audio=[f'# {code} — AI Studio audio copy sheet','', '**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.','', '## 1. Copy into the voice direction/instruction field','', '```text','സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.','```','', '## 2. Complete Malayalam narration with expression cues','', '```text']
- for b in beats:audio += [f'[{cue(b["delivery"])}]', b['vo'],'']
+ audio=[f'# {code} — AI Studio audio copy sheet','', '**Written audio plan only. No audio generated or auditioned.** Use section 2 as the primary copy-ready script: Malayalam narration with inline English <expression> tags. Tags are performance cues and must not be spoken. See planning/AUDIO_EXPRESSION_STANDARD.md for the project convention. AUDIO_CLEAN.md is the untagged companion; tag interpretation depends on the selected voice tool.','', '## 1. Copy into the voice direction/instruction field','', '```text','സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.','```','', '## 2. Complete Malayalam narration with expression cues','', '```text']
+ for b in beats:audio += [expressive_line(b['delivery'], b['vo']),'']
  audio += ['```','', '## 3. Clean copy and segment workflow','', '[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.','', '## Pronunciation audition list','']
  for slug in e['cast']:audio += [f'- {chars[slug]["ml"]} — {chars[slug]["name"]}; test the name in the actual sentence, not in isolation.']
  audio += ['', '## Scene sound and delivery plan','', '| Shot | Narration delivery | Planned ambience/effects |','| --- | --- | --- |']
  for b in beats:audio += [f'| {b["id"]} | {cue(b["delivery"])} | {sound(b["visual"])} |']
  audio += ['', '## Mix and validation','', 'Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.', '', f'Word count: {words} (whitespace heuristic). Planning speech range: {math.ceil(words/140*60)}–{math.ceil(words/105*60)} seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.']
  write(folder/'AUDIO.md','\n'.join(audio))
+ write(folder/'AUDIO_TAGGED.txt','\n\n'.join(expressive_line(b['delivery'], b['vo']) for b in beats))
  write(folder/'AUDIO_CLEAN.md',f'# {code} — narration only\n\nCopy only the block below into the spoken-text field. Direction is in AUDIO.md.\n\n```text\n{text}\n```')
  cast=[f'# {code} — episode casting and state manifest','', 'Shot assignment is authoritative for this draft. A contextual/optional cast entry is not automatically a required on-screen asset. Existing previews are proposals and may not match the required age/costume. No approvals inferred.','', '| ID | Character | Episode state | Assigned shots / role |','| --- | --- | --- | --- |']
  for slug,state in e['cast'].items():
@@ -211,8 +229,12 @@ def episode_package(e,chars,stamp):
 
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('--refresh',action='store_true',help='Explicitly replace documents owned by this builder; preserve manual edits first.')
+ parser.add_argument('--allow-overwrite-v02',action='store_true',help='Explicitly allow overwriting v0.2 expanded Seasons 2–8 (normally use tools/build_expanded_seasons.py).')
  args=parser.parse_args()
- if (ROOT/'planning/WRITING_MANIFEST.json').exists() and not args.refresh:raise SystemExit('Already built. Preserve manual edits, then pass --refresh explicitly.')
+ manifest_path=ROOT/'planning/WRITING_MANIFEST.json'
+ if manifest_path.exists() and not args.refresh:raise SystemExit('Already built. Preserve manual edits, then pass --refresh explicitly.')
+ if manifest_path.exists() and ('0.2-expanded' in manifest_path.read_text(encoding='utf-8') or '0.3-deep' in manifest_path.read_text(encoding='utf-8')) and not args.allow_overwrite_v02:
+  raise SystemExit('Seasons 2–8 are upgraded to v0.3-deep-storytelling. Run tools/build_expanded_seasons.py instead (or pass --allow-overwrite-v02 to revert intentionally).')
  stamp=datetime.datetime.now().astimezone().isoformat(timespec='seconds')
  episodes=load_episodes();base={c['slug']:c for c in json.loads((ROOT/'characters/registry.json').read_text())['characters']}
  chars=create_expansion(episodes,base,stamp);manifest=[]

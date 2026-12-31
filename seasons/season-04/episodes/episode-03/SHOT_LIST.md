@@ -1,18 +1,17 @@
-# S04E03 — six-scene shot board
+# S04E03 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 53s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~348s (5.8 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E03-SH01 | 0–8s | Close / 65mm equivalent | CH-109 | Unused coronation canopy outside, Rama listening inside a dim chamber. |
-| S04E03-SH02 | 8–18s | Wide / 28mm equivalent | CH-115, CH-114, CH-118 | Kaikeyi confronts seated Dasharatha; Manthara stays a separate prior conversation insert. |
-| S04E03-SH03 | 18–27s | Medium / 40mm equivalent | CH-115, CH-114 | Kaikeyi’s steady expression; Dasharatha recoils, empty secondary royal seat signals Bharata absence. |
-| S04E03-SH04 | 27–35s | Medium close / 50mm equivalent | CH-109, CH-114 | Rama lays aside ceremonial ornaments; king’s grief seen through open doorway. |
-| S04E03-SH05 | 35–44s | Close reaction / 65mm equivalent | CH-109, CH-110, CH-111 | Three travellers pass the gate in coordinated exile states; citizens are indistinct background only. |
-| S04E03-SH06 | 44–53s | Closing wide / 35mm equivalent | CH-109 | Empty throne under unused canopy; no Bharata appearance yet. |
+| S04E03-A | 0–98s (est.) | 192w | ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E03-B | 98–183s (est.) | 167w | തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E03-C | 183–267s (est.) | 164w | ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E03-D | 267–348s (est.) | 157w | ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-03/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-03/SHOT_LIST.md).

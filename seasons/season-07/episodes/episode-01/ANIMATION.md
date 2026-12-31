@@ -1,57 +1,21 @@
-# S07E01 — animation and economical loop plan
+# S07E01 — animation and effects plan (v0.3 multipart)
 
-**No animation rendered.** These are image-to-video direction drafts tied to shot IDs. Keep speech as voice-over; no lip-sync dependencies. Each motion prompt assumes an inspected input still.
+**Planned only — no video rendered.** Apply subtle character motion, scene-appropriate atmospheric effects (wind, dust, water, fire, divine light, rain only where justified), cinematic grading, and ducked CC0 sound design per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
 
-## S07E01-SH01
+Preserved v0.1 six-scene motion drafts: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/ANIMATION.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/ANIMATION.md).
 
-```text
-Animate the approved still for S07E01-SH01 for four seconds. Scene: Small Matsya in Satyavrata’s cupped water, safe gentle hands. Slow surface ripples and cloth movement; camera makes a tiny stable push; main pose and scale stay fixed. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S07E01-A — ഹയഗ്രീവനും പ്രളയത്തിന്റെ നിശ്ശബ്ദമുന്നറിയിപ്പും
 
-Assembly: use this shot beneath its own narration segment (0–10s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+Estimated speech window: 78–105s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`storytelling`), keeping Malayalam narration crystal clear.
 
-## S07E01-SH02
+## S07E01-B — കൈക്കുമ്പിളിൽനിന്ന് കടലിന്റെ അനന്തതയിലേക്ക്
 
-```text
-Animate the approved still for S07E01-SH02 for four seconds. Scene: Separate vessels and river keyframes; fish growth never squeezed into a bowl. Slow surface ripples and cloth movement; camera makes a tiny stable push; main pose and scale stay fixed. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+Estimated speech window: 78–106s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`warm`), keeping Malayalam narration crystal clear.
 
-Assembly: use this shot beneath its own narration segment (10–19s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+## S07E01-C — ഏഴ് ദിനങ്ങളുടെ മുന്നറിയിപ്പും പടകും
 
-## S07E01-SH03
+Estimated speech window: 81–109s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`reverent`), keeping Malayalam narration crystal clear.
 
-```text
-Animate the approved still for S07E01-SH03 for four seconds. Scene: Satyavrata prepares a boat with seeds and supplies, sages gather calmly. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S07E01-D — കൊടുങ്കാറ്റിലെ ആത്മജ്ഞാനവും വേദങ്ങളുടെ മടക്കവും
 
-Assembly: use this shot beneath its own narration segment (19–28s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S07E01-SH04
-
-```text
-Animate the approved still for S07E01-SH04 for four seconds. Scene: Colossal horned Matsya guides boat over mythic water, no modern survival instructions. Slow surface ripples and cloth movement; camera makes a tiny stable push; main pose and scale stay fixed. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (28–37s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S07E01-SH05
-
-```text
-Animate the approved still for S07E01-SH05 for four seconds. Scene: Boat reaches calm light, Satyavrata offers thanks. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (37–46s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S07E01-SH06
-
-```text
-Animate the approved still for S07E01-SH06 for four seconds. Scene: Water settles over a submerged mountain silhouette. Slow surface ripples and cloth movement; camera makes a tiny stable push; main pose and scale stay fixed. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (46–53s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## One-loop economy option
-
-Use S07E01-SH01 as a four-second ambient loop with narration and carefully changed crops, plus two static inserts for the decision and consequence from SH04–SH05. This reduces movement cost but retains the story outcome. Do not use a single unchanging loop to imply that unrendered transformations occurred. Choose this edit only after a phone-size readability pass.
-
-Quality gate: inspect first/middle/last frames, face identity, flicker, limb/weapon count, cloth continuity and loop seam. Every generated asset remains pending until it passes.
+Estimated speech window: 75–102s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`softly`), keeping Malayalam narration crystal clear.

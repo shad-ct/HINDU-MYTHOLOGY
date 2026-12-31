@@ -1,23 +1,29 @@
-# S02E03 — Malayalam publishing and cover draft
+# S02E03 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ലോകത്തിന്റെ വിഷം ഏറ്റെടുത്ത നീലകണ്ഠൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-നീലകണ്ഠൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E03-A**: നീലകണ്ഠൻ — ഭാഗം A: ക്ഷീണിച്ച ദേവലോകവും കടലിലെ ഒരുമയും
+- **S02E03-B**: നീലകണ്ഠൻ — ഭാഗം B: ഹാലാഹലത്തിന്റെ കാർമേഘവും പാർവതിയുടെ സമ്മതവും
+- **S02E03-C**: നീലകണ്ഠൻ — ഭാഗം C: വിഷത്തിൽനിന്ന് അമൃതത്തിലേക്കുള്ള പാലം
 
 ## Copyable description
 
 ```text
-അമൃതം പ്രതീക്ഷിച്ചവർക്ക് ആദ്യം ലഭിച്ചത് ലോകത്തെ നശിപ്പിക്കാവുന്ന വിഷമായിരുന്നു. ആ ഭീഷണി സ്വന്തം മേൽ ഏറ്റെടുത്ത ശിവനെയാണ് നീലകണ്ഠൻ എന്നു വിളിക്കുന്നത്.
+ലോകത്തിന്റെ വിഷം ഏറ്റെടുത്ത നീലകണ്ഠൻ — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അതുകൊണ്ടാണ് നീലകണ്ഠൻ. അമൃതം നേടാൻ തുടങ്ങിയ ശ്രമത്തിൽ, മറ്റുള്ളവരുടെ അപകടം ഏറ്റെടുക്കേണ്ട ഒരു നിമിഷവും ഉണ്ടായി. ആ കരുണയാണ് കഥയുടെ കേന്ദ്രം.
+ഭാഗവതം എട്ടാം സ്കന്ധം വിവരിക്കുന്ന സമുദ്രമഥനത്തിന്റെ തുടക്കം, ആനന്ദത്തിലോ വിജയാഘോഷത്തിലോ ആയിരുന്നില്ല; ദേവലോകത്തിന്റെ അപ്രതീക്ഷിതമായ തകർച്ചയിലായിരുന്നു. ഒരിക്കൽ ഉഗ്രതപസ്വിയായ ദുർവാസാമുനി ദേവേന്ദ്രനായ ഇന്ദ്രന് സുഗന്ധമുള്ള ഒരു ദിവ്യമാല സമ്മാനിച്ചു. എന്നാൽ അധികാരത്തിന്റെ ലഹരിയിൽ ഇന്ദ്രൻ അതിനെ അവഗണിക്കുകയും ഐരാവതമെന്ന ആനയുടെ തുമ്പിക്കൈയിൽ വയ്ക്കുകയും ചെയ്തു; ആന ആ മാല നിലത്തിട്ട് ചവിട്ടിമെതിച്ചു. കോപിച്ച മുനിയുടെ ശാപം കാരണം ദേവന്മാരുടെ ശക്തിയും ഐശ്വര്യവും പൊടുന്നനെ ക്ഷയിച്ചുപോയി. വിളക്കിലെ എണ്ണ വറ്റിയാലെന്നപോലെ സ്വർഗത്തിലെ തിളക്കം മങ്ങി; പുഷ്പങ്ങൾ വാടി. അസുരന്മാർ ആ അവസരം മുതലെടുത്ത് യുദ്ധങ്ങളിൽ മേൽക്കൈ നേടിയപ്പോൾ, തളർന്ന് നിരാശരായ ദേവന്മാർ അവസാനത്തെ അഭയമായി വിഷ്ണുവിന്റെ മുന്നിലെത്തി.
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+വിഷ്ണു നിർദേശിച്ചത് ആരും പ്രതീക്ഷിക്കാത്ത ഒരു പ്രായോഗികവഴിയായിരുന്നു: ഇപ്പോൾ നേരിട്ട് യുദ്ധം ചെയ്യാനുള്ള കരുത്ത് നിങ്ങൾക്കില്ല; അതിനാൽ ശത്രുക്കളായ അസുരരുമായി താൽക്കാലികമായ ഒരു സന്ധി ചെയ്യൂ. ഇരുവരും ചേർന്ന് അനന്തമായ ക്ഷീരസമുദ്രം കടഞ്ഞ് അമൃതം ഉയർത്തുക! പരസ്പരം പകയോടെ നോക്കിയിരുന്ന പഴയ ശത്രുക്കൾ ഒരേ കയറിന്റെ രണ്ട് അറ്റത്തു നിൽക്കാൻ സമ്മതിച്ചു. ഉള്ളിൽ ഒരൽപ്പം പോലും പരസ്പരവിശ്വാസമില്ലാതിരുന്നിട്ടും അമൃതമെന്ന മോഹം അവരെ ഒരുമിപ്പിച്ചു. കൂറ്റൻ മന്ദരപർവതത്തെ കടകോലാക്കാനും സർപ്പരാജാവായ വാസുകിയെ കയറാക്കാനും അവർ തീരുമാനിച്ചു.
+
+തിരമാലകൾ ആകാശം മുട്ടെ ആർത്തിരമ്പി; ആഴി ഇടിമുഴക്കത്തോടെ ഇളകിമറിഞ്ഞു. നുരയും പതയും കാറ്റിൽ പറന്നു. പക്ഷേ കടലിന്റെ അടിത്തട്ടിൽ ഉറച്ച ആധാരമില്ലാതിരുന്നതിനാൽ മന്ദരപർവതം പൊടുന്നനെ ആഴങ്ങളിലേക്ക് താഴാൻ തുടങ്ങി. ഇരുപക്ഷത്തും കടുത്ത പരിഭ്രാന്തി പരന്നു; പലരും കയറിൽനിന്ന് കൈവിടാൻ തുടങ്ങി. അപ്പോഴാണ് വിഷ്ണു ഭീമാകാരമായ ആമയായി, അതായത് കൂർമ്മരൂപം സ്വീകരിച്ച്, കടലിനടിയിൽനിന്ന് പർവതത്തെ തന്റെ ഉറച്ച പുറത്ത് താങ്ങിനിർത്തിയത്. വീണ്ടും കടയൽ ശക്തമായി; പക്ഷേ കൈകൾ ഒരേ കയറിലായിരുന്നിട്ടും മനസ്സുകൾ ഒന്നായിരുന്നില്ല. അമൃതത്തിന്റെ പങ്കിനെക്കുറിച്ചുള്ള മത്സരവും അവിശ്വാസവും അപ്പോഴും ഇരുവരുടെയും കണ്ണുകളിൽ തിളങ്ങുന്നുണ്ടായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-നീലകണ്ഠൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+നീലകണ്ഠൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **നീലകണ്ഠൻ ആയത് എങ്ങനെ?**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Shiva’s face and newly blue throat against a distant churning ocean; a small dark cloud held above his palm before the act; Parvati watches. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E03 (നീലകണ്ഠൻ). Shiva’s face and newly blue throat against a distant churning ocean; a small dark cloud held above his palm before the act; Parvati watches. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-03/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-03/PUBLISHING.md).

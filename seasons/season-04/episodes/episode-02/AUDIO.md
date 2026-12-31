@@ -1,61 +1,73 @@
-# S04E02 — AI Studio audio copy sheet
+# S04E02 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പല വീരന്മാർക്കും വഴങ്ങാത്ത ശിവധനുസ്സ്. രാമൻ അത് ഉയർത്തി ഞാൺ കയറ്റാൻ ശ്രമിച്ചപ്പോൾ, വില്ല് വലിയ ശബ്ദത്തോടെ ഒടിഞ്ഞു. മിഥില നിശ്ചലമായി.
+### S04E02-A — ഭൂമിപുത്രിയായ സീതയും ശിവധനുസ്സും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ജനകന്റെ മകൾ സീതയുടെ വിവാഹത്തിന് ഒരു നിബന്ധനയുണ്ടായിരുന്നു. ഈ ദിവ്യവില്ല് കൈകാര്യം ചെയ്യാനുള്ള വീര്യം തെളിയിക്കണം. പലർക്കും അത് സാധിച്ചിരുന്നില്ല.
+<storytelling> മിഥിലയിലെ കൊട്ടാരമണ്ഡപം രാജകീയമായ ഗാംഭീര്യത്തോടൊപ്പം ശാന്തമായ ആതിഥ്യവും നിറഞ്ഞതായിരുന്നു. വിശ്വാമിത്രനൊപ്പം എത്തിയ ആ രണ്ടു സഹോദരന്മാരെ കണ്ടപ്പോൾ തന്നെ ജനകമഹാരാജാവിന്റെ കണ്ണുകളിൽ ഒരു പ്രത്യേക വെളിച്ചം ഉണർന്നു. ആരാണ് ഈ ധീരകുമാരന്മാർ, സിംഹങ്ങളുടെ നടപ്പും തപസ്വികളുടെ തെളിമയുമുള്ള ഇവരിൽ അസാധാരണമായൊരു തേജസ്സുണ്ടല്ലോ എന്ന് ജനകൻ ആദരത്തോടെ ചോദിച്ചു. മറുപടിയായി വിശ്വാമിത്രൻ രാമലക്ഷ്മണന്മാരെ പരിചയപ്പെടുത്തി, മിഥിലയിലെ പ്രസിദ്ധമായ ശിവധനുസ്സ് കാണാൻ ആഗ്രഹവും അറിയിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വിശ്വാമിത്രനൊപ്പം മിഥിലയിലെത്തിയ രാമന് വില്ല് കാണാൻ അനുമതി ലഭിച്ചു. ലക്ഷ്മണനും സദസ്സും നോക്കിനിൽക്കെ അവൻ മുന്നോട്ടുചെന്നു.
+<reverent> അപ്പോൾ ജനകൻ, തന്റെ മനസ്സിന്റെ ആഴത്തിൽ സൂക്ഷിച്ച മകളുടെ കഥ തുറന്നുപറഞ്ഞു. പണ്ടൊരു വലിയ യാഗത്തിനായി നിലം ഉഴുതപ്പോൾ, കലപ്പമുന തെളിഞ്ഞ ഉഴവുചാലിൽ നിന്ന് അദ്ദേഹത്തിന് ഒരു പെൺകുഞ്ഞിനെ ലഭിച്ചു. ഭൂമിയുടെ മകളായി പിറന്ന ആ കുഞ്ഞിന് സീത എന്ന് പേരിട്ടു. കൊട്ടാരത്തിൽ സ്നേഹവും അറിവും അന്തസ്സും നേടി വളർന്ന അവളെ വിവാഹം കഴിക്കാൻ നാനാദിക്കുകളിൽ നിന്നുള്ള രാജാക്കന്മാർ മിഥിലയിലേക്കൊഴുകി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-രാമൻ വില്ലുയർത്തി. ഞാൺ കയറ്റുന്നതിനിടയിൽ അത് ഒടിഞ്ഞു. ആ ശബ്ദം സദസ്സിനെ അമ്പരപ്പിച്ചു. ജനകന്റെ നിബന്ധന നിറവേറിയിരുന്നു.
+<solemn> എന്നാൽ സീതയെ വെറുമൊരു രാഷ്ട്രീയസഖ്യത്തിനോ അഹങ്കാരത്തിനോ കൈമാറാൻ ജനകൻ തയ്യാറായിരുന്നില്ല. പണ്ട് ശിവൻ മിഥിലയുടെ പൂർവികനായ ദേവരാതനു നൽകിയ ആ മഹാവില്ല് ഉയർത്തി ഞാൺ കയറ്റുന്ന വീരനു മാത്രമേ മകളെ നൽകൂ എന്ന നിബന്ധന അദ്ദേഹം വച്ചു. ആ ഭീമൻ വില്ല് അനക്കാൻപോലും കഴിയാതെ അനേകം രാജാക്കന്മാർ അപമാനത്തോടെ മടങ്ങി; ചിലർ കോപത്താൽ മിഥിലയെ ഉപരോധിച്ചു ഭീഷണിപ്പെടുത്തുകപോലും ചെയ്തു. ആ സമ്മർദങ്ങൾക്കു മുന്നിൽ സമാധാനവും മകളുടെ അന്തസ്സും കാക്കുകയായിരുന്നു ജനകന്റെ വലിയ വെല്ലുവിളി.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-സീതയുടെയും രാമന്റെയും വിവാഹത്തിലേക്കുള്ള വഴി തുറന്നു. കുടുംബങ്ങൾ ഒന്നിക്കുന്ന സന്തോഷത്തിന്റെ തുടക്കമായിരുന്നു അത്. പക്ഷേ അവരുടെ ജീവിതം കൊട്ടാരത്തിൽ മാത്രം ഒതുങ്ങാനിരുന്നില്ല.
+<storytelling> മഹർഷിയുടെ ആവശ്യപ്രകാരം നൂറുകണക്കിനു ഭടന്മാർ വിയർത്തുചുമന്ന് എട്ടുചക്രങ്ങളുള്ള ഒരു വലിയ ഇരുമ്പുപെട്ടി സഭാമണ്ഡപത്തിലേക്ക് ഉരുട്ടിക്കൊണ്ടുവന്നു. ചക്രങ്ങളുടെ കനത്ത മുഴക്കം സദസ്സിലെങ്ങും പടർന്നു. അരമനയുടെ മേടയിലിരുന്ന് ആത്മവിശ്വാസത്തോടെയും ഗാംഭീര്യത്തോടെയും സീത ആ രംഗം കാണുന്നുണ്ടായിരുന്നു. <pause> ലക്ഷ്മണൻ സഹോദരന്റെ ചാരത്തുനിന്നു. വിശ്വാമിത്രൻ ശാന്തമായൊരു പുഞ്ചിരിയോടെ രാമനെ നോക്കി ആജ്ഞാപിച്ചു — പ്രിയമകനേ, ഈ വില്ല് ഒന്ന് കാണൂ; നിനക്കു കഴിയുമെങ്കിൽ ഒന്ന് ഞാൺ കയറ്റുകയും ചെയ്യൂ.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-മിഥിലയിലെ ആ സന്തോഷത്തിൽനിന്ന് അയോധ്യയിലെ മറ്റൊരു രാത്രിയിലേക്ക് കഥ നീങ്ങും. അവിടെ കൈകേയി ചോദിച്ച രണ്ട് വരങ്ങൾ എല്ലാം മാറ്റി.
+### S04E02-B — വില്ല് ഒടിഞ്ഞ നിമിഷവും മിഥിലയിലെ ദൂതന്മാരും
 
+<tense> സഭാമണ്ഡപം മുഴുവൻ ഒരു നിമിഷം ശ്വാസമടക്കിപ്പിടിച്ചിരുന്നു. ആയിരക്കണക്കിനു കണ്ണുകൾ ആ യുവരാജകുമാരനിൽ ഉറച്ചുനിന്നു. രാമൻ ധിക്കാരമോ തിടുക്കമോ ഇല്ലാതെ ശാന്തമായ ചുവടുകളോടെ മുന്നോട്ടു നടന്നു; ശിവധനുസ്സിനു മുന്നിൽ നിന്ന് മനസ്സാൽ വന്ദിച്ച്, ഇരുമ്പുപെട്ടി തുറന്ന് ആ പർവതസമാനമായ വില്ലിലേക്കു നോക്കി. <pause> വാനിലേക്കുയരുന്ന പരുന്തിന്റെ സൗമ്യതയോടെ, നടുവിൽ കൈവച്ച് രാമൻ ആ ഭീമൻ വില്ല് എളുപ്പത്തിൽ ഉയർത്തി. അടുത്തുനിന്ന ലക്ഷ്മണന്റെ മുഖത്ത് ഇളകാത്ത വിശ്വാസമായിരുന്നു; ജനകന്റെ കണ്ണുകളിൽ വിശ്വസിക്കാനാവാത്തൊരു ആകാംക്ഷയും സീതയുടെ മുഖത്ത് മൃദുവായൊരു പ്രതീക്ഷയും.
+
+<reverent> രാമൻ വില്ലിന്റെ അറ്റം വളച്ച് ഞാൺ മുറുക്കാൻ തുടങ്ങിയ ആ നിമിഷം — ആയിരം ഇടിമിന്നലുകൾ ഒരുമിച്ച് മലമുകളിൽ പതിച്ചതുപോലൊരു ഗംഭീരശബ്ദം മിഥിലയുടെ തൂണുകളിലാകെ മുഴങ്ങി! ആ ദിവ്യധനുസ്സ് നടുവേ പിളർന്നുപോയി. അപ്രതീക്ഷിതമായ ആ നാദത്തിൽ സദസ്സിലെ പലരും ഞെട്ടി നിലത്തുവീണു; വിശ്വാമിത്രനും ജനകനും രാമനും ലക്ഷ്മണനും മാത്രം നിശ്ചലരായി നിന്നു. <warm> ആനന്ദംകൊണ്ട് കണ്ണുകൾ നിറഞ്ഞ ജനകൻ, എന്റെ മകളെക്കുറിച്ചുള്ള പ്രതിജ്ഞ ഇന്ന് പൂർത്തിയായി എന്ന് വികാരാധീനനായി പ്രഖ്യാപിച്ചു.
+
+<storytelling> എന്നാൽ സദസ്സിൽ തന്നെ വച്ചൊരു തിടുക്കത്തിലുള്ള വിവാഹത്തിന് രാമനും ജനകനും തയ്യാറായില്ല. പിതാവിന്റെ സമ്മതവും രണ്ട് മഹാവംശങ്ങളുടെ അനുഗ്രഹവുമില്ലാതെ ഇത്ര വലിയ ബന്ധം നടക്കില്ലെന്നായിരുന്നു രാമന്റെ ഉറച്ച തീരുമാനം. വിശ്വസ്തരായ ദൂതന്മാർ ക്ഷീണിച്ച കുതിരകളെ മാറിമാറി പായിച്ച്, മൂന്നുരാത്രിയും പകലും താണ്ടി അയോധ്യയിലെത്തി സന്തോഷവാർത്ത അറിയിച്ചു. <warm> രാമൻ ശിവധനുസ്സൊടിച്ചെന്ന വാർത്ത കേട്ട് മതിമറന്ന ദശരഥൻ, വസിഷ്ഠനെയും രാജ്ഞിമാരെയും പുത്രന്മാരായ ഭരതശത്രുഘ്നന്മാരെയും കൂട്ടി ആർഭാടത്തോടെ മിഥിലയിലേക്കു യാത്രയായി.
+
+<reflective> സാംകാശ്യം ഭരിച്ചിരുന്ന ജനകന്റെ സഹോദരൻ കുശധ്വജനും തന്റെ കുടുംബത്തോടൊപ്പം ആ സന്തോഷസദസ്സിൽ പങ്കുചേരാനെത്തി. അങ്ങനെ ശിവധനുസ്സിന്റെ തകർച്ച ഒരു മത്സരത്തിന്റെ അവസാനമല്ലായിരുന്നു — രണ്ടു നഗരങ്ങളെ കുടുംബബന്ധത്തിന്റെ ശക്തമായ ചരടിൽ കോർക്കുന്ന മഹത്തായൊരു തുടക്കമായിരുന്നു.
+
+### S04E02-C — നാല് വിവാഹങ്ങളും പരശുരാമന്റെ വെല്ലുവിളിയും
+
+<warm> വസിഷ്ഠനും ശതാനന്ദനും വിശ്വാമിത്രനും ഇരുവംശങ്ങളുടെയും പൂർവികരുടെ പേരുകൾ ചൊല്ലിയപ്പോൾ മിഥിലയുടെ വീഥികൾ മുഴുവൻ പൂക്കൾകൊണ്ടും ദീപങ്ങൾകൊണ്ടും തിളങ്ങി. അവിടെ നടന്നത് ഒരൊറ്റ വിവാഹമല്ല — രണ്ട് സഹോദരന്മാരുടെ കുടുംബങ്ങളെ ഇണക്കിയ നാല് വിവാഹങ്ങളായിരുന്നു. ജനകൻ സീതയുടെ കൈ രാമന്റെ കൈയിൽ വച്ച് മൃദുവായി പറഞ്ഞു: ഇവൾ നിന്റെ ധർമ്മപങ്കാളിയാണ്, നിഴലുപോലെ എന്നും കൂടെ നടക്കും. തുടർന്ന് ഊർമിളയെ ലക്ഷ്മണനും; കുശധ്വജന്റെ പുത്രിമാരായ മാണ്ഡവിയെ ഭരതനും ശ്രുതകീർത്തിയെ ശത്രുഘ്നനും ഹോമാഗ്നിയെ സാക്ഷിയാക്കി കൈപിടിച്ചു. <softly> പരസ്പരം കൈകോർത്തുനടന്ന ആ നാല് സഹോദരിമാരുടെ മുഖത്ത് ഒരു നിഷ്കളങ്കമായ സമാധാനമുണ്ടായിരുന്നു; പിൽക്കാലത്ത് അരമനയുടെ സ്വർണവെളിച്ചവും കാടിന്റെ വേദനയും അവർ വ്യത്യസ്തമായി പങ്കിടുമെന്ന് അന്ന് ആരുമറിഞ്ഞില്ല.
+
+<storytelling> വാദ്യഘോഷങ്ങളുടെ അകമ്പടിയോടെ ദശരഥനും കുടുംബവും നിറഞ്ഞ മനസ്സോടെ അയോധ്യയിലേക്കു മടങ്ങി. <tense> എന്നാൽ വഴിയിലെവിടെയോ ആഹ്ലാദത്തിന്റെ ആരവം പെട്ടെന്ന് നിലച്ചു. പക്ഷികൾ ഭയന്നു പറന്നു, മരങ്ങൾ പൊടിക്കാറ്റിൽ തലകുനിച്ചു, സൂര്യൻപോലും മങ്ങിയതുപോലെ തോന്നി. തോളിൽ വലിയൊരു കോടാലിയും കൈയിൽ ജ്വലിക്കുന്ന വിഷ്ണുധനുസ്സുമായി ഭാർഗവരാമനായ പരശുരാമൻ വഴിമുടക്കിനിന്നു! അഹങ്കാരികളായ ക്ഷത്രിയരെ ഒരിക്കൽ ശാസിച്ച ആ മഹർഷിയുടെ കോപത്തിന് കാരണം ശിവധനുസ്സ് ഒടിഞ്ഞ വാർത്തയായിരുന്നു.
+
+<solemn> ഭയന്നുവിറച്ച ദശരഥൻ തൊഴുകൈകളോടെ കനിവിനായി അപേക്ഷിച്ചു. എന്നാൽ പരശുരാമൻ രാമനു നേരെ തിരിഞ്ഞ് ഗർജിച്ചു — പഴയൊരു ശിവധനുസ്സ് ഒടിച്ചത് വീരകൃത്യമല്ല; നീ യഥാർത്ഥ വീരനാണെങ്കിൽ ഈ വിഷ്ണുധനുസ്സിൽ അമ്പുതൊടുക്കുക! <firm> അച്ഛന്റെ ഭയത്തിനിടയിലും രാമൻ തികഞ്ഞ അന്തസ്സോടെ മുന്നോട്ടു നടന്നു, വിഷ്ണുധനുസ്സ് വാങ്ങി ഒരൊറ്റ നിമിഷത്തിൽ ഞാൺ കയറ്റി അമ്പുതൊടുത്തു. ആ വെളിച്ചത്തിനു മുന്നിൽ പരശുരാമന്റെ കോപം ഒരു ആദരവായി ഉരുകിമാറി. തൊടുത്ത അമ്പ് വൃഥാവിലാകാത്തതിനാൽ, തന്റെ തപസ്സിന്റെ സ്വർഗലോകങ്ങളെയാണ് പരശുരാമൻ രാമനു വിട്ടുകൊടുത്തത്. <reflective> മഹേന്ദ്രപർവതത്തിലേക്കു ശാന്തമായി മടങ്ങിയ മഹർഷിക്കു ശേഷം സംഘം അയോധ്യയിലേക്കെത്തി — വർഷങ്ങളോളം നീണ്ട ആ പ്രശാന്തതയെ തകർക്കാൻ പോകുന്ന ആ കഠിനരാത്രി വന്നെത്തുംവരെ, എല്ലാം മനോഹരമായിരുന്നു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- സീത — Sita; test the name in the actual sentence, not in isolation.
-- ജനകൻ — King Janaka; test the name in the actual sentence, not in isolation.
-- ലക്ഷ്മണൻ — Lakshmana; test the name in the actual sentence, not in isolation.
-- വിശ്വാമിത്രൻ — Vishwamitra; test the name in the actual sentence, not in isolation.
+- രാമൻ — Rama; audition inside the sentence.
+- സീത — Sita; audition inside the sentence.
+- ജനകൻ — King Janaka; audition inside the sentence.
+- ലക്ഷ്മണൻ — Lakshmana; audition inside the sentence.
+- വിശ്വാമിത്രൻ — Vishwamitra; audition inside the sentence.
+- Kushadhvaja (കുശധ്വജൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Mandavi & Shrutakirti (മണ്ഡവി, ശ്രുതകീർത്തി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E02-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S04E02-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S04E02-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E02-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S04E02-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E02-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E02-A | ഭൂമിപുത്രിയായ സീതയും ശിവധനുസ്സും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 80–108s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E02-B | വില്ല് ഒടിഞ്ഞ നിമിഷവും മിഥിലയിലെ ദൂതന്മാരും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 76–102s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E02-C | നാല് വിവാഹങ്ങളും പരശുരാമന്റെ വെല്ലുവിളിയും | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 80–108s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 87 (whitespace heuristic). Planning speech range: 38–50 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **543** (up from 87 in v0.1). Provisional speech range: **236–318s** (3.9–5.3 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

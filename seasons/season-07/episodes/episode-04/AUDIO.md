@@ -1,60 +1,87 @@
-# S07E04 — AI Studio audio copy sheet
+# S07E04 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-നിന്റെ ദൈവം ഈ തൂണിലും ഉണ്ടോ? ഹിരണ്യകശിപുവിന്റെ വെല്ലുവിളിക്ക് കഥ നൽകുന്ന മറുപടി നരസിംഹനാണ്. മനുഷ്യനോ മൃഗമോ മാത്രമല്ലാത്ത ദിവ്യരൂപം.
+### S07E04-A — പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പിതാവ് അധികാരം ആവശ്യപ്പെട്ടു; മകൻ വിഷ്ണുഭക്തി ഉപേക്ഷിച്ചില്ല. പ്രഹ്ലാദനെ നിയന്ത്രിക്കാനുള്ള ശ്രമം കുടുംബത്തെ ഭയത്തിന്റെ ഇടമാക്കി. അവന്റെ വിശ്വാസം പക്ഷേ മാറിയില്ല.
+<solemn> ഹിരണ്യാക്ഷന്റെ മരണവാർത്ത കൊട്ടാരത്തിലേക്ക് കടന്നുവന്നപ്പോൾ, അവിടെ കേട്ടത് വിലാപത്തിന്റെ കരച്ചിലല്ല; പ്രതികാരത്തിന്റെ ഭയാനകമായ മൗനമായിരുന്നു. സഹോദരന്റെ ഓർമയ്ക്കു മുന്നിൽ നിന്ന് ഹിരണ്യകശിപു കടുത്ത ശപഥം ചെയ്തു: എന്നെ കീഴടക്കാൻ കഴിയാത്ത ശക്തി ഞാൻ നേടും; ഈ മൂന്നു ലോകങ്ങളിലും വിഷ്ണുവിന്റെ നാമം ഉച്ചരിക്കുന്നവർ ഇനി ജീവിക്കുകയില്ല! <tense> ആ അഗ്നി മനസ്സിൽ സൂക്ഷിച്ചുകൊണ്ട് അവൻ മന്ദരതാഴ്വരയിലേക്ക് കഠിനതപസ്സിനായി യാത്രതിരിച്ചു.
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-വരത്തിന്റെ നിബന്ധനകൾ തന്നെ രക്ഷിക്കുമെന്ന് രാജാവ് കരുതി. തൂണിനെ വെല്ലുവിളിച്ചപ്പോൾ നരസിംഹൻ പ്രത്യക്ഷപ്പെട്ടു. അഹങ്കാരം കരുതാത്ത രൂപത്തിലായിരുന്നു മറുപടി.
+<storytelling> രാജാവിന്റെ അസാന്നിധ്യത്തിൽ കൊട്ടാരത്തിൽ തനിച്ചായ ഗർഭിണിയായ രാജ്ഞി കയാധുവിനെ ഇന്ദ്രൻ കടൽത്തീരത്തേക്ക് പിടിച്ചുകൊണ്ടുപോയി. ഹിരണ്യകശിപുവിന്റെ മകൻ വളർന്നാൽ വീണ്ടും സ്വർഗത്തിന് വലിയ ഭീഷണിയാകുമെന്നായിരുന്നു ഇന്ദ്രന്റെ ഭയം. കയാധു കണ്ണീരോടെ അഭയം വിളിച്ചുകേണെങ്കിലും ഭീതിപൂണ്ട ദേവേന്ദ്രൻ ചെവിക്കൊണ്ടില്ല.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-സന്ധ്യയിലും വാതിൽപ്പടിയിലുമായി നടക്കുന്ന ഏറ്റുമുട്ടലിലൂടെ വരത്തിന്റെ പരിരക്ഷ മറികടന്നുവെന്നാണ് വിവരണം. ഹിരണ്യകശിപു കൊല്ലപ്പെട്ടു. ക്രൂരദൃശ്യമല്ല, ഭീഷണി അവസാനിച്ചതാണ് ഇവിടെ പ്രധാനം.
+<firm> എന്നാൽ വഴിമധ്യേ വീണയുമായി നിൽക്കുകയായിരുന്ന നാരദമുനി കൈയുയർത്തി ഇന്ദ്രനെ തടഞ്ഞുനിർത്തി: നിർത്തുക ദേവേന്ദ്രാ, നിരപരാധിയായ ഈ സ്ത്രീയെ എവിടെയാണ് കൊണ്ടുപോകുന്നത്? ഇവളുടെ ഗർഭത്തിലിരിക്കുന്നത് മഹാനായ ഒരു വിഷ്ണുഭക്തനാണ്; ഉടനെ ഇവളെ വിട്ടയയ്ക്കുക! <softly> തന്റെ തെറ്റു തിരിച്ചറിഞ്ഞ ഇന്ദ്രൻ ലജ്ജയോടെ ശിരസ്സ് നമിച്ചു പിൻവാങ്ങി. നാരദൻ കയാധുവിനെ തുളസിയും മണവും നിറഞ്ഞ തന്റെ ശാന്തമായ ആശ്രമത്തിലേക്ക് സ്നേഹപൂർവം കൂട്ടിക്കൊണ്ടുപോയി.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-പ്രഹ്ലാദൻ ദൈവത്തെ സമീപിച്ചു. ഉഗ്രരൂപത്തിന് മുന്നിൽ ഭക്തിയുടെ ശാന്തമായ സ്വരം കേൾക്കപ്പെട്ടു. കുട്ടിയുടെ ജീവനും വിശ്വാസത്തിനുള്ള ഇടവും സംരക്ഷിക്കപ്പെട്ടു.
+<warm> അവിടെ നിലവിളക്കുകൾ തെളിഞ്ഞുനിൽക്കുന്ന സായാഹ്നങ്ങളിൽ, മുനി കയാധുവിന് ആത്മജ്ഞാനത്തിന്റെയും വിഷ്ണുഭക്തിയുടെയും മധുരമായ ഗീതങ്ങൾ സ്നേഹത്തോടെ പാടിക്കൊടുത്തു. എത്രയോ കരഞ്ഞ ആ രാത്രികൾക്ക് ശേഷം, നാരദന്റെ ആശ്രമത്തിലെ തണുത്ത കാറ്റും തുളസിമണവും ആ അമ്മയുടെ ഉള്ളിലെ ഭീതി പതുക്കെ മായ്ച്ചുകളഞ്ഞു. ഭർത്താവിനെ ഓർത്തുള്ള വേദനയിൽ രാജ്ഞി പതിയെ ഉറക്കത്തിലേക്ക് മയങ്ങിയപ്പോഴും, ഗർഭത്തിൽ വളരുന്ന കുഞ്ഞുപ്രഹ്ലാദന്റെ ഉണർന്ന ഹൃദയം ആ ഓരോ അക്ഷരവും നിശ്ശബ്ദമായി ഒപ്പിയെടുത്തു. <reflective> പ്രഹ്ലാദന്റെ അചഞ്ചലമായ വിശ്വാസം ആകസ്മികമായി പൊട്ടിമുളച്ചതല്ല; ദുഃഖത്തിന്റെ രാത്രികളിൽ നാരദൻ നൽകിയ ആ കരുണയുടെയും അഭയത്തിന്റെയും അനശ്വരമായ സമ്മാനമായിരുന്നു അത്. ആ വിത്ത് ഒരു കൊട്ടാരത്തിന്റെ മുഴുവൻ അഹങ്കാരത്തെക്കാൾ വലുതായി വളരുകയായിരുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അധികാരത്തിന്റെ ഭീഷണി ഇവിടെ അവസാനിച്ചു. അടുത്തത്, ഒരു ചെറിയ ബ്രാഹ്മണന്റെ മൂന്ന് അടിയെന്ന അപേക്ഷ മഹാബലിയുടെ ലോകം മാറ്റിയപ്പോൾ.
+### S07E04-B — ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും
 
+<storytelling> വർഷങ്ങൾ നീണ്ട കഠിനതപസ്സിനൊടുവിൽ പ്രസന്നനായ ബ്രഹ്മാവിൽനിന്ന് ഹിരണ്യകശിപു, തനിക്ക് ഒരിക്കലും മരണം സംഭവിക്കാതിരിക്കാൻ ബുദ്ധിപൂർവം നെയ്തെടുത്ത ഒരു വരം നേടിയെടുത്തു: താൻ സൃഷ്ടിച്ച ഒരു ജീവിയാലും മരിക്കരുത്; വീട്ടിനകത്തും പുറത്തും മരിക്കരുത്; പകലും രാത്രിയിലും മരിക്കരുത്; ഭൂമിയിലും ആകാശത്തിലും മരിക്കരുത്; ആയുധത്താലോ മനുഷ്യനാലോ മൃഗത്താലോ മരിക്കരുത്! <tense> അഹങ്കാരംകൊണ്ട് ലോകത്തെ അടക്കിവാണ അവൻ, തന്റെ സിംഹാസനത്തിന്മേൽ ഇരുന്നുകൊണ്ട് എല്ലാ യജ്ഞങ്ങളും സ്തുതികളും തനിക്കു മാത്രമുള്ളതാക്കാൻ ആജ്ഞാപിച്ചു.
+
+<curious> പതുക്കെ വളർന്നുവന്ന പ്രഹ്ലാദനെ ശുക്രാചാര്യരുടെ പുത്രന്മാരായ ശണ്ഡന്റെയും അമർക്കന്റെയും ഗുരുകുലത്തിലേക്ക് അവൻ പഠിക്കാൻ അയച്ചു; അധികാരത്തിന്റെയും വിഷ്ണുവിരോധത്തിന്റെയും പാഠങ്ങളായിരുന്നു അവിടെ പഠിപ്പിച്ചിരുന്നത്. <warm> എന്നാൽ ഒരു ദിവസം മകനെ മടിയിലിരുത്തി രാജാവ് ചോദിച്ചു: മകനേ, ഗുരുക്കന്മാരിൽനിന്ന് നീ പഠിച്ച ഏറ്റവും നല്ല പാഠം ഏതാണ്? വിനയപൂർവം ചിരിച്ചുകൊണ്ട് പ്രഹ്ലാദൻ പറഞ്ഞു: അച്ഛാ, എല്ലാം വിട്ട് സർവവ്യാപിയായ ഹരിയെ സ്മരിക്കുന്നതാണ് ഏറ്റവും വലിയ സത്യം!
+
+<solemn> ആ ഒരൊറ്റ മറുപടി കൊട്ടാരത്തിന്റെ സ്വർണച്ചുവരുകളിൽ ഇടിത്തീപോലെ വീണു; ശണ്ഡനും അമർക്കനും ഭയന്ന് തലതാഴ്ത്തി നിന്നു. പിതാവിന്റെ സ്നേഹം നിമിഷങ്ങൾക്കകം ഭ്രാന്തമായ ക്രോധമായി മാറി; ആ കൊച്ചുബാലന്റെ വിശ്വാസം തകർക്കാൻ കഴിയാതെ വന്നപ്പോൾ കൊടുമുടിയിൽനിന്നും, വിഷപ്പാമ്പുകൾക്കിടയിലും, മദയാനയ്ക്കുമുന്നിലും, വിഷപ്പാനീയത്തിലും, അഗ്നിയിലും അവനെ പരീക്ഷിക്കാൻ അഹങ്കാരിയായ രാജാവ് മടിച്ചില്ല.
+
+<softly> എന്നിട്ടും എല്ലായിടത്തും ഭഗവാൻ തന്നെയുണ്ടെന്ന ആ ശാന്തമായ പുഞ്ചിരി പ്രഹ്ലാദന്റെ മുഖത്തുനിന്ന് മാഞ്ഞില്ല; ഹോളികയുടെ അഗ്നികഥയും പല ജനപ്രിയ ആഘോഷപാരമ്പര്യങ്ങളിലും ഈ പരീക്ഷണങ്ങളോട് ചേർന്നു കേൾക്കാറുണ്ട്. <reflective> എന്നാൽ കുട്ടിയോടുള്ള ക്രൂരതയെ മഹത്വവത്കരിക്കാനല്ല പുരാണം ഈ കഥ പറയുന്നത്; കൊടുങ്കാറ്റിലും അണയാത്ത വിളക്കുപോലെ, ആരോടും വിദ്വേഷമില്ലാതെ വിശ്വാസത്തിൽ ഉറച്ചുനിന്ന പ്രഹ്ലാദന്റെ ശാന്തധൈര്യത്തെ നാം എന്നും ഓർമിക്കാനാണ്. ആ അക്ഷോഭ്യമായ ധൈര്യമാണ് ഒടുവിൽ ആ കൽത്തൂണിന് മുന്നിൽ രാജാവിനെത്തന്നെ തളർത്തിയത്.
+
+### S07E04-C — സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും
+
+<tense> സന്ധ്യയുടെ ചെഞ്ചുവന്ന വെളിച്ചം ഹിരണ്യകശിപുവിന്റെ കൽത്തൂണുകളുള്ള സഭയിൽ നീണ്ട നിഴലുകൾ വരച്ചിട്ടു. നിശ്ചലമായ ആ അന്തരീക്ഷത്തിൽ, വിറയ്ക്കുന്ന വിരൽ കുഞ്ഞുപ്രഹ്ലാദനു നേരെ ചൂണ്ടി അസുരരാജാവ് അലറി: എന്റെ സിംഹാസനത്തിനു മുന്നിൽനിന്ന് ആരെപ്പറ്റിയാണ് നീ പാടുന്നത്? നിന്റെ ദൈവം എല്ലായിടത്തുമുണ്ടെങ്കിൽ — പറയെടാ, ഈ തൂണിലും അവനുണ്ടോ?
+
+<whispering> സഭയിലെ മന്ത്രിമാരും കാവൽക്കാരും ശ്വാസമടക്കി നിന്നു. ഒരു തെല്ലുപോലും ഭയമില്ലാതെ, നിശ്ശബ്ദമായ കരുണയോടെ ആ ബാലൻ അച്ഛന്റെ കണ്ണുകളിൽ നോക്കി പറഞ്ഞു: അതെ അച്ഛാ, ഭഗവാൻ എല്ലായിടത്തുമുണ്ട്; അങ്ങയിലും, എന്നിലും, ദാ ഈ കൽത്തൂണിലും! <tense> ആ ശാന്തമായ മറുപടി രാജാവിന്റെ അവസാനത്തെ ക്ഷമയും തകർത്തു. വലിയ ആക്രോശത്തോടെ കനത്ത മുഷ്ടി ചുരുട്ടി അവൻ ആ വലിയ കൽത്തൂണിൽ ആഞ്ഞടിച്ചു!
+
+<pause> അടുത്ത നിമിഷം സ്വർഗവും ഭൂമിയും ആകാശവും കിടിലംകൊള്ളുന്നൊരു മഹാഗർജനം ആ തൂണിനുള്ളിൽനിന്ന് പൊട്ടിപ്പുറപ്പെട്ടു! കൽത്തൂൺ രണ്ടായി പിളർന്നു; ജ്വലിക്കുന്ന പ്രകാശത്തിനു നടുവിൽ, മനുഷ്യനുമല്ല മൃഗവുമല്ല — പകുതി മനുഷ്യനും പകുതി സിംഹവുമായ നരസിംഹൻ ഭയാനകമായ തേജസ്സോടെ വെളിപ്പെട്ടു!
+
+<solemn> അഹങ്കാരം ബുദ്ധിപൂർവം കെട്ടിപ്പടുത്ത ഓരോ സുരക്ഷാഭിത്തിയും ഒരു ചീട്ടുകൊട്ടാരംപോലെ നിമിഷനേരംകൊണ്ട് തകർന്നുവീണു. <storytelling> അകവുമല്ല പുറവുമല്ലാത്ത വാതിൽപ്പടിയിൽ, പകലുമല്ല രാത്രിയുമല്ലാത്ത സന്ധ്യയിൽ, ഭൂമിയുമല്ല ആകാശവുമല്ലാത്ത മടിത്തട്ടിൽ, ആയുധങ്ങളില്ലാത്ത കൂർത്ത നഖങ്ങളാൽ ആ അസുരരാജാവിന്റെ ഭരണം അന്ത്യശ്വാസം വലിച്ചു. സ്വർഗവും ഭൂമിയും ഒരൊറ്റ ആശ്വാസനിശ്വാസത്തോടെ ആ നീതിക്ക് മുന്നിൽ തലകുനിച്ചു; കൊട്ടാരത്തിന്റെ സ്വർണക്കിരീടം ശൂന്യമായ നിലത്ത് നിശ്ശബ്ദമായി ഉരുണ്ടുവീണു. <reflective> രക്തം ചിതറുന്ന ക്രൂരദൃശ്യങ്ങൾക്കപ്പുറം, എല്ലാ സ്വാർഥകണക്കുകൂട്ടലുകളെയും മറികടന്ന് സത്യത്തിന്റെ നീതി വിജയിച്ച നിശ്ശബ്ദമഹാനിമിഷമായിരുന്നു അത്; ഭീതിയെക്കാൾ അഗാധമായൊരു ആശ്വാസമായിരുന്നു അവിടെ പരന്നത്.
+
+### S07E04-D — ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം
+
+<solemn> കൊട്ടാരത്തിലെ കല്ലുകളും വാതിൽപ്പടികളും നിശ്ചലമായിട്ടും, നരസിംഹത്തിന്റെ കണ്ണുകളിലെ ജ്വലിക്കുന്ന തീ അണഞ്ഞില്ല. നീതിയുടെ ആ അത്യുഗ്രമായ തേജസ്സിനെ നോക്കാൻപോലും ആർക്കും ധൈര്യമുണ്ടായിരുന്നില്ല. <whispering> ബ്രഹ്മാവും ശിവനും ഇന്ദ്രനും മറ്റു ദേവന്മാരും അകലെ നിന്ന് കൈകൂപ്പി സ്തുതിഗീതങ്ങൾ പാടി; ആ ഭഗവാന്റെ ഹൃദയത്തിൽത്തന്നെ വാഴുന്ന ലക്ഷ്മീദേവിപോലും ആ ഘോരരൂപത്തിന്റെ മുന്നിലേക്ക് അടുക്കാൻ ഒരു നിമിഷം മടിച്ചുനിന്നു.
+
+<warm> സഭയാകെ ഭയത്തോടെ അടങ്ങിനിന്ന ആ നിമിഷത്തിലാണ്, നിശ്ശബ്ദമായ ചെറുചുവടുകളോടെ കുഞ്ഞുപ്രഹ്ലാദൻ ഒറ്റയ്ക്ക് മുന്നോട്ടുനടന്നത്. ഒരു തെല്ലും ഭയമില്ലാതെ, ആ മഹാരൂപത്തിന്റെ പാദങ്ങളിൽ അവൻ തന്റെ കൊച്ചുശിരസ്സ് നമിച്ചു. <softly> പെട്ടെന്നൊരു മഹാത്ഭുതംപോലെ, പ്രപഞ്ചത്തെ മുഴുവൻ വിറപ്പിച്ച ആ ഗർജനം ഒരു അച്ഛന്റെ മൃദുവായ തലോടൽപോലെ തണുത്തു. നരസിംഹൻ കുനിഞ്ഞ്, ചൂടുള്ള കൈപ്പത്തി ആ കുഞ്ഞിന്റെ തലയിൽ വാത്സല്യത്തോടെ വച്ചു; അവന്റെ കവിളിലെ കണ്ണീർ മൃദുവായി തുടച്ചു.
+
+<reverent> ഇഷ്ടമുള്ള വരം ചോദിച്ചുകൊള്ളൂ എന്ന ഭഗവാന്റെ മധുരമായ വാക്കുകൾ കേട്ട് പ്രഹ്ലാദൻ രാജ്യമോ സിംഹാസനമോ പ്രതികാരമോ ആവശ്യപ്പെട്ടില്ല. കണ്ണ് നിറഞ്ഞുകൊണ്ട്, ഇടറിയ ശബ്ദത്തിൽ അവൻ അപേക്ഷിച്ചത്, അഹങ്കാരത്താൽ വഴിതെറ്റിപ്പോയ സ്വന്തം പിതാവിന്റെ തെറ്റുകൾ പൊറുത്ത് അദ്ദേഹത്തിനും മോചനം നൽകണമേ എന്നാണ്! <warm> ഒരു കുട്ടിയുടെ ആ വിനയവും ക്ഷമയും കണ്ടു ഭഗവാന്റെ ഹൃദയം നിറഞ്ഞു; നിന്നെപ്പോലൊരു ഭക്തൻ പിറന്ന ആ കുലം പവിത്രമായെന്ന് നരസിംഹൻ അനുഗ്രഹിച്ചു.
+
+<reflective> ആ കരുണയുടെ നിറവിലാണ് ഹിരണ്യകശിപുവിന്റെ വംശം ശുദ്ധിയോടെ വളർന്നത്; പ്രഹ്ലാദന്റെ മകനായ വിരോചനനിലൂടെയും, പിന്നീട് മലയാളികളുടെ ഹൃദയത്തോട് എന്നും ചേർന്നുനിൽക്കുന്ന പൗത്രനായ മഹാബലിയിലൂടെയും ആ ധർമകഥ അടുത്ത അധ്യായത്തിലേക്ക് മനോഹരമായി ഒഴുകുന്നു. <softly> ക്രോധം അവസാനിച്ചിടത്ത് സ്നേഹത്തിന്റെ പുതിയൊരു യുഗം ഉണരുകയായിരുന്നു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- നരസിംഹൻ — Narasimha; test the name in the actual sentence, not in isolation.
-- പ്രഹ്ലാദൻ — Prahlada; test the name in the actual sentence, not in isolation.
-- ഹിരണ്യകശിപു — Hiranyakashipu; test the name in the actual sentence, not in isolation.
-- ബ്രഹ്മാവ് — Brahma; test the name in the actual sentence, not in isolation.
+- നരസിംഹൻ — Narasimha; audition inside the sentence.
+- പ്രഹ്ലാദൻ — Prahlada; audition inside the sentence.
+- ഹിരണ്യകശിപു — Hiranyakashipu; audition inside the sentence.
+- ബ്രഹ്മാവ് — Brahma; audition inside the sentence.
+- Kayadhu (കയാധു) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Shanda & Amarka (ശണ്ഡൻ, അമർക്കൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Narada (നാരദൻ — prenatal counsel) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Holika (ഹോളിക — noted as distinct popular motif) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S07E04-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S07E04-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S07E04-SH03 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E04-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E04-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E04-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S07E04-A | പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 76–103s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E04-B | ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 74–100s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E04-C | സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 69–93s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E04-D | ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 69–93s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **665** (up from 88 in v0.1). Provisional speech range: **288–389s** (4.8–6.5 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

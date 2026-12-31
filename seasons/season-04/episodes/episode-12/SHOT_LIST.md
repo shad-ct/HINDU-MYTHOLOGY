@@ -1,18 +1,16 @@
-# S04E12 — six-scene shot board
+# S04E12 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 49s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~290s (4.8 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E12-SH01 | 0–7s | Close / 65mm equivalent | CH-139, CH-131 | Vibhishana unarmed outside camp boundary; Sugriva watches from within. |
-| S04E12-SH02 | 7–15s | Wide / 28mm equivalent | CH-139, CH-070 | Lanka council, Vibhishana upright in dissent before Ravana. |
-| S04E12-SH03 | 15–24s | Medium / 40mm equivalent | CH-139, CH-131, CH-109 | Five arrival silhouettes, only Vibhishana’s face featured; camp council separate. |
-| S04E12-SH04 | 24–32s | Medium close / 50mm equivalent | CH-109, CH-130, CH-131 | Rama listens to Hanuman and Sugriva before speaking; no instant unilateral gesture. |
-| S04E12-SH05 | 32–40s | Close reaction / 65mm equivalent | CH-109, CH-139 | Rama welcomes Vibhishana across the camp boundary; weapons remain lowered. |
-| S04E12-SH06 | 40–49s | Closing wide / 35mm equivalent | CH-109, CH-139, CH-130, CH-131 | Leaders face the ocean together; no finished bridge yet. |
+| S04E12-A | 0–98s (est.) | 191w | രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E12-B | 98–196s (est.) | 190w | തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E12-C | 196–290s (est.) | 183w | ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/SHOT_LIST.md).

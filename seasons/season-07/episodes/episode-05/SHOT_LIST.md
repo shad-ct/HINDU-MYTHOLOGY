@@ -1,18 +1,17 @@
-# S07E05 — six-scene shot board
+# S07E05 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 52s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~320s (5.3 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S07E05-SH01 | 0–10s | Close / 65mm equivalent | EXP-039, EXP-040 | Small Vamana before Bali’s ritual seat, water vessel ready. |
-| S07E05-SH02 | 10–18s | Wide / 28mm equivalent | EXP-039, EXP-040, EXP-041 | Adviser warns Bali privately while Vamana waits calmly. |
-| S07E05-SH03 | 18–27s | Medium / 40mm equivalent | EXP-039 | Separate cosmic Trivikrama composition, no distorted growing child animation. |
-| S07E05-SH04 | 27–36s | Medium close / 50mm equivalent | EXP-040, EXP-039 | Bali bows with open hands, foot contact kept symbolic and nonviolent. |
-| S07E05-SH05 | 36–45s | Close reaction / 65mm equivalent | EXP-040, EXP-039 | Bali upright in a luminous new realm, Vamana’s identity radiance at doorway. |
-| S07E05-SH06 | 45–52s | Closing wide / 35mm equivalent | EXP-040 | Ritual water becomes a quiet lotus pond. |
+| S07E05-A | 0–85s (est.) | 167w | പ്രഹ്ലാദന്റെ പൗത്രനും അദിതിയുടെ വ്രതവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E05-B | 85–173s (est.) | 172w | നർമദയിലെ യാഗശാലയും മൂന്നടി അപേക്ഷയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E05-C | 173–254s (est.) | 157w | ത്രിവിക്രമരൂപവും വിന്ധ്യാവലിയുടെ നിലപാടും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E05-D | 254–320s (est.) | 128w | സുതലത്തിന്റെ സമ്മാനവും കേരളത്തിന്റെ ഓണമോർമ്മയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-05/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-05/SHOT_LIST.md).

@@ -1,65 +1,25 @@
-# S04E10 — original episode image specifications
+# S04E10 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references.
 
-## S04E10-SH01 · proposed `S04E10-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-10/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-10/VISUALS.md).
 
-Narrative moment: Hanuman’s open palm with one ring; Sita’s alert gaze beyond it.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E10, shot S04E10-SH01. World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Exact moment: Hanuman’s open palm with one ring; Sita’s alert gaze beyond it. Identity/state anchors: Hanuman: Adult divine Vanara; realistic white-grey fur, warm brown expressive eyes, short simian muzzle, strong natural torso and long anatomically attached tail. Rust-red dhoti, cloth waist sash, restrained bronze cuffs and separate mace. Humility, intelligence and courage. No human face pasted on an ape; tail and fur patterns locked across angles. Episode state: small mission form, cautious messenger. Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult captive, worn modest cloth, dignity and alertness. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E10-SH02 · proposed `S04E10-SH02-v01.png`
-
-Narrative moment: Sita beneath tree; small Hanuman concealed at a respectful distance.
+## S04E10-A — ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E10, shot S04E10-SH02. World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Exact moment: Sita beneath tree; small Hanuman concealed at a respectful distance. Identity/state anchors: Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult captive, worn modest cloth, dignity and alertness. Hanuman: Adult divine Vanara; realistic white-grey fur, warm brown expressive eyes, short simian muzzle, strong natural torso and long anatomically attached tail. Rust-red dhoti, cloth waist sash, restrained bronze cuffs and separate mace. Humility, intelligence and courage. No human face pasted on an ape; tail and fur patterns locked across angles. Episode state: small mission form, cautious messenger. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E10-A (അശോകവനത്തിലെ സീത — ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും). World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E10-SH03 · proposed `S04E10-SH03-v01.png`
-
-Narrative moment: Conversation at eye level, Sita studies ring before meeting Hanuman’s eyes.
+## S04E10-B — മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E10, shot S04E10-SH03. World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Exact moment: Conversation at eye level, Sita studies ring before meeting Hanuman’s eyes. Identity/state anchors: Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult captive, worn modest cloth, dignity and alertness. Hanuman: Adult divine Vanara; realistic white-grey fur, warm brown expressive eyes, short simian muzzle, strong natural torso and long anatomically attached tail. Rust-red dhoti, cloth waist sash, restrained bronze cuffs and separate mace. Humility, intelligence and courage. No human face pasted on an ape; tail and fur patterns locked across angles. Episode state: small mission form, cautious messenger. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E10-B (അശോകവനത്തിലെ സീത — മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും). World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E10-SH04 · proposed `S04E10-SH04-v01.png`
-
-Narrative moment: Hanuman offers open-handed proposal; Sita calmly refuses, no grasping or lifting.
+## S04E10-C — സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E10, shot S04E10-SH04. World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Exact moment: Hanuman offers open-handed proposal; Sita calmly refuses, no grasping or lifting. Identity/state anchors: Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult captive, worn modest cloth, dignity and alertness. Hanuman: Adult divine Vanara; realistic white-grey fur, warm brown expressive eyes, short simian muzzle, strong natural torso and long anatomically attached tail. Rust-red dhoti, cloth waist sash, restrained bronze cuffs and separate mace. Humility, intelligence and courage. No human face pasted on an ape; tail and fur patterns locked across angles. Episode state: small mission form, cautious messenger. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E10-C (അശോകവനത്തിലെ സീത — സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും). World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E10-SH05 · proposed `S04E10-SH05-v01.png`
-
-Narrative moment: Sita hands over one chudamani; ring transfer continuity checked before render.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E10, shot S04E10-SH05. World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Exact moment: Sita hands over one chudamani; ring transfer continuity checked before render. Identity/state anchors: Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult captive, worn modest cloth, dignity and alertness. Hanuman: Adult divine Vanara; realistic white-grey fur, warm brown expressive eyes, short simian muzzle, strong natural torso and long anatomically attached tail. Rust-red dhoti, cloth waist sash, restrained bronze cuffs and separate mace. Humility, intelligence and courage. No human face pasted on an ape; tail and fur patterns locked across angles. Episode state: small mission form, cautious messenger. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E10-SH06 · proposed `S04E10-SH06-v01.png`
-
-Narrative moment: Hanuman leaves grove edge carrying token; Sita remains dignified beneath same tree.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E10, shot S04E10-SH06. World: Ashoka grove at night; one tree defines Sita’s resting place, guards are distant silhouettes; ring and chudamani get matched insert references. Exact moment: Hanuman leaves grove edge carrying token; Sita remains dignified beneath same tree. Identity/state anchors: Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult captive, worn modest cloth, dignity and alertness. Hanuman: Adult divine Vanara; realistic white-grey fur, warm brown expressive eyes, short simian muzzle, strong natural torso and long anatomically attached tail. Rust-red dhoti, cloth waist sash, restrained bronze cuffs and separate mace. Humility, intelligence and courage. No human face pasted on an ape; tail and fur patterns locked across angles. Episode state: small mission form, cautious messenger. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

@@ -1,61 +1,68 @@
-# S03E07 — AI Studio audio copy sheet
+# S03E07 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-നൂറ് അപരാധങ്ങൾ ക്ഷമിക്കാമെന്ന വാക്ക്. പക്ഷേ ശിശുപാലൻ ആ പരിധി കടന്നു എന്നാണ് പാരമ്പര്യം പറയുന്നത്. അവസാന ഏറ്റുമുട്ടൽ നടന്നത് രാജസൂയസഭയിലാണ്.
+### S03E07-A — രാജസൂയത്തിനുള്ള വഴിയും ശിശുപാലന്റെ ജനനവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-യുധിഷ്ഠിരന്റെ യാഗത്തിൽ പ്രധാന ബഹുമതി ആർക്കെന്ന ചോദ്യം ഉയർന്നു. സഹദേവൻ കൃഷ്ണനെ നിർദേശിച്ചു. പലരും സമ്മതിച്ചു; ശിശുപാലൻ എതിർത്തു.
+<storytelling> പാണ്ഡവരുടെ പ്രിയപ്പെട്ട ബന്ധുവും വഴികാട്ടിയുമായിരുന്ന കൃഷ്ണൻ, ധർമ്മപുത്രനായ യുധിഷ്ഠിരൻ നടത്താൻ ഒരുങ്ങിയ മഹത്തായ രാജസൂയയാഗത്തിന് മുന്നോടിയായി ഏറ്റവും വലിയ തടസ്സം നീക്കാൻ മുന്നോട്ടുവന്നു. നിരവധി രാജാക്കന്മാരെ ചങ്ങലകളിലാക്കി ഇരുണ്ട തടവറയിൽ പൂട്ടിയിരുന്ന മഗധയിലെ ജരാസന്ധന്റെ അഹങ്കാരം തകർക്കാതെ രാജസൂയം പൂർണമാകുമായിരുന്നില്ല. കൃഷ്ണനും ഭീമനും അർജുനനും ചേർന്ന് സാധാരണ വേഷത്തിൽ മഗധയിലെത്തി; നീണ്ടതും കഠിനവുമായ ദ്വന്ദ്വയുദ്ധത്തിൽ ഭീമസേനൻ ജരാസന്ധനെ പരാജയപ്പെടുത്തിയതോടെ, വർഷങ്ങളോളം തടവിലായിരുന്ന രാജാക്കന്മാർ സ്വാതന്ത്ര്യത്തിന്റെ വെളിച്ചത്തിലേക്കു നടന്നിറങ്ങി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-എതിർപ്പ് അധിക്ഷേപമായി മാറി. കൃഷ്ണനോടുള്ള പഴയ വൈരവും അവിടെ പുറത്തുവന്നു. സഭയിലെ ചടങ്ങ്, എല്ലാവർക്കുമുന്നിലെ സംഘർഷമായി.
+<storytelling> തുടർന്ന് ഇന്ദ്രപ്രസ്ഥത്തിൽ വിവിധ ദേശങ്ങളിൽനിന്നെത്തിയ മഹാരാജാക്കന്മാരും മഹർഷിമാരും തിങ്ങിനിറഞ്ഞ മഹാസഭ ചേർന്നു. പ്രഭാതവെയിലിൽ തിളങ്ങുന്ന വെണ്ണക്കൽത്തൂണുകൾക്കിടയിൽ, ഈ സഭയിൽ അഗ്രപൂജ അഥവാ ഒന്നാമത്തെ ബഹുമതി ആർക്കു നൽകണമെന്ന നിർണായകമായ ചോദ്യമുയർന്നു. ഭാഗവതത്തിന്റെ വിവരണപ്രകാരം വിവേകിയായ സഹദേവൻ എഴുന്നേറ്റുനിന്നു കൃഷ്ണന്റെ പേരു നിർദേശിച്ചു. <tense> സഭയാകെ ആനന്ദത്തോടെ കരഘോഷം മുഴക്കുമ്പോഴാണ്, പീഠത്തിൽനിന്ന് കോപത്തോടെ ഒരു രാജാവ് ചാടിയെഴുന്നേറ്റത് — ചേദിരാജാവായ ശിശുപാലൻ!
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ശിശുപാലന്റെ അമ്മയോട് നൽകിയ ക്ഷമയുടെ വാഗ്ദാനം കഥയുടെ പശ്ചാത്തലത്തിലുണ്ട്. പക്ഷേ ക്ഷമയെ വീണ്ടും വീണ്ടും അതിക്രമിക്കാമെന്ന അവകാശമായി ശിശുപാലൻ കണ്ടു.
+<reflective> ശിശുപാലന്റെ ഈ പക അന്നു പൊട്ടിപ്പുറപ്പെട്ടതല്ലായിരുന്നു; അതിന്റെ വേരുകൾ അവന്റെ ജന്മനാളിൽ തന്നെ ആഴ്ന്നിരുന്നു. മൂന്നു കണ്ണുകളും നാലു കൈകളുമായി ജനിച്ച ആ കുഞ്ഞിനെക്കുറിച്ച് അന്നൊരു വിസ്മയകരമായ പ്രവചനമുണ്ടായി: ആരുടെ മടിയിൽ വയ്ക്കുമ്പോൾ ആ അധികലക്ഷണങ്ങൾ മാഞ്ഞുപോകുന്നുവോ, അയാളായിരിക്കും അവന്റെ മരണകാരണം. <softly> കുഞ്ഞിനെ കാണാൻ എത്തിയ ബന്ധുവായ കൃഷ്ണൻ അവനെ വാത്സല്യത്തോടെ മടിയിലെടുത്ത നിമിഷം ആ അധികക്കണ്ണും കൈകളും മാഞ്ഞുപോയി; അതു കണ്ട മാതാവായ ശ്രുതശ്രവസ്സിന്റെ ഹൃദയം അഭിമാനത്തിലല്ല, കൊടിയ ഭയത്തിലാണ് നിറഞ്ഞത്.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-ഒടുവിൽ കൃഷ്ണൻ സുദർശനം പ്രയോഗിച്ചു. ശിശുപാലൻ കൊല്ലപ്പെട്ടു. ഭാഗവതം അവന്റെ അവസാനത്തെ ദൈവിക ലയനവുമായി ബന്ധിപ്പിച്ചും വിവരിക്കുന്നു.
+### S03E07-B — നൂറു തെറ്റുകളുടെ വാഗ്ദാനവും സഭയിലെ അപമാനവും
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-വൈരത്തിന്റെ സഭയിൽനിന്ന് ഇനി സൗഹൃദത്തിന്റെ വാതിലിലേക്ക്. ഒരു അവൽപ്പൊതിയുമായി വന്ന പഴയ സുഹൃത്തിനായി കൃഷ്ണൻ എഴുന്നേറ്റ കഥയാണ് അടുത്തത്.
+<softly> തന്റെ മകനെ നഷ്ടപ്പെടുമോ എന്നു വിറച്ച ശ്രുതശ്രവസ്സ് കണ്ണീരോടെ തന്റെ സഹോദരപുത്രനായ കൃഷ്ണന്റെ കാൽക്കൽ വീണു യാചിച്ചു: എന്റെ കുഞ്ഞിനെ ഒരിക്കലും കൊല്ലരുതേ, അവൻ എന്തു തെറ്റു ചെയ്താലും ക്ഷമിച്ചാലും. കൃഷ്ണൻ അന്ന് അമ്മയ്ക്കു നൽകിയത് ഉറച്ച ഒരു വാക്കായിരുന്നു. <warm> അമ്മേ, സമാധാനിക്കൂ; ഞാൻ ശിശുപാലന്റെ നൂറു തെറ്റുകൾ വരെ ക്ഷമിച്ചുകൊള്ളാം. അവനോടുള്ള ക്ഷമ എന്റെ ഹൃദയത്തിൽ എപ്പോഴും ഉണ്ടാകും.
 
+<solemn> എന്നാൽ കാലം കടന്നപ്പോൾ, ആ വലിയ ക്ഷമയെ എന്തു വേണമെങ്കിലും ചെയ്യാനുള്ള അവകാശമായാണ് വളർന്ന ശിശുപാലൻ കണ്ടത്. രുക്മിണിയെ തനിക്കു വിവാഹം ചെയ്തുതരാൻ സഹോദരൻ രുക്മി തീരുമാനിച്ചിരുന്നിട്ടും, രുക്മിണിയുടെ സ്വന്തം ആഗ്രഹപ്രകാരം കൃഷ്ണൻ അവളെ കൂട്ടിക്കൊണ്ടുപോയി എന്ന പഴയ വൈരം അയാളുടെ നെഞ്ചിൽ തീപോലെ എരിഞ്ഞുകൊണ്ടിരുന്നു. <tense> അതുകൊണ്ടുതന്നെ രാജസൂയസഭയിലെ ശിശുപാലന്റെ ആക്രോശം രണ്ടുപേരുടെ മാത്രം സ്വകാര്യവഴക്കായിരുന്നില്ല; രാജാക്കന്മാർ നിറഞ്ഞ മഹാസഭയിൽ ആദരത്തിന്റെയും ധർമ്മത്തിന്റെയും അവകാശത്തെ പരസ്യമായി വെല്ലുവിളിക്കുന്ന വലിയ രാഷ്ട്രീയസംഘർഷമായിരുന്നു.
+
+<tense> കൃഷ്ണന്റെ ഗോകുലത്തിലെ ബാല്യത്തെയും കുലത്തെയും ചൊല്ലി ശിശുപാലൻ മൂർച്ചയുള്ള അപമാനവാക്കുകൾ ചൊരിഞ്ഞു; വൃദ്ധനായ ഭീഷ്മരെയും ആതിഥേയരായ പാണ്ഡവരെയും പോലും ആ ആക്രോശം വെറുതെവിട്ടില്ല. രോഷംകൊണ്ട പാണ്ഡവന്മാരും മറ്റു രാജാക്കന്മാരും വാളുകൾക്കായി കൈനീട്ടിയപ്പോഴും കൃഷ്ണൻ അനങ്ങാതെ ശാന്തനായി ഇരുന്നു — അമ്മയ്ക്കു നൽകിയ വാക്ക് ഓർത്ത് നിശ്ശബ്ദമായി ക്ഷമിച്ചുകൊണ്ടിരുന്നു. <firm> പക്ഷേ ആ അധിക്ഷേപം സഭയുടെ സഹിഷ്ണുതയും വാഗ്ദാനത്തിന്റെ പരിധിയും കവിഞ്ഞ നിമിഷം, കൃഷ്ണന്റെ വിരലിൽനിന്ന് ജ്വലിക്കുന്ന സുദർശനചക്രം ഉയർന്നു; ഭീകരമായ ദൃശ്യങ്ങളൊന്നുമില്ലാതെ ഒരൊറ്റ മിന്നൽപ്രകാശത്തിൽ സഭ മുഴുവൻ ഞെട്ടിത്തരിച്ചിരിക്കെ ശിശുപാലന്റെ അഹങ്കാരത്തിന് അന്ത്യംകുറിക്കപ്പെട്ടു.
+
+### S03E07-C — പ്രകാശലയനവും മയസഭയിലെ അസൂയയും
+
+<reverent> ശ്വാസം നിലച്ചപോലുള്ള ആ നിശ്ശബ്ദതയ്ക്കിടയിൽ ഭാഗവതം വിസ്മയകരമായൊരു കാഴ്ച വിവരിക്കുന്നു: നിലംപതിച്ച ശിശുപാലന്റെ ശരീരത്തിൽനിന്ന് ഉജ്ജ്വലമായൊരു ജ്യോതിസ്സ് ഉയർന്ന്, സഭയിലെല്ലാവരും നോക്കിനിൽക്കെ കൃഷ്ണന്റെ ഉള്ളിലേക്കു ലയിച്ചു. <reflective> ഏഴാം സീസണിൽ നാം കേൾക്കുന്ന ജയവിജയന്മാരുടെ പഴയ ശാപചക്രവുമായി ചേർന്നുനിൽക്കുന്നതാണ് ഈ അന്ത്യം; വൈകുണ്ഠത്തിലേക്കു വേഗം മടങ്ങിയെത്താൻ മൂന്നു ജന്മങ്ങൾ ശത്രുത്വത്തിന്റെ വഴി തിരഞ്ഞെടുത്ത ആ ജന്മബന്ധം പക്ഷേ വെറുപ്പിനെയോ അപമാനത്തെയോ ധർമ്മമായി ഒരിക്കലും ന്യായീകരിക്കുന്നില്ല. എന്നിട്ടും നിരന്തരം കൃഷ്ണനെ സ്മരിച്ച ആ മനസ്സ് ഒടുവിൽ പ്രകാശത്തിൽ അലിഞ്ഞുചേർന്നു.
+
+<warm> നീതിക്കൊപ്പം കരുണയും ചേർത്തുപിടിച്ച കൃഷ്ണൻ ശിശുപാലന്റെ ദുഃഖിതരായ കുടുംബത്തെ ആശ്വസിപ്പിച്ചു; അയാളുടെ പുത്രനെത്തന്നെ ചേദിയുടെ പുതിയ രാജാവായി ആദരവോടെ വാഴിക്കാനും നിർദേശിച്ചു. മഹത്തായ രാജസൂയം അങ്ങനെ വിജയപൂർവം പൂർത്തിയായി. <tense> പക്ഷേ പാണ്ഡവരുടെ സമാധാനം ഏറെനാൾ നീണ്ടുനിന്നില്ല. ആ ആഘോഷത്തിനിടെ മയൻ പണിത മായാസഭ കാണാനിറങ്ങിയ ദുര്യോധനൻ, കണ്ണാടിപോലെ തെളിഞ്ഞ ജലത്തെ കല്ലുനിലമെന്നു തെറ്റിദ്ധരിച്ച് കാൽവഴുതി വീണു; മുഴങ്ങിക്കേട്ട ചെറുചിരികൾ അയാളുടെ ഉള്ളിൽ കൊടിയ അസൂയയുടെ തീ പകർന്നു. ആ അസൂയയാണ് നാളത്തെ ചൂതാട്ടത്തിനും വനവാസത്തിനും ഭയങ്കരമായ കുരുക്ഷേത്രയുദ്ധത്തിനും വാതിൽ തുറന്നത്.
+
+<softly> എന്നാൽ ആ വലിയ കൊട്ടാരങ്ങളുടെ പകയെയും സംഘർഷത്തെയും പിന്നിലാക്കി, ഈ സീസൺ അവസാനിക്കാൻ പോകുന്നത് വളരെ മൃദുവായൊരു വാതിൽക്കലാണ് — വെറുമൊരു ചെറിയ അവൽപ്പൊതിയുമായി ദ്വാരകയിലെത്തുന്ന പഴയൊരു സുഹൃത്തിന്റെ സ്നേഹത്തിലേക്ക്!
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ശിശുപാലൻ — Shishupala; test the name in the actual sentence, not in isolation.
-- കൃഷ്ണൻ — Krishna; test the name in the actual sentence, not in isolation.
-- യുധിഷ്ഠിരൻ — Yudhishthira; test the name in the actual sentence, not in isolation.
-- സഹദേവൻ — Sahadeva; test the name in the actual sentence, not in isolation.
-- ശ്രുതശ്രവസ് — Shrutashrava; test the name in the actual sentence, not in isolation.
+- ശിശുപാലൻ — Shishupala; audition inside the sentence.
+- കൃഷ്ണൻ — Krishna; audition inside the sentence.
+- യുധിഷ്ഠിരൻ — Yudhishthira; audition inside the sentence.
+- സഹദേവൻ — Sahadeva; audition inside the sentence.
+- ശ്രുതശ്രവസ് — Shrutashrava; audition inside the sentence.
+- Jarasandha (ജരാസന്ധൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S03E07-SH01 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S03E07-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E07-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E07-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S03E07-SH05 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E07-SH06 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S03E07-A | രാജസൂയത്തിനുള്ള വഴിയും ശിശുപാലന്റെ ജനനവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 61–83s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E07-B | നൂറു തെറ്റുകളുടെ വാഗ്ദാനവും സഭയിലെ അപമാനവും | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 65–88s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E07-C | പ്രകാശലയനവും മയസഭയിലെ അസൂയയും | ആദരവോടെ, അത്ഭുതഭാവം മിതമായി കാത്ത്; അമിത നാടകീയത ഒഴിവാക്കുക. | 57–78s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 84 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **426** (up from 84 in v0.1). Provisional speech range: **183–249s** (3.0–4.2 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

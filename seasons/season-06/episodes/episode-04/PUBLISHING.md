@@ -1,23 +1,29 @@
-# S06E04 — Malayalam publishing and cover draft
+# S06E04 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഒരു പരിഹാസത്തിന് ചന്ദ്രൻ നൽകിയ വില
 
-## Alternate title
+## Suggested multipart release titles
 
-ഗണേശനും ചന്ദ്രനും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E04-A**: ഗണേശനും ചന്ദ്രനും — ഭാഗം A: നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി
+- **S06E04-B**: ഗണേശനും ചന്ദ്രനും — ഭാഗം B: ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും
+- **S06E04-C**: ഗണേശനും ചന്ദ്രനും — ഭാഗം C: സ്യമന്തകമണിയുടെ നിഴൽ
 
 ## Copyable description
 
 ```text
-ഒരാളുടെ വീഴ്ച കണ്ടു ചിരിച്ച ചന്ദ്രൻ. അതിൽ വേദനിച്ച ഗണേശൻ. ജനപ്രിയ ഗണേശകഥകളിൽ ഈ പരിഹാസം ഒരു ശാപത്തിലേക്കാണ് നീങ്ങുന്നത്.
+ഒരു പരിഹാസത്തിന് ചന്ദ്രൻ നൽകിയ വില — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഈ വിശ്വാസവുമായി ചില ആചാരങ്ങൾ ബന്ധിപ്പിക്കപ്പെടുന്നു. അവയെ ശാസ്ത്രീയ അപകടമായി കാണിക്കാതെ, പാരമ്പര്യത്തിന്റെ ഭാഗമായി മാത്രം മനസ്സിലാക്കാം. കേന്ദ്രത്തിൽ മറ്റുള്ളവരുടെ മാന്യതയാണ്.
+ആ ആനന്ദകരമായ വിരുന്നിനുശേഷം മഞ്ഞുവിരിച്ച കാട്ടുവഴിയിലൂടെ ഗണപതി വീട്ടിലേക്ക് മടങ്ങുന്ന ശാന്തമായ രാത്രിയായിരുന്നു അത്. ആകാശത്ത് പാൽനിലാവ് പൊഴിക്കുന്ന പൂർണ്ണചന്ദ്രൻ, പുൽനാമ്പുകളിൽ വെള്ളിമുത്തുകൾ പോലെ തിളങ്ങുന്ന മഞ്ഞുതുള്ളികൾ, സമീപത്തുള്ള അരുവിയുടെ മൃദുവായ കളകളശബ്ദം, ഇടയ്ക്കിടെ ഇരുട്ടിൽ മിന്നുന്ന മിന്നാമിനുങ്ങുകൾ — ചുറ്റുപാടും ഒരു കവിതപോലെ നിശ്ചലവും മനോഹരവുമായിരുന്നു. മുന്നിൽ ചെറിയ ചുവടുകളോടെ തന്റെ പ്രിയപ്പെട്ട കൂട്ടുകാരനായ മൂഷികൻ വഴികാട്ടിയായി ഓടി.
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പക്ഷേ പെട്ടെന്ന് പായൽ നിറഞ്ഞ കല്ലിനിടയിൽനിന്ന് മെലിഞ്ഞൊരു പാമ്പ് ശബ്ദമില്ലാതെ പാത കുറുകെ ഇഴഞ്ഞുനീങ്ങി. ആ അപ്രതീക്ഷിതകാഴ്ചയിൽ ഞെട്ടിവിറച്ച ചെറിയ മൂഷികൻ പെട്ടെന്ന് ഒരു വശത്തേക്ക് ചാടിമാറിയപ്പോൾ, ഗണപതി ചെറുതായൊന്ന് കാലിടറി പതുക്കെ നിലത്തുവീണു. ആ വീഴ്ചയിൽ പരിഹാസമോ വിരൂപതയോ ഒട്ടുമുണ്ടായിരുന്നില്ല; വേഗംതന്നെ ശാന്തമായി എഴുന്നേറ്റ ഗണപതി, പൊടിതട്ടിക്കൊണ്ട് പേടിച്ചുവിറച്ച തന്റെ ചെറിയ കൂട്ടുകാരനെ സ്നേഹത്തോടെ തലോടി ആശ്വസിപ്പിച്ചു.
+
+എന്നാൽ അപ്പോഴേക്കും മേഘക്കീറുകൾക്കിടയിലൂടെ തിളങ്ങുന്ന വെള്ളിരഥത്തിൽ സഞ്ചരിച്ചിരുന്ന ചന്ദ്രൻ താഴേക്ക് നോക്കി. തന്റെ തണുത്ത സൗന്ദര്യത്തിലും പ്രകാശത്തിലും അമിതമായി അഭിമാനിച്ചിരുന്ന ചന്ദ്രൻ, ആ വീഴ്ച കണ്ട് അടക്കാനാവാത്ത അഹങ്കാരത്തോടെ നിർദ്ദയമായി പൊട്ടിച്ചിരിച്ചു! നിലാവൊഴുകിയ വനത്തിന്റെ സമാധാനം കീറിമുറിച്ച ആ പരിഹാസച്ചിരി മരക്കൊമ്പുകളിൽ തട്ടി പ്രതിധ്വനിച്ചു; ഒരു ചെറിയ കാലിടർച്ചയെക്കാൾ ഏറെ ആഴത്തിൽ ആ ക്രൂരമായ ചിരി ഗണപതിയുടെ ഹൃദയത്തെ മുറിവേൽപ്പിച്ചു. കാട്ടരുവിയുടെ പാട്ടുപോലും ആ നിമിഷം നിശ്ചലമായതുപോലെ തോന്നി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ഗണേശനും ചന്ദ്രനും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഗണേശനും ചന്ദ്രനും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **പരിഹാസത്തിന്റെ ഫലം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Ganesha looks firmly toward a pale moon deity whose smile has faded; small mouse safe at his side. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E04 (ഗണേശനും ചന്ദ്രനും). Ganesha looks firmly toward a pale moon deity whose smile has faded; small mouse safe at his side. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/PUBLISHING.md).

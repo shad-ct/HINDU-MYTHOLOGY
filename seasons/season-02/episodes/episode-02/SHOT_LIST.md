@@ -1,18 +1,16 @@
-# S02E02 — six-scene shot board
+# S02E02 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 50s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~312s (5.2 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S02E02-SH01 | 0–9s | Close / 65mm equivalent | CH-060, CH-055 | Vrikasura reaches toward Shiva in a rocky grove; freeze before contact. |
-| S02E02-SH02 | 9–18s | Wide / 28mm equivalent | CH-055, CH-060 | Earlier boon exchange; Shiva’s blessing hand and Vrikasura’s ambitious expression. |
-| S02E02-SH03 | 18–26s | Medium / 40mm equivalent | CH-061, CH-060 | Calm young brahmachari intercepts Vrikasura on a forest path. |
-| S02E02-SH04 | 26–34s | Medium close / 50mm equivalent | CH-061, CH-060 | Vishnu in disguise speaks with open palms; Vrikasura studies his own hand. |
-| S02E02-SH05 | 34–42s | Close reaction / 65mm equivalent | CH-060 | Hand moves toward head; cut to empty path and falling dust before contact. |
-| S02E02-SH06 | 42–50s | Closing wide / 35mm equivalent | CH-061 | Young brahmachari’s outline dissolves into Vishnu’s restrained identity, then a dark ocean horizon. |
+| S02E02-A | 0–107s (est.) | 209w | നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E02-B | 107–202s (est.) | 183w | വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E02-C | 202–312s (est.) | 212w | ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-02/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-02/SHOT_LIST.md).

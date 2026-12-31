@@ -1,18 +1,17 @@
-# S07E01 — six-scene shot board
+# S07E01 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 53s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~370s (6.2 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S07E01-SH01 | 0–10s | Close / 65mm equivalent | EXP-031, EXP-032 | Small Matsya in Satyavrata’s cupped water, safe gentle hands. |
-| S07E01-SH02 | 10–19s | Wide / 28mm equivalent | EXP-031, EXP-032 | Separate vessels and river keyframes; fish growth never squeezed into a bowl. |
-| S07E01-SH03 | 19–28s | Medium / 40mm equivalent | EXP-032, EXP-033 | Satyavrata prepares a boat with seeds and supplies, sages gather calmly. |
-| S07E01-SH04 | 28–37s | Medium close / 50mm equivalent | EXP-031, EXP-032, EXP-033 | Colossal horned Matsya guides boat over mythic water, no modern survival instructions. |
-| S07E01-SH05 | 37–46s | Close reaction / 65mm equivalent | EXP-031, EXP-032 | Boat reaches calm light, Satyavrata offers thanks. |
-| S07E01-SH06 | 46–53s | Closing wide / 35mm equivalent | EXP-031 | Water settles over a submerged mountain silhouette. |
+| S07E01-A | 0–92s (est.) | 179w | ഹയഗ്രീവനും പ്രളയത്തിന്റെ നിശ്ശബ്ദമുന്നറിയിപ്പും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E01-B | 92–185s (est.) | 180w | കൈക്കുമ്പിളിൽനിന്ന് കടലിന്റെ അനന്തതയിലേക്ക് | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E01-C | 185–281s (est.) | 186w | ഏഴ് ദിനങ്ങളുടെ മുന്നറിയിപ്പും പടകും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E01-D | 281–370s (est.) | 173w | കൊടുങ്കാറ്റിലെ ആത്മജ്ഞാനവും വേദങ്ങളുടെ മടക്കവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/SHOT_LIST.md).

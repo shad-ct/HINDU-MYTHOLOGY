@@ -1,0 +1,50 @@
+[
+  {
+    "id": "S01E04-SH01",
+    "start": 0.0,
+    "image": "assets/shot-01.png",
+    "description": "Karna holds the single glowing Vasavi Shakti against Ghatotkacha's distant silhouette."
+  },
+  {
+    "id": "S01E04-SH02",
+    "start": 10.83,
+    "image": "assets/shot-02.png",
+    "description": "Giant Ghatotkacha emerges through torch haze while Bhima watches from the friendly flank."
+  },
+  {
+    "id": "S01E04-SH03",
+    "start": 26.1,
+    "image": "assets/shot-03.png",
+    "description": "Duryodhana urges action toward retreating Kaurava torch lines; Karna hesitates over the single Shakti."
+  },
+  {
+    "id": "S01E04-SH04a",
+    "start": 39.26,
+    "image": "assets/shot-04a.png",
+    "description": "Karna releases the single glowing Vasavi Shakti spear upward into the night smoke."
+  },
+  {
+    "id": "S01E04-SH04b",
+    "start": 47.66,
+    "image": "assets/shot-04b.png",
+    "description": "Hard cut to Ghatotkacha's reaction facing the incoming golden streak before impact."
+  },
+  {
+    "id": "S01E04-SH05a",
+    "start": 50.02,
+    "image": "assets/shot-05a.png",
+    "description": "Bhima grieves as Ghatotkacha's distant shadow falls beyond the ridge into haze."
+  },
+  {
+    "id": "S01E04-SH05b",
+    "start": 55.2,
+    "image": "assets/shot-05b.png",
+    "description": "Krishna, as solemn charioteer, registers the spent weapon's fading trail in the night sky."
+  },
+  {
+    "id": "S01E04-SH06",
+    "start": 62.16,
+    "image": "assets/shot-06.png",
+    "description": "Bhima stands alone in torch haze beside an unoccupied teacher's bow on the earth."
+  }
+]

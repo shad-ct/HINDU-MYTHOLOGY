@@ -1,18 +1,17 @@
-# S08E08 — six-scene shot board
+# S08E08 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 61s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~301s (5.0 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S08E08-SH01 | 0–9s | Close / 65mm equivalent | EXP-072 | Kannappa at a small Shiva linga with water and flowers, both eyes intact. |
-| S08E08-SH02 | 9–19s | Wide / 28mm equivalent | EXP-072 | Hunter arranges simple offerings, clothing practical, no parody of ritual. |
-| S08E08-SH03 | 19–29s | Medium / 40mm equivalent | EXP-073, EXP-072 | Priest observes from doorway, puzzled rather than cruel, Kannappa attentive to shrine. |
-| S08E08-SH04 | 29–41s | Medium close / 50mm equivalent | EXP-072 | Kannappa’s concerned face with both eyes intact; cut to lamp before any injury. |
-| S08E08-SH05 | 41–50s | Close reaction / 65mm equivalent | CH-055, EXP-072, EXP-073 | Shiva’s protective presence beside unharmed Kannappa, priest watches with respect. |
-| S08E08-SH06 | 50–61s | Closing wide / 35mm equivalent | EXP-072 | Quiet shrine lamp, no crowded all-character montage; hold a peaceful final frame. |
+| S08E08-A | 0–76s (est.) | 147w | വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E08-B | 76–152s (est.) | 146w | ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E08-C | 152–228s (est.) | 147w | പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E08-D | 228–301s (est.) | 141w | എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/SHOT_LIST.md).

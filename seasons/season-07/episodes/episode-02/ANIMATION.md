@@ -1,57 +1,21 @@
-# S07E02 — animation and economical loop plan
+# S07E02 — animation and effects plan (v0.3 multipart)
 
-**No animation rendered.** These are image-to-video direction drafts tied to shot IDs. Keep speech as voice-over; no lip-sync dependencies. Each motion prompt assumes an inspected input still.
+**Planned only — no video rendered.** Apply subtle character motion, scene-appropriate atmospheric effects (wind, dust, water, fire, divine light, rain only where justified), cinematic grading, and ducked CC0 sound design per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
 
-## S07E02-SH01
+Preserved v0.1 six-scene motion drafts: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-02/ANIMATION.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-02/ANIMATION.md).
 
-```text
-Animate the approved still for S07E02-SH01 for four seconds. Scene: Mandara sinks between opposing pull teams, tortoise silhouette beneath. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S07E02-A — ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും
 
-Assembly: use this shot beneath its own narration segment (0–9s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+Estimated speech window: 76–104s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`storytelling`), keeping Malayalam narration crystal clear.
 
-## S07E02-SH02
+## S07E02-B — മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം
 
-```text
-Animate the approved still for S07E02-SH02 for four seconds. Scene: One mountain and one serpent, two distinct teams pull in opposite directions. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+Estimated speech window: 75–101s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`storytelling`), keeping Malayalam narration crystal clear.
 
-Assembly: use this shot beneath its own narration segment (9–17s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+## S07E02-C — കടലാഴത്തിൽ പർവതത്തെ താങ്ങിയ കൂർമ്മം
 
-## S07E02-SH03
+Estimated speech window: 80–108s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`tense`), keeping Malayalam narration crystal clear.
 
-```text
-Animate the approved still for S07E02-SH03 for four seconds. Scene: Kurma shell supports mountain base, divine scale explicit. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S07E02-D — കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും
 
-Assembly: use this shot beneath its own narration segment (17–26s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S07E02-SH04
-
-```text
-Animate the approved still for S07E02-SH04 for four seconds. Scene: Churning resumes, symbolic light and dark mist, no montage of unbriefed deities. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (26–36s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S07E02-SH05
-
-```text
-Animate the approved still for S07E02-SH05 for four seconds. Scene: Hold stable Kurma below while surface action remains distant. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (36–44s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S07E02-SH06
-
-```text
-Animate the approved still for S07E02-SH06 for four seconds. Scene: Shell silhouette dissolves to a boar profile over cosmic water. Slow surface ripples and cloth movement; camera makes a tiny stable push; main pose and scale stay fixed. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (44–52s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## One-loop economy option
-
-Use S07E02-SH01 as a four-second ambient loop with narration and carefully changed crops, plus two static inserts for the decision and consequence from SH04–SH05. This reduces movement cost but retains the story outcome. Do not use a single unchanging loop to imply that unrendered transformations occurred. Choose this edit only after a phone-size readability pass.
-
-Quality gate: inspect first/middle/last frames, face identity, flicker, limb/weapon count, cloth continuity and loop seam. Every generated asset remains pending until it passes.
+Estimated speech window: 73–99s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`warm`), keeping Malayalam narration crystal clear.

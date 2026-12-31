@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "/home/mrrobot/D/HINDU MYTHOLOGY/tools/prepare_batch_delivery.py", line 144, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/mrrobot/D/HINDU MYTHOLOGY/tools/prepare_batch_delivery.py", line 126, in main
+    provenance();prepare5();done=set()
+                 ~~~~~~~~^^
+  File "/home/mrrobot/D/HINDU MYTHOLOGY/tools/prepare_batch_delivery.py", line 65, in prepare5
+    entry=next(z for z in lic['bundled'] if z['file']==c['file']);assert entry['license'].startswith('CC0')
+StopIteration
+E5 captions and effects prepared
+Effects scene 1/8 ready
+Effects scene 2/8 ready
+Effects scene 3/8 ready
+Effects scene 4/8 ready
+Effects scene 5/8 ready
+Effects scene 6/8 ready
+Effects scene 7/8 ready
+Effects scene 8/8 ready
+Atmospheric motion layer ready
+Effects picture master ready
+S01E05-effects-clean.mp4 ready
+S01E05-effects-captioned.mp4 ready
+Enhanced episode complete
+EPISODE 5 COMPLETE
+S01E06 preview shot 1/6
+S01E06 preview shot 2/6
+S01E06 preview shot 3/6
+S01E06 preview shot 4/6
+S01E06 preview shot 5/6
+S01E06 preview shot 6/6
+S01E06 silent preview ready
+EPISODE 6 COMPLETE
+S01E07 preview shot 1/6
+S01E07 preview shot 2/6
+S01E07 preview shot 3/6
+S01E07 preview shot 4/6
+S01E07 preview shot 5/6
+S01E07 preview shot 6/6
+S01E07 silent preview ready
+EPISODE 7 COMPLETE
+S01E08 preview shot 1/6
+S01E08 preview shot 2/6
+S01E08 preview shot 3/6
+S01E08 preview shot 4/6
+S01E08 preview shot 5/6
+S01E08 preview shot 6/6
+S01E08 silent preview ready
+EPISODE 8 COMPLETE
+S01E09 preview shot 1/6
+S01E09 preview shot 2/6
+S01E09 preview shot 3/6
+S01E09 preview shot 4/6
+S01E09 preview shot 5/6
+S01E09 preview shot 6/6
+S01E09 silent preview ready
+EPISODE 9 COMPLETE
+S01E10 preview shot 1/6
+S01E10 preview shot 2/6
+S01E10 preview shot 3/6
+S01E10 preview shot 4/6
+S01E10 preview shot 5/6
+S01E10 preview shot 6/6
+S01E10 silent preview ready
+EPISODE 10 COMPLETE

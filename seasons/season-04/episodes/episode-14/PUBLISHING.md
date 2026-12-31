@@ -1,23 +1,32 @@
-# S04E14 — Malayalam publishing and cover draft
+# S04E14 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 തെറ്റ് അറിഞ്ഞിട്ടും യുദ്ധത്തിനിറങ്ങിയ കുംഭകർണ്ണൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-കുംഭകർണ്ണൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E14-A**: കുംഭകർണ്ണൻ — ഭാഗം A: ആദ്യപോരുകളും നാഗപാശവും ഗരുഡന്റെ വരവും
+- **S04E14-B**: കുംഭകർണ്ണൻ — ഭാഗം B: കുംഭകർണ്ണന്റെ ഉണർവ്വും ധർമവും ബന്ധുത്വവും
+- **S04E14-C**: കുംഭകർണ്ണൻ — ഭാഗം C: രാവണന്റെ തകർച്ചയും അതികായന്റെ യുദ്ധവും
+- **S04E14-D**: കുംഭകർണ്ണൻ — ഭാഗം D: ഇന്ദ്രജിത്തിന്റെ മായായുദ്ധവും ദ്രോണഗിരിയും നികുംഭിലയും
 
 ## Copyable description
 
 ```text
-രാവണൻ തെറ്റുചെയ്തെന്ന് കുംഭകർണ്ണന് മനസ്സിലായിരുന്നു. എന്നിട്ടും സഹോദരനുവേണ്ടി യുദ്ധത്തിനിറങ്ങി. ഈ കഥയിൽ ബലത്തേക്കാൾ കഠിനമായത് ആ തിരഞ്ഞെടുപ്പാണ്.
+തെറ്റ് അറിഞ്ഞിട്ടും യുദ്ധത്തിനിറങ്ങിയ കുംഭകർണ്ണൻ — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ രാമനുമായുള്ള പോരാട്ടത്തിൽ കുംഭകർണ്ണൻ കൊല്ലപ്പെട്ടു. ലങ്കയ്ക്ക് മറ്റൊരു വലിയ നഷ്ടം. തെറ്റിനെ തിരിച്ചറിഞ്ഞിട്ടും അതിനൊപ്പം നിന്ന തീരുമാനത്തിന്റെ വിലയും കഥ കാണിക്കുന്നു.
+പ്രഭാതത്തിനു മുമ്പേ ലങ്കയുടെ നാലു കവാടങ്ങളിലും പൊടിപടലങ്ങൾ ഉയർന്നു. പാറകളും മരങ്ങളും ഏന്തിയ വാനരസേനയും, കുതിരകളെയും രഥങ്ങളെയും കൂർമ്മവാളുകളെയും വിന്യസിച്ച രാക്ഷസസേനയും ശംഖധ്വനികൾക്കിടയിൽ നേർക്കുനേർ ഇറങ്ങി. ലങ്കയിലെ വീടുകളിൽനിന്ന് നിലവിളികളും കവാടങ്ങളിൽനിന്ന് രഥചക്രങ്ങളുടെ ഇരമ്പലും ഉയർന്നു. രാവണന്റെ വിശ്വസ്തരായ സേനാനായകർ ഓരോരുത്തരായി യുദ്ധരംഗത്തേക്ക് പാഞ്ഞുവന്നു. ധൂമ്രാക്ഷൻ, വജ്രദംഷ്ട്രൻ, അകമ്പനൻ, പിന്നെ ലങ്കയുടെ കരുത്തരായ സേനാപതി പ്രഹസ്തൻ ഓരോ ഘട്ടത്തിലും കടുത്ത ചെറുത്തുനിൽപ്പും കനത്ത നഷ്ടങ്ങളും താണ്ടി ആ പ്രമുഖർ ഓരോരുത്തരായി പോർക്കളത്തിൽ വീണു; പ്രഹസ്തന്റെ പതനം ലങ്കയിലെ ജനങ്ങളെ ആദ്യമായി ഭയപ്പെടുത്തി.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആദ്യത്തെ കനത്ത പ്രഹരങ്ങളിൽ ലങ്ക വിറച്ചപ്പോൾ, രാത്രിയുടെ ഇരുട്ടിൽ ഇന്ദ്രജിത്ത് അദൃശ്യനായി ആകാശത്തുനിന്ന് നാഗപാശം പ്രയോഗിച്ചു. നിമിഷങ്ങൾക്കുള്ളിൽ പാമ്പുകളുടെ വലപോലുള്ള ആ ദിവ്യഅസ്ത്രങ്ങൾ രാമനെയും ലക്ഷ്മണനെയും ബന്ധിച്ചു. ഇരുവരും ചലനമറ്റു വീണപ്പോൾ വാനരപാളയത്തിലുടനീളം നിരാശയുടെ തണുപ്പ് പടർന്നു; എന്തുചെയ്യണമെന്നറിയാതെ സുഗ്രീവൻ തളർന്നു. രാവണൻ ആ കാഴ്ച കാണിക്കാൻ സീതയെ പുഷ്പകത്തിൽ കൊണ്ടുപോയപ്പോൾ, അവൾ തകർന്നുപോകാതെ ത്രിജടയുടെ സാന്ത്വനമാണ് ജീവന്റെ വെളിച്ചം കാത്തത്; ഇരുവരുടെയും മുഖത്തെ പ്രഭ മങ്ങിയിട്ടില്ലെന്ന് ത്രിജട ഓർമിപ്പിച്ചു. പാളയത്തിൽ വിഭീഷണനും തളരാതെ എല്ലാവർക്കും ധൈര്യം പകർന്നുനിന്നു.
+
+അപ്പോഴാണ് ആകാശത്തിലെ കാർമേഘങ്ങൾ ചീന്തിക്കൊണ്ട്, ശക്തമായ കാറ്റുയർത്തിക്കൊണ്ട് ഗരുഡൻ താഴേക്ക് പറന്നിറങ്ങിയത്. ഗരുഡന്റെ ആ സാമീപ്യം മാത്രം മതിയായിരുന്നു; ബന്ധിച്ചുകിടന്ന സർപ്പാശങ്ങൾ ഭയത്തോടെ വിട്ടുമാറി അപ്രത്യക്ഷമായി. വീണ്ടും ശക്തി വീണ്ടെടുത്ത രാമലക്ഷ്മണന്മാരുടെ ശംഖനാദം ലങ്കയിലെ കൊട്ടാരച്ചുവരുകളിൽ മുഴങ്ങി.
+
+ഇതുകേട്ട് രാവണൻ തന്നെ നേരിട്ട് രഥത്തിലിറങ്ങി. വാനരയോദ്ധാക്കളെ പിന്നോട്ടടിച്ച്, ലങ്കയുടെ പഴയ ഭീകരത അവൻ യുദ്ധക്കളത്തിൽ പടർത്തി. പക്ഷേ രാമനുമായുള്ള നേരിട്ടുള്ള ഏറ്റുമുട്ടലിൽ കനത്ത മുറിവുകളേറ്റ്, വില്ലു തകർന്ന്, കിരീടമുലഞ്ഞ്, രാവണന് യുദ്ധക്കളത്തിൽനിന്ന് പിന്മാറേണ്ടിവന്നു. ചരിത്രത്തിൽ ആദ്യമായി സ്വന്തം സൈന്യത്തിനു മുന്നിൽ അവൻ അപമാനത്തിന്റെ കയ്പ് രുചിച്ചു; രാജധാനിയിൽ ഭയത്തിന്റെ കനത്ത നിഴൽ വീണു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-കുംഭകർണ്ണൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കുംഭകർണ്ണൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അറിഞ്ഞിട്ടും തിരഞ്ഞെടുത്ത വഴി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kumbhakarna stands at a high Lanka doorway, Ravana small before him; doubt in giant warrior’s eyes rather than a comic yawn. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E14 (കുംഭകർണ്ണൻ). Kumbhakarna stands at a high Lanka doorway, Ravana small before him; doubt in giant warrior’s eyes rather than a comic yawn. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-14/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-14/PUBLISHING.md).

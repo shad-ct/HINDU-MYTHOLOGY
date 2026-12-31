@@ -10,7 +10,7 @@ Executed image prompts and inspections, when present, are recorded separately in
 
 ## Design intention
 
-Adult formidable defender; brown skin, powerful build, long dark hair, bronze and dark blue protective clothing. Multi-headed account requires a separately specified effects sheet, not arbitrary heads on the base costume reference. Vigilance, rage and surprise.
+Adult male formidable defender; brown skin, powerful build, long dark hair, bronze and dark blue protective clothing. Multi-headed account requires a separately specified effects sheet, not arbitrary heads on the base costume reference. Vigilance, rage and surprise.
 
 ## Identity locks
 
@@ -34,13 +34,15 @@ Create a 9:16 full-body portrait with face readable at phone size, then a chest-
 
 ## Preview
 
-No rendered preview yet. Generation is tracked in the series render backlog.
+![മുരൻ — current generated draft](previews/review-sheet-v2.png)
+
+Latest version shown. Earlier images are retained in the asset inventory and generation history; use the latest version for review.
 
 ## Asset inventory
 
 | Asset | State | File |
 | --- | --- | --- |
-| review-sheet | Planned; no image generated | — |
+| review-sheet | Generated draft; approval pending | [review-sheet-v1.png](previews/review-sheet-v1.png), [review-sheet-v2.png](previews/review-sheet-v2.png) |
 | portrait | Planned; no image generated | — |
 | turnaround | Planned; no image generated | — |
 | expressions | Planned; no image generated | — |

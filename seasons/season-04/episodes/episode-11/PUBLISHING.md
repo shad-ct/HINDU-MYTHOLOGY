@@ -1,23 +1,31 @@
-# S04E11 — Malayalam publishing and cover draft
+# S04E11 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ശിക്ഷയായി കൊളുത്തിയ തീ ലങ്കയിലേക്കു തിരിഞ്ഞപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-ലങ്കാദഹനം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E11-A**: ലങ്കാദഹനം — ഭാഗം A: ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും
+- **S04E11-B**: ലങ്കാദഹനം — ഭാഗം B: വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും
+- **S04E11-C**: ലങ്കാദഹനം — ഭാഗം C: അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും
 
 ## Copyable description
 
 ```text
-ഹനുമാന്റെ വാലിൽ തീ കൊളുത്തി അപമാനിക്കാനായിരുന്നു തീരുമാനം. പക്ഷേ അതേ തീ ലങ്കയുടെ മേൽക്കൂരകളിലേക്കെത്തി. ശിക്ഷ തിരിച്ചടിയായി മാറി.
+ശിക്ഷയായി കൊളുത്തിയ തീ ലങ്കയിലേക്കു തിരിഞ്ഞപ്പോൾ — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-തീ കണ്ടപ്പോൾ സീതയുടെ സുരക്ഷയെക്കുറിച്ചും അവൻ ആശങ്കപ്പെട്ടു. അവൾ സുരക്ഷിതയാണെന്ന് ഉറപ്പാക്കി. വാർത്തയും ചൂഡാമണിയുമായി മടങ്ങാനുള്ള ദൗത്യം തുടർന്നു.
+അശോകവനത്തിന്റെ ശാന്തതയെ തകർത്തുകൊണ്ട് കൂറ്റൻ മരങ്ങൾ ഒടിഞ്ഞുവീഴുന്ന ഭയങ്കരശബ്ദം രാത്രിയിലെങ്ങും മുഴങ്ങി. സീത ഇരുന്ന ശിംശപാവൃക്ഷം മാത്രം പോറലേൽക്കാതെ മാറ്റിനിർത്തി, ഉദ്യാനത്തിന്റെ കാവൽസൗധങ്ങളും തൂണുകളും തകർത്തെറിഞ്ഞുകൊണ്ട് ഹനുമാൻ ലങ്കയ്ക്ക് തുറന്ന വെല്ലുവിളി ഉയർത്തി. കാവൽക്കാർ പേടിച്ചോടി കൊട്ടാരത്തിൽ വാർത്തയെത്തിച്ചതോടെ രാവണന്റെ സൈന്യം ഓരോ തിരമാലയായി അവിടേക്കു പാഞ്ഞുവന്നു. കിങ്കരന്മാരുടെ വലിയ സംഘം പിന്നെ ജംബുമാലിയും, പ്രഹസ്തന്റെ മകനും മന്ത്രിപുത്രന്മാരും, ലങ്കയിലെ കരുത്തരായ അഞ്ച് സേനാനായകരും ഹനുമാനെ നേരിടാനെത്തി. ഓരോ ഏറ്റുമുട്ടലും കടുത്തു; രാത്രിയുടെ ഇരുട്ടിൽ ആയുധങ്ങളുടെ കിലുക്കവും പൊടിപടലങ്ങളും ഉദ്യാനം നിറഞ്ഞു; പല വീരന്മാരും ആ പോരിൽ നിലംപതിച്ചു.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+വാർത്ത കേട്ട് രാവണന്റെ കണ്ണുകളിൽ ആദ്യമായി അമ്പരപ്പ് മിന്നി. ഒടുവിൽ അവന്റെ തീക്ഷ്ണതേജസ്സുള്ള ഇളയമകൻ അക്ഷകുമാരൻ രഥത്തിലേറി, ആയുധങ്ങളണിഞ്ഞ് അശോകവനത്തിലെത്തി. യുവത്വത്തിന്റെ അസാധാരണവീര്യത്തോടെ അവൻ ഹനുമാനോട് തുറന്ന പോരാട്ടം നടത്തിയെങ്കിലും, ആ കഠിനയുദ്ധത്തിൽ അക്ഷകുമാരൻ ജീവൻ വെടിഞ്ഞു. ഇനിയൊരു കളിയോ കുസൃതിയോ ആയിരുന്നില്ല നടക്കുന്നത്; രക്തവും വേദനയും ജീവഹാനിയും കലർന്ന വലിയ സംഘർഷമായി അത് മാറിക്കഴിഞ്ഞിരുന്നു. പ്രിയപ്പെട്ട മകന്റെ മരണവാർത്ത രാവണന്റെ അഹങ്കാരത്തെ പിളർത്തിയപ്പോൾ, ഒടുവിൽ ജ്യേഷ്ഠപുത്രനായ ഇന്ദ്രജിത്ത് യുദ്ധക്കളത്തിലിറങ്ങി.
+
+ആയുധങ്ങൾക്കൊന്നും പിടികിട്ടാത്ത വാനരവീരനെ കീഴടക്കാൻ ഇന്ദ്രജിത്ത് ദിവ്യമായ ബ്രഹ്മാസ്ത്രം പ്രയോഗിച്ചു. തനിക്ക് വേണമെങ്കിൽ ആ ബന്ധനത്തിൽനിന്ന് പുറത്തുകടക്കാനാകുമെന്ന് ഹനുമാന് വ്യക്തമായി അറിയാമായിരുന്നു. എന്നിട്ടും ബ്രഹ്മദേവന്റെ ആയുധത്തോടുള്ള ആദരവുകൊണ്ടും, ലങ്കാധിപനായ രാവണനെ മുഖത്തുനോക്കി സന്ദേശം എത്തിക്കാനുള്ള അപൂർവഅവസരം ലഭിക്കുമെന്ന കണക്കുകൂട്ടൽകൊണ്ടും ഹനുമാൻ സ്വമനസ്സാലെ കീഴടങ്ങിനിന്നു. ലങ്കയിലെ എല്ലാ പോരാളികളോടും തോറ്റതുകൊണ്ടല്ല ആ ബന്ധനം സംഭവിച്ചത്.
+
+കയറുകളുമായി സ്വർണമയമായ രാജസഭയിൽ എത്തിക്കപ്പെട്ടപ്പോഴും ഹനുമാൻ ഒരല്പംപോലും തലകുനിച്ചില്ല. നിർഭയമായി രാവണന്റെ സിംഹാസനത്തിന് മുന്നിൽ നിവർന്നുനിന്ന്, താൻ രാമന്റെ ദൂതനാണെന്ന് ഉറച്ച ശബ്ദത്തിൽ പ്രഖ്യാപിച്ചു. ദേവന്മാരും അസുരന്മാരും പോലും ധർമം കൈവിട്ട രാജാവിനെ രക്ഷിക്കില്ലെന്ന് മുന്നറിയിപ്പു നൽകി; സീതയെ ആദരവോടെ തിരികെ നൽകി, സ്വന്തം നഗരത്തെയും ജനങ്ങളെയും നാശത്തിൽനിന്ന് രക്ഷിക്കാനുള്ള അവസാനത്തെ സമാധാനആഹ്വാനമായിരുന്നു ആ വാക്കുകൾ.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-ലങ്കാദഹനം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ലങ്കാദഹനം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ശിക്ഷ തിരിച്ചടിയായപ്പോൾ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Hanuman on roofline with cloth-wrapped tail trailing symbolic flame; palace skyline behind, no civilians trapped in foreground. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E11 (ലങ്കാദഹനം). Hanuman on roofline with cloth-wrapped tail trailing symbolic flame; palace skyline behind, no civilians trapped in foreground. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-11/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-11/PUBLISHING.md).

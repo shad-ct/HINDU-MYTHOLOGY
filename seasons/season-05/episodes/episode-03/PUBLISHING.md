@@ -1,23 +1,31 @@
-# S05E03 — Malayalam publishing and cover draft
+# S05E03 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 രക്തബീജന്റെ ബലം തടയാൻ മാറ്റിയ തന്ത്രം
 
-## Alternate title
+## Suggested multipart release titles
 
-രക്തബീജൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E03-A**: രക്തബീജൻ — ഭാഗം A: രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം
+- **S05E03-B**: രക്തബീജൻ — ഭാഗം B: ഓരോ തുള്ളിയിലും മുളയ്ക്കുന്ന പ്രതികൾ
+- **S05E03-C**: രക്തബീജൻ — ഭാഗം C: തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും
 
 ## Copyable description
 
 ```text
-രക്തബീജനെ പരിക്കേൽപ്പിക്കുന്നതുതന്നെ പുതിയ അപകടമായി. നിലത്തുവീഴുന്ന രക്തത്തിൽനിന്ന് കൂടുതൽ അസുരന്മാർ ഉണ്ടാകുന്നു. കൂടുതൽ ആക്രമണം മാത്രം ഇവിടെ പരിഹാരമായിരുന്നില്ല.
+രക്തബീജന്റെ ബലം തടയാൻ മാറ്റിയ തന്ത്രം — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-രക്തബീജൻ ഒടുവിൽ വീണു. ജയത്തിന് ശക്തി മാത്രം പോരായിരുന്നു; പ്രശ്നം എങ്ങനെ വളരുന്നു എന്ന് തിരിച്ചറിഞ്ഞ തന്ത്രവും ആവശ്യമായി.
+മൂന്നാം ചരിത്രത്തിലെ ഉഗ്രമായ ആ യുദ്ധരംഗത്തേക്ക് നമ്മളിപ്പോൾ കടക്കുകയാണ്. അസുരരാജാക്കന്മാരായ ശുംഭനും നിശുംഭനും സ്വർഗ്ഗലോകം കീഴടക്കി ദേവന്മാരുടെ അധികാരവും യജ്ഞഭാഗവും തട്ടിയെടുത്തിരുന്നു. സഹായം തേടിയ ദേവന്മാരുടെ ആർദ്രമായ പ്രാർത്ഥന കേട്ട് അംബികയായ ചണ്ഡിക ഹിമാലയച്ചരിവിൽ പ്രത്യക്ഷപ്പെട്ടു. അസുരസഭയുടെ ദൂതനായ സുഗ്രീവൻ — രാമായണത്തിലെ വാനരരാജാവല്ല, ആ പേരുള്ള മറ്റൊരു അസുരദൂതൻ — ദേവിയെ സ്വന്തമാക്കണമെന്ന ശുംഭന്റെ ധിക്കാരം നിറഞ്ഞ ആവശ്യം കൊണ്ടുവന്നുകഴിഞ്ഞിരുന്നു. ആ അപമാനം ദേവി ശാന്തമായി തള്ളിക്കളഞ്ഞതോടെ, കോപിച്ച് പാഞ്ഞടുത്ത ധൂമ്രലോചനൻ ഒരൊറ്റ ഹൂംകാരത്തിൽ ചാമ്പലായി. പിന്നാലെ വലിയ സൈന്യവുമായി എത്തിയ ചണ്ഡനും മുണ്ഡനും യുദ്ധക്കളത്തിൽ വീണുകഴിഞ്ഞിരുന്നു.
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+അതോടെയാണ് ക്രുദ്ധനായ ശുംഭൻ തന്റെ ഏറ്റവും കരുത്തുറ്റ സൈന്യവ്യൂഹത്തെ മുഴുവൻ ഹിമാലയത്തിലേക്ക് ഇറക്കിയത്. ആ ഭയങ്കരമായ അസുരപടയെ നേരിടാൻ ചണ്ഡികയോടൊപ്പം ദേവന്മാരുടെതന്നെ അന്തർശക്തികളായ മാതൃകകളും യുദ്ധക്കളത്തിലേക്ക് എത്തി! ഹംസത്തിൽ ബ്രാഹ്മണി, കാളപ്പുറത്ത് ത്രിശൂലധാരിയായ മാഹേശ്വരി, മയിൽവാഹനത്തിൽ കൗമാരി, ഗരുഡനിൽ ചക്രധാരിയായ വൈഷ്ണവി, വരാഹരൂപിണിയായ വാരാഹി, സിംഹമുഖിയായ നരസിംഹി, വജ്രമേന്തിയ ഇന്ദ്രാണി! ഓരോ മാതൃകയും തന്റെ സ്വന്തം പ്രഭാവത്തോടെയും ആയുധത്തോടെയും എട്ട് ദിക്കുകളും പ്രകാശിപ്പിച്ച് നിന്നു; ആ സ്വർഗ്ഗീയദൃശ്യം കണ്ടുതന്നെ അസുരഭടന്മാർ ഭയത്തോടെ പിന്തിരിഞ്ഞോടി.
+
+എന്നാൽ ആ തകർന്ന പടയ്ക്കിടയിലൂടെ, പൊടിപടലങ്ങളെ കീറിമുറിച്ച്, അതുവരെ ആരും കണ്ടിട്ടില്ലാത്ത ഒരു ഭീമൻ ശത്രു കനത്ത ചുവടുകളോടെ മുന്നോട്ടുവന്നു. അയാളുടെ കവചം ഇരുണ്ട ചുവപ്പ് നിറത്തിൽ തിളങ്ങി; കണ്ണുകളിൽ നിഷ്ഠുരമായ ആത്മവിശ്വാസം എരിഞ്ഞു. അവന്റെ പേര് രക്തബീജൻ! അവന്റെ ശരീരത്തിന് ചുറ്റും കടുത്ത ചുവന്ന തേജസ്സിന്റെ ഒരു വലയം തിളങ്ങുന്നുണ്ടായിരുന്നു.
+
+ഒരു വിചിത്രമായ വരം കാരണം, അവൻ സാധാരണ ഒരു യോദ്ധാവിനെക്കാൾ പതിൻമടങ്ങ് അപകടകാരിയായിരുന്നു. അവൻ ചിരിച്ചുകൊണ്ട് ആയുധമുയർത്തിയപ്പോൾ ദേവന്മാരുടെ ശ്വാസം നിലച്ചു; കാരണം ആ രഹസ്യം ഇനി രണഭൂമിയെ മുഴുവൻ പിടിച്ചുകുലുക്കാൻ പോവുകയായിരുന്നു. അതുവരെ വിജയത്തിന്റെ ആത്മവിശ്വാസത്തിൽ നിന്നിരുന്ന മാതൃകകളുടെ മുഖത്തും ആദ്യമായി ഗൗരവത്തിന്റെ നിഴൽ വീണു; കാറ്റിൽ പൊടിയുടെ ചുവന്ന തിരകൾ ഉയർന്ന്, വരാനിരിക്കുന്ന ഭയങ്കരപരീക്ഷണത്തിന്റെ സൂചന ആകാശത്ത് എഴുതിച്ചേർത്തു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-രക്തബീജൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+രക്തബീജൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഓരോ തുള്ളിയും ശത്രു**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Durga and Kali face Raktabija while many shadow copies gather behind him; red light suspended above ground, no gore. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E03 (രക്തബീജൻ). Durga and Kali face Raktabija while many shadow copies gather behind him; red light suspended above ground, no gore. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-03/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-03/PUBLISHING.md).

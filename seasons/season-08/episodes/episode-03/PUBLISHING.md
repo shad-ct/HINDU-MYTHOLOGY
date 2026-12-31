@@ -1,23 +1,29 @@
-# S08E03 — Malayalam publishing and cover draft
+# S08E03 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 വജ്രത്തിന് പിന്നിലെ ദധീചിയുടെ ത്യാഗം
 
-## Alternate title
+## Suggested multipart release titles
 
-ദധീചി: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E03-A**: ദധീചി — ഭാഗം A: വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും
+- **S08E03-B**: ദധീചി — ഭാഗം B: കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും
+- **S08E03-C**: ദധീചി — ഭാഗം C: വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും
 
 ## Copyable description
 
 ```text
-ഇന്ദ്രന്റെ വജ്രത്തിന് പിന്നിൽ ഒരു മഹർഷിയുടെ ത്യാഗകഥയുണ്ട്. ദധീചിയുടെ അസ്ഥികളിൽനിന്ന് ആയുധം രൂപപ്പെട്ടു എന്നാണ് പുരാണം പറയുന്നത്. വിജയത്തിനപ്പുറം ഒരു ജീവന്റെ വിലയുണ്ട്.
+വജ്രത്തിന് പിന്നിലെ ദധീചിയുടെ ത്യാഗം — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഇന്ദ്രന് വൃത്രനെ നേരിടാനുള്ള ശക്തി ലഭിച്ചു. ദേവന്മാരുടെ പ്രതിസന്ധി മാറി. പക്ഷേ ആയുധത്തെ മാത്രം ആരാധിച്ച് അതിനുപിന്നിലെ ത്യാഗം മറക്കരുതെന്നാണ് ഈ കഥ ഓർമ്മിപ്പിക്കുന്നത്.
+ഉപനിഷത്തിലെ പുൽമേടുകളിൽനിന്ന് ഇനി നമ്മൾ പ്രവേശിക്കുന്നത് ഭാഗവതം ആറാം സ്കന്ധത്തിലെ ഇടിമിന്നലുകൾ മുഴങ്ങുന്ന മഹത്തായ ഒരു ത്യാഗകഥയിലേക്കാണ്: ദധീചിയും വൃത്രനും! ഈ കഥയുടെ വേരുകൾ തുടങ്ങുന്നത് ദേവശിൽപിയായ ത്വഷ്ടാവിന്റെ വീട്ടിലാണ്. അദ്ദേഹത്തിന്റെ മകനായ വിശ്വരൂപൻ മൂന്നു തലകളുള്ള, വേദജ്ഞാനത്തിൽ അതീവസമർത്ഥനായ ഒരു പണ്ഡിതനായിരുന്നു. ദേവഗുരുവായ ബൃഹസ്പതി പിണങ്ങിപ്പോയപ്പോൾ, ദേവന്മാർ വിശ്വരൂപനെയാണ് പുരോഹിതനായി ക്ഷണിച്ചത്. പക്ഷേ ഒരു വിചിത്രമായ ധർമ്മസങ്കടം വിശ്വരൂപന്റെ ഹൃദയത്തിലുണ്ടായിരുന്നു: പിതാവിലൂടെ ദേവലോകത്തോടു ബന്ധമുണ്ടായിരുന്നെങ്കിലും, അമ്മയിലൂടെ അസുരന്മാരും അദ്ദേഹത്തിന്റെ സ്വന്തക്കാരായിരുന്നു! അതുകൊണ്ട് യാഗം ചെയ്യുമ്പോൾ ദേവന്മാർക്കൊപ്പം രഹസ്യമായി അസുരന്മാർക്കും അദ്ദേഹം മംഗളം നേർന്നു.
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഈ രഹസ്യപ്രാർത്ഥന അറിഞ്ഞ ദേവരാജാവായ ഇന്ദ്രന്റെ മനസ്സിൽ ഭയവും സംശയവും കനത്ത മേഘംപോലെ ഉരുണ്ടുകൂടി. ശത്രുക്കൾക്ക് ശക്തിപകരുന്ന ചതിയനായി വിശ്വരൂപനെ കരുതി, വിവേകം നഷ്ടപ്പെട്ട ഇന്ദ്രൻ തന്റെ മിന്നുന്ന വാളെടുത്ത് അദ്ദേഹത്തെ വധിച്ചു! മകന്റെ വിയോഗവാർത്ത കേട്ട് ത്വഷ്ടാവിന്റെ ഹൃദയം പൊട്ടിത്തകർന്നു. ആ അഗാധമായ പിതൃദുഃഖം ഒടുവിൽ തീവ്രമായ ക്രോധമായി മാറി. ഇന്ദ്രനെ നശിപ്പിക്കാൻ ത്വഷ്ടാവ് ഭയങ്കരമായ ഒരു പ്രതികാരയാഗം ആരംഭിച്ചു; കണ്ണീരും കനലും ഒരുമിച്ച് യാഗക്കുണ്ഡത്തിൽ വീണു. ആ കത്തിപ്പടരുന്ന ഹോമാഗ്നിയിൽനിന്ന്, ആകാശം മുട്ടുന്ന പർവതത്തെപ്പോലെ ഭീമാകാരനായ വൃത്രാസുരൻ ഗർജിച്ചുകൊണ്ട് ഉയർന്നുവന്നു!
+
+ഇരുണ്ട നിഴലുപോലെ പ്രകാശം മുഴുവൻ വിഴുങ്ങാനെത്തിയ വൃത്രന്റെ മുന്നിൽ ദേവന്മാരുടെ സർവ ആയുധങ്ങളും പൊടിഞ്ഞുവീണു; സ്വർഗത്തിന്റെ തൂണുകൾ കുലുങ്ങി. ഭയന്നുവിറച്ച ദേവന്മാർ മഹാവിഷ്ണുവിന്റെ അടുക്കലെത്തി അഭയം തേടി. അപ്പോൾ വിഷ്ണു ശാന്തമായ, എന്നാൽ എല്ലാവരുടെയും ഉള്ളിൽ ഭാരം നിറയ്ക്കുന്ന ഒരു വഴി നിർദേശിച്ചു: കഠിനമായ തപസ്സുകൊണ്ടും പവിത്രമായ നാരായണകവചത്തിന്റെ തേജസ്സുകൊണ്ടും ശരീരംതന്നെ അചഞ്ചലമായ ഒരു മുനിയുണ്ട്—ദധീചിമഹർഷി! ലോകത്തെ രക്ഷിക്കാൻ, ആ തപസ്വിയുടെ അസ്ഥികൾ ആയുധനിർമാണത്തിനായി നിങ്ങൾ അദ്ദേഹത്തോട് വിനയത്തോടെ അപേക്ഷിക്കണം. ആ നിർദേശം കേട്ട് ദേവന്മാർ ഒരക്ഷരം മിണ്ടാനാവാതെ പരസ്പരം നോക്കി; അവരുടെ ഹൃദയം വല്ലാതെ ഭാരപ്പെട്ടു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ദധീചി എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ദധീചി എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വജ്രത്തിന് പിന്നിലെ ജീവൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Dadhichi listens to Indra’s request at a simple hermitage, a symbolic vajra light beyond; no exposed bones. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E03 (ദധീചി). Dadhichi listens to Indra’s request at a simple hermitage, a symbolic vajra light beyond; no exposed bones. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/PUBLISHING.md).

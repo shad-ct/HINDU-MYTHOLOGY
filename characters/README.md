@@ -1,6 +1,6 @@
 # കഥാപാത്രങ്ങൾ — complete character library
 
-154 unique subjects; 36 have actual review-sheet images. Designs are proposals, not approvals.
+154 unique subjects; 154 have actual review-sheet images. Designs are proposals, not approvals.
 
 [Review gallery](REVIEW.md) · [Series](../README.md) · [Registry](registry.json) · [Render progress](../planning/CHARACTER_RENDER_PROGRESS.md)
 
@@ -282,7 +282,7 @@ Adult river goddess; medium brown skin, long oval face, dark flowing hair, calm 
 
 [Design](ganga/DESIGN.md) · [Prompts](ganga/PROMPTS.md) · [Backlog](ganga/BACKLOG.md)
 
-**Image pending.**
+![ഗംഗാദേവി](ganga/previews/review-sheet-v1.png)
 
 ## CH-029 — അംബ
 
@@ -302,7 +302,7 @@ Adult royal woman; warm brown skin, rounded cheeks, wide dark eyes, black hair i
 
 [Design](ambika/DESIGN.md) · [Prompts](ambika/PROMPTS.md) · [Backlog](ambika/BACKLOG.md)
 
-**Image pending.**
+![അംബിക](ambika/previews/review-sheet-v1.png)
 
 ## CH-031 — അംബാലിക
 
@@ -312,7 +312,7 @@ Adult royal woman; medium brown skin, narrower face, softer brow and black hair 
 
 [Design](ambalika/DESIGN.md) · [Prompts](ambalika/PROMPTS.md) · [Backlog](ambalika/BACKLOG.md)
 
-**Image pending.**
+![അംബാലിക](ambalika/previews/review-sheet-v1.png)
 
 ## CH-032 — ശാൽവൻ
 
@@ -322,7 +322,7 @@ Adult king; warm brown skin, long angular face, arched brows, dark moustache and
 
 [Design](king-shalva/DESIGN.md) · [Prompts](king-shalva/PROMPTS.md) · [Backlog](king-shalva/BACKLOG.md)
 
-**Image pending.**
+![ശാൽവൻ](king-shalva/previews/review-sheet-v1.png)
 
 ## CH-033 — പരശുരാമൻ
 
@@ -352,7 +352,7 @@ Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy
 
 [Design](king-nala/DESIGN.md) · [Prompts](king-nala/PROMPTS.md) · [Backlog](king-nala/BACKLOG.md)
 
-**Image pending.**
+![നളൻ — രാജാവ്](king-nala/previews/review-sheet-v1.png)
 
 ## CH-036 — ദമയന്തി
 
@@ -362,7 +362,7 @@ Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful e
 
 [Design](damayanti/DESIGN.md) · [Prompts](damayanti/PROMPTS.md) · [Backlog](damayanti/BACKLOG.md)
 
-**Image pending.**
+![ദമയന്തി](damayanti/previews/review-sheet-v1.png)
 
 ## CH-037 — കലി — നളകഥയിലെ പുരുഷരൂപം
 
@@ -372,7 +372,7 @@ Male personification of discord; adult brown-skinned figure, angular face, watch
 
 [Design](kali/DESIGN.md) · [Prompts](kali/PROMPTS.md) · [Backlog](kali/BACKLOG.md)
 
-**Image pending.**
+![കലി — നളകഥയിലെ പുരുഷരൂപം](kali/previews/review-sheet-v1.png)
 
 ## CH-038 — പുഷ്കരൻ
 
@@ -382,7 +382,7 @@ Adult prince; medium brown skin, rounder face than Nala, thick brows, short dark
 
 [Design](pushkara/DESIGN.md) · [Prompts](pushkara/PROMPTS.md) · [Backlog](pushkara/BACKLOG.md)
 
-**Image pending.**
+![പുഷ്കരൻ](pushkara/previews/review-sheet-v1.png)
 
 ## CH-039 — കർക്കോടകൻ
 
@@ -392,7 +392,7 @@ Naga serpent character; realistic articulated cobra anatomy, dark olive scales a
 
 [Design](karkotaka/DESIGN.md) · [Prompts](karkotaka/PROMPTS.md) · [Backlog](karkotaka/BACKLOG.md)
 
-**Image pending.**
+![കർക്കോടകൻ](karkotaka/previews/review-sheet-v1.png)
 
 ## CH-040 — ഋതുപർണ്ണൻ
 
@@ -402,7 +402,7 @@ Mature king; brown skin, slender long face, fine dark beard streaked grey, neat 
 
 [Design](king-rituparna/DESIGN.md) · [Prompts](king-rituparna/PROMPTS.md) · [Backlog](king-rituparna/BACKLOG.md)
 
-**Image pending.**
+![ഋതുപർണ്ണൻ](king-rituparna/previews/review-sheet-v1.png)
 
 ## CH-041 — സ്വർണ്ണഹംസം
 
@@ -412,7 +412,7 @@ Graceful swan-like divine messenger; ivory-gold plumage, long elegant neck, dark
 
 [Design](divine-golden-swan/DESIGN.md) · [Prompts](divine-golden-swan/PROMPTS.md) · [Backlog](divine-golden-swan/BACKLOG.md)
 
-**Image pending.**
+![സ്വർണ്ണഹംസം](divine-golden-swan/previews/review-sheet-v1.png)
 
 ## CH-042 — സാവിത്രി
 
@@ -422,7 +422,7 @@ Adult woman; warm brown skin, oval face, steady expressive eyes, long practical 
 
 [Design](savitri/DESIGN.md) · [Prompts](savitri/PROMPTS.md) · [Backlog](savitri/BACKLOG.md)
 
-**Image pending.**
+![സാവിത്രി](savitri/previews/review-sheet-v1.png)
 
 ## CH-043 — സത്യവാൻ
 
@@ -432,7 +432,7 @@ Young adult forest-dwelling prince; brown skin, soft square face, dark wavy hair
 
 [Design](satyavan/DESIGN.md) · [Prompts](satyavan/PROMPTS.md) · [Backlog](satyavan/BACKLOG.md)
 
-**Image pending.**
+![സത്യവാൻ](satyavan/previews/review-sheet-v1.png)
 
 ## CH-044 — യമധർമ്മൻ
 
@@ -442,7 +442,7 @@ Mature deity; deep brown skin, powerful composed face, dark moustache, broad ste
 
 [Design](yama/DESIGN.md) · [Prompts](yama/PROMPTS.md) · [Backlog](yama/BACKLOG.md)
 
-**Image pending.**
+![യമധർമ്മൻ](yama/previews/review-sheet-v1.png)
 
 ## CH-045 — അശ്വപതി
 
@@ -452,7 +452,7 @@ Older royal father; warm brown lined face, thoughtful eyes, short silver beard. 
 
 [Design](king-ashwapati/DESIGN.md) · [Prompts](king-ashwapati/PROMPTS.md) · [Backlog](king-ashwapati/BACKLOG.md)
 
-**Image pending.**
+![അശ്വപതി](king-ashwapati/previews/review-sheet-v1.png)
 
 ## CH-046 — ദ്യുമത്സേനൻ
 
@@ -462,7 +462,7 @@ Older former king living in the forest; brown lined skin, long white beard, tied
 
 [Design](dyumatsena/DESIGN.md) · [Prompts](dyumatsena/PROMPTS.md) · [Backlog](dyumatsena/BACKLOG.md)
 
-**Image pending.**
+![ദ്യുമത്സേനൻ](dyumatsena/previews/review-sheet-v1.png)
 
 ## CH-047 — നാരദമുനി
 
@@ -472,7 +472,7 @@ Ageless mature sage; brown skin, long lively face, alert eyes, hair in tradition
 
 [Design](narada/DESIGN.md) · [Prompts](narada/PROMPTS.md) · [Backlog](narada/BACKLOG.md)
 
-**Image pending.**
+![നാരദമുനി](narada/previews/review-sheet-v1.png)
 
 ## CH-048 — ബർബരീകൻ
 
@@ -482,7 +482,7 @@ Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focus
 
 [Design](barbarika/DESIGN.md) · [Prompts](barbarika/PROMPTS.md) · [Backlog](barbarika/BACKLOG.md)
 
-**Image pending.**
+![ബർബരീകൻ](barbarika/previews/review-sheet-v1.png)
 
 ## CH-049 — മോർവി — പതിപ്പ് പരിശോധിക്കണം
 
@@ -492,7 +492,7 @@ Provisional adult warrior-mother design; warm brown skin, long dark braid, stron
 
 [Design](morvi/DESIGN.md) · [Prompts](morvi/PROMPTS.md) · [Backlog](morvi/BACKLOG.md)
 
-**Image pending.**
+![മോർവി — പതിപ്പ് പരിശോധിക്കണം](morvi/previews/review-sheet-v1.png)
 
 ## CH-050 — യക്ഷൻ / ധർമ്മദേവൻ
 
@@ -502,7 +502,7 @@ Mature enigmatic guardian; deep brown skin, broad calm face, dark hair with silv
 
 [Design](yaksha-dharma/DESIGN.md) · [Prompts](yaksha-dharma/PROMPTS.md) · [Backlog](yaksha-dharma/BACKLOG.md)
 
-**Image pending.**
+![യക്ഷൻ / ധർമ്മദേവൻ](yaksha-dharma/previews/review-sheet-v1.png)
 
 ## CH-051 — സ്ഥൂണാകർണ്ണൻ
 
@@ -512,7 +512,7 @@ Adult supernatural forest guardian; brown skin, long narrow face, black hair and
 
 [Design](yaksha-sthuna/DESIGN.md) · [Prompts](yaksha-sthuna/PROMPTS.md) · [Backlog](yaksha-sthuna/BACKLOG.md)
 
-**Image pending.**
+![സ്ഥൂണാകർണ്ണൻ](yaksha-sthuna/previews/review-sheet-v1.png)
 
 ## CH-052 — അശ്വത്ഥാമാവ് — ആന
 
@@ -522,7 +522,7 @@ Adult Asian elephant with grey wrinkled skin, small rounded ears relative to an 
 
 [Design](elephant-named-ashwatthama/DESIGN.md) · [Prompts](elephant-named-ashwatthama/PROMPTS.md) · [Backlog](elephant-named-ashwatthama/BACKLOG.md)
 
-**Image pending.**
+![അശ്വത്ഥാമാവ് — ആന](elephant-named-ashwatthama/previews/review-sheet-v1.png)
 
 ## CH-053 — ഉപപാണ്ഡവർ
 
@@ -532,7 +532,7 @@ Ensemble of five individually distinguishable youthful princes, brown skin tones
 
 [Design](the-five-upapandavas/DESIGN.md) · [Prompts](the-five-upapandavas/PROMPTS.md) · [Backlog](the-five-upapandavas/BACKLOG.md)
 
-**Image pending.**
+![ഉപപാണ്ഡവർ](the-five-upapandavas/previews/review-sheet-v1.png)
 
 ## CH-054 — മൂകാസുരൻ
 
@@ -542,7 +542,7 @@ Boar-form adversary in the Kirata story; realistic massive wild boar, coarse dar
 
 [Design](muka/DESIGN.md) · [Prompts](muka/PROMPTS.md) · [Backlog](muka/BACKLOG.md)
 
-**Image pending.**
+![മൂകാസുരൻ](muka/previews/review-sheet-v1.png)
 
 ## CH-055 — ശിവൻ
 
@@ -562,7 +562,7 @@ Adult mountain goddess; warm brown skin, strong oval face, dark expressive eyes,
 
 [Design](parvati/DESIGN.md) · [Prompts](parvati/PROMPTS.md) · [Backlog](parvati/BACKLOG.md)
 
-**Image pending.**
+![പാർവതി](parvati/previews/review-sheet-v1.png)
 
 ## CH-057 — മാർക്കണ്ഡേയൻ
 
@@ -572,7 +572,7 @@ Young devotee with age-appropriate slim body, brown skin, rounded youthful face 
 
 [Design](markandeya/DESIGN.md) · [Prompts](markandeya/PROMPTS.md) · [Backlog](markandeya/BACKLOG.md)
 
-**Image pending.**
+![മാർക്കണ്ഡേയൻ](markandeya/previews/review-sheet-v1.png)
 
 ## CH-058 — മൃകണ്ഡുമുനി
 
@@ -582,7 +582,7 @@ Mature ascetic father; warm brown skin, narrow lined face, greying beard and mat
 
 [Design](sage-mrikandu/DESIGN.md) · [Prompts](sage-mrikandu/PROMPTS.md) · [Backlog](sage-mrikandu/BACKLOG.md)
 
-**Image pending.**
+![മൃകണ്ഡുമുനി](sage-mrikandu/previews/review-sheet-v1.png)
 
 ## CH-059 — മരുദ്വതി
 
@@ -592,7 +592,7 @@ Adult ascetic mother; brown skin, oval face, dark hair tied back, observant eyes
 
 [Design](marudvati/DESIGN.md) · [Prompts](marudvati/PROMPTS.md) · [Backlog](marudvati/BACKLOG.md)
 
-**Image pending.**
+![മരുദ്വതി](marudvati/previews/review-sheet-v1.png)
 
 ## CH-060 — വൃകാസുരൻ
 
@@ -602,7 +602,7 @@ Adult formidable asura; warm brown skin, heavy brow, sharp cheekbones, thick dar
 
 [Design](vrikasura/DESIGN.md) · [Prompts](vrikasura/PROMPTS.md) · [Backlog](vrikasura/BACKLOG.md)
 
-**Image pending.**
+![വൃകാസുരൻ](vrikasura/previews/review-sheet-v1.png)
 
 ## CH-061 — വിഷ്ണു
 
@@ -612,7 +612,7 @@ Divine base: adult serene face, natural muted blue-grey skin, dark curls, yellow
 
 [Design](vishnu/DESIGN.md) · [Prompts](vishnu/PROMPTS.md) · [Backlog](vishnu/BACKLOG.md)
 
-**Image pending.**
+![വിഷ്ണു](vishnu/previews/review-sheet-v1.png)
 
 ## CH-062 — ദേവഗണം
 
@@ -622,7 +622,7 @@ Ensemble of celestial adults with varied brown complexions, individual faces, iv
 
 [Design](devas/DESIGN.md) · [Prompts](devas/PROMPTS.md) · [Backlog](devas/BACKLOG.md)
 
-**Image pending.**
+![ദേവഗണം](devas/previews/review-sheet-v1.png)
 
 ## CH-063 — അസുരഗണം
 
@@ -632,7 +632,7 @@ Ensemble with varied brown complexions and individual adult faces, dark red, bro
 
 [Design](asuras/DESIGN.md) · [Prompts](asuras/PROMPTS.md) · [Backlog](asuras/BACKLOG.md)
 
-**Image pending.**
+![അസുരഗണം](asuras/previews/review-sheet-v1.png)
 
 ## CH-064 — വാസുകി
 
@@ -642,7 +642,7 @@ Great serpent king; olive-black cobra scales, pale underside, distinctive copper
 
 [Design](vasuki/DESIGN.md) · [Prompts](vasuki/PROMPTS.md) · [Backlog](vasuki/BACKLOG.md)
 
-**Image pending.**
+![വാസുകി](vasuki/previews/review-sheet-v1.png)
 
 ## CH-065 — മന്ദരപർവ്വതം
 
@@ -652,7 +652,7 @@ Environment subject: steep rocky mountain with layered ochre stone, weathered sl
 
 [Design](mandara-mountain/DESIGN.md) · [Prompts](mandara-mountain/PROMPTS.md) · [Backlog](mandara-mountain/BACKLOG.md)
 
-**Image pending.**
+![മന്ദരപർവ്വതം](mandara-mountain/previews/review-sheet-v1.png)
 
 ## CH-066 — ഭഗീരഥൻ
 
@@ -662,7 +662,7 @@ Adult ascetic king; deep brown skin, angular face, matted dark hair, lean postur
 
 [Design](bhagiratha/DESIGN.md) · [Prompts](bhagiratha/PROMPTS.md) · [Backlog](bhagiratha/BACKLOG.md)
 
-**Image pending.**
+![ഭഗീരഥൻ](bhagiratha/previews/review-sheet-v1.png)
 
 ## CH-067 — സഗരൻ
 
@@ -672,7 +672,7 @@ Mature royal ancestor; brown skin, broad lined face, grey-black beard and dark t
 
 [Design](king-sagara/DESIGN.md) · [Prompts](king-sagara/PROMPTS.md) · [Backlog](king-sagara/BACKLOG.md)
 
-**Image pending.**
+![സഗരൻ](king-sagara/previews/review-sheet-v1.png)
 
 ## CH-068 — സഗരപുത്രന്മാർ
 
@@ -682,7 +682,7 @@ Large royal ensemble represented through a small approved set of varied adult fa
 
 [Design](sagara-s-sons/DESIGN.md) · [Prompts](sagara-s-sons/PROMPTS.md) · [Backlog](sagara-s-sons/BACKLOG.md)
 
-**Image pending.**
+![സഗരപുത്രന്മാർ](sagara-s-sons/previews/review-sheet-v1.png)
 
 ## CH-069 — കപിലമുനി
 
@@ -692,7 +692,7 @@ Mature contemplative sage; deep brown skin, calm long face, dark matted hair wit
 
 [Design](sage-kapila/DESIGN.md) · [Prompts](sage-kapila/PROMPTS.md) · [Backlog](sage-kapila/BACKLOG.md)
 
-**Image pending.**
+![കപിലമുനി](sage-kapila/previews/review-sheet-v1.png)
 
 ## CH-070 — രാവണൻ
 
@@ -712,7 +712,7 @@ Sacred bull; natural powerful white-grey zebu anatomy, pronounced hump, dark eye
 
 [Design](nandi/DESIGN.md) · [Prompts](nandi/PROMPTS.md) · [Backlog](nandi/BACKLOG.md)
 
-**Image pending.**
+![നന്ദി](nandi/previews/review-sheet-v1.png)
 
 ## CH-072 — അന്ധകാസുരൻ
 
@@ -722,7 +722,7 @@ Adult powerful asura; deep brown skin, broad face, thick black hair and heavy br
 
 [Design](andhakasura/DESIGN.md) · [Prompts](andhakasura/PROMPTS.md) · [Backlog](andhakasura/BACKLOG.md)
 
-**Image pending.**
+![അന്ധകാസുരൻ](andhakasura/previews/review-sheet-v1.png)
 
 ## CH-073 — ഹിരണ്യാക്ഷൻ
 
@@ -732,7 +732,7 @@ Adult asura king; warm brown skin, tall muscular frame, high broad cheekbones, b
 
 [Design](hiranyaksha/DESIGN.md) · [Prompts](hiranyaksha/PROMPTS.md) · [Backlog](hiranyaksha/BACKLOG.md)
 
-**Image pending.**
+![ഹിരണ്യാക്ഷൻ](hiranyaksha/previews/review-sheet-v1.png)
 
 ## CH-074 — ബ്രഹ്മാവ്
 
@@ -742,7 +742,7 @@ Elderly creator deity; natural brown skin, lined serene face, white beard, tied 
 
 [Design](brahma/DESIGN.md) · [Prompts](brahma/PROMPTS.md) · [Backlog](brahma/BACKLOG.md)
 
-**Image pending.**
+![ബ്രഹ്മാവ്](brahma/previews/review-sheet-v1.png)
 
 ## CH-075 — ജലന്ധരൻ
 
@@ -752,7 +752,7 @@ Adult asura ruler; brown skin, broad jaw, wavy dark hair and intense eyes. Deep 
 
 [Design](jalandhara/DESIGN.md) · [Prompts](jalandhara/PROMPTS.md) · [Backlog](jalandhara/BACKLOG.md)
 
-**Image pending.**
+![ജലന്ധരൻ](jalandhara/previews/review-sheet-v1.png)
 
 ## CH-076 — വൃന്ദ
 
@@ -762,7 +762,7 @@ Adult woman; warm brown skin, long oval face, dark alert eyes and braided black 
 
 [Design](vrinda/DESIGN.md) · [Prompts](vrinda/PROMPTS.md) · [Backlog](vrinda/BACKLOG.md)
 
-**Image pending.**
+![വൃന്ദ](vrinda/previews/review-sheet-v1.png)
 
 ## CH-077 — കാലനേമി
 
@@ -772,7 +772,7 @@ Mature asura; brown skin, long face, arched brows, black-grey beard, purple-brow
 
 [Design](kalanemi/DESIGN.md) · [Prompts](kalanemi/PROMPTS.md) · [Backlog](kalanemi/BACKLOG.md)
 
-**Image pending.**
+![കാലനേമി](kalanemi/previews/review-sheet-v1.png)
 
 ## CH-078 — സമുദ്രദേവൻ
 
@@ -782,7 +782,7 @@ Adult ocean deity; medium brown skin, strong calm face, long dark hair, sea-teal
 
 [Design](samudra-deva/DESIGN.md) · [Prompts](samudra-deva/PROMPTS.md) · [Backlog](samudra-deva/BACKLOG.md)
 
-**Image pending.**
+![സമുദ്രദേവൻ](samudra-deva/previews/review-sheet-v1.png)
 
 ## CH-079 — കൃഷ്ണൻ
 
@@ -802,7 +802,7 @@ Adult strong older brother; natural warm brown skin, broad face, dark wavy hair,
 
 [Design](balarama/DESIGN.md) · [Prompts](balarama/PROMPTS.md) · [Backlog](balarama/BACKLOG.md)
 
-**Image pending.**
+![ബലരാമൻ](balarama/previews/review-sheet-v1.png)
 
 ## CH-081 — നന്ദഗോപൻ
 
@@ -812,7 +812,7 @@ Mature pastoral father; medium brown weathered skin, round face, dark beard stre
 
 [Design](nanda/DESIGN.md) · [Prompts](nanda/PROMPTS.md) · [Backlog](nanda/BACKLOG.md)
 
-**Image pending.**
+![നന്ദഗോപൻ](nanda/previews/review-sheet-v1.png)
 
 ## CH-082 — യശോദ
 
@@ -822,7 +822,7 @@ Adult mother; deep brown skin, softly rounded face, expressive eyes, black hair 
 
 [Design](yashoda/DESIGN.md) · [Prompts](yashoda/PROMPTS.md) · [Backlog](yashoda/BACKLOG.md)
 
-**Image pending.**
+![യശോദ](yashoda/previews/review-sheet-v1.png)
 
 ## CH-083 — കംസൻ
 
@@ -832,7 +832,7 @@ Adult king; warm brown skin, rectangular face, strong moustache, thick dark hair
 
 [Design](kamsa/DESIGN.md) · [Prompts](kamsa/PROMPTS.md) · [Backlog](kamsa/BACKLOG.md)
 
-**Image pending.**
+![കംസൻ](kamsa/previews/review-sheet-v1.png)
 
 ## CH-084 — ദേവകി
 
@@ -842,7 +842,7 @@ Adult royal mother; brown skin, long oval face, dark eyes, long black hair tied 
 
 [Design](devaki/DESIGN.md) · [Prompts](devaki/PROMPTS.md) · [Backlog](devaki/BACKLOG.md)
 
-**Image pending.**
+![ദേവകി](devaki/previews/review-sheet-v1.png)
 
 ## CH-085 — വസുദേവൻ
 
@@ -852,7 +852,7 @@ Adult strong father; brown skin, long thoughtful face, dark hair and short beard
 
 [Design](vasudeva/DESIGN.md) · [Prompts](vasudeva/PROMPTS.md) · [Backlog](vasudeva/BACKLOG.md)
 
-**Image pending.**
+![വസുദേവൻ](vasudeva/previews/review-sheet-v1.png)
 
 ## CH-086 — പൂതന
 
@@ -862,7 +862,7 @@ Adult rakshasi with two separately controlled forms: graceful visitor in muted r
 
 [Design](putana/DESIGN.md) · [Prompts](putana/PROMPTS.md) · [Backlog](putana/BACKLOG.md)
 
-**Image pending.**
+![പൂതന](putana/previews/review-sheet-v1.png)
 
 ## CH-087 — കാളിയൻ
 
@@ -872,7 +872,7 @@ Great multi-hooded serpent with dark charcoal-olive scales, pale belly and indiv
 
 [Design](kaliya/DESIGN.md) · [Prompts](kaliya/PROMPTS.md) · [Backlog](kaliya/BACKLOG.md)
 
-**Image pending.**
+![കാളിയൻ](kaliya/previews/review-sheet-v1.png)
 
 ## CH-088 — നാഗപത്നിമാർ
 
@@ -882,7 +882,7 @@ Ensemble of adult naga queens; varied brown skin tones, individually shaped face
 
 [Design](kaliya-s-wives-naga-queens/DESIGN.md) · [Prompts](kaliya-s-wives-naga-queens/PROMPTS.md) · [Backlog](kaliya-s-wives-naga-queens/BACKLOG.md)
 
-**Image pending.**
+![നാഗപത്നിമാർ](kaliya-s-wives-naga-queens/previews/review-sheet-v1.png)
 
 ## CH-089 — ഗരുഡൻ
 
@@ -892,7 +892,7 @@ Divine eagle-associated being; powerful eagle head, dark eyes, hooked beak, bron
 
 [Design](garuda/DESIGN.md) · [Prompts](garuda/PROMPTS.md) · [Backlog](garuda/BACKLOG.md)
 
-**Image pending.**
+![ഗരുഡൻ](garuda/previews/review-sheet-v1.png)
 
 ## CH-090 — വൃന്ദാവനത്തിലെ ഗോപബാലന്മാർ
 
@@ -902,7 +902,7 @@ Age-appropriate pastoral ensemble with individual brown faces and body sizes, si
 
 [Design](cowherd-boys-of-vrindavan/DESIGN.md) · [Prompts](cowherd-boys-of-vrindavan/PROMPTS.md) · [Backlog](cowherd-boys-of-vrindavan/BACKLOG.md)
 
-**Image pending.**
+![വൃന്ദാവനത്തിലെ ഗോപബാലന്മാർ](cowherd-boys-of-vrindavan/previews/review-sheet-v1.png)
 
 ## CH-091 — അക്രൂരൻ
 
@@ -912,7 +912,7 @@ Mature Yadava envoy; brown skin, long refined face, short dark beard and tied ha
 
 [Design](akrura/DESIGN.md) · [Prompts](akrura/PROMPTS.md) · [Backlog](akrura/BACKLOG.md)
 
-**Image pending.**
+![അക്രൂരൻ](akrura/previews/review-sheet-v1.png)
 
 ## CH-092 — ഉദ്ധവൻ
 
@@ -922,7 +922,7 @@ Young adult envoy; warm brown skin, long slim face, dark curls tied back, though
 
 [Design](uddhava/DESIGN.md) · [Prompts](uddhava/PROMPTS.md) · [Backlog](uddhava/BACKLOG.md)
 
-**Image pending.**
+![ഉദ്ധവൻ](uddhava/previews/review-sheet-v1.png)
 
 ## CH-093 — രാധ — ഭക്തിപാരമ്പര്യം
 
@@ -932,7 +932,7 @@ Adult devotional figure; warm brown skin, expressive almond eyes, rounded oval f
 
 [Design](radha-devotional-tradition/DESIGN.md) · [Prompts](radha-devotional-tradition/PROMPTS.md) · [Backlog](radha-devotional-tradition/BACKLOG.md)
 
-**Image pending.**
+![രാധ — ഭക്തിപാരമ്പര്യം](radha-devotional-tradition/previews/review-sheet-v1.png)
 
 ## CH-094 — വൃന്ദാവനത്തിലെ ഗോപികമാർ
 
@@ -942,7 +942,7 @@ Ensemble of adult pastoral women with distinct brown faces and varied builds, in
 
 [Design](gopis-of-vrindavan/DESIGN.md) · [Prompts](gopis-of-vrindavan/PROMPTS.md) · [Backlog](gopis-of-vrindavan/BACKLOG.md)
 
-**Image pending.**
+![വൃന്ദാവനത്തിലെ ഗോപികമാർ](gopis-of-vrindavan/previews/review-sheet-v1.png)
 
 ## CH-095 — രോഹിണി
 
@@ -952,7 +952,7 @@ Mature mother; brown skin, broad face, observant eyes and dark hair with a few s
 
 [Design](rohini/DESIGN.md) · [Prompts](rohini/PROMPTS.md) · [Backlog](rohini/BACKLOG.md)
 
-**Image pending.**
+![രോഹിണി](rohini/previews/review-sheet-v1.png)
 
 ## CH-096 — നരകാസുരൻ
 
@@ -962,7 +962,7 @@ Adult powerful ruler; warm brown skin, angular jaw, heavy brows, long black hair
 
 [Design](narakasura/DESIGN.md) · [Prompts](narakasura/PROMPTS.md) · [Backlog](narakasura/BACKLOG.md)
 
-**Image pending.**
+![നരകാസുരൻ](narakasura/previews/review-sheet-v1.png)
 
 ## CH-097 — സത്യഭാമ
 
@@ -972,7 +972,7 @@ Adult queen; brown skin, strong oval face, confident dark eyes, long braided hai
 
 [Design](satyabhama/DESIGN.md) · [Prompts](satyabhama/PROMPTS.md) · [Backlog](satyabhama/BACKLOG.md)
 
-**Image pending.**
+![സത്യഭാമ](satyabhama/previews/review-sheet-v1.png)
 
 ## CH-098 — ഭൂദേവി
 
@@ -982,17 +982,17 @@ Adult earth goddess; deep brown skin, broad calm face, long dark hair. Earth-red
 
 [Design](bhudevi/DESIGN.md) · [Prompts](bhudevi/PROMPTS.md) · [Backlog](bhudevi/BACKLOG.md)
 
-**Image pending.**
+![ഭൂദേവി](bhudevi/previews/review-sheet-v1.png)
 
 ## CH-099 — മുരൻ
 
 **Mura** · individual · Seasons 3
 
-Adult formidable defender; brown skin, powerful build, long dark hair, bronze and dark blue protective clothing. Multi-headed account requires a separately specified effects sheet, not arbitrary heads on the base costume reference. Vigilance, rage and surprise.
+Adult male formidable defender; brown skin, powerful build, long dark hair, bronze and dark blue protective clothing. Multi-headed account requires a separately specified effects sheet, not arbitrary heads on the base costume reference. Vigilance, rage and surprise.
 
 [Design](mura/DESIGN.md) · [Prompts](mura/PROMPTS.md) · [Backlog](mura/BACKLOG.md)
 
-**Image pending.**
+![മുരൻ](mura/previews/review-sheet-v2.png)
 
 ## CH-100 — അദിതി
 
@@ -1002,7 +1002,7 @@ Mature divine mother; warm brown skin, oval lined face, long dark hair with silv
 
 [Design](aditi/DESIGN.md) · [Prompts](aditi/PROMPTS.md) · [Backlog](aditi/BACKLOG.md)
 
-**Image pending.**
+![അദിതി](aditi/previews/review-sheet-v1.png)
 
 ## CH-101 — തടവിലായ രാജകുമാരിമാർ
 
@@ -1012,7 +1012,7 @@ Ensemble of adult captive royal women with varied brown complexions and individu
 
 [Design](the-imprisoned-princesses-collective-character-group/DESIGN.md) · [Prompts](the-imprisoned-princesses-collective-character-group/PROMPTS.md) · [Backlog](the-imprisoned-princesses-collective-character-group/BACKLOG.md)
 
-**Image pending.**
+![തടവിലായ രാജകുമാരിമാർ](the-imprisoned-princesses-collective-character-group/previews/review-sheet-v1.png)
 
 ## CH-102 — ശിശുപാലൻ
 
@@ -1022,7 +1022,7 @@ Adult king; brown skin, long angular face, narrow intent eyes, black hair and sh
 
 [Design](shishupala/DESIGN.md) · [Prompts](shishupala/PROMPTS.md) · [Backlog](shishupala/BACKLOG.md)
 
-**Image pending.**
+![ശിശുപാലൻ](shishupala/previews/review-sheet-v1.png)
 
 ## CH-103 — ശ്രുതശ്രവസ്
 
@@ -1032,7 +1032,7 @@ Mature royal mother; brown skin, long oval face, dark attentive eyes, black hair
 
 [Design](shrutashrava/DESIGN.md) · [Prompts](shrutashrava/PROMPTS.md) · [Backlog](shrutashrava/BACKLOG.md)
 
-**Image pending.**
+![ശ്രുതശ്രവസ്](shrutashrava/previews/review-sheet-v1.png)
 
 ## CH-104 — ദമഘോഷൻ
 
@@ -1042,7 +1042,7 @@ Mature royal father; brown skin, broad face, greying short beard, dark hair. Dul
 
 [Design](king-damaghosha/DESIGN.md) · [Prompts](king-damaghosha/PROMPTS.md) · [Backlog](king-damaghosha/BACKLOG.md)
 
-**Image pending.**
+![ദമഘോഷൻ](king-damaghosha/previews/review-sheet-v1.png)
 
 ## CH-105 — കുചേലൻ / സുദാമാവ്
 
@@ -1052,7 +1052,7 @@ Adult lean friend; brown sun-weathered skin, long gentle face, dark-grey beard a
 
 [Design](sudama/DESIGN.md) · [Prompts](sudama/PROMPTS.md) · [Backlog](sudama/BACKLOG.md)
 
-**Image pending.**
+![കുചേലൻ / സുദാമാവ്](sudama/previews/review-sheet-v1.png)
 
 ## CH-106 — കുചേലന്റെ ഭാര്യ
 
@@ -1062,7 +1062,7 @@ Adult woman; warm brown skin, tired expressive eyes, oval face, dark hair tied b
 
 [Design](sudama-s-wife/DESIGN.md) · [Prompts](sudama-s-wife/PROMPTS.md) · [Backlog](sudama-s-wife/BACKLOG.md)
 
-**Image pending.**
+![കുചേലന്റെ ഭാര്യ](sudama-s-wife/previews/review-sheet-v1.png)
 
 ## CH-107 — സാന്ദീപനിമുനി
 
@@ -1072,7 +1072,7 @@ Older teacher; brown lined face, calm eyes, silver-dark beard and matted tied ha
 
 [Design](sage-sandipani/DESIGN.md) · [Prompts](sage-sandipani/PROMPTS.md) · [Backlog](sage-sandipani/BACKLOG.md)
 
-**Image pending.**
+![സാന്ദീപനിമുനി](sage-sandipani/previews/review-sheet-v1.png)
 
 ## CH-108 — രുക്മിണി
 
@@ -1082,7 +1082,7 @@ Adult queen; deep brown skin, long gentle face, steady dark eyes and neatly brai
 
 [Design](rukmini/DESIGN.md) · [Prompts](rukmini/PROMPTS.md) · [Backlog](rukmini/BACKLOG.md)
 
-**Image pending.**
+![രുക്മിണി](rukmini/previews/review-sheet-v1.png)
 
 ## CH-109 — രാമൻ
 
@@ -1112,7 +1112,7 @@ Young adult athletic brother; warm brown skin, narrow long face, alert eyes and 
 
 [Design](lakshmana/DESIGN.md) · [Prompts](lakshmana/PROMPTS.md) · [Backlog](lakshmana/BACKLOG.md)
 
-**Image pending.**
+![ലക്ഷ്മണൻ](lakshmana/previews/review-sheet-v1.png)
 
 ## CH-112 — ഭരതൻ
 
@@ -1122,7 +1122,7 @@ Adult prince; brown skin, square-oval face, thoughtful eyes, tied black hair and
 
 [Design](bharata/DESIGN.md) · [Prompts](bharata/PROMPTS.md) · [Backlog](bharata/BACKLOG.md)
 
-**Image pending.**
+![ഭരതൻ](bharata/previews/review-sheet-v1.png)
 
 ## CH-113 — ശത്രുഘ്നൻ
 
@@ -1132,7 +1132,7 @@ Young adult prince; brown skin, broad nose, clean jaw and tied dark hair. Muted 
 
 [Design](shatrughna/DESIGN.md) · [Prompts](shatrughna/PROMPTS.md) · [Backlog](shatrughna/BACKLOG.md)
 
-**Image pending.**
+![ശത്രുഘ്നൻ](shatrughna/previews/review-sheet-v1.png)
 
 ## CH-114 — ദശരഥൻ
 
@@ -1142,7 +1142,7 @@ Elderly king; warm brown lined skin, broad face, silver moustache and short bear
 
 [Design](king-dasharatha/DESIGN.md) · [Prompts](king-dasharatha/PROMPTS.md) · [Backlog](king-dasharatha/BACKLOG.md)
 
-**Image pending.**
+![ദശരഥൻ](king-dasharatha/previews/review-sheet-v1.png)
 
 ## CH-115 — കൈകേയി
 
@@ -1152,7 +1152,7 @@ Mature royal woman; warm brown skin, strong chin, arched brows, black hair arran
 
 [Design](kaikeyi/DESIGN.md) · [Prompts](kaikeyi/PROMPTS.md) · [Backlog](kaikeyi/BACKLOG.md)
 
-**Image pending.**
+![കൈകേയി](kaikeyi/previews/review-sheet-v1.png)
 
 ## CH-116 — കൗസല്യ
 
@@ -1162,7 +1162,7 @@ Mature royal mother; brown skin, long lined oval face, compassionate eyes, black
 
 [Design](kausalya/DESIGN.md) · [Prompts](kausalya/PROMPTS.md) · [Backlog](kausalya/BACKLOG.md)
 
-**Image pending.**
+![കൗസല്യ](kausalya/previews/review-sheet-v1.png)
 
 ## CH-117 — സുമിത്ര
 
@@ -1172,7 +1172,7 @@ Mature royal mother; deep brown skin, broad face, calm dark eyes, grey-black hai
 
 [Design](sumitra/DESIGN.md) · [Prompts](sumitra/PROMPTS.md) · [Backlog](sumitra/BACKLOG.md)
 
-**Image pending.**
+![സുമിത്ര](sumitra/previews/review-sheet-v1.png)
 
 ## CH-118 — മന്ഥര
 
@@ -1182,7 +1182,7 @@ Older palace attendant; brown lined skin, sharp observant eyes, greying hair tie
 
 [Design](manthara/DESIGN.md) · [Prompts](manthara/PROMPTS.md) · [Backlog](manthara/BACKLOG.md)
 
-**Image pending.**
+![മന്ഥര](manthara/previews/review-sheet-v1.png)
 
 ## CH-119 — ഊർമ്മിള
 
@@ -1192,7 +1192,7 @@ Adult princess; brown skin, rounded face, expressive dark eyes, long black braid
 
 [Design](urmila/DESIGN.md) · [Prompts](urmila/PROMPTS.md) · [Backlog](urmila/BACKLOG.md)
 
-**Image pending.**
+![ഊർമ്മിള](urmila/previews/review-sheet-v1.png)
 
 ## CH-120 — മാണ്ഡവി
 
@@ -1202,7 +1202,7 @@ Adult princess; warm brown skin, long oval face, dark braided hair and attentive
 
 [Design](mandavi/DESIGN.md) · [Prompts](mandavi/PROMPTS.md) · [Backlog](mandavi/BACKLOG.md)
 
-**Image pending.**
+![മാണ്ഡവി](mandavi/previews/review-sheet-v1.png)
 
 ## CH-121 — ശ്രുതകീർത്തി
 
@@ -1212,7 +1212,7 @@ Adult princess; brown skin, heart-shaped face, lively dark eyes and dark hair in
 
 [Design](shrutakirti/DESIGN.md) · [Prompts](shrutakirti/PROMPTS.md) · [Backlog](shrutakirti/BACKLOG.md)
 
-**Image pending.**
+![ശ്രുതകീർത്തി](shrutakirti/previews/review-sheet-v1.png)
 
 ## CH-122 — വിശ്വാമിത്രൻ
 
@@ -1222,7 +1222,7 @@ Older ascetic; brown skin, broad forehead, intense deep-set eyes, long grey-dark
 
 [Design](vishwamitra/DESIGN.md) · [Prompts](vishwamitra/PROMPTS.md) · [Backlog](vishwamitra/BACKLOG.md)
 
-**Image pending.**
+![വിശ്വാമിത്രൻ](vishwamitra/previews/review-sheet-v1.png)
 
 ## CH-123 — അഹല്യ
 
@@ -1232,7 +1232,7 @@ Adult ascetic woman; warm brown skin, fine long face, thoughtful eyes and long t
 
 [Design](ahalya/DESIGN.md) · [Prompts](ahalya/PROMPTS.md) · [Backlog](ahalya/BACKLOG.md)
 
-**Image pending.**
+![അഹല്യ](ahalya/previews/review-sheet-v1.png)
 
 ## CH-124 — ഗൗതമമുനി
 
@@ -1242,7 +1242,7 @@ Older sage; deep brown lined face, long dark-silver beard, matted hair. Bark-bro
 
 [Design](gautama/DESIGN.md) · [Prompts](gautama/PROMPTS.md) · [Backlog](gautama/BACKLOG.md)
 
-**Image pending.**
+![ഗൗതമമുനി](gautama/previews/review-sheet-v1.png)
 
 ## CH-125 — ജനകൻ
 
@@ -1252,7 +1252,7 @@ Mature king; brown skin, long thoughtful face, neatly groomed grey beard, hair t
 
 [Design](king-janaka/DESIGN.md) · [Prompts](king-janaka/PROMPTS.md) · [Backlog](king-janaka/BACKLOG.md)
 
-**Image pending.**
+![ജനകൻ](king-janaka/previews/review-sheet-v1.png)
 
 ## CH-126 — ജടായു
 
@@ -1262,7 +1262,7 @@ Great aged vulture-like being; weathered brown feathers, pale neck plumage, hook
 
 [Design](jatayu/DESIGN.md) · [Prompts](jatayu/PROMPTS.md) · [Backlog](jatayu/BACKLOG.md)
 
-**Image pending.**
+![ജടായു](jatayu/previews/review-sheet-v1.png)
 
 ## CH-127 — ശബരി
 
@@ -1272,7 +1272,7 @@ Elderly ascetic woman; deep brown weathered skin, expressive kind eyes, grey hai
 
 [Design](shabari/DESIGN.md) · [Prompts](shabari/PROMPTS.md) · [Backlog](shabari/BACKLOG.md)
 
-**Image pending.**
+![ശബരി](shabari/previews/review-sheet-v1.png)
 
 ## CH-128 — മതംഗമുനി
 
@@ -1282,7 +1282,7 @@ Older ascetic; brown lined skin, narrow kind face, white beard and matted hair. 
 
 [Design](sage-matanga/DESIGN.md) · [Prompts](sage-matanga/PROMPTS.md) · [Backlog](sage-matanga/BACKLOG.md)
 
-**Image pending.**
+![മതംഗമുനി](sage-matanga/previews/review-sheet-v1.png)
 
 ## CH-129 — ഗുഹൻ
 
@@ -1292,7 +1292,7 @@ Adult Nishada leader; deep brown skin, broad face, dark beard and tied hair, str
 
 [Design](guha/DESIGN.md) · [Prompts](guha/PROMPTS.md) · [Backlog](guha/BACKLOG.md)
 
-**Image pending.**
+![ഗുഹൻ](guha/previews/review-sheet-v1.png)
 
 ## CH-130 — ഹനുമാൻ
 
@@ -1312,7 +1312,7 @@ Adult Vanara king; golden-brown fur, broad muzzle, attentive dark eyes, sturdy a
 
 [Design](sugriva/DESIGN.md) · [Prompts](sugriva/PROMPTS.md) · [Backlog](sugriva/BACKLOG.md)
 
-**Image pending.**
+![സുഗ്രീവൻ](sugriva/previews/review-sheet-v1.png)
 
 ## CH-132 — വാലി
 
@@ -1322,7 +1322,7 @@ Adult powerful Vanara king; dark tawny fur, heavy brow, longer muzzle and muscul
 
 [Design](vali/DESIGN.md) · [Prompts](vali/PROMPTS.md) · [Backlog](vali/BACKLOG.md)
 
-**Image pending.**
+![വാലി](vali/previews/review-sheet-v1.png)
 
 ## CH-133 — താര
 
@@ -1332,7 +1332,7 @@ Adult Vanara queen; brown-gold fur, expressive eyes, short natural muzzle, grace
 
 [Design](tara/DESIGN.md) · [Prompts](tara/PROMPTS.md) · [Backlog](tara/BACKLOG.md)
 
-**Image pending.**
+![താര](tara/previews/review-sheet-v1.png)
 
 ## CH-134 — അംഗദൻ
 
@@ -1342,7 +1342,7 @@ Young adult Vanara prince; tawny fur, slightly narrower face than Vali, bright d
 
 [Design](angada/DESIGN.md) · [Prompts](angada/PROMPTS.md) · [Backlog](angada/BACKLOG.md)
 
-**Image pending.**
+![അംഗദൻ](angada/previews/review-sheet-v1.png)
 
 ## CH-135 — ജാംബവാൻ
 
@@ -1352,7 +1352,7 @@ Elderly bear-associated being; realistic dark brown fur silvered around muzzle, 
 
 [Design](jambavan/DESIGN.md) · [Prompts](jambavan/PROMPTS.md) · [Backlog](jambavan/BACKLOG.md)
 
-**Image pending.**
+![ജാംബവാൻ](jambavan/previews/review-sheet-v1.png)
 
 ## CH-136 — നളൻ — വാനരശില്പി
 
@@ -1362,7 +1362,7 @@ Adult Vanara engineer; ash-brown fur, short muzzle, focused dark eyes and compac
 
 [Design](nala-vanara-engineer/DESIGN.md) · [Prompts](nala-vanara-engineer/PROMPTS.md) · [Backlog](nala-vanara-engineer/BACKLOG.md)
 
-**Image pending.**
+![നളൻ — വാനരശില്പി](nala-vanara-engineer/previews/review-sheet-v1.png)
 
 ## CH-137 — നീലൻ
 
@@ -1372,7 +1372,7 @@ Adult Vanara leader; dark grey-brown fur, longer brow ridge, alert eyes and lean
 
 [Design](nila/DESIGN.md) · [Prompts](nila/PROMPTS.md) · [Backlog](nila/BACKLOG.md)
 
-**Image pending.**
+![നീലൻ](nila/previews/review-sheet-v1.png)
 
 ## CH-138 — മണ്ഡോദരി
 
@@ -1382,7 +1382,7 @@ Adult queen; deep brown skin, long oval face, watchful dark eyes, formal black b
 
 [Design](mandodari/DESIGN.md) · [Prompts](mandodari/PROMPTS.md) · [Backlog](mandodari/BACKLOG.md)
 
-**Image pending.**
+![മണ്ഡോദരി](mandodari/previews/review-sheet-v1.png)
 
 ## CH-139 — വിഭീഷണൻ
 
@@ -1392,7 +1392,7 @@ Adult Lankan prince; warm brown skin, long face, calm deep-set eyes, dark hair a
 
 [Design](vibhishana/DESIGN.md) · [Prompts](vibhishana/PROMPTS.md) · [Backlog](vibhishana/BACKLOG.md)
 
-**Image pending.**
+![വിഭീഷണൻ](vibhishana/previews/review-sheet-v1.png)
 
 ## CH-140 — കുംഭകർണ്ണൻ
 
@@ -1402,7 +1402,7 @@ Gigantic adult warrior; brown skin, broad rounded face, thick black beard and ha
 
 [Design](kumbhakarna/DESIGN.md) · [Prompts](kumbhakarna/PROMPTS.md) · [Backlog](kumbhakarna/BACKLOG.md)
 
-**Image pending.**
+![കുംഭകർണ്ണൻ](kumbhakarna/previews/review-sheet-v1.png)
 
 ## CH-141 — ഇന്ദ്രജിത്ത് / മേഘനാദൻ
 
@@ -1412,7 +1412,7 @@ Adult athletic Lankan prince; brown skin, long sharp face, dark swept-back hair 
 
 [Design](indrajit/DESIGN.md) · [Prompts](indrajit/PROMPTS.md) · [Backlog](indrajit/BACKLOG.md)
 
-**Image pending.**
+![ഇന്ദ്രജിത്ത് / മേഘനാദൻ](indrajit/previews/review-sheet-v1.png)
 
 ## CH-142 — ത്രിജട
 
@@ -1422,7 +1422,7 @@ Older Lankan woman; brown lined skin, long thoughtful face, greying dark braid. 
 
 [Design](trijata/DESIGN.md) · [Prompts](trijata/PROMPTS.md) · [Backlog](trijata/BACKLOG.md)
 
-**Image pending.**
+![ത്രിജട](trijata/previews/review-sheet-v1.png)
 
 ## CH-143 — അക്ഷയകുമാരൻ
 
@@ -1432,7 +1432,7 @@ Youthful Lankan prince; brown skin, narrow face with Ravana-family brow, dark ti
 
 [Design](akshayakumara/DESIGN.md) · [Prompts](akshayakumara/PROMPTS.md) · [Backlog](akshayakumara/BACKLOG.md)
 
-**Image pending.**
+![അക്ഷയകുമാരൻ](akshayakumara/previews/review-sheet-v1.png)
 
 ## CH-144 — പ്രഹസ്തൻ
 
@@ -1442,7 +1442,7 @@ Mature Lankan commander; brown skin, broad lined face, thick black-grey beard, s
 
 [Design](prahasta/DESIGN.md) · [Prompts](prahasta/PROMPTS.md) · [Backlog](prahasta/BACKLOG.md)
 
-**Image pending.**
+![പ്രഹസ്തൻ](prahasta/previews/review-sheet-v1.png)
 
 ## CH-145 — ശൂർപ്പണഖ
 
@@ -1452,7 +1452,7 @@ Adult rakshasi; brown skin, strong cheekbones, expressive dark eyes, long black 
 
 [Design](shurpanakha/DESIGN.md) · [Prompts](shurpanakha/PROMPTS.md) · [Backlog](shurpanakha/BACKLOG.md)
 
-**Image pending.**
+![ശൂർപ്പണഖ](shurpanakha/previews/review-sheet-v1.png)
 
 ## CH-146 — ഖരൻ
 
@@ -1462,7 +1462,7 @@ Adult rakshasa commander; brown skin, broad jaw, dark short beard and black hair
 
 [Design](khara/DESIGN.md) · [Prompts](khara/PROMPTS.md) · [Backlog](khara/BACKLOG.md)
 
-**Image pending.**
+![ഖരൻ](khara/previews/review-sheet-v1.png)
 
 ## CH-147 — ദൂഷണൻ
 
@@ -1472,7 +1472,7 @@ Adult rakshasa commander; brown skin, narrower face and higher cheekbones than K
 
 [Design](dushana/DESIGN.md) · [Prompts](dushana/PROMPTS.md) · [Backlog](dushana/BACKLOG.md)
 
-**Image pending.**
+![ദൂഷണൻ](dushana/previews/review-sheet-v1.png)
 
 ## CH-148 — മാരീചൻ
 
@@ -1482,7 +1482,7 @@ Mature rakshasa in humanlike state; brown lined face, grey-black beard, dark och
 
 [Design](maricha/DESIGN.md) · [Prompts](maricha/PROMPTS.md) · [Backlog](maricha/BACKLOG.md)
 
-**Image pending.**
+![മാരീചൻ](maricha/previews/review-sheet-v1.png)
 
 ## CH-149 — താടക
 
@@ -1492,7 +1492,7 @@ Adult formidable rakshasi; brown skin, powerful tall body, broad face and long t
 
 [Design](tataka/DESIGN.md) · [Prompts](tataka/PROMPTS.md) · [Backlog](tataka/BACKLOG.md)
 
-**Image pending.**
+![താടക](tataka/previews/review-sheet-v1.png)
 
 ## CH-150 — സിംഹിക
 
@@ -1502,7 +1502,7 @@ Ocean adversary; adult female rakshasi with brown skin, strong angular face, lon
 
 [Design](simhika/DESIGN.md) · [Prompts](simhika/PROMPTS.md) · [Backlog](simhika/BACKLOG.md)
 
-**Image pending.**
+![സിംഹിക](simhika/previews/review-sheet-v1.png)
 
 ## CH-151 — സുരസ
 
@@ -1512,7 +1512,7 @@ Adult naga mother; brown skin, dignified long face, dark hair, deep teal and bro
 
 [Design](surasa/DESIGN.md) · [Prompts](surasa/PROMPTS.md) · [Backlog](surasa/BACKLOG.md)
 
-**Image pending.**
+![സുരസ](surasa/previews/review-sheet-v1.png)
 
 ## CH-152 — മൈനാകം
 
@@ -1522,7 +1522,7 @@ Environment/being: stable golden-brown mountain silhouette rising from ocean, st
 
 [Design](mainaka/DESIGN.md) · [Prompts](mainaka/PROMPTS.md) · [Backlog](mainaka/BACKLOG.md)
 
-**Image pending.**
+![മൈനാകം](mainaka/previews/review-sheet-v1.png)
 
 ## CH-153 — അഗ്നിദേവൻ
 
@@ -1532,7 +1532,7 @@ Adult fire deity; copper-brown skin, calm strong face, dark-red hair glow treate
 
 [Design](agni-deva/DESIGN.md) · [Prompts](agni-deva/PROMPTS.md) · [Backlog](agni-deva/BACKLOG.md)
 
-**Image pending.**
+![അഗ്നിദേവൻ](agni-deva/previews/review-sheet-v1.png)
 
 ## CH-154 — മാതലി
 
@@ -1542,4 +1542,4 @@ Adult celestial charioteer; brown skin, long observant face, tied dark hair and 
 
 [Design](matali/DESIGN.md) · [Prompts](matali/PROMPTS.md) · [Backlog](matali/BACKLOG.md)
 
-**Image pending.**
+![മാതലി](matali/previews/review-sheet-v1.png)

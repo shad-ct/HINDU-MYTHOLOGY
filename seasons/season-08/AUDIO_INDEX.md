@@ -1,12 +1,14 @@
-# Season 08 — Malayalam audio copy index
+# Season 08 — Malayalam audio copy index (v0.3 deep storytelling multipart)
 
-| Episode | Expressive script and direction | Narration only |
-| --- | --- | --- |
-| S08E01: നചികേതസ് | [AUDIO](episodes/episode-01/AUDIO.md) | [CLEAN](episodes/episode-01/AUDIO_CLEAN.md) |
-| S08E02: സത്യകാമ ജാബാലൻ | [AUDIO](episodes/episode-02/AUDIO.md) | [CLEAN](episodes/episode-02/AUDIO_CLEAN.md) |
-| S08E03: ദധീചി | [AUDIO](episodes/episode-03/AUDIO.md) | [CLEAN](episodes/episode-03/AUDIO_CLEAN.md) |
-| S08E04: സുകന്യയും ച്യവനനും | [AUDIO](episodes/episode-04/AUDIO.md) | [CLEAN](episodes/episode-04/AUDIO_CLEAN.md) |
-| S08E05: രുരുവും പ്രമദ്വരയും | [AUDIO](episodes/episode-05/AUDIO.md) | [CLEAN](episodes/episode-05/AUDIO_CLEAN.md) |
-| S08E06: ആസ്തീകനും സർപ്പസത്രവും | [AUDIO](episodes/episode-06/AUDIO.md) | [CLEAN](episodes/episode-06/AUDIO_CLEAN.md) |
-| S08E07: നാറാണത്തുഭ്രാന്തൻ | [AUDIO](episodes/episode-07/AUDIO.md) | [CLEAN](episodes/episode-07/AUDIO_CLEAN.md) |
-| S08E08: കണ്ണപ്പനായനാർ | [AUDIO](episodes/episode-08/AUDIO.md) | [CLEAN](episodes/episode-08/AUDIO_CLEAN.md) |
+Record per part (recommended) or full episode using inline `<expression>` tags in Google AI Studio before generating visuals/video. **No short-runtime cap applies.**
+
+| Episode | Topic | Full episode | Individual parts (tagged copy sheets) |
+| --- | --- | --- | --- |
+| S08E01 | നചികേതസ് | [AUDIO](episodes/episode-01/AUDIO.md) · [TAGGED](episodes/episode-01/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-01/AUDIO_CLEAN.md) | [A](episodes/episode-01/parts/part-a.md) · [B](episodes/episode-01/parts/part-b.md) · [C](episodes/episode-01/parts/part-c.md) · [D](episodes/episode-01/parts/part-d.md) |
+| S08E02 | സത്യകാമ ജാബാലൻ | [AUDIO](episodes/episode-02/AUDIO.md) · [TAGGED](episodes/episode-02/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-02/AUDIO_CLEAN.md) | [A](episodes/episode-02/parts/part-a.md) · [B](episodes/episode-02/parts/part-b.md) · [C](episodes/episode-02/parts/part-c.md) |
+| S08E03 | ദധീചി | [AUDIO](episodes/episode-03/AUDIO.md) · [TAGGED](episodes/episode-03/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-03/AUDIO_CLEAN.md) | [A](episodes/episode-03/parts/part-a.md) · [B](episodes/episode-03/parts/part-b.md) · [C](episodes/episode-03/parts/part-c.md) |
+| S08E04 | സുകന്യയും ച്യവനനും | [AUDIO](episodes/episode-04/AUDIO.md) · [TAGGED](episodes/episode-04/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-04/AUDIO_CLEAN.md) | [A](episodes/episode-04/parts/part-a.md) · [B](episodes/episode-04/parts/part-b.md) · [C](episodes/episode-04/parts/part-c.md) · [D](episodes/episode-04/parts/part-d.md) |
+| S08E05 | രുരുവും പ്രമദ്വരയും | [AUDIO](episodes/episode-05/AUDIO.md) · [TAGGED](episodes/episode-05/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-05/AUDIO_CLEAN.md) | [A](episodes/episode-05/parts/part-a.md) · [B](episodes/episode-05/parts/part-b.md) · [C](episodes/episode-05/parts/part-c.md) |
+| S08E06 | ആസ്തീകനും സർപ്പസത്രവും | [AUDIO](episodes/episode-06/AUDIO.md) · [TAGGED](episodes/episode-06/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-06/AUDIO_CLEAN.md) | [A](episodes/episode-06/parts/part-a.md) · [B](episodes/episode-06/parts/part-b.md) · [C](episodes/episode-06/parts/part-c.md) · [D](episodes/episode-06/parts/part-d.md) |
+| S08E07 | നാറാണത്തുഭ്രാന്തൻ | [AUDIO](episodes/episode-07/AUDIO.md) · [TAGGED](episodes/episode-07/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-07/AUDIO_CLEAN.md) | [A](episodes/episode-07/parts/part-a.md) · [B](episodes/episode-07/parts/part-b.md) · [C](episodes/episode-07/parts/part-c.md) |
+| S08E08 | കണ്ണപ്പനായനാർ | [AUDIO](episodes/episode-08/AUDIO.md) · [TAGGED](episodes/episode-08/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-08/AUDIO_CLEAN.md) | [A](episodes/episode-08/parts/part-a.md) · [B](episodes/episode-08/parts/part-b.md) · [C](episodes/episode-08/parts/part-c.md) · [D](episodes/episode-08/parts/part-d.md) |

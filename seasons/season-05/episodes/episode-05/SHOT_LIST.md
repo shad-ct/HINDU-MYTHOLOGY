@@ -1,18 +1,16 @@
-# S05E05 — six-scene shot board
+# S05E05 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 53s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~297s (5.0 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E05-SH01 | 0–9s | Close / 65mm equivalent | EXP-001, EXP-006 | Ambika’s face in resolve, Kali’s silhouette appears through a separate light layer. |
-| S05E05-SH02 | 9–17s | Wide / 28mm equivalent | EXP-010, EXP-011, EXP-001 | Two distinct commanders lead silhouettes toward goddess on mountain slope. |
-| S05E05-SH03 | 17–26s | Medium / 40mm equivalent | EXP-001, EXP-006 | Kali fully formed in a fixed reference pose; weapons and limbs separated. |
-| S05E05-SH04 | 26–34s | Medium close / 50mm equivalent | EXP-006, EXP-001 | Kali stands between army and Ambika, protective spatial relationship. |
-| S05E05-SH05 | 34–44s | Close reaction / 65mm equivalent | EXP-006, EXP-010, EXP-011 | Army retreats from a clear defensive line; commanders remain distant. |
-| S05E05-SH06 | 44–53s | Closing wide / 35mm equivalent | EXP-006, EXP-001 | Kali beside Ambika under dark sky; do not show later Shiva iconography. |
+| S05E05-A | 0–99s (est.) | 193w | ചണ്ഡമുണ്ഡന്മാരുടെ മുന്നേറ്റവും കോപത്തിന്റെ അഗ്നിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E05-B | 99–198s (est.) | 192w | പുരികക്കൊടിയിൽനിന്നുയർന്ന ഉഗ്രസാന്നിധ്യം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E05-C | 198–297s (est.) | 193w | ഈ രംഗത്തിന് ശേഷം ശിവനില്ല | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-05/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-05/SHOT_LIST.md).

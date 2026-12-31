@@ -1,23 +1,29 @@
-# S06E07 — Malayalam publishing and cover draft
+# S06E07 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 താരകനെ നേരിട്ട യുവസേനാനായകൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-താരകാസുരവധം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E07-A**: താരകാസുരവധം — ഭാഗം A: താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും
+- **S06E07-B**: താരകാസുരവധം — ഭാഗം B: സേനകളേറ്റുമുട്ടിയ മഹാസമരം
+- **S06E07-C**: താരകാസുരവധം — ഭാഗം C: വേലിന്റെ പ്രകാശവും പുതിയ പ്രഭാതവും
 
 ## Copyable description
 
 ```text
-താരകാസുരനെ തടയാൻ കഴിയാതെ ദേവന്മാർ പ്രതിസന്ധിയിലായിരുന്നു. ആ ദൗത്യം ഏറ്റെടുത്തത് കാർത്തികേയൻ. യുവസേനാനായകന്റെ ശക്തിയേക്കാൾ പ്രധാനമായത് അവൻ ഏറ്റെടുത്ത ചുമതലയായിരുന്നു.
+താരകനെ നേരിട്ട യുവസേനാനായകൻ — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ താരകൻ വധിക്കപ്പെട്ടു. ദേവന്മാരുടെ ഭീഷണി മാറി. യുവദേവന്റെ സേനാനായകസ്ഥാനം കഥയിൽ ഉറപ്പിക്കപ്പെട്ടു; ഉത്തരവാദിത്തം ഏറ്റെടുത്തതിന്റെ ഫലമായിരുന്നു ആ വിജയം.
+കാർത്തികേയൻ ജനിക്കുന്നതിനും യുഗങ്ങൾക്കു മുമ്പ്, താരകാസുരൻ ഭൂമിയും ആകാശവും വിറപ്പിക്കുന്ന കഠിനതപസ്സിലൂടെയാണ് തന്റെ അജയ്യത നേടിയത്. കൊടിയ വേനലിലെ കടുത്ത ചൂടിലും തണുപ്പിലും നിശ്ശബ്ദതയിലും വർഷങ്ങളോളം നിന്നു ധ്യാനിച്ച താരകൻ, ഒടുവിൽ സ്രഷ്ടാവായ ബ്രഹ്മാവിനെ പ്രീതിപ്പെടുത്തി. കുശാഗ്രമായ അഹങ്കാരത്തോടെ അവൻ ചോദിച്ച വരം ഇതായിരുന്നു: സർവ്വവും ത്യജിച്ച് മഞ്ഞുനിറഞ്ഞ കൊടുമുടികളിൽ ധ്യാനമഗ്നനായ ശിവന് പിറക്കുന്ന ഒരു പുത്രനല്ലാതെ, മറ്റാർക്കും തന്നെ വധിക്കാൻ ഇടവരരുത്!
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+മരണത്തെ എന്നെന്നേക്കുമായി തോൽപ്പിച്ചുവെന്ന ഗർവ്വോടെ താരകൻ തന്റെ അസുരസേനയുമായി സ്വർഗ്ഗത്തിന്റെ പൊന്നിൻകവാടങ്ങൾ തകർത്ത് അകത്തുകയറി. യാഗാഗ്നികൾ കെടുത്തി, ഇന്ദ്രനെയും ദേവന്മാരെയും സിംഹാസനങ്ങളിൽ നിന്ന് ആട്ടിയോടിച്ച് മൂന്നു ലോകങ്ങളും അവൻ അടക്കിഭരിച്ചു. ആകാശവീഥികൾ നിശ്ശബ്ദമായി; അപമാനിതരായ ദേവന്മാർ തങ്ങളുടെ പ്രൗഢിയെല്ലാം ഉപേക്ഷിച്ച് കാടുകളിലും മേഘക്കീറുകളിലും ഒളിച്ചുകഴിയേണ്ടിവന്നു. പ്രാർത്ഥനകൾ പോലും ഭയംകൊണ്ട് ശബ്ദം താഴ്ത്തി.
+
+പക്ഷേ അഹങ്കാരികൾ ഒരിക്കലും കാണാത്തൊരു വഴിത്തിരിവ് വിധി അവിടെ ഒരുക്കിവെച്ചിരുന്നു: താരകന്റെ ആ വരംതന്നെയാണ് അവന്റെ പതനത്തിലേക്കുള്ള കൽപ്പടവുകൾ പണിതത്. പാർവതിയുടെ കഠിനതപസ്സും ശിവന്റെ ഉണർവും അഗ്നിയിലൂടെയും ഗംഗയിലൂടെയും ശരവണപ്പൊയ്കയിലേക്ക് ഒഴുകിയ ദിവ്യതേജസ്സും ചേർന്ന്, ഒരിക്കലും സംഭവിക്കില്ലെന്ന് അവൻ പുച്ഛിച്ചുചിരിച്ച കാര്യം ഇപ്പോൾ യുവസേനാനായകനായി മുന്നിൽ എത്തിനിൽക്കുകയാണ്. കാത്തിരുന്ന പ്രഭാതത്തിന്റെ തിരശ്ശീല ഇനി മെല്ലെ ഉയരുകയായി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-താരകാസുരവധം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+താരകാസുരവധം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഉത്തരവാദിത്തത്തിന്റെ യുദ്ധം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kartikeya as a young adult commander raises a single spear before Taraka’s distant army. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E07 (താരകാസുരവധം). Kartikeya as a young adult commander raises a single spear before Taraka’s distant army. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/PUBLISHING.md).

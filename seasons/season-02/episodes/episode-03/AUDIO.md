@@ -1,62 +1,68 @@
-# S02E03 — AI Studio audio copy sheet
+# S02E03 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-അമൃതം പ്രതീക്ഷിച്ചവർക്ക് ആദ്യം ലഭിച്ചത് ലോകത്തെ നശിപ്പിക്കാവുന്ന വിഷമായിരുന്നു. ആ ഭീഷണി സ്വന്തം മേൽ ഏറ്റെടുത്ത ശിവനെയാണ് നീലകണ്ഠൻ എന്നു വിളിക്കുന്നത്.
+### S02E03-A — ക്ഷീണിച്ച ദേവലോകവും കടലിലെ ഒരുമയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദേവന്മാരും അസുരന്മാരും സമുദ്രമഥനം നടത്തി. മന്ദരപർവതം കടകോലായി, വാസുകി കയറായി. പക്ഷേ ഉയർന്നുവന്ന വിഷം എല്ലാദിശകളിലേക്കും പടരാൻ തുടങ്ങി.
+<storytelling> ഭാഗവതം എട്ടാം സ്കന്ധം വിവരിക്കുന്ന സമുദ്രമഥനത്തിന്റെ തുടക്കം, ആനന്ദത്തിലോ വിജയാഘോഷത്തിലോ ആയിരുന്നില്ല; ദേവലോകത്തിന്റെ അപ്രതീക്ഷിതമായ തകർച്ചയിലായിരുന്നു. ഒരിക്കൽ ഉഗ്രതപസ്വിയായ ദുർവാസാമുനി ദേവേന്ദ്രനായ ഇന്ദ്രന് സുഗന്ധമുള്ള ഒരു ദിവ്യമാല സമ്മാനിച്ചു. എന്നാൽ അധികാരത്തിന്റെ ലഹരിയിൽ ഇന്ദ്രൻ അതിനെ അവഗണിക്കുകയും ഐരാവതമെന്ന ആനയുടെ തുമ്പിക്കൈയിൽ വയ്ക്കുകയും ചെയ്തു; ആന ആ മാല നിലത്തിട്ട് ചവിട്ടിമെതിച്ചു. <softly> കോപിച്ച മുനിയുടെ ശാപം കാരണം ദേവന്മാരുടെ ശക്തിയും ഐശ്വര്യവും പൊടുന്നനെ ക്ഷയിച്ചുപോയി. വിളക്കിലെ എണ്ണ വറ്റിയാലെന്നപോലെ സ്വർഗത്തിലെ തിളക്കം മങ്ങി; പുഷ്പങ്ങൾ വാടി. അസുരന്മാർ ആ അവസരം മുതലെടുത്ത് യുദ്ധങ്ങളിൽ മേൽക്കൈ നേടിയപ്പോൾ, തളർന്ന് നിരാശരായ ദേവന്മാർ അവസാനത്തെ അഭയമായി വിഷ്ണുവിന്റെ മുന്നിലെത്തി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-രക്ഷ തേടി ദേവന്മാർ ശിവനെ സമീപിച്ചു. മറ്റുള്ളവരുടെ ദുരിതം കാണാതിരിക്കാനാവില്ലെന്ന് ശിവൻ പാർവതിയോട് പറഞ്ഞു. തീരുമാനം വെറും ശക്തിപ്രകടനമായിരുന്നില്ല.
+<storytelling> വിഷ്ണു നിർദേശിച്ചത് ആരും പ്രതീക്ഷിക്കാത്ത ഒരു പ്രായോഗികവഴിയായിരുന്നു: ഇപ്പോൾ നേരിട്ട് യുദ്ധം ചെയ്യാനുള്ള കരുത്ത് നിങ്ങൾക്കില്ല; അതിനാൽ ശത്രുക്കളായ അസുരരുമായി താൽക്കാലികമായ ഒരു സന്ധി ചെയ്യൂ. ഇരുവരും ചേർന്ന് അനന്തമായ ക്ഷീരസമുദ്രം കടഞ്ഞ് അമൃതം ഉയർത്തുക! <pause> പരസ്പരം പകയോടെ നോക്കിയിരുന്ന പഴയ ശത്രുക്കൾ ഒരേ കയറിന്റെ രണ്ട് അറ്റത്തു നിൽക്കാൻ സമ്മതിച്ചു. ഉള്ളിൽ ഒരൽപ്പം പോലും പരസ്പരവിശ്വാസമില്ലാതിരുന്നിട്ടും അമൃതമെന്ന മോഹം അവരെ ഒരുമിപ്പിച്ചു. കൂറ്റൻ മന്ദരപർവതത്തെ കടകോലാക്കാനും സർപ്പരാജാവായ വാസുകിയെ കയറാക്കാനും അവർ തീരുമാനിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ലോകത്തെ രക്ഷിക്കാൻ അദ്ദേഹം വിഷം ഏറ്റുവാങ്ങി. ഭാഗവതത്തിലെ വിവരണത്തിൽ ആ വിഷത്തിന്റെ അടയാളം അദ്ദേഹത്തിന്റെ കണ്ഠത്തിൽ നീലനിറമായി ശേഷിച്ചു.
+<tense> തിരമാലകൾ ആകാശം മുട്ടെ ആർത്തിരമ്പി; ആഴി ഇടിമുഴക്കത്തോടെ ഇളകിമറിഞ്ഞു. നുരയും പതയും കാറ്റിൽ പറന്നു. പക്ഷേ കടലിന്റെ അടിത്തട്ടിൽ ഉറച്ച ആധാരമില്ലാതിരുന്നതിനാൽ മന്ദരപർവതം പൊടുന്നനെ ആഴങ്ങളിലേക്ക് താഴാൻ തുടങ്ങി. ഇരുപക്ഷത്തും കടുത്ത പരിഭ്രാന്തി പരന്നു; പലരും കയറിൽനിന്ന് കൈവിടാൻ തുടങ്ങി. <reverent> അപ്പോഴാണ് വിഷ്ണു ഭീമാകാരമായ ആമയായി, അതായത് കൂർമ്മരൂപം സ്വീകരിച്ച്, കടലിനടിയിൽനിന്ന് പർവതത്തെ തന്റെ ഉറച്ച പുറത്ത് താങ്ങിനിർത്തിയത്. <reflective> വീണ്ടും കടയൽ ശക്തമായി; പക്ഷേ കൈകൾ ഒരേ കയറിലായിരുന്നിട്ടും മനസ്സുകൾ ഒന്നായിരുന്നില്ല. അമൃതത്തിന്റെ പങ്കിനെക്കുറിച്ചുള്ള മത്സരവും അവിശ്വാസവും അപ്പോഴും ഇരുവരുടെയും കണ്ണുകളിൽ തിളങ്ങുന്നുണ്ടായിരുന്നു.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-അതുകൊണ്ടാണ് നീലകണ്ഠൻ. അമൃതം നേടാൻ തുടങ്ങിയ ശ്രമത്തിൽ, മറ്റുള്ളവരുടെ അപകടം ഏറ്റെടുക്കേണ്ട ഒരു നിമിഷവും ഉണ്ടായി. ആ കരുണയാണ് കഥയുടെ കേന്ദ്രം.
+### S02E03-B — ഹാലാഹലത്തിന്റെ കാർമേഘവും പാർവതിയുടെ സമ്മതവും
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-വിഷത്തിന്റെ ഭീഷണി മാറി; സമുദ്രമഥനം തുടർന്നു. ഇനി മറ്റൊരു പ്രളയശക്തിയെ ഭൂമിയിലേക്കെത്തിക്കണം. ഗംഗയുടെ ഒഴുക്ക് ശിവൻ എങ്ങനെ താങ്ങി?
+<tense> വാസുകിയുടെ ശരീരം ഇരുവശത്തേക്കും ആഞ്ഞു വലിഞ്ഞപ്പോൾ, കലങ്ങിയ തിരമാലകളിൽനിന്ന് ആദ്യം ഉയർന്നത് സ്വർണമോ രത്നങ്ങളോ അമൃതമോ ആയിരുന്നില്ല. ചുവപ്പും കറുപ്പും കലർന്ന ഒരു ഭീകരപ്പുക; കാറ്റിലുലഞ്ഞ് ലോകത്തിന്റെ എല്ലാ കോണുകളിലേക്കും പാഞ്ഞെത്തുന്ന ഹാലാഹലവിഷം! <whispering> ആ കൊടുംവിഷത്തിന്റെ പൊള്ളുന്ന ചൂട് ശ്വസിച്ച നിമിഷം ദേവന്മാരും അസുരന്മാരും കയറുപേക്ഷിച്ച് നാലുപാടും ചിതറിയോടി. ആകാശത്തിലെ നക്ഷത്രങ്ങൾ മങ്ങി, സമുദ്രജലം കരിപോലെ കറുത്തിരുണ്ടു; ഭൂമിയിലെ ചെറുപ്രാണികൾ പോലും ശ്വാസം മുട്ടി വീഴാനായി. ഒരു അഭയവും കിട്ടാതെ എല്ലാവരും മഞ്ഞുമലകൾ താണ്ടി കൈലാസത്തിലേക്ക് കുതിച്ച് ശിവന്റെ മുന്നിൽ നിലവിളിച്ചുവീണു.
 
+<solemn> ഭയന്നുവിറച്ച് അഭയം തേടി വന്നവരുടെ മുന്നിൽ നിന്നിട്ടും ശിവൻ ഏകപക്ഷീയമായ ഒരു ശക്തിപ്രകടനത്തിന് ഇറങ്ങിപ്പുറപ്പെട്ടില്ല. ഹിമവാന്റെ ശാന്തമായ കൈലാസശൃംഗത്തിൽ, തന്നോടൊപ്പം കരുത്തോടെ നിന്ന പാർവതിയുടെ മുഖത്തേക്ക് അദ്ദേഹം ആദരവോടും വാത്സല്യത്തോടും നോക്കി. <softly> പിന്നീട് മൃദുവായി പറഞ്ഞു: ലോകം മുഴുവൻ വിഷപ്പുകയിൽ വെന്തൊടുങ്ങുമ്പോൾ, രക്ഷിക്കാൻ കഴിവുള്ളവർ സുരക്ഷിതരായി മാറിനിൽക്കുന്നത് ശരിയല്ല. മറ്റുള്ളവരുടെ വേദന സ്വന്തം ചുമലിലേറ്റുക എന്നതാണ് യഥാർഥ കരുണ; അതുമാത്രമാണ് ഇപ്പോൾ ഈ പ്രപഞ്ചത്തിന് വേണ്ടത്. <pause> ഇവിടെ പാർവതി കാര്യമറിയാതെ പിന്നിൽ നിൽക്കുന്ന ഒരു നിഴൽരൂപമല്ല; ആ വലിയ തീരുമാനത്തിന്റെ തുല്യയായ സാക്ഷിയും, ഹൃദയം നിറഞ്ഞ പങ്കാളിയുമായിരുന്നു. അവരുടെ മൗനവും ധീരവുമായ സമ്മതം ശിവന് കൂട്ടായി.
+
+<reverent> ആഴിയുടെ നടുവിൽനിന്ന് ഉയർന്ന കാർമേഘംപോലുള്ള ആ കൊടുംവിഷം ശിവൻ തന്റെ ഉള്ളംകയ്യിൽ ശാന്തമായി ഒതുക്കി. തപസ്സിരുന്ന യോഗിയെപ്പോലെ ഒരു ചഞ്ചലതയുമില്ലാതെ, പ്രപഞ്ചത്തിലെ എല്ലാ ജീവികൾക്കുംവേണ്ടി അദ്ദേഹം അത് അകത്താക്കി. നാലു ദിക്കുകളിലും ഒരു വലിയ നിശ്ശബ്ദത പടർന്നു; കാറ്റുപോലും ശ്വാസമടക്കി നിന്നു. ഭാഗവതത്തിലെ ഈ വിവരണമനുസരിച്ച്, ആ വിഷത്തിന്റെ കടുത്ത പ്രഭാവം അദ്ദേഹത്തിന്റെ കണ്ഠത്തിൽ നീലനിറമായി തങ്ങിനിന്നു. <warm> കരുണയുടെ നിറമായി മാറിയ ആ അടയാളമാണ് അദ്ദേഹത്തിന് ലോകമെങ്ങും അറിയപ്പെടുന്ന നീലകണ്ഠൻ എന്ന പേരു നൽകിയത്.
+
+### S02E03-C — വിഷത്തിൽനിന്ന് അമൃതത്തിലേക്കുള്ള പാലം
+
+<warm> പൊടുന്നനെ ലോകത്തെ വിഴുങ്ങാനൊരുങ്ങി നിന്ന ആ കറുത്ത പുക പതുക്കെ അലിഞ്ഞില്ലാതായി. കാറ്റിൽ വീണ്ടും ശുദ്ധമായ തണുപ്പും ജീവന്റെ പുതുഗന്ധവും നിറഞ്ഞു; മങ്ങിയ നക്ഷത്രങ്ങൾ വീണ്ടും തെളിഞ്ഞു. തളർന്നുവീണ ദേവന്മാരും അസുരന്മാരും മുനിമാരും ഞെട്ടലോടെയും അളവറ്റ കൃതജ്ഞതയോടെയും ആകാശത്തേക്ക് നോക്കി. ഒരു ആയുധവും ഉയർത്താതെ, ആരെയും കീഴ്പ്പെടുത്താതെ, മറ്റുള്ളവരുടെ ഭീതി സ്വയം ഏറ്റെടുത്താണ് ശിവൻ പ്രപഞ്ചത്തെ രക്ഷിച്ചത്. കൈലാസത്തിലെ തണുത്ത പാറയിൽ, നീലനിറം പടർന്ന കണ്ഠവുമായി ശിവൻ ശാന്തമായി നിന്നപ്പോൾ പാർവതിയുടെ കണ്ണുകളിൽ ആദരവും സ്നേഹവും തിളങ്ങി.
+
+<storytelling> എന്നാൽ സമുദ്രത്തിലെ വലിയ ദൗത്യം അവിടെ അവസാനിച്ചിരുന്നില്ല. വിപത്ത് മാറിയ ആശ്വാസത്തിൽ ദേവന്മാരും അസുരന്മാരും പതുക്കെ കടൽക്കരയിലേക്ക് മടങ്ങി, വീണ്ടും വാസുകിയെ പിടിച്ചു വലിക്കാൻ തുടങ്ങി. <reverent> ഇത്തവണ തിളങ്ങുന്ന തിരമാലകളുടെ ആഴങ്ങളിൽനിന്ന് വിസ്മയങ്ങൾ ഒന്നൊന്നായി ഉയർന്നു: ആഗ്രഹങ്ങൾ നൽകുന്ന കാമധേനു, വെളുത്ത കുതിരയായ ഉച്ചൈഃശ്രവസ്സ്, ഐരാവതം, തിളങ്ങുന്ന കൗസ്തുഭരത്നം, തണുത്ത നിലാവു പരത്തുന്ന ചന്ദ്രൻ, സുഗന്ധമുള്ള പാരിജാതം, പിന്നെ പ്രപഞ്ചമാകെ പ്രകാശം പരത്തുന്ന ലക്ഷ്മീദേവിയും! കടൽക്കരയിലെ ഇരുപക്ഷവും ആ സൗന്ദര്യം കണ്ട് വിസ്മയത്തോടെ നിന്നുപോയി.
+
+<tense> ഒടുവിൽ ദിവ്യമായ സുവർണകലശവുമായി ധന്വന്തരി തിരമാലകൾക്ക് മുകളിൽ പ്രത്യക്ഷപ്പെട്ടു. അമൃതം കൺമുന്നിൽ കണ്ട ആ നിമിഷം തന്നെ, വിഷപ്പുകയുടെ ഭയത്തിനിടെ താൽക്കാലികമായി മാറ്റിവച്ചിരുന്ന പഴയ തർക്കവും ആർത്തിയും കൂടുതൽ ശക്തിയോടെ ആളിക്കത്തി! ദേവന്മാരും അസുരന്മാരും വീണ്ടും പരസ്പരം സംശയത്തോടെ തുറിച്ചുനോക്കി; പലരുടെയും കൈകൾ കലശത്തിനു നേരെ നീണ്ടു. <reflective> കൂർമ്മൻ താങ്ങിയ പർവതവും, ശിവൻ ഏറ്റെടുത്ത ഹാലാഹലവും, അമൃതത്തിനായുള്ള ആ മത്സരവും ഒരേ സമുദ്രമഥനത്തിന്റെ വേറിട്ട അധ്യായങ്ങളാണ്. പിന്നീട് വിഷ്ണുവിന്റെ കഥകളിൽ മോഹിനിയെയും അമൃതവിതരണത്തെയും കാണുമ്പോൾ നാം തിരികെയെത്തുന്നതും ഇതേ മഥനക്കടലിലേക്കാണ്. ഇനി നമുക്ക് പോകാനുള്ളത് മറ്റൊരു പ്രവാഹത്തിലേക്കാണ് — സ്വർഗത്തിൽനിന്ന് താഴേക്ക് കുതിച്ചാൽ ഭൂമിയെത്തന്നെ പിളർക്കുന്ന ഗംഗയെ ശിവൻ തന്റെ ജടയിൽ എങ്ങനെയാണ് ഒതുക്കിയതെന്ന കഥയിലേക്ക്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- പാർവതി — Parvati; test the name in the actual sentence, not in isolation.
-- ദേവഗണം — Devas; test the name in the actual sentence, not in isolation.
-- അസുരഗണം — Asuras; test the name in the actual sentence, not in isolation.
-- വാസുകി — Vasuki; test the name in the actual sentence, not in isolation.
-- മന്ദരപർവ്വതം — Mandara Mountain; test the name in the actual sentence, not in isolation.
+- ശിവൻ — Shiva; audition inside the sentence.
+- പാർവതി — Parvati; audition inside the sentence.
+- ദേവഗണം — Devas; audition inside the sentence.
+- അസുരഗണം — Asuras; audition inside the sentence.
+- വാസുകി — Vasuki; audition inside the sentence.
+- മന്ദരപർവ്വതം — Mandara Mountain; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S02E03-SH01 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S02E03-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S02E03-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E03-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E03-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E03-SH06 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S02E03-A | ക്ഷീണിച്ച ദേവലോകവും കടലിലെ ഒരുമയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 78–106s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E03-B | ഹാലാഹലത്തിന്റെ കാർമേഘവും പാർവതിയുടെ സമ്മതവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 78–105s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E03-C | വിഷത്തിൽനിന്ന് അമൃതത്തിലേക്കുള്ള പാലം | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 79–107s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **542** (up from 88 in v0.1). Provisional speech range: **235–318s** (3.9–5.3 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

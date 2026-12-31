@@ -1,0 +1,209 @@
+{
+  "skill": "sound-effects (~/.gemini/config/skills/sound-effects)",
+  "ambience": {
+    "source": "../../../../demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.wav",
+    "segments_used_sec": [[0.0, 20.5], [49.5, 61.8]],
+    "note": "Project's own generated outdoor wind and cloth flutter ambience; bow snap segment (41.5s) excluded. Looped/crossfaded smoothly across 75.958s, shaped for Kurukshetra night wind."
+  },
+  "cues": [
+    {
+      "id": "C01_opening_hit",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 0.05,
+      "align_mode": "onset",
+      "gain_db": -13.0,
+      "lowpass_hz": 1800,
+      "fade_out_sec": 2.2,
+      "desc": "Opening hook weight under 'അർജുനനുവേണ്ടി'"
+    },
+    {
+      "id": "C02_sh02_sweep_in",
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "anchor_sec": 10.83,
+      "align_mode": "peak",
+      "trim_start": 1.2,
+      "trim_end": 3.85,
+      "gain_db": -12.0,
+      "lowpass_hz": 1600,
+      "desc": "Sweeping night-battle transition into giant Ghatotkacha reveal"
+    },
+    {
+      "id": "C03_sh02_giant_reveal",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 10.85,
+      "align_mode": "peak",
+      "gain_db": -12.5,
+      "lowpass_hz": 420,
+      "fade_out_sec": 1.6,
+      "desc": "Deep sub-bass thump announcing giant Ghatotkacha"
+    },
+    {
+      "id": "C04_sh02_footstep_1",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 18.2,
+      "align_mode": "onset",
+      "gain_db": -15.0,
+      "lowpass_hz": 260,
+      "desc": "Subtle heavy giant footstep/tremor pulse"
+    },
+    {
+      "id": "C05_sh02_footstep_2",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 20.2,
+      "align_mode": "onset",
+      "gain_db": -13.5,
+      "lowpass_hz": 280,
+      "desc": "Second giant tremor on 'കൗരവസൈന്യത്തെ വിറപ്പിച്ചു.'"
+    },
+    {
+      "id": "C06_sh02_maya_whoosh",
+      "file": "whoosh/fs-169867-swoosh.ogg",
+      "anchor_sec": 23.5,
+      "align_mode": "peak",
+      "gain_db": -17.5,
+      "lowpass_hz": 1400,
+      "desc": "Night illusion / shadow energy pulse"
+    },
+    {
+      "id": "C07_sh03_transition",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 26.05,
+      "align_mode": "peak",
+      "gain_db": -14.5,
+      "lowpass_hz": 1800,
+      "desc": "Transition into Duryodhana urging Karna"
+    },
+    {
+      "id": "C08_sh03_dilemma_pulse",
+      "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
+      "anchor_sec": 34.30,
+      "align_mode": "onset",
+      "gain_db": -15.0,
+      "lowpass_hz": 320,
+      "desc": "Somber weight on dramatic pause 'പക്ഷേ'"
+    },
+    {
+      "id": "C09_sh04a_transition",
+      "file": "kit/whoosh.ogg",
+      "anchor_sec": 39.22,
+      "align_mode": "peak",
+      "gain_db": -14.0,
+      "lowpass_hz": 2000,
+      "desc": "Cut into Karna preparing the Vasavi Shakti"
+    },
+    {
+      "id": "C10_sh04a_charge_riser",
+      "file": "riser/fs-464250-echo-chromatic-riser-wav.ogg",
+      "anchor_sec": 47.62,
+      "align_mode": "end",
+      "trim_start": 0.4,
+      "trim_end": 4.45,
+      "gain_db": -10.5,
+      "lowpass_hz": 2600,
+      "desc": "Haunted rising divine charge culminating on spear release"
+    },
+    {
+      "id": "C11_sh04a_spear_whip",
+      "file": "whoosh/fs-127197-fast-simple-chop-5-aif.ogg",
+      "anchor_sec": 47.62,
+      "align_mode": "peak",
+      "gain_db": -8.0,
+      "lowpass_hz": 4500,
+      "desc": "Sharp air-whip crack as the Vasavi Shakti leaves Karna's hand"
+    },
+    {
+      "id": "C12_sh04a_shaft_whoosh",
+      "file": "transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg",
+      "anchor_sec": 47.66,
+      "align_mode": "onset",
+      "gain_db": -9.0,
+      "lowpass_hz": 3600,
+      "desc": "Hard-cut spear flight swoosh into Ghatotkacha reaction"
+    },
+    {
+      "id": "C13_sh04b_climax_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 50.02,
+      "align_mode": "end",
+      "trim_start": 0.0,
+      "trim_end": 1.98,
+      "gain_db": -6.5,
+      "lowpass_hz": 3200,
+      "desc": "Tight final crescendo ending RIGHT on the blinding strike"
+    },
+    {
+      "id": "C14_sh05a_climax_hit",
+      "file": "impact/fs-347561-micheal-bay-hit.ogg",
+      "anchor_sec": 50.02,
+      "align_mode": "peak",
+      "trim_start": 0.42,
+      "trim_end": 3.95,
+      "gain_db": -6.0,
+      "lowpass_hz": 3200,
+      "fade_out_sec": 2.1,
+      "desc": "Massive Vasavi Shakti impact boom in the dead-silence gap"
+    },
+    {
+      "id": "C15_sh05a_sub_boom",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 50.04,
+      "align_mode": "peak",
+      "gain_db": -6.5,
+      "lowpass_hz": 340,
+      "fade_out_sec": 1.8,
+      "desc": "Low-end seismic chest-hit layering beneath the impact"
+    },
+    {
+      "id": "C16_sh05a_fall_thud",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 51.65,
+      "align_mode": "onset",
+      "gain_db": -15.0,
+      "lowpass_hz": 600,
+      "fade_out_sec": 2.2,
+      "desc": "Distant heavy fall echoing after 'ഘടോൽക്കചൻ വീണു.'"
+    },
+    {
+      "id": "C17_sh05b_transition",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 55.18,
+      "align_mode": "peak",
+      "gain_db": -16.5,
+      "lowpass_hz": 1200,
+      "desc": "Hushed airy dissolve to Krishna's realization"
+    },
+    {
+      "id": "C18_sh06_epilogue_hit",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 62.16,
+      "align_mode": "peak",
+      "trim_start": 0.42,
+      "trim_end": 3.85,
+      "gain_db": -14.5,
+      "lowpass_hz": 1200,
+      "fade_out_sec": 2.4,
+      "desc": "Soft mournful resonance opening the final shot"
+    },
+    {
+      "id": "C19_sh06_pause_swell",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 66.95,
+      "align_mode": "onset",
+      "gain_db": -18.5,
+      "lowpass_hz": 260,
+      "desc": "Very subtle mournful low pulse on 'പക്ഷേ'"
+    },
+    {
+      "id": "C20_outro_teaser_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 74.75,
+      "align_mode": "end",
+      "trim_start": 0.0,
+      "trim_end": 1.98,
+      "gain_db": -15.5,
+      "lowpass_hz": 1500,
+      "fade_out_sec": 0.9,
+      "desc": "Subtle next-episode intrigue swell on Drona bow teaser"
+    }
+  ]
+}

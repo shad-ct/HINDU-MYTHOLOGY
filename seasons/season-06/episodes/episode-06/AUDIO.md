@@ -1,62 +1,70 @@
-# S06E06 — AI Studio audio copy sheet
+# S06E06 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-കാർത്തികേയന്റെ പേരിന് പിന്നിൽ കൃത്തികമാരുടെ കരുതലുമുണ്ട്. ആറു ദിവ്യമാതാക്കൾ വളർത്തിയ ബാലന്റെ കഥ പല ശൈവപാരമ്പര്യങ്ങളിലും വ്യത്യസ്ത രൂപത്തിൽ പറയപ്പെടുന്നു.
+### S06E06-A — ശരവണപ്പൊയ്കയിലെ തേജസ്സ്
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ലോകത്തെ ഭീഷണിയിൽനിന്ന് രക്ഷിക്കാൻ ഒരു ദിവ്യശക്തി വേണമെന്ന പശ്ചാത്തലത്തിലാണ് ജന്മകഥ വളരുന്നത്. ശിവന്റെ തേജസ്സുമായി ആ ജനനം ബന്ധിപ്പിക്കപ്പെടുന്നു.
+<storytelling> കഴിഞ്ഞ സീസണിന്റെ അവസാനം നമ്മൾ കേട്ട താരകാസുരന്റെ ഭീകരഭരണം അപ്പോഴും ദേവലോകത്തെ കാർമേഘം പോലെ വിഴുങ്ങിനിൽക്കുകയായിരുന്നു. ശിവന്റെ പുത്രനല്ലാതെ തന്നെ തോൽപ്പിക്കാൻ ആരുമില്ലെന്ന വരത്തിൽ മദിച്ച താരകന്റെ മുന്നിൽ ദേവന്മാർ തളർന്നുവിറച്ചു; കൈലാസത്തിലെ മഞ്ഞുനിറഞ്ഞ ധ്യാനത്തിൽനിന്ന് എന്നാണ് ലോകത്തിന്റെ രക്ഷകൻ ഉദിക്കുകയെന്ന് അവർ കണ്ണീരോടെ ആകാശത്തേക്ക് നോക്കി കാത്തിരുന്നു. <pause> ശിവപുരാണത്തിലും സ്കന്ദപാരമ്പര്യങ്ങളിലും പറയുന്നതുപോലെ, പ്രപഞ്ചത്തെ രക്ഷിക്കാനായി ഒടുവിൽ ശിവനിൽ നിന്ന് ഉദിച്ച അഗ്നിതുല്യവും അത്യന്തം പ്രകാശമാനവുമായ ദിവ്യതേജസ്സ് ആകാശവും ഭൂമിയും കിടിലംകൊള്ളിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ചില പതിപ്പുകളിൽ അഗ്നിയും ഗംഗയും ആ ശക്തിയെ വഹിക്കുന്നു. ഇവിടെ ആ ശൈവവിവരണത്തെ ആധാരമാക്കിയാണ് കരട് പറയുന്നത്. മറ്റു പതിപ്പുകളുടെ വിശദാംശങ്ങൾ കലർത്തുന്നില്ല.
+<tense> ആ അസഹനീയമായ ചൂടും പ്രകാശവും താങ്ങാൻ ആർക്കും ശേഷിയില്ലാതെ വന്നപ്പോൾ അഗ്നിദേവൻ ധീരമായി ആ ഭാരം ഏറ്റെടുത്തു. കൊടുങ്കാറ്റുകളും കറുത്ത മേഘങ്ങളും കീറിമുറിച്ച് അഗ്നി അതിനെ ചുമന്നു; പക്ഷേ പ്രപഞ്ചാഗ്നിയുടെ ആ ചൂടിൽ അഗ്നിപോലും തളർന്നുവിറച്ചു. <softly> കുളിരും അഭയവും തേടി അദ്ദേഹം ആ പ്രകാശത്തെ പവിത്രമായ ഗംഗാദേവിയുടെ ശീതളമായ ജലപ്രവാഹത്തിന് കൈമാറി. പർവതനിരകൾക്കും പൂത്തുലഞ്ഞ താഴ്വരകൾക്കുമിടയിലൂടെ ഒഴുകിയ ഗംഗ, വെയിലേറ്റു തിളങ്ങുന്ന തന്റെ ഓളങ്ങളാൽ ആ തേജസ്സിനെ വാത്സല്യത്തോടെ താരാട്ടി.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-കൃത്തികമാരുടെ പരിചരണത്തിൽ ബാലൻ വളർന്നു. പാർവതിയുമായി ബന്ധപ്പെട്ട സംഗമവും തിരിച്ചറിവും പിന്നെ കഥയിലെത്തുന്നു. ജനനത്തിനൊപ്പം പരിപാലനത്തിനും ഇവിടെ സ്ഥാനമുണ്ട്.
+<reverent> ഒടുവിൽ ഗംഗാദേവി ആ പൊൻതേജസ്സിനെ സ്വർണ്ണനിറമാർന്ന ഞാങ്ങണകൾ ആടിയുലയുന്ന ശാന്തമായ ശരവണപ്പൊയ്കയുടെ തീരത്തേക്ക് എത്തിച്ചു. മൃദുവായ പുലരിവെട്ടവും വിടർന്ന താമരപ്പൂക്കളുടെ നറുമണവും തണുത്ത കാറ്റും ചേർന്ന് ആ പൊയ്കയെ ഒരു സ്വർഗ്ഗീയതൊട്ടിലാക്കി മാറ്റി. പ്രളയമോ ഭയമോ തീണ്ടാത്ത ആ നിശ്ശബ്ദതയിൽ, ദേവലോകം യുഗങ്ങളായി കാത്തിരുന്ന പ്രതീക്ഷയുടെ ആദ്യകിരണം മൃദുവായി വിരിയാൻ തുടങ്ങി. <warm>
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സ്കന്ദൻ, കാർത്തികേയൻ, മുരുകൻ എന്നിങ്ങനെ വിവിധ പാരമ്പര്യങ്ങളിൽ അവൻ അറിയപ്പെടുന്നു. പേരുകൾ വ്യത്യസ്തമായാലും ദൈവിക സേനാനായകന്റെ രൂപം പ്രധാനമായി നിലനിൽക്കുന്നു.
+### S06E06-B — കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-ജന്മകഥയുടെ ഈ ഘട്ടം പൂർത്തിയായി. അടുത്തത്, ആ യുവസേനാനായകൻ താരകാസുരനെ നേരിടേണ്ടിവന്നപ്പോൾ.
+<warm> ആ ഞാങ്ങണക്കൂട്ടങ്ങൾക്കിടയിൽ, മഞ്ഞുലഞ്ഞ പ്രഭാതത്തിൽ ആരും കണ്ടിട്ടില്ലാത്തൊരു അദ്ഭുതം പൂത്തുവിരിഞ്ഞു: മഞ്ഞുതുള്ളികൾ തിളങ്ങുന്ന താമരയിലകളിൽ ചെറിയ സൂര്യന്മാരെപ്പോലെ പ്രകാശിക്കുന്ന ആറ് ദിവ്യശിശുക്കൾ! ആ കുഞ്ഞുങ്ങളുടെ മൃദുവായ കരച്ചിൽ കേട്ട് ആകാശത്തിലെ നക്ഷത്രങ്ങളെപ്പോലെ തിളങ്ങുന്ന ആറ് കൃത്തികമാർ അവിടെ ഓടിയെത്തി. അമ്മമാരുടെ ഹൃദയം നിറഞ്ഞ വാത്സല്യത്തോടെ അവർ ആ ശിശുക്കളെ നെഞ്ചോട് ചേർത്തെടുത്തു; ചൂടുപകർന്നും പാലൂട്ടിയും ഓരോ കുഞ്ഞിനെയും കൺമണിപോലെ പരിപാലിച്ചു. <reverent> ആ ആറു കൃത്തികമാരുടെ സ്നേഹത്തിലും കരുതലിലും വളർന്നതുകൊണ്ടാണ് ആ ദിവ്യബാലന് കാർത്തികേയൻ എന്ന മനോഹരനാമം ലോകം മുഴുവൻ ചാർത്തിയത്.
 
+<storytelling> തമിഴ് ഭക്തിപാരമ്പര്യത്തിൽ ഏറെ ഹൃദയസ്പർശിയായൊരു രംഗം ഇതിനു പിന്നാലെ വിരിയുന്നുണ്ട്: തന്റെ കുഞ്ഞുങ്ങളെ കാണാനായി ശരവണപ്പൊയ്കയുടെ തീരത്തെത്തിയ പാർവതിദേവി, അണപൊട്ടിയ അമ്മസ്നേഹത്തോടെ ആ ആറ് ശിശുക്കളെയും ഒരൊറ്റ ഗാഢാലിംഗനത്തിൽ ചേർത്തുപിടിച്ചു! ആ ദിവ്യസ്നേഹത്തിന്റെ ചൂടിൽ ആറു രൂപങ്ങളും മൃദുവായി ലയിച്ച്, കരുണയും തേജസ്സും തിളങ്ങുന്ന ആറു മുഖങ്ങളുള്ള ഒരൊറ്റ ഷണ്മുഖരൂപമായി മാറി. <softly> ആറുമുഖങ്ങളിലും ഒരുപോലെ അമ്മയുടെ വാത്സല്യത്തിന്റെ പുഞ്ചിരി വിരിഞ്ഞു.
+
+<reflective> സ്കന്ദൻ, കുമാരൻ, കാർത്തികേയൻ, മുരുകൻ — ഭാഷകളും ക്ഷേത്രങ്ങളും മലനിരകളും മാറുമ്പോഴും ഒരേ തേജസ്സിന്റെ നൂറു ദീപങ്ങൾ പോലെ ഈ നാമങ്ങൾ ഭക്തരുടെ നാവുകളിൽ നിറഞ്ഞൊഴുകി. ആറു മാതാക്കളുടെ കരുതലും പാർവതിയുടെ അംഗീകാരവും ചേർന്നപ്പോൾ, പ്രപഞ്ചം കാത്തിരുന്ന ആ യുവനായകൻ വലിയൊരു ദൗത്യത്തിലേക്ക് വളരുകയായി. <pause>
+
+### S06E06-C — ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക്
+
+<firm> ശരവണപ്പൊയ്കയിലെ സ്നേഹനിർഭരമായ നാളുകൾ വേഗംതന്നെ സ്വർഗ്ഗത്തിന്റെ അടിയന്തരവിളിക്ക് വഴിമാറി. ഇന്ദ്രനും മറ്റു ദേവന്മാരും ആശങ്കയുടെയും പ്രതീക്ഷയുടെയും നടുവിൽ ആ തേജസ്വിയായ യുവദേവനു മുന്നിൽ കൈകൂപ്പിനിന്നു. അവർക്ക് വേണ്ടിയിരുന്നത് ഒരു അത്ഭുതശിശുവിന്റെ കഥ മാത്രമല്ല, താരകാസുരന്റെ ക്രൂരതയെ ധീരമായി നേരിടാൻ ശേഷിയുള്ള ഉറച്ചൊരു സേനാനായകനെയായിരുന്നു. <reverent> പവിത്രമായ അഭിഷേകത്തോടെയും ദിവ്യായുധങ്ങളുടെ സമർപ്പണത്തോടെയും ദേവന്മാർ കാർത്തികേയനെ തങ്ങളുടെ സൈന്യത്തിന്റെ അധിപനായി കിരീടമണിയിച്ചു; ആ പദവിയിൽ സ്വർഗ്ഗം മുഴുവൻ നീണ്ടകാലത്തിനുശേഷം ആശ്വാസത്തോടെ ശ്വാസംവീട്ടു.
+
+<thoughtful> ഇവിടെ രണ്ടു സമാനമായ നാമങ്ങളുടെ വ്യത്യാസം നമുക്ക് ശാന്തമായി ഓർത്തിരിക്കാം: അദ്ദേഹം യുദ്ധക്കളത്തിലേക്ക് നയിക്കുന്ന ദേവസൈനികവ്യൂഹത്തിന്റെ പേരാണ് ദേവസേന; എന്നാൽ പിൽക്കാലവിജയത്തിനുശേഷം അദ്ദേഹത്തിന്റെ സഹധർമ്മിണിയായി വരുന്ന പ്രിയദേവിയുടെ നാമവും ദേവസേന തന്നെയാണ് — രണ്ടു വ്യത്യസ്ത അർത്ഥങ്ങൾ ഒന്നായി കലർത്തേണ്ടതില്ല. ആ തിരിച്ചറിവോടെയാണ് ഈ യുവനായകന്റെ തുടർന്നുള്ള യാത്രകൾ നാം മനസ്സിൽ കാണേണ്ടത്. <pause>
+
+<tense> ഉയർന്നുപാറുന്ന സ്വർഗ്ഗീയപതാകകൾക്കു കീഴിൽ, യുവത്വത്തിന്റെ കരുത്തും ആഴമാർന്ന ഉത്തരവാദിത്തവും ഒരുപോലെ തിളങ്ങുന്ന മുഖവുമായി കാർത്തികേയൻ ഉറച്ചുനിന്നു. അകലെ കറുത്തിരുണ്ടുനിൽക്കുന്ന താരകാസുരന്റെ കോട്ടയ്ക്ക് നേരെ ആ യുവസേനാനായകൻ ദൃഷ്ടികൾ ഉറപ്പിച്ചു; തങ്ങളുടെ ഭയം നീക്കാൻ ഉണർന്ന ഈ തേജസ്സിനെ കണ്ട് ദേവസൈനികരുടെ കണ്ണുകളിൽ നഷ്ടപ്പെട്ട ആത്മവിശ്വാസം വീണ്ടും തിളങ്ങി. പ്രപഞ്ചത്തിന്റെ ഗതി മാറ്റുന്ന മഹാസമരത്തിന് ഇനി മുഴക്കമുള്ളൊരു ശംഖൊലി മാത്രമായിരുന്നു ബാക്കി. <storytelling>
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- കാർത്തികേയൻ / മുരുകൻ — Kartikeya / Skanda / Murugan; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- പാർവതി — Parvati; test the name in the actual sentence, not in isolation.
-- അഗ്നിദേവൻ — Agni Deva; test the name in the actual sentence, not in isolation.
-- ഗംഗാദേവി — Ganga; test the name in the actual sentence, not in isolation.
-- കൃത്തികമാർ — Krittikas; test the name in the actual sentence, not in isolation.
+- കാർത്തികേയൻ / മുരുകൻ — Kartikeya / Skanda / Murugan; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- പാർവതി — Parvati; audition inside the sentence.
+- അഗ്നിദേവൻ — Agni Deva; audition inside the sentence.
+- ഗംഗാദേവി — Ganga; audition inside the sentence.
+- കൃത്തികമാർ — Krittikas; audition inside the sentence.
+- Krittikas (കൃത്തികമാർ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Agni & Ganga (അഗ്നി, ഗംഗ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S06E06-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E06-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S06E06-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S06E06-SH04 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E06-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E06-SH06 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S06E06-A | ശരവണപ്പൊയ്കയിലെ തേജസ്സ് | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 60–82s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E06-B | കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 58–78s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E06-C | ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക് | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; തീരുമാനത്തിന്റെ ഗൗരവം കാത്തുവയ്ക്കുക. | 56–77s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 84 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **399** (up from 84 in v0.1). Provisional speech range: **174–237s** (2.9–4.0 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

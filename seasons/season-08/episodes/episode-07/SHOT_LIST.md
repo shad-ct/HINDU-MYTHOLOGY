@@ -1,18 +1,16 @@
-# S08E07 — six-scene shot board
+# S08E07 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 52s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~228s (3.8 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S08E07-SH01 | 0–9s | Close / 65mm equivalent | EXP-070 | Naranath beside a rock on laterite hillside, motion indicated only by a separate path view. |
-| S08E07-SH02 | 9–17s | Wide / 28mm equivalent | EXP-070, EXP-071 | Villagers watch from a safe distant path, diverse curious expressions. |
-| S08E07-SH03 | 17–26s | Medium / 40mm equivalent | EXP-070 | Naranath rests beside rock, looks over ordinary fields, no mystical diagnostic halo. |
-| S08E07-SH04 | 26–34s | Medium close / 50mm equivalent | EXP-070 | Hill at different daylight stages, same rock and face, no fantasy palace. |
-| S08E07-SH05 | 34–44s | Close reaction / 65mm equivalent | EXP-070 | Rock rests at hill base, Naranath calmly at top, distance safely framed. |
-| S08E07-SH06 | 44–52s | Closing wide / 35mm equivalent | EXP-070 | Laterite path dissolves to a small forest Shiva shrine. |
+| S08E07-A | 0–80s (est.) | 154w | പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E07-B | 80–158s (est.) | 150w | രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E07-C | 158–228s (est.) | 135w | ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-07/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-07/SHOT_LIST.md).

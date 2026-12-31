@@ -1,0 +1,7 @@
+{
+  "event": "failed",
+  "id": "CH-082",
+  "slug": "yashoda",
+  "name": "Yashoda",
+  "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"plus\\\",\\\"resets_at\\\":1798652309,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":null,\\\"resets_in_seconds\\\":10972}}\")"
+}

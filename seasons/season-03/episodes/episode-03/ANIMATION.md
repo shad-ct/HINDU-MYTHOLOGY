@@ -1,57 +1,21 @@
-# S03E03 — animation and economical loop plan
+# S03E03 — animation and effects plan (v0.3 multipart)
 
-**No animation rendered.** These are image-to-video direction drafts tied to shot IDs. Keep speech as voice-over; no lip-sync dependencies. Each motion prompt assumes an inspected input still.
+**Planned only — no video rendered.** Apply subtle character motion, scene-appropriate atmospheric effects (wind, dust, water, fire, divine light, rain only where justified), cinematic grading, and ducked CC0 sound design per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
 
-## S03E03-SH01
+Preserved v0.1 six-scene motion drafts: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-03/ANIMATION.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-03/ANIMATION.md).
 
-```text
-Animate the approved still for S03E03-SH01 for four seconds. Scene: Wide vertical shelter beneath raised Govardhana, Krishna supports from one fixed side. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S03E03-A — ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും
 
-Assembly: use this shot beneath its own narration segment (0–9s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+Estimated speech window: 77–104s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`storytelling`), keeping Malayalam narration crystal clear.
 
-## S03E03-SH02
+## S03E03-B — സംവർത്തകമേഘങ്ങളും ഏഴുദിവസത്തെ അഭയവും
 
-```text
-Animate the approved still for S03E03-SH02 for four seconds. Scene: Krishna talks with Nanda beside ritual preparations and cattle, hill visible behind. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+Estimated speech window: 74–100s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`tense`), keeping Malayalam narration crystal clear.
 
-Assembly: use this shot beneath its own narration segment (9–17s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+## S03E03-C — അഹങ്കാരം താഴ്ന്ന ഇന്ദ്രനും ഗോവിന്ദാഭിഷേകവും
 
-## S03E03-SH03
+Estimated speech window: 66–90s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`reflective`), keeping Malayalam narration crystal clear.
 
-```text
-Animate the approved still for S03E03-SH03 for four seconds. Scene: Indra above storm clouds; ground-level families struggle with rain at hill base. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S03E03-D — വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും
 
-Assembly: use this shot beneath its own narration segment (17–25s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S03E03-SH04
-
-```text
-Animate the approved still for S03E03-SH04 for four seconds. Scene: Match opening geography; villagers lead cattle under shelter, Krishna’s support hand unchanged. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (25–33s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S03E03-SH05
-
-```text
-Animate the approved still for S03E03-SH05 for four seconds. Scene: Rain thins, Krishna lowers hill only after families exit; Indra humbled in separate insert. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (33–42s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S03E03-SH06
-
-```text
-Animate the approved still for S03E03-SH06 for four seconds. Scene: Clear sky over villagers; dissolve to an approaching empty chariot road. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (42–50s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## One-loop economy option
-
-Use S03E03-SH01 as a four-second ambient loop with narration and carefully changed crops, plus two static inserts for the decision and consequence from SH04–SH05. This reduces movement cost but retains the story outcome. Do not use a single unchanging loop to imply that unrendered transformations occurred. Choose this edit only after a phone-size readability pass.
-
-Quality gate: inspect first/middle/last frames, face identity, flicker, limb/weapon count, cloth continuity and loop seam. Every generated asset remains pending until it passes.
+Estimated speech window: 69–94s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`softly`), keeping Malayalam narration crystal clear.

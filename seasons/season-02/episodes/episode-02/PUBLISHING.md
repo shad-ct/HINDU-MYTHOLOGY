@@ -1,23 +1,29 @@
-# S02E02 — Malayalam publishing and cover draft
+# S02E02 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 വൃകാസുരൻ സ്വന്തം വരത്തിൽ കുടുങ്ങിയപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-വൃകാസുരൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E02-A**: വൃകാസുരൻ — ഭാഗം A: നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും
+- **S02E02-B**: വൃകാസുരൻ — ഭാഗം B: വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും
+- **S02E02-C**: വൃകാസുരൻ — ഭാഗം C: ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും
 
 ## Copyable description
 
 ```text
-താൻ തൊടുന്നവന്റെ തല നശിക്കണമെന്ന വരം ചോദിച്ച അസുരൻ. വരം കിട്ടിയപ്പോൾ ആദ്യം പരീക്ഷിക്കാൻ നോക്കിയത് ശിവനിൽത്തന്നെ. അവനാണ് വൃകാസുരൻ.
+വൃകാസുരൻ സ്വന്തം വരത്തിൽ കുടുങ്ങിയപ്പോൾ — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവൻ സ്വന്തം തലയിൽ കൈവച്ച് പരീക്ഷിച്ചു. അതോടെ അവന്റെ നാശമായി. മറ്റൊരാളെ നശിപ്പിക്കാൻ ആഗ്രഹിച്ച ശക്തി, അവനെത്തന്നെ അവസാനിപ്പിച്ചു.
+ഭാഗവതത്തിലെ പത്താം സ്കന്ധത്തിലെ ഈ വിസ്മയകരമായ കഥയുടെ കേന്ദ്രം വൃകാസുരനാണ്. അവൻ ശകുനിയുടെ മകനായിരുന്നു; എന്നാൽ മഹാഭാരതത്തിലെ ചൂതാട്ടക്കളത്തിലെ കുപ്രസിദ്ധനായ ശകുനിയല്ല, വേറൊരു അസുരപിതാവിന്റെ പുത്രനായിരുന്നു അവൻ. അളവില്ലാത്ത അധികാരവും ആരുടെ മുന്നിലും തലകുനിക്കേണ്ടാത്ത ശക്തിയുമായിരുന്നു വൃകാസുരന്റെ മനസ്സിനെ എപ്പോഴും ഉലച്ചിരുന്ന അടക്കാനാവാത്ത മോഹം. ഒരിക്കൽ മഞ്ഞുവീഴുന്ന ഒരു മലമ്പാതയിലൂടെ അലഞ്ഞുനടക്കുന്നതിനിടെ അവൻ നാരദമുനിയെ കണ്ടുമുട്ടി. അടങ്ങാത്ത തിരക്കുള്ള മനസ്സോടെ അവൻ മുനിയോട് ചോദിച്ചു: മഹർഷേ, ബ്രഹ്മാവ്, വിഷ്ണു, ശിവൻ — ഈ മൂവരിൽ ആരെയാണ് ഏറ്റവും വേഗം പ്രസാദിപ്പിക്കാനാവുക? ആരാണ് നീണ്ട കാത്തിരിപ്പില്ലാതെ വരം നൽകുക?
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+നാരദൻ ശാന്തമായി മന്ദഹസിച്ചു. തന്റെ വീണയുടെ തന്ത്രികളിൽ മെല്ലെ തലോടിക്കൊണ്ട് അദ്ദേഹം പറഞ്ഞു: മറ്റുള്ളവരേക്കാൾ വേഗത്തിൽ ഭക്തന്റെ വേദനയിലും നിശ്ചയദാർഢ്യത്തിലും അലിഞ്ഞുചേരുന്നത് ശിവനാണ്; ആ മനസ്സ് കരുണയുടെ ഉറവിടമാണ്. ആ വാക്കുകൾ കേട്ട നിമിഷം തന്നെ വൃകാസുരൻ കേദാരത്തിലെ തണുത്ത പാറക്കൂട്ടങ്ങളും മൂടൽമഞ്ഞും നിറഞ്ഞ ഏകാന്തസ്ഥലത്തേക്ക് യാത്രയായി. അവിടെ വിറയ്ക്കുന്ന കാറ്റും ആർത്തുപെയ്യുന്ന ഹിമവും സാക്ഷിയായി അവൻ അഗ്നികുണ്ഡം കൂട്ടി അതികഠിനമായ തപസ്സ് തുടങ്ങി. ദിവസങ്ങൾ കടന്നു; ഉള്ളിലെ അടക്കാനാവാത്ത വാശിയും അധികാരമോഹവും കാരണം അവന്റെ തപസ്സ് ക്രൂരമായ ആത്മപീഡനത്തിലേക്കും കടുത്ത ത്യാഗത്തിലേക്കും നീങ്ങി. ഏഴാം ദിവസം, യാതൊരു വിട്ടുവീഴ്ചയുമില്ലാതെ അവൻ സ്വന്തം ജീവനെത്തന്നെ അഗ്നിക്ക് അർപ്പിക്കാൻ ഒരുങ്ങിയ ആ നിർണായകനിമിഷത്തിൽ, കട്ടിയുള്ള മൂടൽമഞ്ഞിനെ കീറിമുറിച്ച് തിളക്കമാർന്ന ഒരു പ്രകാശം ഉയർന്നു. കരുണാർദ്രനായ ശിവൻ അവന്റെ മുന്നിൽ പ്രത്യക്ഷപ്പെട്ട് ആ കടുംകൈ തടഞ്ഞു.
+
+ക്ഷീണിച്ചുതളർന്ന് നിലത്തുവീണ വൃകാസുരനെ നോക്കി ശിവൻ സൗമ്യമായി പറഞ്ഞു: നിന്റെ നിശ്ചയദാർഢ്യം ഞാൻ കണ്ടു; ഇനി എന്തു വരമാണ് നിനക്ക് വേണ്ടതെന്ന് ചോദിക്കൂ. ആ നിമിഷത്തിൽ വൃകാസുരന്റെ കണ്ണുകൾ തന്ത്രത്തോടുകൂടി തിളങ്ങി. വിചിത്രവും ഭയാനകവുമായ ഒരു വരമാണ് അവൻ ആവശ്യപ്പെട്ടത്: ഭഗവാനേ, ഞാൻ ആരുടെ തലയിലാണോ കൈവയ്ക്കുന്നത്, ആ നിമിഷം തന്നെ അയാൾ നശിച്ചുപോകണം! നൽകിയ വാക്കിന് വിലകൽപ്പിക്കുന്ന ശിവൻ ഒരു മടിയും കൂടാതെ ആ വരം നൽകി. എന്നാൽ ആ അനുഗ്രഹത്തിന്റെ ചൂട് അണയുംമുമ്പുതന്നെ ഒരു വലിയ ദുരന്തം അവന്റെ ഉള്ളിൽ മുളപൊട്ടിക്കഴിഞ്ഞിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-വൃകാസുരൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+വൃകാസുരൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വരം തന്നെ കെണിയായി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Vrikasura raises one hand hesitantly while a calm young brahmachari stands opposite; Shiva distant beyond trees; hand does not touch head. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E02 (വൃകാസുരൻ). Vrikasura raises one hand hesitantly while a calm young brahmachari stands opposite; Shiva distant beyond trees; hand does not touch head. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-02/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-02/PUBLISHING.md).

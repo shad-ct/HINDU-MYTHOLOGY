@@ -34,7 +34,7 @@ Create a 9:16 full-body portrait with face readable at phone size, then a chest-
 
 ## Preview
 
-![കൃപാചാര്യർ — generated draft](previews/review-sheet-v1.png)
+![കൃപാചാര്യർ — current generated draft](previews/review-sheet-v1.png)
 
 ## Asset inventory
 

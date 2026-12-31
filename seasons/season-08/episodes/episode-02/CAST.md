@@ -1,45 +1,45 @@
-# S08E02 — episode casting and state manifest
+# S08E02 — episode casting and state manifest (v0.3)
 
-Shot assignment is authoritative for this draft. A contextual/optional cast entry is not automatically a required on-screen asset. Existing previews are proposals and may not match the required age/costume. No approvals inferred.
+Preserves existing registered CH/EXP identities from v0.1 without modifying the background render queue. v0.2 expanded narration foregrounds additional backstory figures listed below; review and assign permanent character IDs before visual generation.
 
-| ID | Character | Episode state | Assigned shots / role |
+| ID | Character | Episode state (from v0.1 baseline) | Notes |
 | --- | --- | --- | --- |
-| EXP-053 | [സത്യകാമ ജാബാലൻ / Satyakama Jabala](../../../../characters/satyakama/DESIGN.md) | young student, honest and attentive | S08E02-SH01, S08E02-SH02, S08E02-SH03, S08E02-SH04, S08E02-SH05, S08E02-SH06 |
-| EXP-054 | [ജാബാല / Jabala](../../../../characters/jabala/DESIGN.md) | adult mother, self-possessed and truthful | S08E02-SH02 |
-| EXP-055 | [ഹാരിദ്രുമത ഗൗതമൻ / Gautama Haridrumata](../../../../characters/gautama-haridrumata/DESIGN.md) | elder teacher, distinct registry entry from Ahalya’s Gautama | S08E02-SH01, S08E02-SH03, S08E02-SH04 |
+| EXP-053 | [സത്യകാമ ജാബാലൻ / Satyakama Jabala](../../../../characters/satyakama/DESIGN.md) | young student, honest and attentive | Existing CH/EXP design record |
+| EXP-054 | [ജാബാല / Jabala](../../../../characters/jabala/DESIGN.md) | adult mother, self-possessed and truthful | Existing CH/EXP design record |
+| EXP-055 | [ഹാരിദ്രുമത ഗൗതമൻ / Gautama Haridrumata](../../../../characters/gautama-haridrumata/DESIGN.md) | elder teacher, distinct registry entry from Ahalya’s Gautama | Existing CH/EXP design record |
 
-## Character-specific reference needs
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- Vrishabha, Agni, Hamsa & Madgu (കാള, അഗ്നി, ഹംസം, മദ്ഗു — four natural teachers) — determine on-screen vs narration-only mention after audio lock; do not reuse an unrelated face.
+
+## Character-specific reference anchors
 
 ### EXP-053 — സത്യകാമ ജാബാലൻ
 
 Young student with round sincere face, warm brown skin, short curls and simple earth-green cloth. Cattle-tending travel state retains same identity and healthy body.
 
-Required episode state: young student, honest and attentive.
+Required state: young student, honest and attentive.
 
-[Design](../../../../characters/satyakama/DESIGN.md) · [Angles](../../../../characters/satyakama/TURNAROUND.md) · [Expressions](../../../../characters/satyakama/EXPRESSIONS.md) · [Reference prompts](../../../../characters/satyakama/PROMPTS.md)
+[Design](../../../../characters/satyakama/DESIGN.md) · [Angles](../../../../characters/satyakama/TURNAROUND.md) · [Expressions](../../../../characters/satyakama/EXPRESSIONS.md) · [Prompts](../../../../characters/satyakama/PROMPTS.md)
 
 ### EXP-054 — ജാബാല
 
 Adult working mother, strong oval face, warm brown skin, practical braid and faded blue cotton drape. Direct honest gaze; no shame or sexualised poverty framing.
 
-Required episode state: adult mother, self-possessed and truthful.
+Required state: adult mother, self-possessed and truthful.
 
-[Design](../../../../characters/jabala/DESIGN.md) · [Angles](../../../../characters/jabala/TURNAROUND.md) · [Expressions](../../../../characters/jabala/EXPRESSIONS.md) · [Reference prompts](../../../../characters/jabala/PROMPTS.md)
+[Design](../../../../characters/jabala/DESIGN.md) · [Angles](../../../../characters/jabala/TURNAROUND.md) · [Expressions](../../../../characters/jabala/EXPRESSIONS.md) · [Prompts](../../../../characters/jabala/PROMPTS.md)
 
 ### EXP-055 — ഹാരിദ്രുമത ഗൗതമൻ
 
 Elder teacher, narrow scholarly face, short grey beard, neat tied hair and pale ochre cloth. Separate identity record from Ahalya's Gautama unless later source research establishes a merger.
 
-Required episode state: elder teacher, distinct registry entry from Ahalya’s Gautama.
+Required state: elder teacher, distinct registry entry from Ahalya’s Gautama.
 
-[Design](../../../../characters/gautama-haridrumata/DESIGN.md) · [Angles](../../../../characters/gautama-haridrumata/TURNAROUND.md) · [Expressions](../../../../characters/gautama-haridrumata/EXPRESSIONS.md) · [Reference prompts](../../../../characters/gautama-haridrumata/PROMPTS.md)
+[Design](../../../../characters/gautama-haridrumata/DESIGN.md) · [Angles](../../../../characters/gautama-haridrumata/TURNAROUND.md) · [Expressions](../../../../characters/gautama-haridrumata/EXPRESSIONS.md) · [Prompts](../../../../characters/gautama-haridrumata/PROMPTS.md)
 
 ## Lock checklist
 
-- Match the same ID, face and scale across shots and seasons.
-- Resolve every adult/child, disguise, armour, wound, transformation or divine-form state before animation.
-- Treat ensemble members as distinct people; group registry entries are not permission to clone one face.
-- Add a new design record before featuring an unlisted named character in a revised shot.
-- Check off-screen mentions against source notes; no unnecessary render required.
-
 No shaming mother or inventing her sexual history. Ancient caste-language needs careful contextual review; do not claim the passage proves a modern universal policy.
+
+Archived v0.1 cast assignment: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-02/CAST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-02/CAST.md).

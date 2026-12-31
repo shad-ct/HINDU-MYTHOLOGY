@@ -1,23 +1,29 @@
-# S02E06 — Malayalam publishing and cover draft
+# S02E06 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 കൈലാസം ഉയർത്താൻ ശ്രമിച്ച രാവണൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-രാവണനും കൈലാസവും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E06-A**: രാവണനും കൈലാസവും — ഭാഗം A: പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും
+- **S02E06-B**: രാവണനും കൈലാസവും — ഭാഗം B: വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും
+- **S02E06-C**: രാവണനും കൈലാസവും — ഭാഗം C: സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും
 
 ## Copyable description
 
 ```text
-ഒരു പർവതം ഉയർത്താൻ ശ്രമിച്ച രാവണനെ തടഞ്ഞത് ശിവന്റെ ഒരു കാൽവിരലിന്റെ സമ്മർദം. കൈലാസത്തിലെ ഈ കഥയിൽ ശക്തിയും അഹങ്കാരവും നേർക്കുനേർ വരുന്നു.
+കൈലാസം ഉയർത്താൻ ശ്രമിച്ച രാവണൻ — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവൻ ശിവനെ സ്തുതിച്ച് അഭയം തേടി. ഒടുവിൽ മോചനം ലഭിച്ചു. പർവതം ഉയർത്തിയ വിജയമല്ല, സ്വന്തം പരിധി അറിഞ്ഞ അനുഭവമാണ് അവിടെ ശേഷിച്ചത്.
+രാമായണത്തിലെ ഉത്തരകാണ്ഡപാരമ്പര്യപ്രകാരം, ലങ്കാധിപനായ രാവണൻ തന്റെ ശക്തിയുടെയും വിജയത്തിന്റെയും ഉച്ചകോടിയിൽ നിൽക്കുന്ന കാലമായിരുന്നു അത്. സ്വന്തം അർധസഹോദരനും ധനപതിയുമായ കുബേരനെപ്പോലും തോൽപ്പിച്ച് പുഷ്പകവിമാനം കൈക്കലാക്കിയ രാവണൻ, സ്വർണനിറമുള്ള ആ വിമാനത്തിൽ മേഘങ്ങളെ പിളർത്തി ആകാശത്തിലൂടെ വിജയലഹരിയിൽ പാറുകയാണ്. അഹങ്കാരം നിറഞ്ഞ ആ യാത്ര ചെന്നെത്തിയത് മഞ്ഞിൽ പൊതിഞ്ഞ, സൂര്യപ്രകാശത്തിൽ വെള്ളിപോലെ തിളങ്ങുന്ന കൈലാസപർവതത്തിന്റെ താഴ്വരയിലായിരുന്നു. എന്നാൽ അവിടെവച്ച് ആ ദിവ്യവിമാനം പെട്ടെന്ന് ആകാശത്ത് നിശ്ചലമായി; രാവണൻ എത്ര ആക്രോശിച്ചിട്ടും ആജ്ഞാപിച്ചിട്ടും ഒരിഞ്ചുപോലും മുന്നോട്ടുനീങ്ങിയില്ല!
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+താഴെയുള്ള പാറപ്പാതയുടെ വക്കിൽ ശിവന്റെ വിശ്വസ്തകാവൽക്കാരനായ നന്ദി ശാന്തമായി കൈയുയർത്തി തടഞ്ഞു. ഉറച്ചതും ഗൗരവമേറിയതുമായ സ്വരത്തിൽ നന്ദി പറഞ്ഞു: ഇത് സാക്ഷാൽ ശിവപാർവതിമാരുടെ വിശ്രമസ്ഥലമാണ്; ആരും ഇതിനപ്പുറത്തേക്ക് കടന്നുപോകരുത്. ഇവിടെവച്ച് ആദരവോടെ മടങ്ങിപ്പോവുക. പക്ഷേ കുബേരനെയും ദേവന്മാരെയും വിറപ്പിച്ച രാവണന് ചെറിയൊരു തടസ്സം പോലും സഹിക്കാനായില്ല. അനുസരിക്കുന്നതിനു പകരം അഹങ്കാരത്തോടെ പൊട്ടിച്ചിരിച്ചുകൊണ്ട് അവൻ നന്ദിയുടെ മുഖരൂപത്തെ പരിഹസിച്ചു.
+
+ആ തണുത്ത മലനിരകളെ പെട്ടെന്ന് നിശ്ശബ്ദമാക്കുന്ന ഒരു ഉറച്ച ശാപമായിരുന്നു നന്ദിയുടെ മറുപടി: നീ പരിഹസിച്ച എന്റെ മുഖമുള്ള വാനരന്മാർതന്നെയാകും ഒരുനാൾ നിന്റെ പ്രബലമായ വംശത്തിന്റെ നാശത്തിന് കാരണം! പിന്നീട് രാമായണത്തിലെ വാനരസഖ്യത്തിലേക്കുള്ള ആഴമുള്ള ആ മുന്നറിയിപ്പ് കേൾക്കാനോ മനസ്സിലാക്കാനോ രാവണൻ തയ്യാറായില്ല. ശാന്തമായി വഴിമാറിപ്പോകുന്നതിന് പകരം, തന്റെ യാത്ര തടഞ്ഞ ഈ മഹാപർവതത്തെത്തന്നെ വേരോടെ പറിച്ചെടുക്കാൻ അവൻ ഭ്രാന്തമായി തീരുമാനിച്ചു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-രാവണനും കൈലാസവും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+രാവണനും കൈലാസവും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഒരു വിരലിന്റെ ഭാരം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Ravana braces beneath Kailasa’s rocky base; high above Shiva rests one foot calmly, Parvati beside him; grand scale, no injury. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E06 (രാവണനും കൈലാസവും). Ravana braces beneath Kailasa’s rocky base; high above Shiva rests one foot calmly, Parvati beside him; grand scale, no injury. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-06/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-06/PUBLISHING.md).

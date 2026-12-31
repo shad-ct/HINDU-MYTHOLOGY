@@ -1,23 +1,29 @@
-# S04E15 — Malayalam publishing and cover draft
+# S04E15 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 രാവണൻ വീണപ്പോൾ യുദ്ധം അവസാനിച്ചു
 
-## Alternate title
+## Suggested multipart release titles
 
-രാവണവധം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E15-A**: രാവണവധം — ഭാഗം A: മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും
+- **S04E15-B**: രാവണവധം — ഭാഗം B: അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും
+- **S04E15-C**: രാവണവധം — ഭാഗം C: മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും
 
 ## Copyable description
 
 ```text
-ദീർഘമായ യുദ്ധത്തിനൊടുവിൽ രാമനും രാവണനും നേർക്കുനേർ. ലങ്കയുടെ ഭാവിയും സീതയുടെ മോചനവും ആ ഏറ്റുമുട്ടലിന്റെ ഫലവുമായി ബന്ധപ്പെട്ടു. പക്ഷേ വിജയം മാത്രം കഥയുടെ അവസാനം അല്ല.
+രാവണൻ വീണപ്പോൾ യുദ്ധം അവസാനിച്ചു — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ശത്രുത മരണത്തോടെ അവസാനിക്കണമെന്ന് രാമൻ ഓർമ്മിപ്പിച്ചു. രാവണന് അന്ത്യകർമ്മങ്ങൾ നടന്നു. ലങ്കയുടെ പുതിയ ചുമതല വിഭീഷണനിലേക്കെത്തി.
+കുംഭകർണ്ണനും അതികായനും ഒടുവിൽ ഇന്ദ്രജിത്തും വീണതോടെ, ലങ്കയിലെ കൊട്ടാരഇടനാഴികളിൽ ഭയപ്പെടുത്തുന്ന ശൂന്യത തങ്ങിനിന്നു. മകന്റെ മരണത്തിൽ അലമുറയിട്ടു കരഞ്ഞ രാവണൻ, നിമിഷങ്ങൾക്കകം ഭ്രാന്തമായ കോപത്താൽ വിറച്ചു. യുദ്ധം ഇനി ഒരു രാജാവിന്റെ അഭിമാനത്തിന്റെ മാത്രം പോരായിരുന്നില്ല; ഉറ്റവരെയെല്ലാം നഷ്ടപ്പെട്ട ഒരാളുടെ മുറിഞ്ഞ ഹൃദയത്തിന്റെയും അവസാനത്തെ പിടിവാശിയുടെയും ഭാരമായിരുന്നു അതിൽ. തളർന്ന രാവണന്റെ മുന്നിലെത്തി രാജ്ഞിയായ മണ്ഡോദരി വീണ്ടും കേണപേക്ഷിച്ചു; ശേഷിച്ച ജനങ്ങളെയെങ്കിലും രക്ഷിക്കാൻ സീതയെ മടക്കിനൽകണമെന്നും, നഷ്ടപ്പെട്ട മക്കളെ ഓർത്തെങ്കിലും ഈ ഭ്രാന്തിൽനിന്ന് മടങ്ങണമെന്നും അവൾ കരഞ്ഞുപറഞ്ഞു. പക്ഷേ നിരാശയിലും കോപത്തിലും കുരുങ്ങിയ രാവണൻ അവളുടെ ഉപദേശത്തെ കൈകൊണ്ടു തട്ടിമാറ്റി അവസാനയുദ്ധത്തിലേക്കിറങ്ങി.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+മറുവശത്തും വിജയം ഒട്ടും അനായാസമായിരുന്നില്ല. രാമന്റെ പാളയത്തിലും അനേകം വാനരന്മാർ മരിച്ചുവീഴുകയും പരിക്കേൽക്കുകയും ചെയ്തിരുന്നു; രാവണൻ ലക്ഷ്മണനെ ഗുരുതരമായി മുറിവേൽപ്പിച്ചപ്പോൾ സുശേണന്റെ ചികിത്സയാൽ ജീവൻ തിരിച്ചുകിട്ടിയ ആശ്വാസം മാത്രമാണ് അവരെ പിടിച്ചുനിർത്തിയത്. ഏറെനാളത്തെ ക്ഷീണവും മുറിവുകളും ഓരോ യോദ്ധാവിന്റെയും മുഖത്ത് നിഴലിച്ചിരുന്നു; അടുത്ത സൂര്യോദയത്തിലേക്ക് എല്ലാവരും പ്രാർത്ഥനയോടെ നോക്കിനിന്നു.
+
+നിർണായകമായ അന്തിമയുദ്ധത്തിന് മുമ്പ്, സ്വർഗലോകത്തുനിന്ന് ഇന്ദ്രന്റെ ദിവ്യരഥവുമായി സാരഥിയായ മാതലി രാമന്റെ മുന്നിലെത്തി. നിലത്തുനിന്ന് പോരാടി ക്ഷീണിച്ചിരുന്ന രാമന്, രാവണനു തുല്യമായ വേഗവും ഉയരവും ഉറപ്പും ആ രഥം നൽകി; ചക്രങ്ങളുടെ ശബ്ദം പാളയത്തിൽ പുതിയ പ്രതീക്ഷ പകർന്നു. ആ നിമിഷത്തിലാണ് മഹർഷിയായ അഗസ്ത്യൻ യുദ്ധഭൂമിയിലെത്തി രാമനോട് ആദിത്യഹൃദയത്തിന്റെ ഉപദേശം നൽകിയത്. ഇവിടെ ആ സ്തോത്രഗാനം അതേപടി പാടുകയല്ല, അതിന്റെ കഥാപങ്കാണ് ഓർക്കുന്നത്; സംശയങ്ങളാൽ അലയുന്ന മനസ്സിനെ ശാന്തമാക്കി, തളർന്ന ശരീരത്തിൽ ഏകാഗ്രതയും ഉള്ളിലെ ധൈര്യവും സൂര്യനെപ്പോലെ നിറച്ചുകൊണ്ട് അഗസ്ത്യൻ രാമനെ അടുത്ത വലിയ പോരിലേക്ക് കൈപിടിച്ചുയർത്തി. നീണ്ടൊരു യുദ്ധത്തിന്റെ അവസാനനിമിഷത്തിലേക്ക് ഇനി ശേഷിക്കുന്നത് രണ്ടു പേർ മാത്രമായിരുന്നു; രാമനും രാവണനും.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-രാവണവധം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+രാവണവധം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അന്തിമ ഏറ്റുമുട്ടൽ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Rama’s drawn bow faces Ravana’s battle chariot across dust; decisive light without graphic impact; wheel silhouettes frame both. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E15 (രാവണവധം). Rama’s drawn bow faces Ravana’s battle chariot across dust; decisive light without graphic impact; wheel silhouettes frame both. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-15/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-15/PUBLISHING.md).

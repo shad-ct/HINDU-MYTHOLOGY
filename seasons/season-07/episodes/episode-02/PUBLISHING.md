@@ -1,23 +1,32 @@
-# S07E02 — Malayalam publishing and cover draft
+# S07E02 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 പർവതത്തിന് അടിയിൽ നിന്ന കൂർമ്മൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-കൂർമ്മാവതാരം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E02-A**: കൂർമ്മാവതാരം — ഭാഗം A: ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും
+- **S07E02-B**: കൂർമ്മാവതാരം — ഭാഗം B: മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം
+- **S07E02-C**: കൂർമ്മാവതാരം — ഭാഗം C: കടലാഴത്തിൽ പർവതത്തെ താങ്ങിയ കൂർമ്മം
+- **S07E02-D**: കൂർമ്മാവതാരം — ഭാഗം D: കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും
 
 ## Copyable description
 
 ```text
-അമൃതത്തിനായി തിരിക്കാൻ തുടങ്ങിയ പർവതം കടലിൽ മുങ്ങി. ശക്തിയുള്ള രണ്ടു പക്ഷങ്ങൾക്കും ശ്രമം തുടരാനായില്ല. അപ്പോൾ അടിയിൽനിന്ന് പിന്തുണയായി വന്നത് കൂർമ്മനായിരുന്നു.
+പർവതത്തിന് അടിയിൽ നിന്ന കൂർമ്മൻ — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-കൂർമ്മന്റെ പങ്ക് താങ്ങിനിൽക്കുന്നതായിരുന്നു. വലിയ പ്രവർത്തനത്തിന്റെ പ്രശംസ മുന്നിലുള്ളവർക്കായാലും, അടിത്തറയില്ലാതെ അത് തുടരില്ലെന്ന ചിത്രം ഈ കഥ നൽകുന്നു.
+സ്വർണവിളക്കുകളും മന്ദാരപ്പൂക്കളുടെ സുഗന്ധവും നിറഞ്ഞുനിന്ന ദേവലോകത്തെ ഒരൊറ്റ നിമിഷംകൊണ്ട് ഇരുളിലാക്കിയത് ഭീകരമായൊരു യുദ്ധമായിരുന്നില്ല; അഹങ്കാരത്തോടെ മണ്ണിൽ വീണുപോയ ഒരു ചെറിയ പൂമാലയായിരുന്നു. ഒരിക്കൽ വെള്ളാനയായ ഐരാവതത്തിന്റെ പുറത്ത് വലിയ പ്രൗഢിയോടെ സഞ്ചരിക്കുകയായിരുന്ന ദേവേന്ദ്രനെ ദുർവാസാവുമുനി സ്വർഗവീഥിയിൽവച്ച് കണ്ടുമുട്ടി. ദിവ്യമായ സുഗന്ധവും ഐശ്വര്യവും തുളുമ്പുന്നൊരു അപൂർവമാല മുനി സന്തോഷത്തോടെയും ആദരവോടെയും ഇന്ദ്രന്റെ കൈകളിൽ സമർപ്പിച്ചു.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ അധികാരത്തിന്റെയും ജയത്തിന്റെയും ലഹരിയിലായിരുന്ന ഇന്ദ്രൻ ആ സമ്മാനത്തിന്റെ വിലയോ മുനിയുടെ സ്നേഹമോ തിരിച്ചറിഞ്ഞില്ല. സ്വന്തം കഴുത്തിൽ അണിയുന്നതിനുപകരം, അശ്രദ്ധയോടെ അദ്ദേഹം ആ മാല ഐരാവതത്തിന്റെ മസ്തകത്തിലേക്ക് എറിഞ്ഞുകൊടുത്തു. ശക്തമായ ആ പൂമണത്തിൽ അസ്വസ്ഥനായ ഗജേന്ദ്രൻ തുമ്പിക്കൈകൊണ്ട് മാല വലിച്ചു നിലത്തിട്ട് തന്റെ വലിയ കാൽക്കീഴിൽ ചവിട്ടിമെതിച്ചു. ആ നിമിഷം സ്വർഗവീഥിയിലെ കാറ്റുപോലും നടുങ്ങിനിന്നു.
+
+മണ്ണിൽ ചിതറിവീണ ആ പൂവുകൾ കണ്ട് ദുർവാസാവിന്റെ കണ്ണുകൾ ജ്വലിച്ചു. വിറയ്ക്കുന്ന ചുണ്ടുകളോടെ, എന്നാൽ ഉറച്ച സ്വരത്തിൽ അദ്ദേഹം ശപിച്ചു: ഐശ്വര്യത്തിന്റെ അടയാളത്തെ നിസ്സാരമായി കണ്ട ഈ സ്വർഗം ഇനി ലക്ഷ്മിയില്ലാതെ, ശക്തിയും തേജസ്സുമില്ലാതെ ശൂന്യമായിപ്പോകട്ടെ! നിമിഷങ്ങൾക്കകം ദേവലോകത്തിലെ പൂന്തോട്ടങ്ങൾ വാടി, സ്വർണത്തളികകളിലെ ദീപങ്ങൾ അണഞ്ഞു, ദേവന്മാരുടെ മുഖങ്ങളിലെ പ്രഭ മാഞ്ഞുപോയി.
+
+ദേവന്മാരുടെ ഈ ദൗർബല്യം കണ്ടറിഞ്ഞ അസുരരാജാവായ മഹാബലി തന്റെ സേനയുമായി സ്വർഗം കീഴടക്കിയപ്പോൾ, ചിറകറ്റ പക്ഷികളെപ്പോലെ നിരാശരായ ദേവന്മാർ ഓടി വിഷ്ണുവിന്റെ പാദങ്ങളിൽ അഭയം തേടി. തളർന്നുനിൽക്കുന്ന അവരോട് ശാന്തമായി ഭഗവാൻ ഉപദേശിച്ചു: ഇപ്പോൾ ആയുധമെടുക്കേണ്ട സമയമല്ല; അമൃതം നേടാൻ അസുരരുമായി താൽക്കാലികമായൊരു സന്ധി ചെയ്യുക; ശരിയായ വേള എത്തുന്നതുവരെ ക്ഷമയോടെ കാത്തിരിക്കുക. വലിയൊരു ലക്ഷ്യം നേടാൻ ചിലപ്പോൾ ശക്തരായ എതിരാളികളോടുപോലും ഒരുമിച്ചു നടക്കേണ്ടിവരും; ആ ഗഹനമായ നിർദേശത്തിൽനിന്നാണ് പുരാണങ്ങളിലെ വിസ്മയകരമായ പാലാഴിമഥനം ആരംഭിക്കുന്നത്. ഇന്ദ്രന്റെ ഒരൊറ്റ അശ്രദ്ധയിൽ തുടങ്ങിയ പതനം ഇങ്ങനെ വലിയൊരു ഐക്യപരീക്ഷയിലേക്കു വളർന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-കൂർമ്മാവതാരം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കൂർമ്മാവതാരം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അടിയിൽ നിന്ന പിന്തുണ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Cutaway-like mythic view of Kurma under Mandara while two sides pull Vasuki above; visual hierarchy clear. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E02 (കൂർമ്മാവതാരം). Cutaway-like mythic view of Kurma under Mandara while two sides pull Vasuki above; visual hierarchy clear. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-02/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-02/PUBLISHING.md).

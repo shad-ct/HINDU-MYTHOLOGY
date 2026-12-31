@@ -1,14 +1,16 @@
-# Season 07 — Malayalam audio copy index
+# Season 07 — Malayalam audio copy index (v0.3 deep storytelling multipart)
 
-| Episode | Expressive script and direction | Narration only |
-| --- | --- | --- |
-| S07E01: മത്സ്യാവതാരം | [AUDIO](episodes/episode-01/AUDIO.md) | [CLEAN](episodes/episode-01/AUDIO_CLEAN.md) |
-| S07E02: കൂർമ്മാവതാരം | [AUDIO](episodes/episode-02/AUDIO.md) | [CLEAN](episodes/episode-02/AUDIO_CLEAN.md) |
-| S07E03: വരാഹാവതാരം | [AUDIO](episodes/episode-03/AUDIO.md) | [CLEAN](episodes/episode-03/AUDIO_CLEAN.md) |
-| S07E04: നരസിംഹാവതാരം | [AUDIO](episodes/episode-04/AUDIO.md) | [CLEAN](episodes/episode-04/AUDIO_CLEAN.md) |
-| S07E05: വാമനനും മഹാബലിയും | [AUDIO](episodes/episode-05/AUDIO.md) | [CLEAN](episodes/episode-05/AUDIO_CLEAN.md) |
-| S07E06: ഗജേന്ദ്രമോക്ഷം | [AUDIO](episodes/episode-06/AUDIO.md) | [CLEAN](episodes/episode-06/AUDIO_CLEAN.md) |
-| S07E07: മോഹിനിയും അമൃതവും | [AUDIO](episodes/episode-07/AUDIO.md) | [CLEAN](episodes/episode-07/AUDIO_CLEAN.md) |
-| S07E08: ധ്രുവൻ | [AUDIO](episodes/episode-08/AUDIO.md) | [CLEAN](episodes/episode-08/AUDIO_CLEAN.md) |
-| S07E09: അംബരീഷനും ദുർവാസാവും | [AUDIO](episodes/episode-09/AUDIO.md) | [CLEAN](episodes/episode-09/AUDIO_CLEAN.md) |
-| S07E10: കൽക്കി | [AUDIO](episodes/episode-10/AUDIO.md) | [CLEAN](episodes/episode-10/AUDIO_CLEAN.md) |
+Record per part (recommended) or full episode using inline `<expression>` tags in Google AI Studio before generating visuals/video. **No short-runtime cap applies.**
+
+| Episode | Topic | Full episode | Individual parts (tagged copy sheets) |
+| --- | --- | --- | --- |
+| S07E01 | മത്സ്യാവതാരം | [AUDIO](episodes/episode-01/AUDIO.md) · [TAGGED](episodes/episode-01/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-01/AUDIO_CLEAN.md) | [A](episodes/episode-01/parts/part-a.md) · [B](episodes/episode-01/parts/part-b.md) · [C](episodes/episode-01/parts/part-c.md) · [D](episodes/episode-01/parts/part-d.md) |
+| S07E02 | കൂർമ്മാവതാരം | [AUDIO](episodes/episode-02/AUDIO.md) · [TAGGED](episodes/episode-02/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-02/AUDIO_CLEAN.md) | [A](episodes/episode-02/parts/part-a.md) · [B](episodes/episode-02/parts/part-b.md) · [C](episodes/episode-02/parts/part-c.md) · [D](episodes/episode-02/parts/part-d.md) |
+| S07E03 | വരാഹാവതാരം | [AUDIO](episodes/episode-03/AUDIO.md) · [TAGGED](episodes/episode-03/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-03/AUDIO_CLEAN.md) | [A](episodes/episode-03/parts/part-a.md) · [B](episodes/episode-03/parts/part-b.md) · [C](episodes/episode-03/parts/part-c.md) · [D](episodes/episode-03/parts/part-d.md) |
+| S07E04 | നരസിംഹാവതാരം | [AUDIO](episodes/episode-04/AUDIO.md) · [TAGGED](episodes/episode-04/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-04/AUDIO_CLEAN.md) | [A](episodes/episode-04/parts/part-a.md) · [B](episodes/episode-04/parts/part-b.md) · [C](episodes/episode-04/parts/part-c.md) · [D](episodes/episode-04/parts/part-d.md) |
+| S07E05 | വാമനനും മഹാബലിയും | [AUDIO](episodes/episode-05/AUDIO.md) · [TAGGED](episodes/episode-05/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-05/AUDIO_CLEAN.md) | [A](episodes/episode-05/parts/part-a.md) · [B](episodes/episode-05/parts/part-b.md) · [C](episodes/episode-05/parts/part-c.md) · [D](episodes/episode-05/parts/part-d.md) |
+| S07E06 | ഗജേന്ദ്രമോക്ഷം | [AUDIO](episodes/episode-06/AUDIO.md) · [TAGGED](episodes/episode-06/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-06/AUDIO_CLEAN.md) | [A](episodes/episode-06/parts/part-a.md) · [B](episodes/episode-06/parts/part-b.md) · [C](episodes/episode-06/parts/part-c.md) |
+| S07E07 | മോഹിനിയും അമൃതവും | [AUDIO](episodes/episode-07/AUDIO.md) · [TAGGED](episodes/episode-07/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-07/AUDIO_CLEAN.md) | [A](episodes/episode-07/parts/part-a.md) · [B](episodes/episode-07/parts/part-b.md) · [C](episodes/episode-07/parts/part-c.md) |
+| S07E08 | ധ്രുവൻ | [AUDIO](episodes/episode-08/AUDIO.md) · [TAGGED](episodes/episode-08/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-08/AUDIO_CLEAN.md) | [A](episodes/episode-08/parts/part-a.md) · [B](episodes/episode-08/parts/part-b.md) · [C](episodes/episode-08/parts/part-c.md) · [D](episodes/episode-08/parts/part-d.md) |
+| S07E09 | അംബരീഷനും ദുർവാസാവും | [AUDIO](episodes/episode-09/AUDIO.md) · [TAGGED](episodes/episode-09/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-09/AUDIO_CLEAN.md) | [A](episodes/episode-09/parts/part-a.md) · [B](episodes/episode-09/parts/part-b.md) · [C](episodes/episode-09/parts/part-c.md) |
+| S07E10 | കൽക്കി | [AUDIO](episodes/episode-10/AUDIO.md) · [TAGGED](episodes/episode-10/AUDIO_TAGGED.txt) · [CLEAN](episodes/episode-10/AUDIO_CLEAN.md) | [A](episodes/episode-10/parts/part-a.md) · [B](episodes/episode-10/parts/part-b.md) · [C](episodes/episode-10/parts/part-c.md) |

@@ -1,61 +1,67 @@
-# S03E05 — AI Studio audio copy sheet
+# S03E05 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-കൃഷ്ണന്റെ സന്ദേശം കൊണ്ടുവന്നാൽ വിരഹം തീരും എന്നു കരുതാമോ? വൃന്ദാവനത്തിലെത്തിയ ഉദ്ധവന് അവിടെ കാത്തിരുന്ന സ്നേഹത്തിന്റെ ആഴം തിരിച്ചറിയേണ്ടിവന്നു.
+### S03E05-A — സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-കൃഷ്ണൻ മഥുരയിലായിരുന്നു. നന്ദനെയും യശോദയെയും ഗോപികമാരെയും ആശ്വസിപ്പിക്കാൻ സുഹൃത്തായ ഉദ്ധവനെ അയച്ചു. വാക്കുകളിലൂടെ സാന്നിധ്യം എത്തിക്കാനുള്ള ശ്രമം.
+<storytelling> കംസന്റെ പതനത്തിനുശേഷം മാതാപിതാക്കളോടൊപ്പം കുറച്ചുകാലം തങ്ങിയ കൃഷ്ണനും ബലരാമനും, വേദങ്ങളും ധനുർവിദ്യയും സംഗീതവും ശാസ്ത്രങ്ങളും പഠിക്കാനായി സാന്ദീപനിമഹർഷിയുടെ ശാന്തമായ ആശ്രമത്തിലേക്കു പോയി. വിദ്യാഭ്യാസം പൂർത്തിയാക്കി മഥുരയിലെ തിരക്കിലേക്കു മടങ്ങിവന്നപ്പോഴും, താൻ വളർന്ന വൃന്ദാവനവും അവിടുത്തെ പ്രഭാതങ്ങളും കൃഷ്ണന്റെ മനസ്സിൽ ആഴമുള്ള ഒരു നൊമ്പരമായി അവശേഷിച്ചു. <softly> തന്റെ പാദസ്പർശം കാത്തിരിക്കുന്ന അച്ഛനമ്മമാരെയും വിരഹത്തിൽ ഉരുകുന്ന ഗോപികമാരെയും ഓർത്ത കൃഷ്ണൻ, ഒടുവിൽ തന്റെ ഏറ്റവും അടുത്ത സുഹൃത്തും ബുദ്ധിശാലിയായ മന്ത്രിയുമായ ഉദ്ധവനെ അടുത്തേക്കു വിളിച്ചു. കൃഷ്ണനെ മറക്കണമെന്ന് ഉപദേശിക്കാൻ പോയ ഒരു അപരിചിതനായിരുന്നില്ല ഉദ്ധവൻ; തന്നോട് രൂപത്തിലും സ്വഭാവത്തിലും ചേർന്നുനിൽക്കുന്ന വിശ്വസ്തനായ പ്രതിനിധിയെയാണ് കൃഷ്ണൻ ദൂതനാക്കിയത്.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-നന്ദനും യശോദയും ഓർത്തത് വീട്ടിലെ മകനെയാണ്. ഗോപികമാർക്ക് ഓരോ വഴിയും മരവും കൃഷ്ണന്റെ ഓർമ്മയായിരുന്നു. ഉദ്ധവൻ അവരുടെ ചോദ്യങ്ങൾ കേട്ടു.
+<storytelling> ഒരു സന്ധ്യാനേരത്ത് പശുക്കൾ പൊടിപറത്തി മടങ്ങുന്ന വൃന്ദാവനത്തിലേക്ക് ഉദ്ധവന്റെ സ്വർണരഥം എത്തിയപ്പോൾ, അകലെനിന്ന് കണ്ട ഗ്രാമവാസികൾ കൃഷ്ണൻ തന്നെ തിരിച്ചുവന്നതാണോ എന്നു തെറ്റിദ്ധരിച്ച് ഓടിക്കൂടി. നന്ദന്റെ വീട്ടിലേക്കു കടന്നപ്പോൾ, എണ്ണവിളക്കുകൾ മൃദുവായി കത്തുന്ന ആ മുറ്റത്ത് നിശ്ശബ്ദതയുടെ ഭാരമായിരുന്നു. ഉദ്ധവനെ കണ്ടയുടൻ നന്ദനും യശോദയും തങ്ങളുടെ മകനെക്കുറിച്ചുള്ള ഓർമകളിലേക്കു മുങ്ങി — അവന്റെ ചെറിയ വെണ്ണപ്പാത്രങ്ങളും ഉരലും ചെറുചെരുപ്പുകളും കാലടിപ്പാടുകളും എല്ലാം വീണ്ടും അവർക്ക് മുന്നിൽ ഉണർന്നു.
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-അവൻ കൃഷ്ണന്റെ സന്ദേശം അറിയിച്ചു. പക്ഷേ ദൂരത്തെക്കുറിച്ചുള്ള വിശദീകരണം മാത്രം, അവർ അനുഭവിക്കുന്ന വേർപാട് മായ്ച്ചില്ല. ഓർമ്മ ജീവിതത്തിന്റെ ഭാഗമായിത്തന്നെ തുടർന്നു.
+<reflective> മകൻ ഇനി എന്നാണ് മടങ്ങുക എന്ന യശോദയുടെ വിറയ്ക്കുന്ന ചോദ്യത്തിനു മുന്നിൽ ഉദ്ധവൻ ആദരവോടെ ഇരുന്നു. കൃഷ്ണൻ എല്ലായിടത്തുമുള്ള നിത്യചൈതന്യമാണെന്ന ഉദ്ധവന്റെ തത്ത്വചിന്താഭരിതമായ വാക്കുകൾ നന്ദനും യശോദയും കേട്ടിരുന്നെങ്കിലും, കരഞ്ഞുതീരുന്ന ഒരു അമ്മയുടെ നേരിട്ടുള്ള നഷ്ടബോധത്തെ അറിവിന്റെ വലിയ പ്രസംഗങ്ങൾക്ക് ഒറ്റനിമിഷത്തിൽ മായ്ച്ചുകളയാൻ കഴിഞ്ഞില്ല. <warm> ആ രാത്രി മുഴുവൻ അവിടുത്തെ പശുക്കളുടെ കരച്ചിലിലും തണുത്ത കാറ്റിലുമെല്ലാം കൃഷ്ണന്റെ ഓർമകൾ തങ്ങിനിൽക്കുന്നതു കണ്ട ഉദ്ധവൻ, താൻ കൊണ്ടുവന്ന സന്ദേശത്തേക്കാൾ വലിയൊരു സ്നേഹലോകത്തെയാണ് ആ ഗ്രാമത്തിൽ കണ്ടെത്താൻ പോകുന്നതെന്ന് മെല്ലെ തിരിച്ചറിഞ്ഞു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവരുടെ ഭക്തിയെ ഉദ്ധവൻ ആദരവോടെ കണ്ടു. പഠിപ്പിക്കാൻ വന്നവൻ, സ്നേഹത്തിന്റെ മറ്റൊരു ആഴം പഠിച്ചവനായി. സന്ദേശത്തിനപ്പുറം അവരുടെ അനുഭവവും അവൻ കേട്ടു.
+### S03E05-B — ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-വിരഹം കഥയിൽ തുടരുന്നു; അതിനെ ചെറുതാക്കാതെ ഈ കൂടിക്കാഴ്ച അവസാനിക്കുന്നു. ഇനി കൃഷ്ണന്റെ ജീവിതത്തിലെ പിന്നീടുള്ളൊരു യുദ്ധം: നരകാസുരന്റെ തടവറകളിൽനിന്നുള്ള മോചനം.
+<softly> പിറ്റേന്നു പുലർച്ചെ മഞ്ഞുകണങ്ങൾ പറ്റിനിൽക്കുന്ന തുളസിക്കാടുകൾക്കരികെ ഗോപികമാർ ഉദ്ധവന്റെ സ്വർണരഥം കണ്ടു പ്രതീക്ഷയോടെ ഓടിയെത്തി. ആഗ്രഹിച്ച കൃഷ്ണനല്ല, അദ്ദേഹത്തിന്റെ വാക്കുകൾ മാത്രം കൊണ്ടുവന്ന സുഹൃത്താണെന്നറിഞ്ഞപ്പോൾ അവരുടെ കണ്ണുകളിൽ സന്തോഷത്തിനൊപ്പം ആഴമേറിയ നിരാശയും ഒന്നിച്ചൊഴുകി. <whispering> അതുവരെ ഉള്ളിലൊതുക്കിയിരുന്ന പരാതികളും സ്നേഹവും കണ്ണീരും പതിയെ വാക്കുകളായി പുറത്തേക്കു തുറന്നൊഴുകാൻ തുടങ്ങി.
 
+<storytelling> ആ വികാരനിർഭരമായ നിശ്ശബ്ദതയിലേക്ക്, പൂക്കളിൽനിന്ന് തേൻനുകർന്ന് ഒരു കറുത്ത വണ്ട് പറന്നെത്തി ഒരു ഗോപിയുടെ കാൽപ്പാടുകൾക്കു മുകളിൽ മൂളിപ്പാടി ചുറ്റിയടിച്ചു. മഥുരയിൽനിന്നു കൃഷ്ണൻ അയച്ച കൗശലക്കാരനായ ദൂതനെപ്പോലെ തോന്നിയ ആ വണ്ടിനെ നോക്കി, അവരിലൊരു ഗോപി തന്റെ ഹൃദയം മുഴുവൻ തുറന്നു പാടാൻ തുടങ്ങി — ഭാഗവതത്തിലെ അനശ്വരമായ ഭ്രമരഗീതം! <warm> സ്നേഹവും കുസൃതിയും മൂർച്ചയുള്ള പരിഭവവും സംശയവും മരിക്കാത്ത വിശ്വാസവും ഇടകലർന്ന ആ പാട്ട് കാറ്റിനെപ്പോലും നിശ്ചലമാക്കി: കറുത്ത വണ്ടേ, മഥുരയിലെ സുന്ദരികളുടെ സുഗന്ധപ്പൊടി പുരണ്ട ചിറകുകളുമായി എന്റെ കാൽക്കൽ വരല്ലേ; ഞങ്ങളുടെ പഴയ കൂട്ടുകാരന് ഈ കാട്ടിലെ പശുക്കളെയും പുല്ലുകളെയും ഓർമയുണ്ടോ? ഇനി ഞങ്ങൾ അയാളുടെ കഠിനമായ സ്നേഹത്തെ വിശ്വസിക്കില്ലെന്നു പറയൂ; എന്നിട്ടും ഒരു നിമിഷം പോലും ഞങ്ങൾക്കദ്ദേഹത്തെ മറക്കാനാവുന്നില്ലല്ലോ!
+
+<softly> ഓരോ തവണ കൃഷ്ണനെ കുറ്റപ്പെടുത്തുമ്പോഴും അവരുടെ കണ്ണുകളിൽ തിളങ്ങിയത് അവസാനിക്കാത്ത ആത്മാർത്ഥമായ സ്നേഹമായിരുന്നു. ആ വാക്കുകൾ ഒരു പേരിൽ ഒതുങ്ങുന്നതല്ല; വേർപാടിലും തളരാത്ത മുഴുവൻ വൃന്ദാവനത്തിന്റെയും പ്രാർത്ഥനയായിരുന്നു. വണ്ടിനോടു പിണങ്ങിയും ശകാരിച്ചും അവരന്ന് പാടിയത് ദൈവത്തോടുള്ള ഏറ്റവും സത്യസന്ധമായ സ്നേഹമായിരുന്നു. <reflective> അതു കേട്ടിരുന്ന ഉദ്ധവന്റെ മനസ്സിൽ, അതുവരെ താൻ കൊണ്ടുനടന്ന പാണ്ഡിത്യത്തിന്റെയും ജ്ഞാനത്തിന്റെയും ഉറച്ച കോട്ടകൾ നിശ്ശബ്ദമായി പൊളിഞ്ഞുവീഴുകയായിരുന്നു.
+
+### S03E05-C — ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക്
+
+<reflective> വൃന്ദാവനത്തിലെ ആ അവിസ്മരണീയമായ താമസം കഴിഞ്ഞു മടങ്ങാനൊരുങ്ങിയ ഉദ്ധവൻ അവിടെ എത്തിയപ്പോഴത്തെ അതേ മനുഷ്യനായിരുന്നില്ല. ഉയർന്ന വേദജ്ഞാനവും തത്ത്വചിന്തയുംകൊണ്ട് അവരെ ആശ്വസിപ്പിക്കാമെന്നു കരുതി വന്ന പണ്ഡിതൻ, ആ ലളിതഹൃദയരായ ഗ്രാമസ്ത്രീകളുടെ അഗാധമായ സ്നേഹത്തിനു മുന്നിൽ വിനയത്തോടെ തലകുനിച്ചുനിന്നു. <reverent> ഇവരുടെ കാലടിപ്പൊടി പതിയുന്ന ഒരു ചെറിയ പുൽനാമ്പോ കാട്ടുവള്ളിയോ കുറ്റിച്ചെടിയോ ആയി ഈ വൃന്ദാവനത്തിൽ ജനിക്കാനായാൽ എത്ര വലിയ ഭാഗ്യമാണ് എന്നു പോലും അവൻ ഉള്ളിൽ പ്രാർത്ഥിച്ചു.
+
+<softly> കൃഷ്ണന്റെ സന്ദേശം ഉദ്ധവൻ അവർക്ക് തെളിമയോടെ എത്തിച്ചിരുന്നു: വേർപാട് ശരീരങ്ങൾക്കു മാത്രമാണ്, ആത്മാവിൽ ഞാൻ ഒരിക്കലും നിങ്ങളിൽനിന്ന് അകന്നിട്ടില്ല; എന്റെ സ്നേഹം നിങ്ങളോടൊപ്പം എന്നും ഇവിടെത്തന്നെയുണ്ട്. പക്ഷേ കഥ സത്യസന്ധമായി നിൽക്കുന്നു — ആ വാക്കുകൾ കേട്ടതുകൊണ്ട് മാത്രം അവരുടെ കണ്ണീർ പെട്ടെന്നൊന്നും വറ്റിയില്ല; വിരഹം പൂർണമായി മാഞ്ഞുമില്ല. നന്ദന്റെയും യശോദയുടെയും വിറയ്ക്കുന്ന അനുഗ്രഹവും, ഗോപികമാരുടെ സ്നേഹനിർഭരമായ ഓർമസമ്മാനങ്ങളും നെഞ്ചോടു ചേർത്തുപിടിച്ച് ഉദ്ധവൻ മഥുരയിലേക്കു യാത്രയായി.
+
+<thoughtful> അങ്ങനെ മടങ്ങിയ ഉദ്ധവൻ കൊണ്ടുപോയത് ഒരു മറുപടിസന്ദേശം മാത്രമായിരുന്നില്ല; ഭക്തിയുടെ യഥാർത്ഥ ആഴം അനുഭവിച്ചറിഞ്ഞ പുതിയൊരു ഹൃദയമായിരുന്നു. വൃന്ദാവനം അടഞ്ഞൊരു അധ്യായമായിരുന്നില്ല; പിന്നീടുള്ള എല്ലാ ദൗത്യങ്ങൾക്കിടയിലും ആ ബന്ധം കൃഷ്ണന്റെ മനസ്സിൽ ജീവിച്ചിരുന്നു. <storytelling> എന്നാൽ ഈ ആർദ്രമായ അധ്യായം കഴിഞ്ഞാൽ കാലം വലിയൊരു ദൂരം മുന്നോട്ടു ചാടുകയാണ്. മഥുരയ്ക്കെതിരായ ആവർത്തിച്ച ആക്രമണങ്ങൾക്കും കടലിനു നടുവിലെ സ്വർണദ്വാരകയുടെ ഉയർച്ചയ്ക്കും പുതിയ രാജകുടുംബബന്ധങ്ങൾക്കും ശേഷമുള്ള മുതിർന്ന കൃഷ്ണനെയാണ് ഇനി നാം കാണുന്നത് — ആയിരക്കണക്കിനു സ്ത്രീകളെ തടവറയിലാക്കിയ പ്രാഗ്ജ്യോതിഷപുരത്തെ കൽക്കോട്ടയ്ക്കു മുന്നിൽ!
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഉദ്ധവൻ — Uddhava; test the name in the actual sentence, not in isolation.
-- കൃഷ്ണൻ — Krishna; test the name in the actual sentence, not in isolation.
-- വൃന്ദാവനത്തിലെ ഗോപികമാർ — Gopis of Vrindavan; test the name in the actual sentence, not in isolation.
-- നന്ദഗോപൻ — Nanda; test the name in the actual sentence, not in isolation.
-- യശോദ — Yashoda; test the name in the actual sentence, not in isolation.
+- ഉദ്ധവൻ — Uddhava; audition inside the sentence.
+- കൃഷ്ണൻ — Krishna; audition inside the sentence.
+- വൃന്ദാവനത്തിലെ ഗോപികമാർ — Gopis of Vrindavan; audition inside the sentence.
+- നന്ദഗോപൻ — Nanda; audition inside the sentence.
+- യശോദ — Yashoda; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S03E05-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E05-SH02 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E05-SH03 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S03E05-SH04 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E05-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E05-SH06 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S03E05-A | സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 73–99s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E05-B | ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 67–91s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E05-C | ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക് | ചിന്താപരമായി, അല്പം സാവധാനത്തിൽ; ശ്രോതാവിന് ഓർക്കാനും ബന്ധിപ്പിക്കാനും സമയം നൽകുക. | 65–88s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 90 (whitespace heuristic). Planning speech range: 39–52 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **475** (up from 90 in v0.1). Provisional speech range: **205–278s** (3.4–4.6 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

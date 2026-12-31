@@ -1,60 +1,80 @@
-# S07E08 — AI Studio audio copy sheet
+# S07E08 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-അപമാനിക്കപ്പെട്ട ഒരു ബാലൻ കാട്ടിലേക്കുപോയി. രാജ്യം ചോദിക്കാനാരംഭിച്ച തിരച്ചിൽ, അതിനപ്പുറമുള്ള തിരിച്ചറിവിലേക്കെത്തി. ആ ബാലനാണ് ധ്രുവൻ.
+### S07E08-A — ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-കുടുംബത്തിലെ അവഗണന അവനെ വേദനിപ്പിച്ചു. അമ്മയായ സുനീതി അവന്റെ ദുഃഖം കേട്ടു. ദൈവത്തെ ആശ്രയിക്കാനുള്ള വഴി അവൾ നിർദേശിച്ചു.
+<storytelling> അപമാനത്തിന്റെ കടുത്ത വേദനയിൽനിന്ന് ആകാശത്തിലെ നക്ഷത്രങ്ങളുടെ നിശ്ചലമായ വെളിച്ചത്തിലേക്കു നടന്ന ഒരു അഞ്ചുവയസ്സുകാരന്റെ കഥയാണ് ധ്രുവന്റേത്. സ്വായംഭുവമനുവിന്റെ മകനായ ഉത്താനപാദരാജാവിന് രണ്ട് രാജ്ഞിമാരുണ്ടായിരുന്നു: ശാന്തയും എളിയവളും, എന്നാൽ രാജാവിനാൽ അവഗണിക്കപ്പെട്ടവളുമായ മൂത്തരാജ്ഞി സുനീതിയും; രാജാവിന്റെ സർവപ്രീതിയും അധികാരവും സ്വന്തമാക്കിയ ഇളയരാജ്ഞി സുരുചിയും. ഒരു ദിവസം കൊട്ടാരമുറ്റത്തെ സിംഹാസനത്തിൽ, സുരുചിയുടെ മകനായ ഉത്തമൻ അച്ഛന്റെ മടിയിൽ ഇരുന്ന് സന്തോഷത്തോടെ പൊട്ടിച്ചിരിക്കുന്നത് കണ്ട്, കൊച്ചുധ്രുവനും അതേ സ്നേഹം കൊതിച്ചുകൊണ്ട് അങ്ങോട്ടോടിച്ചെന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-കാട്ടിൽ നാരദൻ അവനെ കണ്ടു. വഴികാട്ടിയായി. ധ്രുവന്റെ ഉറച്ച മനസ്സ് ഭക്തിയിലേക്ക് തിരിഞ്ഞു. കഠിനതപസ്സിന്റെ വിശദാംശങ്ങളെ അനുകരണപാഠമാക്കാതെ, അവന്റെ തിരച്ചിലാണ് ഇവിടെ കാണുന്നത്.
+<tense> എന്നാൽ സുരുചിയുടെ രൂക്ഷമായ നോട്ടത്തെ ഭയന്ന് ഉത്താനപാദൻ സ്വന്തം മകനെ എടുക്കാൻ മടിച്ചുനിന്നു. നിശ്ശബ്ദമായ ആ സഭയിൽ സുരുചിയുടെ തണുത്ത, ക്രൂരമായ വാക്കുകൾ അസ്ത്രംപോലെ പതിച്ചു: നിനക്ക് അച്ഛന്റെ മടിയിലോ സിംഹാസനത്തിലോ ഇരിക്കാൻ യാതൊരു അർഹതയുമില്ല! ആ മോഹമുണ്ടെങ്കിൽ അടുത്ത ജന്മത്തിൽ എന്റെ ഗർഭത്തിൽ ജനിച്ചുവരൂ!
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-വിഷ്ണു പ്രത്യക്ഷപ്പെട്ടപ്പോൾ ധ്രുവന്റെ ആഗ്രഹത്തിന്റെ അളവ് മാറി. ആദ്യം തേടിയ അധികാരത്തേക്കാൾ വലിയ അനുഭവം മുന്നിലുണ്ടായി എന്നാണ് കഥയുടെ ഭാവം.
+<softly> ആ കൊച്ചുഹൃദയം തകർന്നുപോയി. കണ്ണുനീരിന്റെ ചുട്ടുപൊള്ളുന്ന പാടുകളുമായി ധ്രുവൻ നേരെ അമ്മ സുനീതിയുടെ ചെറിയ മുറിയിലേക്ക് ഓടിച്ചെന്ന് അവളുടെ മടിയിൽ വീണുകരഞ്ഞു. പക്ഷേ ആ അമ്മ സ്വന്തം വേദന മറന്ന്, മകന്റെ മനസ്സിൽ വിദ്വേഷത്തിന്റെയോ പകയുടെയോ വിത്ത് വിതച്ചില്ല. <warm> ചുട്ടുനീറുന്ന അവന്റെ കവിളുകൾ മൃദുവായി തുടച്ചുകൊണ്ട് സുനീതി പറഞ്ഞു: മകനേ, ആരെയും ശപിക്കേണ്ട, ആരോടും വെറുപ്പും വയ്ക്കേണ്ട; നിന്നെ ആർക്കും മാറ്റിനിർത്താനാവാത്ത നാരായണന്റെ പാദങ്ങളിൽ നിന്റെ അഭയം കണ്ടെത്തൂ!
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-അവന് പ്രത്യേക സ്ഥാനം അനുഗ്രഹമായി ലഭിച്ചു. ധ്രുവനക്ഷത്രവുമായി അവന്റെ പേര് ബന്ധിപ്പിക്കപ്പെടുന്നു. അപമാനത്തിന് മറുപടി മറ്റുള്ളവരെ അപമാനിക്കുന്നതായിരുന്നില്ല.
+### S07E08-B — മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-മനസ്സിന്റെ ദിശ മാറിയ യാത്ര ഇവിടെ അവസാനിക്കുന്നു. അടുത്തത്, അതിഥിയെ ആദരിക്കാനുള്ള ശ്രമം ദുര്‍വാസാവിന്റെ കോപത്തിന് മുന്നിലെത്തിച്ച അംബരീഷൻ.
+<firm> അച്ഛന്റെ രാജ്യത്തെക്കാളും, മുത്തച്ഛനായ ബ്രഹ്മാവിന്റെ സിംഹാസനത്തെക്കാളും ഉയർന്നൊരു സ്ഥാനം നേടിയേ മടങ്ങൂ എന്ന ദൃഢനിശ്ചയത്തോടെ, ആ അഞ്ചുവയസ്സുകാരൻ കൊട്ടാരവാതിൽ കടന്ന് ഇരുണ്ട കാട്ടിലേക്ക് നടന്നു. <storytelling> പച്ചിലകൾ മർമരം കൊള്ളുന്ന ശാന്തമായ കാട്ടുപാതയിൽ, ദൈവജ്ഞനായ നാരദമുനി തന്റെ വീണയുമേന്തി ആ കുഞ്ഞിനെ കണ്ടുമുട്ടി. അദ്ഭുതവും വാത്സല്യവും തോന്നിയ മുനി അവനോട് അടുത്തിരുന്ന് സൗമ്യമായി പരീക്ഷിച്ചു: കുഞ്ഞേ, നീ തീരെ ചെറുതാണ്; കാടിന്റെ ഇരുളും തണുപ്പും നിനക്ക് താങ്ങാനാവില്ല; ഒരു വാക്കിൽ മുറിഞ്ഞ് കാട്ടിലേക്കിറങ്ങാതെ വീട്ടിലേക്ക് മടങ്ങിപ്പോകൂ.
 
+<thoughtful> എന്നാൽ ആ ചെറിയ കണ്ണുകളിലെ പതറാത്ത തിളക്കവും നിശ്ചയദാർഢ്യവും നാരദന്റെ ഹൃദയം തൊട്ടു. സാധാരണ ബാലന്റെ വാശിയല്ല അത്; ആത്മാവിന്റെ ആഴത്തിലുള്ള തിരച്ചിലാണെന്ന് അദ്ദേഹം തിരിച്ചറിഞ്ഞു. <warm> കരുണയോടെ മുനി അവനെ യമുനാതീരത്തെ തുളസിയും കടമ്പുമരങ്ങളും സുഗന്ധം വീശുന്ന മധുവനത്തിലേക്ക് വഴികാട്ടി; അവിടെ വിഷ്ണുവിനെ ധ്യാനിക്കാനുള്ള മന്ത്രവും മനസ്സിനെ ശാന്തമാക്കുന്ന ഏകാഗ്രതയുടെ വഴിയും വാത്സല്യത്തോടെ ഉപദേശിച്ചു.
+
+<reflective> ഭാഗവതത്തിന്റെ നാലാം സ്കന്ധം പറയുന്ന ഈ തപസ്സിനെ, ഇന്നത്തെ കുട്ടികൾ അനുകരിക്കേണ്ട കഠിനമായ ഭക്ഷണനിരാസപാഠമായോ പീഡനമായോ കാണരുത്. <softly> മറിച്ച്, മുറിവേറ്റൊരു കുഞ്ഞുമനസ്സ് പകവീട്ടലിന്റെ പാത ഉപേക്ഷിച്ച്, ദൈവസാന്നിധ്യത്തിന്റെ ശാന്തമായ അന്വേഷണത്തിലേക്ക് എങ്ങനെ തിരിഞ്ഞുവെന്നതിന്റെ അനശ്വരമായൊരു ചിത്രമായാണ് ഈ അധ്യായം നമ്മുടെ മുന്നിൽ തെളിയുന്നത്.
+
+### S07E08-C — വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും
+
+<reverent> മധുവനത്തിലെ ഇലകൾ പഴുത്തുവീണു, ഋതുക്കൾ പലത് കടന്നുപോയി; ചെറിയൊരു മനസ്സ് ഏകാഗ്രതയിൽ പൂർണമായി നിശ്ചലമായ ആ പുണ്യനിമിഷത്തിൽ, കാടാകെ വെളിച്ചം നിറച്ച് സാക്ഷാൽ വിഷ്ണു ധ്രുവന്റെ മുന്നിൽ പ്രത്യക്ഷപ്പെട്ടു. ദിവ്യശംഖ് കൊണ്ട് ഭഗവാൻ വാത്സല്യപൂർവം ആ കുഞ്ഞിന്റെ കവിളിൽ തൊട്ട നിമിഷം, ഉള്ളിലുണ്ടായിരുന്ന വാശിയും വേദനയും പുലർകാലത്തെ മഞ്ഞുപോലെ അലിഞ്ഞുപോയി.
+
+<whispering> നിറകണ്ണുകളോടെ, തളർന്ന എന്നാൽ ശാന്തമായ ശബ്ദത്തിൽ ധ്രുവൻ പറഞ്ഞു: പ്രഭോ, ഞാൻ വെറുമൊരു സിംഹാസനം — അതായത് തിളങ്ങുന്ന പൊട്ടിയ ചില്ലുകഷണം — തേടി കാട്ടിൽ ഇറങ്ങിത്തിരിച്ചവനാണ്; പക്ഷേ എനിക്ക് അങ്ങയെപ്പോലൊരു വിലയേറിയ രത്നം ലഭിച്ചുകഴിഞ്ഞു! എനിക്കിനി ആരോടും പകയോ പ്രതികാരമോ ഇല്ല!
+
+<warm> പ്രതികാരവും അധികാരമോഹവും ഉപേക്ഷിച്ച ആ നിഷ്കളങ്കഹൃദയത്തെ അനുഗ്രഹിച്ച് വിഷ്ണു അവനെ കൊട്ടാരത്തിലേക്ക് തിരികെ അയച്ചു. നാളുകൾക്കുശേഷം കാട്ടിൽനിന്ന് മടങ്ങിയെത്തിയ ധ്രുവനെ കണ്ട്, പശ്ചാത്താപം നിറഞ്ഞ കണ്ണുകളോടെ ഉത്താനപാദരാജാവ് കൊട്ടാരപ്പടികൾ ഇറങ്ങിച്ചെന്ന് അവനെ വാരിപ്പുണർന്നു. <softly> തെറ്റുതിരിച്ചറിഞ്ഞ സുരുചിയും വിനീതമായി കൈകൂപ്പി ധ്രുവനെ മാറോടണച്ചു; അനുജൻ ഉത്തമനും സ്നേഹത്തോടെ ജ്യേഷ്ഠനെ സ്വീകരിച്ചു. അപമാനത്തിൽ തുടങ്ങിയ കഥ മറ്റൊരു അപമാനത്തിലല്ല, തകർന്നൊരു കുടുംബബന്ധത്തെ വീണ്ടും വിളക്കിച്ചേർത്ത മനോഹരമായ സംഗമത്തിലാണ് അവസാനിച്ചത്.
+
+### S07E08-D — യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും
+
+<reflective> പലരും വിട്ടുപോകുന്ന മറ്റൊരു ആഴമേറിയ തുടർച്ചയും ഭാഗവതം നാലാം സ്കന്ധത്തിലുണ്ട്. വളർന്നു വലുതായപ്പോൾ ധ്രുവൻ വിവേകവും കരുണയുമുള്ള ഒരു മഹാരാജാവായി ദീർഘകാലം നാടുഭരിച്ചു. എന്നാൽ ഒരുനാൾ വേട്ടയ്ക്കിടെ തന്റെ പ്രിയസഹോദരൻ ഉത്തമനെ യക്ഷന്മാർ കൊലപ്പെടുത്തിയെന്ന വാർത്ത അവനെ തകർത്തു. <tense> അടക്കിപ്പിടിച്ച ദുഃഖം അതിരുകടന്ന ക്രോധമായി മാറി; അളകാപുരിയിലേക്ക് പടനയിച്ച ധ്രുവൻ അനേകം യക്ഷന്മാരെ സംഹരിക്കാൻ തുടങ്ങി.
+
+<firm> ഈ വിനാശം കണ്ട മുത്തച്ഛനായ സ്വായംഭുവമനു യുദ്ധക്കളത്തിലേക്ക് നേരിട്ട് ഇറങ്ങിവന്ന് ആയുധം തടഞ്ഞു: ധ്രുവാ, നിർത്തുക! ഒരുവന്റെ കുറ്റത്തിന് നിരപരാധികളായ ആയിരങ്ങളെ നശിപ്പിക്കുന്നത് നിന്റെ വിവേകത്തിന് ചേരില്ല; കോപം നിന്റെ അന്തരാത്മാവിനെ വീണ്ടും ഇരുളിലാക്കുന്നു! <softly> ആ വാക്കുകളിൽ ലജ്ജയോടെ കണ്ണുനിറഞ്ഞ ധ്രുവൻ വില്ലു താഴ്ത്തി യുദ്ധം അവസാനിപ്പിച്ചു. ക്ഷമയുടെ ആ സൗന്ദര്യത്തിൽ പ്രസന്നനായ യക്ഷരാജാവ് കുബേരൻ അവനെ സ്നേഹപൂർവം അനുഗ്രഹിച്ചു.
+
+<reverent> ദീർഘമായ ധർമഭരണത്തിനുശേഷം ധ്രുവന് ലഭിച്ച അനശ്വരസ്ഥാനത്തെയാണ് ഭാരതീയപാരമ്പര്യം വടക്കൻ ആകാശത്ത് ഉലയാതെ മിന്നുന്ന ധ്രുവനക്ഷത്രവുമായി ചേർത്തുകാണുന്നത്. <reflective> നക്ഷത്രങ്ങളുടെ ഉത്ഭവം വിശദീകരിക്കുന്ന ആധുനികജ്യോതിശാസ്ത്രമല്ലിത്; കൊടുങ്കാറ്റുകൾക്കിടയിലും പതറാതെ നിൽക്കുന്ന ഭക്തിയുടെയും മനഃസ്ഥിതിയുടെയും ഉജ്ജ്വലമായ പുരാണപ്രതീകമാണിത്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ധ്രുവൻ — Dhruva; test the name in the actual sentence, not in isolation.
-- സുനീതി — Suniti; test the name in the actual sentence, not in isolation.
-- നാരദമുനി — Narada; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
+- ധ്രുവൻ — Dhruva; audition inside the sentence.
+- സുനീതി — Suniti; audition inside the sentence.
+- നാരദമുനി — Narada; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
+- Uttanapada (ഉത്താനപാദൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Suruchi (സുരുചി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Uttama (ഉത്തമൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Svayambhuva Manu (സ്വായംഭുവമനു) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Kubera (കുബേരൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S07E08-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S07E08-SH02 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E08-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S07E08-SH04 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E08-SH05 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E08-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S07E08-A | ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 56–76s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E08-B | മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; തീരുമാനത്തിന്റെ ഗൗരവം കാത്തുവയ്ക്കുക. | 53–72s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E08-C | വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും | ആദരവോടെ, അത്ഭുതഭാവം മിതമായി കാത്ത്; അമിത നാടകീയത ഒഴിവാക്കുക. | 49–67s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E08-D | യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും | ചിന്താപരമായി, അല്പം സാവധാനത്തിൽ; ശ്രോതാവിന് ഓർക്കാനും ബന്ധിപ്പിക്കാനും സമയം നൽകുക. | 46–63s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 85 (whitespace heuristic). Planning speech range: 37–49 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **473** (up from 85 in v0.1). Provisional speech range: **204–278s** (3.4–4.6 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

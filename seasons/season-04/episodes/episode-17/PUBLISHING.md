@@ -1,23 +1,33 @@
-# S04E17 — Malayalam publishing and cover draft
+# S04E17 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 പതിനാലു വർഷത്തിനുശേഷം അയോധ്യയിൽ
 
-## Alternate title
+## Suggested multipart release titles
 
-രാമപട്ടാഭിഷേകം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E17-A**: രാമപട്ടാഭിഷേകം — ഭാഗം A: പുഷ്പകയാത്രയും ഭരദ്വാജന്റെ ആശ്രമവും
+- **S04E17-B**: രാമപട്ടാഭിഷേകം — ഭാഗം B: നന്ദിഗ്രാമത്തിലെ സംഗമവും പട്ടാഭിഷേകവും
+- **S04E17-C**: രാമപട്ടാഭിഷേകം — ഭാഗം C: ഉത്തരകാണ്ഡത്തിന്റെ തുടക്കവും വാല്മീകിയുടെ ആശ്രമവും
+- **S04E17-D**: രാമപട്ടാഭിഷേകം — ഭാഗം D: അശ്വമേധവേദിയിലെ ഗാനവും ഭൂമിമാതാവിന്റെ വിളിയും
+- **S04E17-E**: രാമപട്ടാഭിഷേകം — ഭാഗം E: കാലദൂതനും ദുർവാസാവും സരയുവിലെ അവസാനയാത്രയും
 
 ## Copyable description
 
 ```text
-പതിനാലു വർഷം കാത്തിരുന്ന അയോധ്യയിലേക്ക് രാമൻ മടങ്ങി. പക്ഷേ തിരികെയെത്തിയത് പുറപ്പെട്ട അതേ ജീവിതമല്ല. വനവും യുദ്ധവും വേർപാടും എല്ലാവരെയും മാറ്റിയിരുന്നു.
+പതിനാലു വർഷത്തിനുശേഷം അയോധ്യയിൽ — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 5 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-നഷ്ടങ്ങൾ മറന്നതുകൊണ്ടല്ല ആ സന്തോഷം. നീണ്ട യാത്രയ്ക്കുശേഷം വീണ്ടും ഒരുമിച്ചിരിക്കാൻ കഴിഞ്ഞതുകൊണ്ടാണ്. ഈ സീസൺ തിരഞ്ഞെടുത്ത മടക്കയാത്രയുടെ ഘട്ടം ഇവിടെ പൂർത്തിയാകുന്നു.
+വിഭീഷണൻ നൽകിയ പുഷ്പകവിമാനം ആകാശത്തേക്ക് ഉയർന്നപ്പോൾ, താഴെ ലങ്കയുടെ പൊടിപടലങ്ങളും ഗോപുരങ്ങളും പതിയെ ചെറുതായിത്തുടങ്ങി. നീണ്ട യുദ്ധത്തിന്റെ കനത്ത നിശ്ശബ്ദതയ്ക്കുശേഷം, ആദ്യമായി അവരുടെ യാത്രയ്ക്ക് വീടിന്റെ സുഗന്ധമുണ്ടായിരുന്നു. താഴെ, യുദ്ധത്തിനിടയിൽ തകർന്ന തീരങ്ങളും, നളൻ പണിത നീണ്ട സേതുവും, സമുദ്രത്തിരകൾ തഴുകുന്ന മണൽത്തിട്ടകളും കടന്നുപോയപ്പോൾ രാമൻ പഴയ ഓർമകൾ സീതയുമായി പങ്കുവച്ചു. കടൽത്തീരത്ത് എത്തിയ വിഭീഷണനും സുഗ്രീവനും ഹനുമാനും ആ വലിയ യാത്രയിൽ ഒപ്പം ചേർന്നു.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+കിഷ്കിന്ധയ്ക്കു മുകളിലൂടെ പറന്നപ്പോൾ സീത ഒരു കരുതലുള്ള ആഗ്രഹം അറിയിച്ചു; താരയെയും മറ്റു വാനരസ്ത്രീകളെയും കൂടി അയോധ്യയിലെ സന്തോഷത്തിലേക്ക് ക്ഷണിക്കാമോ എന്ന്. അങ്ങനെ സൗഹൃദം വെറും പർവതങ്ങളിൽ അവസാനിച്ചില്ല; ആ കുടുംബങ്ങളും യാത്രയുടെ ഭാഗമായി. തുടർന്ന് പഞ്ചവടിയും, ജടായു വീണ കാടുകളും, ചിത്രകൂടത്തിന്റെ പച്ചപ്പും മുകളിലൂടെ കണ്ടപ്പോൾ പഴയ വേർപാടിന്റെയും ത്യാഗത്തിന്റെയും ഓർമകൾ അവരുടെ തൊണ്ടകളിൽ തടഞ്ഞുനിന്നു. ഒടുവിൽ പതിനാലാം വർഷത്തിന്റെ അവസാനദിവസം അവർ ഭരദ്വാജമഹർഷിയുടെ ശാന്തമായ ആശ്രമത്തിലിറങ്ങി.
+
+അയോധ്യയുടെ കവാടം അടുത്തിട്ടും രാമൻ നേരിട്ട് നഗരത്തിലേക്ക് പ്രവേശിച്ചില്ല. നീണ്ട പതിനാലു വർഷം രാജ്യം ഭരിച്ചുകൊണ്ടിരുന്ന ഭരതന്റെ ഇപ്പോഴത്തെ മനസ്സറിയാൻ, രാമൻ ഹനുമാനെ ദൂതനായി മുന്നോട്ടയച്ചു. ഭരതന്റെ മുഖത്ത് സന്തോഷമാണോ, അതോ രാജ്യം വിട്ടുനൽകേണ്ടിവരുന്നതിലെ ചെറിയൊരു വിഷമമാണോ മിന്നിമറയുന്നതെന്ന് സൂക്ഷ്മമായി അറിയാനായിരുന്നു ആ നിർദേശം. ഭരതന്റെ നിഷ്കളങ്കമായ സ്നേഹത്തിൽ സംശയമുണ്ടായതുകൊണ്ടല്ല, അധികാരമെന്നത് ഏത് മനുഷ്യനെയും മാറ്റാൻ കഴിവുള്ള വലിയ പരീക്ഷയാണെന്ന് വിവേകമുള്ള രാജാവിനറിയാമായിരുന്നു. പച്ചയാർന്ന ഗ്രാമങ്ങളും പുഴകളും താണ്ടി, ഹനുമാന്റെ കണ്ണുകൾ ആ സംഗമത്തിന് മുമ്പുള്ള ഏറ്റവും സൂക്ഷ്മമായ സാക്ഷിയായി നന്ദിഗ്രാമത്തിലേക്ക് പറന്നു.
+
+ആകാശത്തുനിന്ന് കാണുന്ന ഓരോ കാഴ്ചയും അവരോട് ഒരു കാര്യമാണ് മന്ത്രിച്ചത്; വീട്ടിലേക്ക് മടങ്ങുന്നുവെങ്കിലും, പുറപ്പെട്ട ആ പഴയ മനുഷ്യരല്ല ഇപ്പോൾ തിരിച്ചെത്തുന്നത്. വനവാസത്തിന്റെ പാഠങ്ങളും യുദ്ധത്തിന്റെ ചൂടും അവരുടെ ജീവിതത്തെ എന്നേക്കുമായി മാറ്റിക്കഴിഞ്ഞിരുന്നു; ഓരോ നദിയും കാടും ആ ഓർമകൾ സൂക്ഷിച്ചിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +36,14 @@
 
 ## Pinned discussion prompt
 
-രാമപട്ടാഭിഷേകം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+രാമപട്ടാഭിഷേകം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അയോധ്യ വീണ്ടും കണ്ടുമുട്ടി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Rama and Sita seated with dignity at coronation, Bharata beside the returned sandals, Hanuman and Lakshmana present; balanced faces, restrained gold. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E17 (രാമപട്ടാഭിഷേകം). Rama and Sita seated with dignity at coronation, Bharata beside the returned sandals, Hanuman and Lakshmana present; balanced faces, restrained gold. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-17/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-17/PUBLISHING.md).

@@ -1,0 +1,376 @@
+{
+  "episode": "S01E04",
+  "edition": "enhanced_cinematic",
+  "skills_used": [
+    "sound-effects (CC0 library + measured loudness & waveform proofs)",
+    "ffmpeg-video-filters (grading/mux/ass)"
+  ],
+  "visual_effects": [
+    "eased per-shot camera pushes, pulls, lateral tracks, and subtle tilt",
+    "giant footstep ground tremors in SH02, recoil shake in SH04a, shockwave settle in SH05a",
+    "torchlight flicker breathing and warm highlight optical Gaussian bloom/halation",
+    "diagonal divine streak flare & blinding white-gold impact flash into SH05a",
+    "3-layer parallax atmosphere (drifting smoke/haze, midground embers/ash, foreground bokeh)",
+    "story-arc color grading LUTs (fiery amber -> blazing climax -> cold grief -> slate epilogue)",
+    "soft vignette, gentle caption scrim, organic 35mm film grain",
+    "cross-dissolves, intentional SH04a->SH04b hard cut, intro/outro fades",
+    "subtle animated Malayalam captions (fade + 96%->100% scale settle)"
+  ],
+  "sound_design": {
+    "ambience": "S01E03 pure outdoor wind/cloth segments (0-20.5s, 49.5-61.8s; bow snap excluded)",
+    "sfx_cues_placed": 20,
+    "credits_file": "review/CREDITS-sfx.txt",
+    "calibration_gain_db": 6.0,
+    "exported_mp4_stereo": {
+      "integrated_lufs": -16.3,
+      "lra_lu": 3.7,
+      "true_peak_dbfs": -3.7
+    },
+    "exported_mp4_mono": {
+      "integrated_lufs": -16.3,
+      "lra_lu": 3.7,
+      "true_peak_dbfs": -3.7
+    },
+    "proof_timestamps": [
+      {
+        "label": "01_opening_hit",
+        "timestamp_sec": 0.05,
+        "window_peak_dbfs": -1.43
+      },
+      {
+        "label": "02_giant_reveal",
+        "timestamp_sec": 10.83,
+        "window_peak_dbfs": -1.44
+      },
+      {
+        "label": "03_spear_release",
+        "timestamp_sec": 47.62,
+        "window_peak_dbfs": -1.45
+      },
+      {
+        "label": "04_climax_impact",
+        "timestamp_sec": 50.02,
+        "window_peak_dbfs": -1.62
+      },
+      {
+        "label": "05_epilogue_bow",
+        "timestamp_sec": 62.16,
+        "window_peak_dbfs": -1.43
+      }
+    ],
+    "cues": [
+      {
+        "id": "C01_opening_hit",
+        "file": "impact/fs-222517-dramatic-hit.ogg",
+        "anchor_sec": 0.05,
+        "align_mode": "onset",
+        "gain_db": -13.0,
+        "lowpass_hz": 1800,
+        "fade_out_sec": 2.2,
+        "desc": "Opening hook weight under 'അർജുനനുവേണ്ടി'",
+        "start_sec": 0.044,
+        "end_sec": 4.022,
+        "peak_sec": 0.366,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C02_sh02_sweep_in",
+        "file": "whoosh/fs-264777-swoosh.ogg",
+        "anchor_sec": 10.83,
+        "align_mode": "peak",
+        "trim_start": 1.2,
+        "trim_end": 3.85,
+        "gain_db": -12.0,
+        "lowpass_hz": 1600,
+        "desc": "Sweeping night-battle transition into giant Ghatotkacha reveal",
+        "start_sec": 8.451,
+        "end_sec": 11.101,
+        "peak_sec": 10.83,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C03_sh02_giant_reveal",
+        "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+        "anchor_sec": 10.85,
+        "align_mode": "peak",
+        "gain_db": -12.5,
+        "lowpass_hz": 420,
+        "fade_out_sec": 1.6,
+        "desc": "Deep sub-bass thump announcing giant Ghatotkacha",
+        "start_sec": 10.629,
+        "end_sec": 12.622,
+        "peak_sec": 10.85,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C04_sh02_footstep_1",
+        "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+        "anchor_sec": 18.2,
+        "align_mode": "onset",
+        "gain_db": -15.0,
+        "lowpass_hz": 260,
+        "desc": "Subtle heavy giant footstep/tremor pulse",
+        "start_sec": 18.198,
+        "end_sec": 18.725,
+        "peak_sec": 18.214,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C05_sh02_footstep_2",
+        "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+        "anchor_sec": 20.2,
+        "align_mode": "onset",
+        "gain_db": -13.5,
+        "lowpass_hz": 280,
+        "desc": "Second giant tremor on 'കൗരവസൈന്യത്തെ വിറപ്പിച്ചു.'",
+        "start_sec": 20.198,
+        "end_sec": 20.765,
+        "peak_sec": 20.215,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C06_sh02_maya_whoosh",
+        "file": "whoosh/fs-169867-swoosh.ogg",
+        "anchor_sec": 23.5,
+        "align_mode": "peak",
+        "gain_db": -17.5,
+        "lowpass_hz": 1400,
+        "desc": "Night illusion / shadow energy pulse",
+        "start_sec": 22.505,
+        "end_sec": 24.641,
+        "peak_sec": 23.5,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C07_sh03_transition",
+        "file": "transition/fs-683096-woosh.ogg",
+        "anchor_sec": 26.05,
+        "align_mode": "peak",
+        "gain_db": -14.5,
+        "lowpass_hz": 1800,
+        "desc": "Transition into Duryodhana urging Karna",
+        "start_sec": 25.492,
+        "end_sec": 26.989,
+        "peak_sec": 26.05,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C08_sh03_dilemma_pulse",
+        "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
+        "anchor_sec": 34.3,
+        "align_mode": "onset",
+        "gain_db": -15.0,
+        "lowpass_hz": 320,
+        "desc": "Somber weight on dramatic pause 'പക്ഷേ'",
+        "start_sec": 34.278,
+        "end_sec": 34.826,
+        "peak_sec": 34.302,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C09_sh04a_transition",
+        "file": "kit/whoosh.ogg",
+        "anchor_sec": 39.22,
+        "align_mode": "peak",
+        "gain_db": -14.0,
+        "lowpass_hz": 2000,
+        "desc": "Cut into Karna preparing the Vasavi Shakti",
+        "start_sec": 39.136,
+        "end_sec": 39.56,
+        "peak_sec": 39.22,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C10_sh04a_charge_riser",
+        "file": "riser/fs-464250-echo-chromatic-riser-wav.ogg",
+        "anchor_sec": 47.62,
+        "align_mode": "end",
+        "trim_start": 0.4,
+        "trim_end": 4.45,
+        "gain_db": -10.5,
+        "lowpass_hz": 2600,
+        "desc": "Haunted rising divine charge culminating on spear release",
+        "start_sec": 43.57,
+        "end_sec": 47.62,
+        "peak_sec": 47.435,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C11_sh04a_spear_whip",
+        "file": "whoosh/fs-127197-fast-simple-chop-5-aif.ogg",
+        "anchor_sec": 47.62,
+        "align_mode": "peak",
+        "gain_db": -8.0,
+        "lowpass_hz": 4500,
+        "desc": "Sharp air-whip crack as the Vasavi Shakti leaves Karna's hand",
+        "start_sec": 47.531,
+        "end_sec": 48.008,
+        "peak_sec": 47.62,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C12_sh04a_shaft_whoosh",
+        "file": "transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg",
+        "anchor_sec": 47.66,
+        "align_mode": "onset",
+        "gain_db": -9.0,
+        "lowpass_hz": 3600,
+        "desc": "Hard-cut spear flight swoosh into Ghatotkacha reaction",
+        "start_sec": 47.653,
+        "end_sec": 48.011,
+        "peak_sec": 47.679,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C13_sh04b_climax_riser",
+        "file": "kit/riser.ogg",
+        "anchor_sec": 50.02,
+        "align_mode": "end",
+        "trim_start": 0.0,
+        "trim_end": 1.98,
+        "gain_db": -6.5,
+        "lowpass_hz": 3200,
+        "desc": "Tight final crescendo ending RIGHT on the blinding strike",
+        "start_sec": 48.04,
+        "end_sec": 50.02,
+        "peak_sec": 49.841,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C14_sh05a_climax_hit",
+        "file": "impact/fs-347561-micheal-bay-hit.ogg",
+        "anchor_sec": 50.02,
+        "align_mode": "peak",
+        "trim_start": 0.42,
+        "trim_end": 3.95,
+        "gain_db": -6.0,
+        "lowpass_hz": 3200,
+        "fade_out_sec": 2.1,
+        "desc": "Massive Vasavi Shakti impact boom in the dead-silence gap",
+        "start_sec": 48.787,
+        "end_sec": 52.317,
+        "peak_sec": 50.02,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C15_sh05a_sub_boom",
+        "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+        "anchor_sec": 50.04,
+        "align_mode": "peak",
+        "gain_db": -6.5,
+        "lowpass_hz": 340,
+        "fade_out_sec": 1.8,
+        "desc": "Low-end seismic chest-hit layering beneath the impact",
+        "start_sec": 49.819,
+        "end_sec": 51.812,
+        "peak_sec": 50.04,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C16_sh05a_fall_thud",
+        "file": "impact/fs-222517-dramatic-hit.ogg",
+        "anchor_sec": 51.65,
+        "align_mode": "onset",
+        "gain_db": -15.0,
+        "lowpass_hz": 600,
+        "fade_out_sec": 2.2,
+        "desc": "Distant heavy fall echoing after 'ഘടോൽക്കചൻ വീണു.'",
+        "start_sec": 51.64,
+        "end_sec": 55.618,
+        "peak_sec": 51.962,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C17_sh05b_transition",
+        "file": "transition/fs-683096-woosh.ogg",
+        "anchor_sec": 55.18,
+        "align_mode": "peak",
+        "gain_db": -16.5,
+        "lowpass_hz": 1200,
+        "desc": "Hushed airy dissolve to Krishna's realization",
+        "start_sec": 54.622,
+        "end_sec": 56.119,
+        "peak_sec": 55.18,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C18_sh06_epilogue_hit",
+        "file": "impact/fs-177242-cinematic-impact.ogg",
+        "anchor_sec": 62.16,
+        "align_mode": "peak",
+        "trim_start": 0.42,
+        "trim_end": 3.85,
+        "gain_db": -14.5,
+        "lowpass_hz": 1200,
+        "fade_out_sec": 2.4,
+        "desc": "Soft mournful resonance opening the final shot",
+        "start_sec": 61.283,
+        "end_sec": 64.713,
+        "peak_sec": 62.16,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C19_sh06_pause_swell",
+        "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+        "anchor_sec": 66.95,
+        "align_mode": "onset",
+        "gain_db": -18.5,
+        "lowpass_hz": 260,
+        "desc": "Very subtle mournful low pulse on 'പക്ഷേ'",
+        "start_sec": 66.912,
+        "end_sec": 67.902,
+        "peak_sec": 66.987,
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "C20_outro_teaser_riser",
+        "file": "kit/riser.ogg",
+        "anchor_sec": 74.75,
+        "align_mode": "end",
+        "trim_start": 0.0,
+        "trim_end": 1.98,
+        "gain_db": -15.5,
+        "lowpass_hz": 1500,
+        "fade_out_sec": 0.9,
+        "desc": "Subtle next-episode intrigue swell on Drona bow teaser",
+        "start_sec": 72.77,
+        "end_sec": 74.75,
+        "peak_sec": 74.146,
+        "license": "CC0 1.0"
+      }
+    ]
+  },
+  "exports": {
+    "S01E04-enhanced-captioned.mp4": {
+      "video_duration": 75.958008,
+      "frames": 1823,
+      "size_bytes": 40374676,
+      "full_decode": "passed",
+      "branding_overlay": "assets/branding-overlay.png (കഥാനേരം | S01 / E04 | gold rule | ഘടോൽക്കചൻ)",
+      "subtitles": "burned-in Malayalam captions (size 50, kinetic fade)"
+    },
+    "S01E04-enhanced-clean.mp4": {
+      "video_duration": 75.958008,
+      "frames": 1823,
+      "size_bytes": 39852410,
+      "full_decode": "passed",
+      "branding_overlay": "assets/branding-overlay.png (കഥാനേരം | S01 / E04 | gold rule | ഘടോൽക്കചൻ)",
+      "subtitles": "none (clean branded variant)"
+    },
+    "S01E04-enhanced-picture-master.mp4": {
+      "video_duration": 75.958333,
+      "frames": 1823,
+      "size_bytes": 342630464,
+      "full_decode": "passed"
+    }
+  },
+  "narration_preservation": {
+    "source_sha256": "63868e1487bb04856a5ca720ef1a19e5e0059a0eebf3f8e9e7b7e1025be8ed07",
+    "original_seconds": 75.92,
+    "mixed_correlation_vs_original": 0.217483,
+    "complete_recording_retained": true,
+    "lag_compensated_first10s_correlation": 0.8155,
+    "limiter_and_highpass_latency_ms": 5.96
+  },
+  "note_episode4_override": "User explicitly overrode the earlier S01E04 simple-cut exception and requested full SFX, effects, filters, animation, and skills."
+}

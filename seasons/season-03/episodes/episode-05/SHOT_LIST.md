@@ -1,18 +1,16 @@
-# S03E05 — six-scene shot board
+# S03E05 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 52s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~243s (4.0 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S03E05-SH01 | 0–8s | Close / 65mm equivalent | CH-092 | Uddhava pauses at an empty village lane with folded message cloth. |
-| S03E05-SH02 | 8–16s | Wide / 28mm equivalent | CH-079, CH-092 | Separate Mathura scene: Krishna speaks to Uddhava; no royal Dwaraka crown yet. |
-| S03E05-SH03 | 16–25s | Medium / 40mm equivalent | CH-092, CH-081, CH-082, CH-094 | Uddhava listens first to parents, then a separate grove grouping of gopis. |
-| S03E05-SH04 | 25–34s | Medium close / 50mm equivalent | CH-092, CH-094 | Gopis listen with varied expressions; no instant group smile or spiritual enlightenment flash. |
-| S03E05-SH05 | 34–43s | Close reaction / 65mm equivalent | CH-092, CH-094 | Uddhava lowers his head respectfully as one gopi speaks; others remain individuals. |
-| S03E05-SH06 | 43–52s | Closing wide / 35mm equivalent | CH-092, CH-094 | Grove remains occupied by waiting women as Uddhava leaves; dissolve to a closed distant fortress gate. |
+| S03E05-A | 0–87s (est.) | 170w | സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E05-B | 87–166s (est.) | 155w | ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E05-C | 166–243s (est.) | 150w | ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക് | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/SHOT_LIST.md).

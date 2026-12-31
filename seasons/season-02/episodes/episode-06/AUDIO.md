@@ -1,60 +1,67 @@
-# S02E06 — AI Studio audio copy sheet
+# S02E06 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഒരു പർവതം ഉയർത്താൻ ശ്രമിച്ച രാവണനെ തടഞ്ഞത് ശിവന്റെ ഒരു കാൽവിരലിന്റെ സമ്മർദം. കൈലാസത്തിലെ ഈ കഥയിൽ ശക്തിയും അഹങ്കാരവും നേർക്കുനേർ വരുന്നു.
+### S02E06-A — പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-തന്റെ ബലത്തിൽ അഭിമാനിച്ച രാവണൻ കൈലാസത്തിലെത്തി. വഴിയിലെ തടസ്സമായി പർവതത്തെ കണ്ടപ്പോൾ, അതിനെത്തന്നെ ഉയർത്താനാണ് ശ്രമിച്ചത്.
+<storytelling> രാമായണത്തിലെ ഉത്തരകാണ്ഡപാരമ്പര്യപ്രകാരം, ലങ്കാധിപനായ രാവണൻ തന്റെ ശക്തിയുടെയും വിജയത്തിന്റെയും ഉച്ചകോടിയിൽ നിൽക്കുന്ന കാലമായിരുന്നു അത്. സ്വന്തം അർധസഹോദരനും ധനപതിയുമായ കുബേരനെപ്പോലും തോൽപ്പിച്ച് പുഷ്പകവിമാനം കൈക്കലാക്കിയ രാവണൻ, സ്വർണനിറമുള്ള ആ വിമാനത്തിൽ മേഘങ്ങളെ പിളർത്തി ആകാശത്തിലൂടെ വിജയലഹരിയിൽ പാറുകയാണ്. <solemn> അഹങ്കാരം നിറഞ്ഞ ആ യാത്ര ചെന്നെത്തിയത് മഞ്ഞിൽ പൊതിഞ്ഞ, സൂര്യപ്രകാശത്തിൽ വെള്ളിപോലെ തിളങ്ങുന്ന കൈലാസപർവതത്തിന്റെ താഴ്വരയിലായിരുന്നു. എന്നാൽ അവിടെവച്ച് ആ ദിവ്യവിമാനം പെട്ടെന്ന് ആകാശത്ത് നിശ്ചലമായി; രാവണൻ എത്ര ആക്രോശിച്ചിട്ടും ആജ്ഞാപിച്ചിട്ടും ഒരിഞ്ചുപോലും മുന്നോട്ടുനീങ്ങിയില്ല!
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-കൈലാസം കുലുങ്ങി. പാർവതി ശിവനോടടുത്തു. പക്ഷേ ശിവൻ യുദ്ധത്തിനായി എഴുന്നേറ്റില്ല. പർവതത്തെ കാൽവിരലാൽ താഴേക്ക് അമർത്തി എന്നാണ് കഥ.
+<firm> താഴെയുള്ള പാറപ്പാതയുടെ വക്കിൽ ശിവന്റെ വിശ്വസ്തകാവൽക്കാരനായ നന്ദി ശാന്തമായി കൈയുയർത്തി തടഞ്ഞു. ഉറച്ചതും ഗൗരവമേറിയതുമായ സ്വരത്തിൽ നന്ദി പറഞ്ഞു: ഇത് സാക്ഷാൽ ശിവപാർവതിമാരുടെ വിശ്രമസ്ഥലമാണ്; ആരും ഇതിനപ്പുറത്തേക്ക് കടന്നുപോകരുത്. ഇവിടെവച്ച് ആദരവോടെ മടങ്ങിപ്പോവുക. <tense> പക്ഷേ കുബേരനെയും ദേവന്മാരെയും വിറപ്പിച്ച രാവണന് ചെറിയൊരു തടസ്സം പോലും സഹിക്കാനായില്ല. അനുസരിക്കുന്നതിനു പകരം അഹങ്കാരത്തോടെ പൊട്ടിച്ചിരിച്ചുകൊണ്ട് അവൻ നന്ദിയുടെ മുഖരൂപത്തെ പരിഹസിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-രാവണന്റെ കൈകൾ താഴെ കുടുങ്ങി. ഉയർത്താമെന്നു കരുതിയ ഭാരം അവനെ അനങ്ങാൻ അനുവദിച്ചില്ല. മഹാബലവാന്റെ അഹങ്കാരം നിസ്സഹായതയായി മാറി.
+<pause> ആ തണുത്ത മലനിരകളെ പെട്ടെന്ന് നിശ്ശബ്ദമാക്കുന്ന ഒരു ഉറച്ച ശാപമായിരുന്നു നന്ദിയുടെ മറുപടി: നീ പരിഹസിച്ച എന്റെ മുഖമുള്ള വാനരന്മാർതന്നെയാകും ഒരുനാൾ നിന്റെ പ്രബലമായ വംശത്തിന്റെ നാശത്തിന് കാരണം! <reflective> പിന്നീട് രാമായണത്തിലെ വാനരസഖ്യത്തിലേക്കുള്ള ആഴമുള്ള ആ മുന്നറിയിപ്പ് കേൾക്കാനോ മനസ്സിലാക്കാനോ രാവണൻ തയ്യാറായില്ല. ശാന്തമായി വഴിമാറിപ്പോകുന്നതിന് പകരം, തന്റെ യാത്ര തടഞ്ഞ ഈ മഹാപർവതത്തെത്തന്നെ വേരോടെ പറിച്ചെടുക്കാൻ അവൻ ഭ്രാന്തമായി തീരുമാനിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവൻ ശിവനെ സ്തുതിച്ച് അഭയം തേടി. ഒടുവിൽ മോചനം ലഭിച്ചു. പർവതം ഉയർത്തിയ വിജയമല്ല, സ്വന്തം പരിധി അറിഞ്ഞ അനുഭവമാണ് അവിടെ ശേഷിച്ചത്.
+### S02E06-B — വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-കൈലാസം അവിടെത്തന്നെ നിന്നു. മാറിയത് രാവണന്റെ നിലപാടായിരുന്നു. അടുത്തത്, ശിവനെ നേരിട്ട അന്ധകന്റെ കഥയും അതിലെ പശ്ചാത്താപത്തിന്റെ അവസരവും.
+<tense> പുഷ്പകവിമാനത്തിൽനിന്നിറങ്ങി രാവണൻ കൈലാസത്തിന്റെ തണുത്ത പാറയിടുക്കുകളിൽ കാൽനട്ടു നിന്നു. ഇരുപത് കരങ്ങളും കൽപ്പാളികൾക്കടിയിലേക്ക് ആഴത്തിൽ തിരുകി, തന്റെ സർവബലവും ശ്വാസവും സമാഹരിച്ച് ആ പടുകൂറ്റൻ പർവതത്തെ മുകളിലേക്ക് ഉയർത്താൻ അവൻ ശ്രമിച്ചു. അവന്റെ ഞരമ്പുകൾ ഇരുമ്പുകമ്പികൾ പോലെ മുറുകി. പാറക്കഷണങ്ങൾ പൊട്ടിത്തകർന്ന് മലഞ്ചെരിവുകളിലൂടെ ഉരുണ്ടുവീണു; താഴ്വരയിലെ പഴയ മഞ്ഞുമരങ്ങൾ ഒടിഞ്ഞുവീണു; ആകാശം മുട്ടെ പൊടിയുയർന്നു — പ്രപഞ്ചംപോലെ ഉറച്ച കൈലാസം ആകെ കുലുങ്ങി!
 
+<softly> മുകളിൽ ഹിമശൃംഗത്തിൽ സ്വസ്ഥമായിരുന്ന പാർവതി ആ അസാധാരണമായ വിറയലിൽ പെട്ടെന്ന് ഭയന്നുപോയി. ഒരിക്കലും ഉലയില്ലെന്നു കരുതിയ സുരക്ഷിതസ്ഥാനം ആടിയുലഞ്ഞപ്പോൾ, കണ്ണുകളിൽ അമ്പരപ്പോടെ അവർ മെല്ലെ ശിവനോട് ചേർന്നിരുന്നു, ആ തോളിൽ മുറുകെ പിടിച്ചു. <solemn> പക്ഷേ ശിവൻ കോപത്തോടെ ത്രിശൂലമെടുക്കുകയോ യുദ്ധത്തിന് എഴുന്നേൽക്കുകയോ ചെയ്തില്ല. ആത്മനിയന്ത്രണത്തിന്റെ ആ ശാന്തമായ സമുദ്രം തന്റെ ഒരു കാൽവിരൽ മാത്രം മെല്ലെ പാറയിലേക്ക് അമർത്തി. <pause> ആ ഒരൊറ്റ ചലനം! പ്രപഞ്ചത്തിന്റെ മുഴുവൻ ഭാരവുമുള്ള കൈലാസം ഞൊടിയിടയിൽ താഴേക്കമർന്നു. അതുവരെ അഹങ്കാരത്തോടെ അലറിയ രാവണന്റെ ഇരുപത് കൈകളും ആ മലയ്ക്കടിയിൽ അമർന്ന് അനങ്ങാനാവാതെ കുടുങ്ങിപ്പോയി.
+
+<tense> കഠിനമായ അക്രമദൃശ്യങ്ങൾക്കപ്പുറം, ആ പടുകൂറ്റൻ ഭാരത്തിനുമുന്നിൽ രാവണൻ അനുഭവിച്ച നിസ്സഹായതയായിരുന്നു ആ നിമിഷത്തിന്റെ യഥാർഥ ശക്തി. ലോകത്തെ മുഴുവൻ കീഴടക്കിയ മഹാബലവാനായ രാജാവ് ഇപ്പോൾ ഒരൊറ്റ വിരലിന്റെ ശാന്തമായ ഭാരത്തിന് മുന്നിൽ തകർന്നുനിന്നു. <whispering> വേദനയും ഞെട്ടലും ചേർന്ന് അവൻ ആർത്തുവിളിച്ചു; ആ നിലവിളി മൂന്നു ലോകങ്ങളിലെയും ഗുഹകളിൽ ഭയാനകമായി പ്രതിധ്വനിച്ചു.
+
+### S02E06-C — സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും
+
+<softly> പാറയുടെ അടിയിൽ കുടുങ്ങി വേദനകൊണ്ട് പിടഞ്ഞ രാവണന്റെ അരികിലേക്ക് ഭയന്നുവിറച്ച മന്ത്രിമാർ ഓടിയെത്തി. ആയുധമോ കൈബലമോ കൊണ്ട് ഈ ഭാരം ഒരിഞ്ചുപോലും മാറ്റാനാവില്ലെന്നും, ഇവിടെനിന്ന് രക്ഷപ്പെടാനുള്ള ഒരേയൊരു വഴി ശിവന്റെ കരുണയാണെന്നും, അതിനാൽ അഹങ്കാരം വെടിഞ്ഞ് അദ്ദേഹത്തെ ഹൃദയപൂർവം സ്തുതിക്കണമെന്നും അവർ വിനയത്തോടെ ഉപദേശിച്ചു. <reverent> അപ്പോൾ വിജയാഘോഷമായിട്ടല്ല, സ്വന്തം പരിധി തിരിച്ചറിഞ്ഞ് മോചനം യാചിക്കുന്ന ഒരു മനുഷ്യന്റെ ആഴമുള്ള പ്രാർത്ഥനയായി രാവണന്റെ സ്തുതികൾ ഉയർന്നു. ശിവതാണ്ഡവപാരമ്പര്യവുമായി ഭക്തർ ഈ നിമിഷത്തെ ചേർത്തുപറയാറുണ്ട്; ആ ശാന്തവും ശക്തവുമായ സ്തുതിയുടെ മുന്നിൽ കൈലാസത്തിന്റെ കാഠിന്യം അലിഞ്ഞു.
+
+<warm> ഒടുവിൽ ശിവൻ കരുണയോടെ പുഞ്ചിരിച്ചുകൊണ്ട് തന്റെ കാൽവിരൽ മെല്ലെ ഉയർത്തി. മോചിതനായ രാവണൻ തളർന്ന് തലകുനിച്ച് ആ തണുത്ത മണ്ണിൽ മുട്ടുകുത്തി നിന്നു. അവന്റെ അചഞ്ചലമായ ഭക്തിയിലും അഗാധമായ പാണ്ഡിത്യത്തിലും പ്രസന്നനായ ഭഗവാൻ ചന്ദ്രഹാസമെന്ന ദിവ്യമായ വാൾ അനുഗ്രഹിച്ചു നൽകി; ഒരൊറ്റ മുന്നറിയിപ്പോടെ: ഇതിനെ ഒരിക്കലും അഹങ്കാരത്തോടെ അവമതിക്കരുത്. <storytelling> ലോകം നടുക്കിയ ആ നിലവിളിയുമായി ചേർത്തുപറഞ്ഞാണ് അവന് രാവണൻ എന്ന പേരു ലഭിച്ചതെന്നും ഈ പാരമ്പര്യം വിവരിക്കുന്നു.
+
+<reflective> പക്ഷേ ആ ഒരൊറ്റ അനുഭവംകൊണ്ട് അവന്റെ ഭാവി മുഴുവൻ ശുദ്ധമായില്ലെന്നതാണ് ഈ കഥയിലെ ഏറ്റവും വേദനിപ്പിക്കുന്ന സത്യം. വലിയ ഭക്തിയും, അഗാധമായ പഠിപ്പും, അസാധാരണമായ ശക്തിയും ഒരേ ഹൃദയത്തിൽ ഉണ്ടായിരുന്നിട്ടും, അഹങ്കാരം മറികടക്കാൻ കഴിയാത്ത ഒരാൾക്ക് മറ്റൊരാളുടെ അവകാശം ലംഘിക്കാനാകും — കൈലാസത്തിനടിയിൽ സ്തുതിപാടിയ അതേ കൈകളാണ് പിൽക്കാലത്ത് സീതയെ അപഹരിച്ചതും. ഇനി, പാർവതിയുടെ കളിയായ ഒരു സ്പർശത്തിൽനിന്നുയർന്ന ഇരുട്ടിൽ ജനിച്ച അന്ധകന്റെ കഥയിലേക്ക്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- രാവണൻ — Ravana; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- പാർവതി — Parvati; test the name in the actual sentence, not in isolation.
-- നന്ദി — Nandi; test the name in the actual sentence, not in isolation.
+- രാവണൻ — Ravana; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- പാർവതി — Parvati; audition inside the sentence.
+- നന്ദി — Nandi; audition inside the sentence.
+- Nandi (നന്ദി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S02E06-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E06-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E06-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E06-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E06-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S02E06-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S02E06-A | പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 60–81s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E06-B | വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 62–85s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E06-C | സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 66–89s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **433** (up from 88 in v0.1). Provisional speech range: **188–255s** (3.1–4.2 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

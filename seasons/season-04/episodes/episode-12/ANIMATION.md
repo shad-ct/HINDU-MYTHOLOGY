@@ -1,57 +1,17 @@
-# S04E12 — animation and economical loop plan
+# S04E12 — animation and effects plan (v0.3 multipart)
 
-**No animation rendered.** These are image-to-video direction drafts tied to shot IDs. Keep speech as voice-over; no lip-sync dependencies. Each motion prompt assumes an inspected input still.
+**Planned only — no video rendered.** Apply subtle character motion, scene-appropriate atmospheric effects (wind, dust, water, fire, divine light, rain only where justified), cinematic grading, and ducked CC0 sound design per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
 
-## S04E12-SH01
+Preserved v0.1 six-scene motion drafts: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/ANIMATION.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/ANIMATION.md).
 
-```text
-Animate the approved still for S04E12-SH01 for four seconds. Scene: Vibhishana unarmed outside camp boundary; Sugriva watches from within. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+## S04E12-A — രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം
 
-Assembly: use this shot beneath its own narration segment (0–7s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+Estimated speech window: 83–112s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`tense`), keeping Malayalam narration crystal clear.
 
-## S04E12-SH02
+## S04E12-B — തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും
 
-```text
-Animate the approved still for S04E12-SH02 for four seconds. Scene: Lanka council, Vibhishana upright in dissent before Ravana. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
+Estimated speech window: 82–112s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`tense`), keeping Malayalam narration crystal clear.
 
-Assembly: use this shot beneath its own narration segment (7–15s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
+## S04E12-C — ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും
 
-## S04E12-SH03
-
-```text
-Animate the approved still for S04E12-SH03 for four seconds. Scene: Five arrival silhouettes, only Vibhishana’s face featured; camp council separate. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (15–24s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S04E12-SH04
-
-```text
-Animate the approved still for S04E12-SH04 for four seconds. Scene: Rama listens to Hanuman and Sugriva before speaking; no instant unilateral gesture. One small breathing movement and a subtle eye shift; shallow camera push toward the listening face; no lip sync required for voice-over. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (24–32s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S04E12-SH05
-
-```text
-Animate the approved still for S04E12-SH05 for four seconds. Scene: Rama welcomes Vibhishana across the camp boundary; weapons remain lowered. Subtle breathing, drifting dust or lamp flicker and a slow camera push; keep face, limbs, costume and props stable. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (32–40s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## S04E12-SH06
-
-```text
-Animate the approved still for S04E12-SH06 for four seconds. Scene: Leaders face the ocean together; no finished bridge yet. Slow surface ripples and cloth movement; camera makes a tiny stable push; main pose and scale stay fixed. Preserve all registered identities, forms and costumes. No new characters, extra limbs, text, sudden weapon copies, scale drift, talking mouths, camera spin or invented violent contact. Ease ambient motion back to the starting state where possible; otherwise provide a short settling hold for a dissolve.
-```
-
-Assembly: use this shot beneath its own narration segment (40–49s, provisional). A four-second loop does not fill that segment by itself: use a still hold, a gentle crop change or an inspected repeated loop; avoid an obvious repeated attack. High-motion event alternative: separate before/after stills with a clean cut.
-
-## One-loop economy option
-
-Use S04E12-SH01 as a four-second ambient loop with narration and carefully changed crops, plus two static inserts for the decision and consequence from SH04–SH05. This reduces movement cost but retains the story outcome. Do not use a single unchanging loop to imply that unrendered transformations occurred. Choose this edit only after a phone-size readability pass.
-
-Quality gate: inspect first/middle/last frames, face identity, flicker, limb/weapon count, cloth continuity and loop seam. Every generated asset remains pending until it passes.
+Estimated speech window: 79–108s (retime to actual WAV). Split into multiple inspected stills/cuts rather than stretching one 4-second loop over an entire part. Match atmosphere and SFX to the narrative mood (`warm`), keeping Malayalam narration crystal clear.

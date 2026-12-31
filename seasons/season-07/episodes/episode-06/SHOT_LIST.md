@@ -1,18 +1,16 @@
-# S07E06 — six-scene shot board
+# S07E06 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 50s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~227s (3.8 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S07E06-SH01 | 0–9s | Close / 65mm equivalent | EXP-042 | Elephant in lotus lake, trunk lifted, stable safe body position. |
-| S07E06-SH02 | 9–16s | Wide / 28mm equivalent | EXP-042, EXP-043 | Wide water struggle suggested by ripples; no torn skin or close bite. |
-| S07E06-SH03 | 16–24s | Medium / 40mm equivalent | EXP-042 | Lotus held above water in elephant trunk, eyes tired but alert. |
-| S07E06-SH04 | 24–33s | Medium close / 50mm equivalent | CH-061, CH-089, EXP-042 | Vishnu on Garuda above lake; rescue through light and cutaway, not gore. |
-| S07E06-SH05 | 33–42s | Close reaction / 65mm equivalent | EXP-042, CH-061 | Elephant safely on bank beside calm water, Vishnu’s presence recedes. |
-| S07E06-SH06 | 42–50s | Closing wide / 35mm equivalent | EXP-042 | Lotus water reflects a distant nectar vessel. |
+| S07E06-A | 0–82s (est.) | 161w | ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E06-B | 82–160s (est.) | 151w | ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E06-C | 160–227s (est.) | 131w | ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-06/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-06/SHOT_LIST.md).

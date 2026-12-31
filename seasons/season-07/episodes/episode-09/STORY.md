@@ -1,61 +1,50 @@
-# S07E09 — story, world and continuity
+# S07E09 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-09/STORY.md)
 
 A ritual timing dilemma leads to Durvasa’s anger and a protective reversal; humility resolves the conflict, not a weapon spectacle.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Bhagavata Purana 9.4–5; chapter 9.4 opened, timing and resolution verses to verify.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Ambarisha’s observance hall, waiting meal and river-return route; Sudarshana pursuit shown symbolically and briefly.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S07E09-A — ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും
 
-### 1. S07E09-SH01
+വൈവസ്വതമനുവിന്റെ ശ്രേഷ്ഠമായ വംശത്തിൽ പിറന്ന മഹാനായ ഭക്തചക്രവർത്തിയായിരുന്നു അംബരീഷൻ. മൂന്നു ലോകവും അസൂയപ്പെടുന്ന വലിയ സമ്പത്തും സാമ്രാജ്യവും ഉണ്ടായിട്ടും, അദ്ദേഹം മനസ്സുകൊണ്ട് ഒരു എളിയ സന്യാസിയെപ്പോലെ വിനയത്തോടുകൂടിയാണ് ജീവിച്ചത്. ആ രാജാവിന്റെ നിഷ്കളങ്കഭക്തിയിൽ സംപ്രീതനായ വിഷ്ണു, അദ്ദേഹത്തിന്റെ കാവലിനായി തന്റെ ദിവ്യമായ സുദർശനചക്രത്തെത്തന്നെ നിശ്ശബ്ദമായി നിയോഗിച്ചിരുന്നു എന്നാണ് ഭാഗവതം ഒമ്പതാം സ്കന്ധം പറയുന്നത്.
 
-അതിഥിയെ കാത്തിരുന്ന രാജാവ് ഒരു തുള്ളി വെള്ളം കുടിച്ചു. അതിൽനിന്ന് വലിയൊരു കോപവും ഭീഷണിയും ഉയർന്നു. അംബരീഷന്റെയും ദുർവാസാവിന്റെയും കഥ അങ്ങനെയാണ് തുടങ്ങുന്നത്.
+ഒരിക്കൽ ഒരു മുഴുവൻ വർഷം നീണ്ടുനിന്ന കഠിനമായ ഏകാദശിവ്രതം യമുനാതീരത്തെ ശാന്തമായ മധുവനത്തിൽ പൂർത്തിയാക്കി, ദ്വാദശിയുടെ പുണ്യനിമിഷങ്ങളിൽ വ്രതം മുറിക്കാനിരിക്കുകയായിരുന്നു അംബരീഷൻ. ദാനവും നമസ്കാരവും കഴിഞ്ഞ് അടുക്കളയിൽ ഭക്ഷണം ഒരുങ്ങിനിന്ന ആ പ്രഭാതത്തിലാണ്, കോപിഷ്ഠനായ മുനി ദുർവാസാവ് അപ്രതീക്ഷിതമായി അതിഥിയായെത്തിയത്.
 
-Staging: Ambarisha holds a small cup beside an untouched meal, Durvasa distant.
+രാജാവ് എഴുന്നേറ്റു സാഷ്ടാംഗം നമിച്ചു ഹൃദയപൂർവം അദ്ദേഹത്തെ ഭക്ഷണത്തിന് ക്ഷണിച്ചു. സന്തോഷത്തോടെ സമ്മതിച്ച മുനി സ്നാനത്തിനായി യമുനയിലേക്കു പോയെങ്കിലും, ഉച്ചതിരിഞ്ഞിട്ടും മടങ്ങിവന്നില്ല. വല്ലാത്തൊരു ധർമസങ്കടത്തിലായി അംബരീഷൻ! ദ്വാദശി തീരുന്നതിനു മുമ്പ് വ്രതം മുറിച്ചില്ലെങ്കിൽ വ്രതധർമം തകരും; അതിഥിക്കു മുമ്പ് ഭക്ഷണം കഴിച്ചാൽ ആതിഥ്യധർമവും തകരും! ഈ വിഷമസന്ധിയിൽ പണ്ഡിതന്മാരുടെ ഉപദേശപ്രകാരം അംബരീഷൻ ഒരു തുള്ളി ശുദ്ധജലം മാത്രം കുടിച്ചു — ഭക്ഷണമല്ലാത്ത ജലത്തിലൂടെ ഇരുധർമങ്ങളും കാക്കാനുള്ള അതിസൂക്ഷ്മമായൊരു പുരാണപരിഹാരം.
 
-### 2. S07E09-SH02
+### S07E09-B — കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും
 
-വ്രതം അവസാനിപ്പിക്കേണ്ട സമയം അടുത്തിരുന്നു. പക്ഷേ അതിഥിയായ ദുർവാസാവ് മടങ്ങിയെത്തിയില്ല. അതിഥിയാദരവും ആചാരസമയവും തമ്മിൽ അംബരീഷൻ കുടുങ്ങി.
+യമുനയിൽനിന്ന് മടങ്ങിയെത്തിയ ദുർവാസാവ് സംഭവിച്ചതെല്ലാം അറിഞ്ഞമാത്രയിൽ കോപത്താൽ തീപോലെ ജ്വലിച്ചു. തന്നെ കാത്തിരിക്കാതെ രാജാവ് മനഃപൂർവം അപമാനിച്ചുവെന്നു തെറ്റിദ്ധരിച്ച്, തന്റെ ജടയിൽനിന്ന് ഒരു ചുരുൾ പറിച്ചെടുത്ത് നിലത്തടിച്ചു! ആ നിമിഷം കൃത്യ എന്ന ഭീകരമായ അഗ്നിശക്തി അലറിക്കൊണ്ട് അംബരീഷന് നേരെ പാഞ്ഞടുത്തു.
 
-Staging: King consults silently at the prepared hall, empty guest seat prominent.
+എന്നാൽ ആ പ്രപഞ്ചം വിറയ്ക്കുന്ന ഭീഷണിക്കുമുന്നിലും രാജാവ് ഒരടിപോലും പിൻവാങ്ങിയില്ല; കൈകൂപ്പി കണ്ണടച്ച് നിശ്ചലനായി ഭഗവാനെ ധ്യാനിച്ചുനിന്നു. അടുത്ത നിമിഷം സ്വർണപ്രകാശം ചൊരിഞ്ഞുകൊണ്ട് സുദർശനചക്രം കൃത്യയെ നിമിഷനേരംകൊണ്ട് അലിയിച്ചുകളഞ്ഞു; പിന്നീട് ചുട്ടുപൊള്ളുന്ന തേജസ്സോടെ ദുർവാസാവിനെ പിന്തുടരാൻ തുടങ്ങി!
 
-### 3. S07E09-SH03
+ജീവൻ രക്ഷിക്കാൻ ഓടിയ മുനി ആദ്യം ബ്രഹ്മാവിന്റെ അടുത്തെത്തി അഭയം ചോദിച്ചു; എന്നാൽ എനിക്ക് സുദർശനത്തെ തടയാനാവില്ലെന്ന് ബ്രഹ്മാവ് നിസ്സഹായനായി കൈമലർത്തി. തുടർന്ന് കൈലാസത്തിലെത്തിയപ്പോൾ ശിവനും അതേ സത്യം പറഞ്ഞു തലകുനിച്ചു. അവസാനം തളർന്ന് ശ്വാസം മുട്ടി വൈകുണ്ഠത്തിലെത്തിയ ദുർവാസാവ് വിഷ്ണുവിന്റെ പാദങ്ങളിൽ വീണു കരഞ്ഞു. അപ്പോൾ ഭഗവാൻ പറഞ്ഞ വാക്കുകളാണ് ഈ കഥയുടെ ഹൃദയം: മുനിയേ, ഞാൻ സ്വതന്ത്രനല്ല; എന്റെ ഭക്തന്മാരുടെ നിർമലമായ ഹൃദയത്തിന് ഞാൻ കീഴ്പ്പെട്ടിരിക്കുന്നു! അങ്ങയ്ക്ക് രക്ഷ വേണമെങ്കിൽ, അങ്ങ് അപമാനിച്ച ആ അംബരീഷന്റെ അടുത്തേക്കുതന്നെ മടങ്ങിച്ചെല്ലൂ!
 
-ഉപദേശമനുസരിച്ച് വെള്ളം മാത്രം സ്വീകരിച്ചു. മടങ്ങിയെത്തിയ ദുർവാസാവ് അത് അപമാനമായി കണ്ടു. കോപത്തോടെ രാജാവിനെതിരെ ദിവ്യഭീഷണി ഉയർത്തി എന്നാണ് വിവരണം.
+### S07E09-C — ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ
 
-Staging: Durvasa confronts king; dark symbolic force remains distant, no bodily harm.
+അഹങ്കാരം പൂർണമായി ഉരുകിപ്പോയ ദുർവാസാവ് വിറയ്ക്കുന്ന പാദങ്ങളോടെ അംബരീഷന്റെ ശാന്തമായ മന്ദിരത്തിലേക്ക് മടങ്ങിയെത്തി, കണ്ണീരോടെ അദ്ദേഹത്തിന്റെ കാൽക്കൽ വീണു. പക്ഷേ ആ നിമിഷം രാജാവിന്റെ മുഖത്ത് വിജയത്തിന്റെ ചെറിയൊരു നിഴൽപോലും ഉണ്ടായിരുന്നില്ല! വേദനയോടെ ഓടിപ്പിടിച്ച് മുനിയെ പിടിച്ചെഴുന്നേൽപ്പിച്ച് അംബരീഷൻ സുദർശനത്തിനോട് കരഞ്ഞു പ്രാർത്ഥിച്ചു: എന്റെ ജീവിതത്തിൽ എന്തെങ്കിലും പുണ്യമുണ്ടെങ്കിൽ, അത് ഇപ്പോൾ ഈ മുനിയെ സംരക്ഷിക്കട്ടെ!
 
-### 4. S07E09-SH04
+സുദർശനചക്രം ശാന്തമായി മറഞ്ഞപ്പോൾ, മറ്റൊരു വിസ്മയവും മുനിക്കു മുന്നിൽ വെളിപ്പെട്ടു. ലോകങ്ങൾ മുഴുവൻ ദുർവാസാവ് പ്രാണരക്ഷാർഥം ഓടിനടന്ന ആ മുഴുവൻ ഒരു വർഷക്കാലവും, അംബരീഷൻ ഒരു വറ്റ് ചോറുപോലും തൊടാതെ തന്റെ അതിഥി മടങ്ങിവരുമെന്ന് കാത്തിരിക്കുകയായിരുന്നു! ആ എളിമ കണ്ടു ലജ്ജയും സ്നേഹവും ചേർന്ന് മുനിയുടെ കണ്ണുകൾ നിറഞ്ഞു; രാജാവിന്റെ വാത്സല്യപൂർവമായ ആതിഥ്യത്തിൽ അവർ ഒരുമിച്ചിരുന്ന് ആഹാരം പങ്കിട്ടു.
 
-വിഷ്ണുവിന്റെ സുദർശനം അംബരീഷനെ സംരക്ഷിച്ചു. ദുർവാസാവിനെ പിന്തുടർന്നപ്പോൾ അദ്ദേഹം ദൈവസഹായം തേടി. പരിഹാരത്തിന് രാജാവിനരികിലേക്ക് മടങ്ങേണ്ടിവന്നു.
+കോപത്തിന് മുന്നിൽ വിനയം ജയിച്ച ഈ കഥയെ ഒരു ആധുനികആരോഗ്യനിർദേശമായോ സന്യാസിമാരെല്ലാം കോപിഷ്ഠരാണെന്ന മുൻവിധിയായോ അല്ല നാം കേൾക്കേണ്ടത്; മറിച്ച് അഹങ്കാരത്തെ കീഴ്പ്പെടുത്തുന്ന കരുണയുടെയും ക്ഷമയുടെയും മനോഹരചിത്രമായാണ്. ഇനി, യുഗങ്ങൾ കടന്ന് ഭാവിയുടെ പ്രഭാതത്തിലേക്ക് നോക്കുന്ന വിഷ്ണുസീസണിന്റെ അവസാനകഥയിലേക്ക് — കൽക്കിയിലേക്ക് — നമുക്ക് നടക്കാം.
 
-Staging: Circular light follows a distant sage silhouette; separate Vishnu counsel scene.
-
-### 5. S07E09-SH05
-
-അംബരീഷൻ പ്രതികാരം ആഗ്രഹിച്ചില്ല. ദുർവാസാവിന്റെ രക്ഷയ്ക്കായി പ്രാർത്ഥിച്ചു. ക്ഷമയും വിനയവും കൊണ്ട് സംഘർഷം അവസാനിച്ചു; അതിഥിയെ വീണ്ടും ആദരവോടെ സ്വീകരിച്ചു.
-
-Staging: King and sage reconcile at eye level, meal now shared peacefully.
-
-### 6. S07E09-SH06
-
-ഈ കഥയിൽ അവസാന വാക്ക് കോപത്തിന്റേതല്ല. അടുത്തത്, പുരാണങ്ങൾ ഭാവിയിലേക്ക് നോക്കുന്ന കൽക്കിരൂപം. അത് ഒരു തീയതിപ്രവചനമായി കാണേണ്ടതില്ല.
-
-Staging: Shared lamp dissolves into a distant horse-and-rider silhouette.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 Ritual water sip described as a story dilemma, not dietary/medical advice. Do not caricature ascetics as universally violent.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 86 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-09/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-09/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 346 words** (4.02×), removing the earlier <1-min / <2-min ceiling.

@@ -1,63 +1,82 @@
-# S03E06 — AI Studio audio copy sheet
+# S03E06 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-കോട്ടയുടെ ശക്തിയല്ല, അതിനുള്ളിൽ തടവിലായിരുന്നവരുടെ ജീവിതമാണ് ഈ കഥയുടെ കേന്ദ്രം. നരകാസുരന്റെ തടവറകളിലേക്ക് കൃഷ്ണൻ എത്തിയത് മോചനത്തിനായാണ്.
+### S03E06-A — ദ്വാരകയുടെ ഉയർച്ചയും സത്യഭാമയുടെ വരവും
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-ദിവ്യവസ്തുക്കൾ കവർന്ന നരകാസുരൻ അനേകം സ്ത്രീകളെയും തടവിലാക്കി. അവന്റെ അതിക്രമം അവസാനിപ്പിക്കാൻ കൃഷ്ണൻ പുറപ്പെട്ടു. സത്യഭാമയും ഒപ്പമുണ്ടായിരുന്നു.
+<storytelling> കംസന്റെ വധത്തിൽ കോപിച്ച മഗധരാജാവായ ജരാസന്ധൻ പതിനേഴു തവണ വലിയ സൈന്യങ്ങളുമായി മഥുരയെ ആക്രമിച്ചു; പിന്നാലെ കാലയവനൻ എന്ന കരുത്തനായ ശത്രുവും മുന്നേറിയപ്പോൾ, തന്റെ പ്രജകൾക്ക് നിരന്തരമായ രക്തച്ചൊരിച്ചിൽ ഒഴിവാക്കാൻ കൃഷ്ണൻ വലിയൊരു തീരുമാനമെടുത്തു. പടിഞ്ഞാറൻ സമുദ്രത്തിനു നടുവിൽ, നീലത്തിരമാലകൾ കാവൽനിൽക്കുന്ന സുരക്ഷിതമായ ദ്വാരകാനഗരി അദ്ദേഹം പണികഴിപ്പിച്ചു. പവിഴഗോപുരങ്ങളും സ്വർണമണിമാളികകളും വിശാലമായ തെരുവുകളുമുള്ള ആ കടൽക്കോട്ടയ്ക്കുള്ളിലാണ് കൃഷ്ണന്റെ മുതിർന്ന രാജജീവിതവും പുതിയ ബന്ധങ്ങളും വളർന്നത്.
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-ഗരുഡനിൽ കയറി അവർ കോട്ടയിലെത്തി. കാവലാളായ മുരനെയും മറ്റു പ്രതിരോധങ്ങളെയും കൃഷ്ണൻ മറികടന്നു. ഒടുവിൽ നരകാസുരനുമായി ഏറ്റുമുട്ടി.
+<storytelling> വിദർഭയിലെ ധീരയായ രുക്മിണിയുടെ ഹൃദയസ്പർശിയായ രഹസ്യക്കത്തും വിവാഹവും ദ്വാരകയിൽ സന്തോഷം നിറച്ചപ്പോൾ, സ്യമന്തകമണിയെ ചുറ്റിപ്പറ്റിയുണ്ടായ ആരോപണം കൃഷ്ണന്റെ യശസ്സിനെ കഠിനമായി പരീക്ഷിച്ചു. നഷ്ടപ്പെട്ട ആ തിളങ്ങുന്ന മണി തേടി കാട്ടിലെ ഇരുണ്ട ഗുഹയിലേക്കു പോയ കൃഷ്ണൻ നിഷ്കളങ്കത തെളിയിച്ച് ജാംബവതിയോടൊപ്പം മടങ്ങിയെത്തി. സ്വന്തം തെറ്റിദ്ധാരണയിൽ പശ്ചാത്തപിച്ച സത്രാജിത്ത്, തന്റെ ധീരയും അഭിമാനിയുമായ മകൾ സത്യഭാമയെ കൃഷ്ണനു വിവാഹം ചെയ്തുനൽകി. <warm> ആ സത്യഭാമയാണ് പിന്നീട് നീതിക്കുവേണ്ടിയുള്ള വലിയൊരു യുദ്ധയാത്രയിൽ കൃഷ്ണന്റെ തോളോടുതോൾ ചേർന്നുനിൽക്കുന്നത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഭാഗവതത്തിലെ ഈ പതിപ്പിൽ കൃഷ്ണന്റെ സുദർശനമാണ് നരകാസുരനെ വധിക്കുന്നത്. സത്യഭാമ ഒപ്പമുള്ള ഈ കഥയ്ക്ക് മറ്റു പാരമ്പര്യങ്ങളിൽ വ്യത്യസ്ത വിവരണങ്ങളുമുണ്ട്.
+<solemn> അതേകാലത്ത് കിഴക്കൻ ദിക്കിലെ പ്രാഗ്ജ്യോതിഷപുരത്തുനിന്ന് ലോകത്തെ നടുക്കുന്ന വാർത്തകൾ പടർന്നു. ഭൂദേവിയുടെ പുത്രനായ നരകാസുരൻ അഥവാ ഭൗമാസുരൻ അധികാരമദത്താൽ ഭൂമിയെയും സ്വർഗത്തെയും വിറപ്പിച്ചു. വരുണന്റെ ദിവ്യക്കുടയും, ദേവമാതാവായ അദിതിയുടെ തിളങ്ങുന്ന കുണ്ഡലങ്ങളും, ദേവലോകത്തിലെ അപൂർവനിധികളും അയാൾ കവർന്നെടുത്തു. <tense> എല്ലാറ്റിനുമുപരിയായി പതിനാറായിരത്തി ഒരുനൂറ് സ്ത്രീകളെ തട്ടിക്കൊണ്ടുപോയി തന്റെ കനത്ത കൽക്കോട്ടയ്ക്കുള്ളിൽ തടവിലാക്കി വച്ചിരിക്കുകയായിരുന്നു ആ അസുരരാജാവ്.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-യുദ്ധത്തിനുശേഷം ഭൂദേവി എത്തി. കവർന്ന വസ്തുക്കൾ മടക്കിനൽകപ്പെട്ടു. കോട്ടയിലെ തടവുകാർക്ക് മോചനം ലഭിച്ചു. അവരുടെ മാന്യത നഷ്ടപ്പെട്ടിട്ടില്ല; അവസാനിച്ചത് തടവാണ്.
+### S03E06-B — ഗരുഡയാത്രയും മുരന്റെ പ്രതിരോധവും
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-കോട്ട വീണതിനെക്കാൾ വലിയ ഫലം, ജീവിതങ്ങൾ വീണ്ടും തുറന്നതായിരുന്നു. അടുത്ത കഥയിൽ, രാജസഭയിൽ കൃഷ്ണനെ നേരിട്ട് അധിക്ഷേപിച്ച ശിശുപാലനെ കാണാം.
+<tense> സ്വർഗത്തിലെ ദേവന്മാർക്കുപോലും നരകാസുരനെ നേരിടാനാവാതെ വന്നപ്പോൾ ദേവേന്ദ്രനായ ഇന്ദ്രൻ ദ്വാരകയിലെത്തി കൃഷ്ണനോടു സഹായമഭ്യർത്ഥിച്ചു. അന്യായത്തിനും അടിച്ചമർത്തലിനും എതിരായ ഈ നിർണായകയാത്രയിൽ കൃഷ്ണൻ തനിച്ചായിരുന്നില്ല; അധൈര്യമറിയാത്ത രാജ്ഞിയായ സത്യഭാമയും ഒപ്പം വരാൻ ഉറച്ച മനസ്സോടെ ഒരുങ്ങി. <storytelling> നീലാകാശത്തൂടെ ഭീമൻ ചിറകുവീശി പറക്കുന്ന പക്ഷിരാജാവായ ഗരുഡന്റെ പുറത്തേറി ഇരുവരും കിഴക്കോട്ട്, മേഘങ്ങളാൽ ചുറ്റപ്പെട്ട പ്രാഗ്ജ്യോതിഷപുരത്തിന്റെ കൽമതിലുകളിലേക്കു പാഞ്ഞു. തീമതിലുകളും കഠിനമായ മുള്ളുവേലികളും കൊടിയ ആഴമുള്ള കിടങ്ങുകളും നിറഞ്ഞ ആ കോട്ട ആർക്കും എളുപ്പം കടക്കാനാവാത്തൊരു ഭീകരദുർഗമായിരുന്നു.
 
+<tense> അടുത്തെത്തിയ ഉടൻ കൃഷ്ണൻ പാഞ്ചജന്യം എന്ന തന്റെ ശംഖ് ആഞ്ഞുവിളിച്ചു; ആ ഉഗ്രനാദത്തിൽ കോട്ടയുടെ പുറംപ്രതിരോധങ്ങൾ വിറച്ചുതകർന്നു. <pause> ആ പൊടിപടലത്തിനിടയിലൂടെയാണ് കോട്ടയിലെ ആഴമുള്ള ജലക്കിടങ്ങിൽനിന്ന് ഭീമനായ മുരൻ എന്ന അഞ്ചുതലയുള്ള അസുരൻ ഉയർന്നുവന്നത് — നരകാസുരനിൽനിന്നു തികച്ചും വേറിട്ട, അവന്റെ ഏറ്റവും കരുത്തനായ കാവൽക്കാരൻ! ആകാശം തീപ്പൊരികളാൽ നിറഞ്ഞ ആ ഉഗ്രപോരാട്ടത്തിൽ, മുരന്റെ ശൂലങ്ങളെയും ശരമഴയെയും കൃഷ്ണൻ ഗദയും ബാണംകൊണ്ടും തടുത്തു; സത്യഭാമയും അല്പം പോലും ഭയപ്പെടാതെ വില്ലുകുലച്ച് ഒപ്പംനിന്നു.
+
+<firm> കഠിനമായ ദ്വന്ദ്വത്തിനുശേഷം കൃഷ്ണൻ മുരനെയും തുടർന്നെത്തിയ അവന്റെ വീരരായ മക്കളെയും പരാജയപ്പെടുത്തി. അതുവരെ അജയ്യമെന്നു കരുതിയ കാവൽമതിലുകൾ തകർന്നുവീണ് അകത്തേക്കുള്ള ഇരുണ്ട കവാടം തുറന്നതോടെ, ഇനി അവർ നേരിടാൻ പോകുന്നത് സാക്ഷാൽ നരകാസുരനെയായിരുന്നു.
+
+### S03E06-C — നരകന്റെ അന്ത്യവും ഭൂദേവിയുടെ അപേക്ഷയും
+
+<tense> തന്റെ ഏറ്റവും വിശ്വസ്തനായ മുരന്റെ പതനവാർത്ത കേട്ട് കോപത്തോടെ ഇറങ്ങിവന്ന നരകാസുരൻ ഭീമൻ ഗജവീരന്മാരുടെ പുറത്തേറി, ഉഗ്രമായ ശൂലങ്ങളും വാളുകളും മിന്നൽവേഗത്തിലുള്ള അസ്ത്രങ്ങളുമായി യുദ്ധക്കളത്തിലിറങ്ങി. പുകയും പൊടിയും നിറഞ്ഞ ആകാശത്തിനു കീഴിൽ ഭൂമി വിറയ്ക്കുന്ന പോരാട്ടം നടന്നു. കൃഷ്ണനോടൊപ്പം സത്യഭാമയും അല്പം പോലും പതറാതെ നിശ്ചയദാർഢ്യത്തോടെ വില്ലെടുത്തു പൊരുതി.
+
+<solemn> ഈ യുദ്ധത്തിന്റെ അന്ത്യത്തെ പല പ്രാദേശികപാരമ്പര്യങ്ങളിലും സത്യഭാമയുടെ അന്തിമബാണത്തോട് ചേർത്തു പാടാറുണ്ടെങ്കിലും, ഭാഗവതത്തിന്റെ പത്താം സ്കന്ധം വിവരിക്കുന്ന പ്രധാനകഥയിൽ കൃഷ്ണന്റെ സുദർശനചക്രമാണ് നരകാസുരന്റെ അഹങ്കാരവാഴ്ചയ്ക്ക് അന്ത്യംകുറിക്കുന്നത്. <firm> ജ്വലിക്കുന്ന പ്രകാശത്തിൽ ഒരൊറ്റ നിമിഷംകൊണ്ട് നരകന്റെ രാജക്കൊടിമരം നിലംപതിച്ചു; നീണ്ട കാലത്തെ ഭീതിജനകമായ ഭരണം നിശ്ശബ്ദമായി അവസാനിച്ചു.
+
+<softly> യുദ്ധക്കളത്തിന്റെ പൊടി അടങ്ങുന്നതിനുമുമ്പ്, ദുഃഖവും വിനയവും നിറഞ്ഞ കണ്ണുകളോടെ ഭൂദേവി — നരകന്റെ അമ്മയായ ഭൂമിദേവി — കൃഷ്ണന്റെ മുന്നിൽ വന്നുനിന്നു. കവർന്നെടുത്ത അദിതിയുടെ കുണ്ഡലങ്ങളും വരുണന്റെ കുടയും ആദരവോടെ തിരികെ ഏൽപ്പിച്ചശേഷം, പേടിച്ചുവിറച്ചുനിൽക്കുന്ന തന്റെ പേരക്കുട്ടിയായ ഭഗദത്തനെ അവൾ മുന്നോട്ടുനീക്കി. <warm> ഭഗവാനേ, അച്ഛന്റെ തെറ്റിന് ഈ നിഷ്കളങ്കനായ കുട്ടി ശിക്ഷിക്കപ്പെടരുത്; ഇവനെ അങ്ങയുടെ കാരുണ്യത്തിൽ സംരക്ഷിച്ചാലും. ആ അഭ്യർത്ഥന കേട്ട കൃഷ്ണൻ കനിവോടെ ഭഗദത്തന്റെ തലയിൽ കൈവച്ച്, ഭയരഹിതമായ ജീവിതവും രാജ്യഭരണവും അനുഗ്രഹിച്ചു നൽകി. ശത്രുവിന്റെ പതനത്തിനു ശേഷവും ഭാവിയിലുള്ള ഒരു കുട്ടിയുടെ സുരക്ഷയാണ് അവിടെ കാക്കപ്പെട്ടത്.
+
+### S03E06-D — മോചിതരായ സ്ത്രീകളും പാരിജാതത്തിന്റെ തുടക്കവും
+
+<warm> കൽക്കോട്ടയിലെ ഭാരമേറിയ ഇരുമ്പുകവാടങ്ങൾ പ്രഭാതവെയിലിലേക്കു തുറന്നപ്പോൾ, ആ നീണ്ട ഇരുട്ടിൽനിന്ന് പുറത്തേക്കുവന്നത് പതിനാറായിരത്തി ഒരുനൂറ് സ്ത്രീകളായിരുന്നു. വർഷങ്ങളോളം തടവറയിൽ കഴിഞ്ഞിരുന്നെങ്കിലും അവരുടെ ആത്മാഭിമാനത്തിനും മാന്യതയ്ക്കും ഒരു മങ്ങലും ഏറ്റിട്ടില്ലായിരുന്നു. എന്നാൽ അന്യന്റെ തടവിൽ കഴിഞ്ഞിരുന്ന തങ്ങളെ സമൂഹം സ്വീകരിക്കാതെ ഒറ്റപ്പെടുത്തുമോ എന്ന ആശങ്ക അവരുടെ കണ്ണുകളിൽ നിഴലിച്ചു. <solemn> യുദ്ധത്തിൽ നേടിയ സ്വത്തുക്കളായല്ല, അന്തസ്സുള്ള വ്യക്തികളായും രാജകുടുംബാംഗങ്ങളായുമാണ് കൃഷ്ണൻ അവരെ ആദരവോടെ സ്വീകരിച്ചു വിവാഹം ചെയ്തത്; ദ്വാരകയിൽ അവർക്കെല്ലാം സുരക്ഷിതവും മാന്യവുമായ ഭവനങ്ങളും സ്വതന്ത്രമായ ജീവിതവും ഒരുക്കിക്കൊടുത്തു.
+
+<storytelling> എന്നാൽ ഈ വലിയ വിജയം എല്ലാ ബന്ധങ്ങളിലും ഉടനെ സമാധാനം ഉറപ്പാക്കിയില്ല. അദിതിയുടെ ദിവ്യകുണ്ഡലങ്ങൾ നേരിട്ടു തിരികെ നൽകാൻ കൃഷ്ണനും സത്യഭാമയും ഗരുഡനിൽ സ്വർഗലോകത്തെത്തി. അവിടെ ദേവമാതാവിന്റെ അനുഗ്രഹം വാങ്ങി മടങ്ങുമ്പോൾ, ഇന്ദ്രന്റെ നന്ദനോദ്യാനത്തിൽ വിരിഞ്ഞുനിന്ന പാരിജാതമരത്തിന്റെ അദ്ഭുതസുഗന്ധം സത്യഭാമയുടെ മനസ്സിൽ കടുത്ത ആഗ്രഹം ഉണർത്തി. <curious> അങ്ങനെ ആ സുന്ദരവൃക്ഷത്തെ ചുറ്റിപ്പറ്റി ദേവേന്ദ്രനുമായി ഉടലെടുത്ത പുതിയ പിണക്കവും തർക്കവും കാണിക്കുന്നത്, ഒരൊറ്റ ജയം ജീവിതത്തിലെ എല്ലാ സംഘർഷങ്ങളെയും അവസാനിപ്പിക്കില്ലെന്നാണ്.
+
+<reflective> ദ്വാരകയിലെ ഈ തിരക്കുകൾക്കും സമുദ്രത്തിരമാലകൾക്കും അപ്പുറം, പാണ്ഡവരുമായുള്ള ഗാഢമായ ബന്ധത്തിലൂടെ ഇനി നാം പോകുന്നത് ഇന്ദ്രപ്രസ്ഥത്തിലെ ഉജ്ജ്വലമായൊരു രാജസഭയിലേക്കാണ് — പഴയൊരു പകയുമായി കൃഷ്ണനെ പരസ്യമായി വെല്ലുവിളിക്കാൻ എഴുന്നേൽക്കുന്ന ശിശുപാലന്റെ സഭയിലേക്ക്!
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- കൃഷ്ണൻ — Krishna; test the name in the actual sentence, not in isolation.
-- സത്യഭാമ — Satyabhama; test the name in the actual sentence, not in isolation.
-- ഗരുഡൻ — Garuda; test the name in the actual sentence, not in isolation.
-- മുരൻ — Mura; test the name in the actual sentence, not in isolation.
-- നരകാസുരൻ — Narakasura; test the name in the actual sentence, not in isolation.
-- ഭൂദേവി — Bhudevi; test the name in the actual sentence, not in isolation.
-- തടവിലായ രാജകുമാരിമാർ — The imprisoned princesses (collective character group); test the name in the actual sentence, not in isolation.
+- കൃഷ്ണൻ — Krishna; audition inside the sentence.
+- സത്യഭാമ — Satyabhama; audition inside the sentence.
+- ഗരുഡൻ — Garuda; audition inside the sentence.
+- മുരൻ — Mura; audition inside the sentence.
+- നരകാസുരൻ — Narakasura; audition inside the sentence.
+- ഭൂദേവി — Bhudevi; audition inside the sentence.
+- തടവിലായ രാജകുമാരിമാർ — The imprisoned princesses (collective character group); audition inside the sentence.
+- Bhagadatta (ഭഗദത്തൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Satrajit (സത്രാജിത്ത്) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Jambavati (ജാംബവതി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Kalayavana (കാലയവനൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S03E06-SH01 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S03E06-SH02 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E06-SH03 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E06-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E06-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E06-SH06 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S03E06-A | ദ്വാരകയുടെ ഉയർച്ചയും സത്യഭാമയുടെ വരവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 59–80s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E06-B | ഗരുഡയാത്രയും മുരന്റെ പ്രതിരോധവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 55–75s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E06-C | നരകന്റെ അന്ത്യവും ഭൂദേവിയുടെ അപേക്ഷയും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 56–76s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E06-D | മോചിതരായ സ്ത്രീകളും പാരിജാതത്തിന്റെ തുടക്കവും | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 54–74s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 84 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **518** (up from 84 in v0.1). Provisional speech range: **224–305s** (3.7–5.1 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

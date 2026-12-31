@@ -1,23 +1,29 @@
-# S06E03 — Malayalam publishing and cover draft
+# S06E03 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 കുബേരന്റെ വിരുന്ന് മതിയാകാതെ വന്നപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-ഗണേശനും കുബേരനും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E03-A**: ഗണേശനും കുബേരനും — ഭാഗം A: അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന്
+- **S06E03-B**: ഗണേശനും കുബേരനും — ഭാഗം B: തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും
+- **S06E03-C**: ഗണേശനും കുബേരനും — ഭാഗം C: ഒരു പിടി അവില് പകർന്ന തൃപ്തി
 
 ## Copyable description
 
 ```text
-കുബേരന്റെ വലിയ വിരുന്ന് ഗണേശന് മതിയായില്ലെന്നാണ് ഒരു ജനപ്രിയ കഥ. സമ്പത്ത് കാണിക്കാനൊരുക്കിയ മേശ, വിനയം പഠിപ്പിച്ച ഇടമായി മാറി.
+കുബേരന്റെ വിരുന്ന് മതിയാകാതെ വന്നപ്പോൾ — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഗണേശൻ തൃപ്തനായി എന്നാണ് കഥയുടെ അവസാനം. വിരുന്ന് രക്ഷപ്പെട്ടതിനെക്കാൾ, അതിഥിയെ ആദരിക്കുന്നതിന്റെ അർത്ഥം കുബേരന് മാറിയതാണ് പ്രധാനം.
+മേഘപാളികൾക്കിടയിൽ പകൽവെളിച്ചത്തെ വെല്ലുവിളിക്കുംവിധം മിന്നിത്തിളങ്ങുന്ന സ്വർണ്ണനഗരമായിരുന്നു അളകാപുരി. രത്നങ്ങൾ പതിച്ച ഉയർന്ന തൂണുകളും സുഗന്ധപ്പുക ഉയരുന്ന മണിമണ്ഡപങ്ങളും നീണ്ടുകിടക്കുന്ന പട്ടുമേലാപ്പുകളും നിറഞ്ഞ ആ കൊട്ടാരത്തിൽ, സമ്പത്തിന്റെ അധിപനും ശിവന്റെ പഴയ സുഹൃത്തുമായ കുബേരൻ നിറഞ്ഞ അഭിമാനത്തോടെ ഉലാത്തി. തൂണുകളിൽ തട്ടിപ്രതിഫലിക്കുന്ന സ്വർണ്ണപ്രഭ കണ്ടപ്പോൾ അയാൾക്ക് തന്റെ ഐശ്വര്യം ലോകത്തെ മുഴുവൻ അറിയിക്കണമെന്ന് തോന്നി. തലമുറകളായി കൈമാറുന്ന ജനപ്രിയഭക്തിപാരമ്പര്യത്തിൽ, കുബേരന്റെ ഹൃദയത്തിൽ ഒരിക്കലൊരു മോഹമുദിച്ചു: മൂന്നു ലോകങ്ങളും കണ്ട് അമ്പരക്കുന്നത്ര വലിയൊരു വിരുന്ന് ഒരുക്കി തന്റെ അളവറ്റ സമ്പത്തും പ്രൗഢിയും കൈലാസവാസികൾക്കു മുന്നിൽ പ്രദർശിപ്പിക്കണം!
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+മിന്നുന്ന പട്ടാടകളും രത്നകിരീടവും വിലയേറിയ ആഭരണങ്ങളും അണിഞ്ഞ് കുബേരൻ വലിയ ആഹ്ലാദത്തോടെ കൈലാസത്തിലേക്ക് ചെന്നു; ആദരപൂർവ്വം ശിവനെയും പാർവതിയെയും തന്റെ കൊട്ടാരത്തിലേക്ക് വിരുന്നിനു ക്ഷണിച്ചു. സുഹൃത്തിന്റെ സ്നേഹനിറഞ്ഞ വാക്കുകൾക്കിടയിൽ ഒളിഞ്ഞിരുന്ന നേരിയ അഹങ്കാരം ശിവന്റെ കരുണാർദ്രമായ കണ്ണുകൾ ഉടനെ തിരിച്ചറിഞ്ഞു. മൃദുവായ പുഞ്ചിരിയോടെ ശിവൻ മറുപടി പറഞ്ഞു: ഞങ്ങൾക്ക് ഇപ്പോൾ വരാൻ സാധിക്കില്ല പ്രിയസുഹൃത്തേ, പക്ഷേ ഞങ്ങളുടെ മകൻ ഗണപതിയെ അയയ്ക്കാം; അവനെ നന്നായി ഊട്ടി തൃപ്തിപ്പെടുത്തിയാൽ ഞങ്ങളും പൂർണമായി തൃപ്തരായി! പാർവതിയും ശാന്തമായ പുഞ്ചിരിയോടെ ആ നിർദേശത്തെ പിന്താങ്ങി.
+
+കുബേരൻ മനസ്സിൽ സന്തോഷത്തോടെ പൊട്ടിച്ചിരിച്ചു — അനന്തമായ സ്വർണ്ണക്കലവറകളും മികച്ച പാചകക്കാരുമുള്ള ഈ കൊട്ടാരത്തിന് ഒരു ചെറിയ ബാലന്റെ വിശപ്പു മാറ്റാൻ എത്ര നേരം വേണ്ടിവരും! നിറഞ്ഞ ആത്മവിശ്വാസത്തോടും വാദ്യഘോഷങ്ങളുടെയും പൊൻവിളക്കുകളുടെയും സുഗന്ധദ്രവ്യങ്ങളുടെയും അകമ്പടിയോടും കൂടി കുബേരൻ ഗണപതിയെ അളകാപുരിയിലെ വിരുന്നുശാലയിലേക്ക് ആനയിച്ചിരുത്തി; അവിടെ കാത്തിരിക്കുന്നത് തന്റെ ജീവിതത്തിലെ ഏറ്റവും വലിയ പാഠമാണെന്ന് അന്നേരം ആ ധനാധിപൻ അറിഞ്ഞിരുന്നില്ല.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ഗണേശനും കുബേരനും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഗണേശനും കുബേരനും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വിരുന്നിനപ്പുറം വിനയം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kubera stands worried beside an emptied serving platter while Ganesha remains composed; a modest offering in foreground. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E03 (ഗണേശനും കുബേരനും). Kubera stands worried beside an emptied serving platter while Ganesha remains composed; a modest offering in foreground. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/PUBLISHING.md).

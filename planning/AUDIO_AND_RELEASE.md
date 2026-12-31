@@ -1,8 +1,16 @@
+**Required production order (from episode 2 onward):** Send the complete Malayalam `<expression>`-tagged script in chat first. Use the user’s Google AI Studio recording before generating video or supporting visuals; measure the recording and time the edit around it. No music-only first pass by default. This also applies to trailers. See AGENTS.md and planning/AUDIO_EXPRESSION_STANDARD.md.
+
+**Audio before video — current user instruction:** Send the full Malayalam `<expression>`-tagged script in chat first. Use the supplied AI Studio recording to establish timing before generating the video and supporting visuals. Do not default to a music-only video first. See [project instructions](../AGENTS.md) and [audio standard](AUDIO_EXPRESSION_STANDARD.md).
+
+**Audio script preference:** Use inline English `<expression>` tags (for example `<chuckle>`, `<softly>`, `<pause>`) within Malayalam narration. See [the project standard](AUDIO_EXPRESSION_STANDARD.md). `AUDIO.md` section 2 and `AUDIO_TAGGED.txt` are the primary expressive copies; keep clean narration as a companion.
+
 # Active audio-writing update
 
-All 80 episodes now have complete Malayalam AUDIO.md expression sheets and AUDIO_CLEAN.md narration blocks. [Open the all-season audio index](AUDIO_INDEX.md). These are texts to use in the user's AI Studio workflow; no voice/model has been selected, no sound has been generated, and no duration has been measured.
+**Seasons 2–8 are upgraded to v0.3 deep storytelling multipart editions (68 episodes, 236 named parts, 38,736 Malayalam words, no short-runtime cap).** Season 1 remains untouched v0.1 (12 episodes). [Open the all-season audio index](AUDIO_INDEX.md). Every S02–S08 episode provides full tagged/clean copy sheets plus standalone per-part `parts/part-x.md` and `parts/PART_X_TAGGED.txt` files for Google AI Studio. Previous drafts remain preserved under `archive/pre-detail-rewrite/` (v0.1) and `archive/pre-v03-deep-rewrite/` (v0.2).
 
-The earlier character-first timetable below is historical: writing now proceeds in parallel by the user's explicit instruction. Next steps are source/Malayalam review, a voice audition, measured pilot, required image-state review and media production. The three/week release cadence is still only a proposal. Eight seasons total 80 episodes; no launch calendar is booked.
+No voice/model has been newly recorded for S02–S08, and all durations remain provisional until measured from the actual AI Studio recordings. For release cadence, the earlier 3/week proposal now applies to parts (roughly 79 weeks for S02–S08's 236 parts unless cadence increases or parts are combined); no dates are booked.
+
+The earlier character-first timetable below is historical where superseded: writing proceeds in parallel by the user's explicit instruction. Next steps are source/Malayalam review, recording supplied parts, required image-state review and media production.
 
 ---
 

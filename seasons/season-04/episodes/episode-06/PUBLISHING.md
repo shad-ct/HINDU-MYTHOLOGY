@@ -1,23 +1,29 @@
-# S04E06 — Malayalam publishing and cover draft
+# S04E06 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ശബരി കാത്തിരുന്ന അതിഥികൾ എത്തിയപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-ശബരിയുടെ കാത്തിരിപ്പ്: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E06-A**: ശബരിയുടെ കാത്തിരിപ്പ് — ഭാഗം A: കബന്ധന്റെ മോചനവും മതംഗാശ്രമത്തിലേക്കുള്ള വഴിയും
+- **S04E06-B**: ശബരിയുടെ കാത്തിരിപ്പ് — ഭാഗം B: ശബരിയുടെ ശാന്തമായ ആതിഥ്യം
+- **S04E06-C**: ശബരിയുടെ കാത്തിരിപ്പ് — ഭാഗം C: പമ്പാതീരത്തെ വേദനയും ഹനുമാന്റെ വരവും
 
 ## Copyable description
 
 ```text
-വർഷങ്ങളുടെ കാത്തിരിപ്പിനുശേഷം ശബരിയുടെ ആശ്രമത്തിലേക്ക് രാമൻ എത്തി. വലിയ കൊട്ടാരമില്ല. പക്ഷേ കരുതലോടെ ഒരുക്കിയ ഒരു സ്വീകരണമുണ്ടായിരുന്നു.
+ശബരി കാത്തിരുന്ന അതിഥികൾ എത്തിയപ്പോൾ — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ശബരിയുടെ സ്നേഹവും തപസ്സും ആദരിക്കപ്പെട്ടു. അതിഥിയെ സ്വീകരിക്കുന്ന കരുതലാണ് ഈ കൂടിക്കാഴ്ചയുടെ സൗന്ദര്യം. സീതയുടെ തിരച്ചിൽ അവിടെ അവസാനിച്ചില്ല; മുന്നോട്ടുള്ള വഴികൾ തുറന്നു.
+ജടായുവിന്റെ ചിതയിലെ കനൽ അണഞ്ഞിരുന്നില്ല, പക്ഷേ രാമനും ലക്ഷ്മണനും കാത്തിരിക്കാൻ കഴിഞ്ഞില്ല. തെക്കൻ ദിശയിലൂടെ കൊടുംവനത്തിന്റെ അകത്തളങ്ങളിലേക്കവർ നടന്നു. ശൂന്യമായ പർണശാലയിൽ കടമ്പമരങ്ങളോടും പേടിച്ചോടിയ മാനുകളോടും ഗോദാവരീനദിയോടും സീതയെക്കുറിച്ച് ചോദിച്ച് അലഞ്ഞ രാമന്റെ വേദന, ഈ വനയാത്രയിലും വിട്ടുപോയിരുന്നില്ല. മരങ്ങൾ കാറ്റിൽ തലയാട്ടിയതല്ലാതെ ആരും അവന് ഉത്തരം നൽകിയില്ല.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+യാത്രയ്ക്കിടെ ഇരുണ്ട കാട്ടിൽ വഴിമുടക്കിയ അയോമുഖി എന്ന രാക്ഷസിയെ ലക്ഷ്മണൻ തുരത്തിയോടിച്ചു. തുടർന്നാണ് ക്രൗഞ്ചവനം കടന്ന് മുന്നോട്ടു നീങ്ങുമ്പോൾ, ആ കൊടുംകാടിനെ നടുക്കിയ ഭീമാകാരരൂപം — കബന്ധൻ — മുന്നിൽ പ്രത്യക്ഷപ്പെട്ടത്. തലയില്ലാത്ത നെഞ്ചിൽ വലിയ വായും മുട്ടോളം എത്തുന്ന നീണ്ട കൈകളുമായി, അവൻ ഗർജിച്ചുകൊണ്ട് രാമനെയും ലക്ഷ്മണനെയും ഒരുമിച്ച് വരിഞ്ഞുകെട്ടി. മരണത്തിന്റെ വക്കിൽനിന്ന് ഇരുവരും ചേർന്ന് വാളൂരി ആ നീണ്ട കൈകൾ ഛേദിച്ചപ്പോൾ, അവന്റെയുള്ളിലെ ആത്മാവ് പെട്ടെന്ന് ശാന്തമായി. പണ്ടത്തെ ശാപത്താൽ വിരൂപനായൊരു ഗന്ധർവനായിരുന്നു താനെന്നും രാമന്റെ കൈകളാൽ മോചനം ലഭിച്ചെന്നും അവൻ നന്ദിയോടെ പറഞ്ഞു.
+
+ആചാരപ്രകാരം രാമൻ കബന്ധന്റെ ശരീരം ചിതയിൽ ദഹിപ്പിച്ചപ്പോൾ, അഗ്നിജ്വാലയിൽനിന്ന് തിളങ്ങുന്നൊരു ഗന്ധർവരൂപമുയർന്നു. പോകുന്നതിനു മുമ്പ് കബന്ധൻ, സീതയെ കണ്ടെത്താനുള്ള ഏക വഴി തെളിച്ചുതന്നു — പമ്പാതടാകത്തിന് അപ്പുറമുള്ള ഋഷ്യമൂകപർവതത്തിൽ ഒളിച്ചിരിക്കുന്ന വാനരരാജാവായ സുഗ്രീവനുമായി സഖ്യമുണ്ടാക്കുക. അവിടേക്കുള്ള വഴിയിൽ മതംഗമഹർഷിയുടെ പഴയ ആശ്രമമുണ്ട്; അവിടെ ശബരി എന്ന തപസ്വിനി നിങ്ങൾക്കായി കാത്തിരിക്കുന്നുണ്ടെന്നും അവൻ അറിയിച്ചു. അങ്ങനെ ശബരി വഴിയിൽ യാദൃച്ഛികമായി കണ്ടുമുട്ടുന്നൊരു അപരിചിതയല്ല — ജ്ഞാനിയായ ഗുരുവിന്റെ വാക്കുകളിൽ വിശ്വസിച്ച് വർഷങ്ങളോളം നിശ്ചയദാർഢ്യത്തോടെ ജീവിച്ചൊരു മതംഗശിഷ്യയായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ശബരിയുടെ കാത്തിരിപ്പ് എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ശബരിയുടെ കാത്തിരിപ്പ് എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **കാത്തിരിപ്പിന്റെ സ്വീകരണം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Shabari offers fruit with steady hands to seated Rama and Lakshmana beneath the hermitage trees; no bitten berries. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E06 (ശബരിയുടെ കാത്തിരിപ്പ്). Shabari offers fruit with steady hands to seated Rama and Lakshmana beneath the hermitage trees; no bitten berries. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-06/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-06/PUBLISHING.md).

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "S01E04-SH01",
+    "output": "assets/shot-01.png",
+    "source_artifact": "shot_01_1798699582512.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/karna/previews/review-sheet-v1.png",
+      "characters/ghatotkacha/previews/review-sheet-v1.png"
+    ],
+    "notes": "Post-donation Karna (no kavacha, bare ears, single glowing Vasavi Shakti spear), giant Ghatotkacha silhouette in distant torch haze, dark bottom 25% caption space."
+  },
+  {
+    "id": "S01E04-SH02",
+    "output": "assets/shot-02.png",
+    "source_artifact": "shot_02_1798699584569.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/ghatotkacha/previews/review-sheet-v1.png",
+      "characters/bhima/previews/review-sheet-v1.png"
+    ],
+    "notes": "Selected v1 over v2 because v2 merged both characters' maces into one shaft. v1 preserves separate maces, accurate giant scale, Bhima looking up from left flank, torchlit night soldiers."
+  },
+  {
+    "id": "S01E04-SH03",
+    "output": "assets/shot-03.png",
+    "source_artifact": "shot_03_1798699607576.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/duryodhana/previews/review-sheet-v1.png",
+      "characters/karna/previews/review-sheet-v1.png"
+    ],
+    "notes": "Duryodhana in dark bronze royal armor gesturing toward Kaurava torch lines beside unarmored, bare-eared Karna conflicted over the single Shakti spear; blurred Kaurava warriors behind them match spoken കൗരവവീരന്മാർ."
+  },
+  {
+    "id": "S01E04-SH04a",
+    "output": "assets/shot-04a.png",
+    "source_artifact": "shot_04a_v2_1798699618034.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/karna/previews/review-sheet-v1.png"
+    ],
+    "notes": "Bare-chested, bare-eared Karna hurling the single Vasavi Shakti spear diagonally upward-right with luminous trail."
+  },
+  {
+    "id": "S01E04-SH04b",
+    "output": "assets/shot-04b.png",
+    "source_artifact": "shot_04b_v2_1798699671030.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/ghatotkacha/previews/review-sheet-v1.png"
+    ],
+    "notes": "Low-angle reaction of Ghatotkacha facing the incoming streak from upper-left before impact; non-graphic, zero gore."
+  },
+  {
+    "id": "S01E04-SH05a",
+    "output": "assets/shot-05a.png",
+    "source_artifact": "shot_05a_v2_1798699654828.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/bhima/previews/review-sheet-v1.png",
+      "characters/ghatotkacha/previews/review-sheet-v1.png"
+    ],
+    "notes": "Bhima grieving with lowered mace; giant Ghatotkacha silhouette sinking softly beyond misty ridge in distance (no gore or crushed bodies)."
+  },
+  {
+    "id": "S01E04-SH05b",
+    "output": "assets/shot-05b.png",
+    "source_artifact": "shot_05b_v2_1798699692837.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "notes": "Battlefield charioteer Krishna (no flute, no peacock feather, solemn closed lips — no mockery) holding chariot reins below the fading dying trail of the spent Shakti."
+  },
+  {
+    "id": "S01E04-SH06",
+    "output": "assets/shot-06.png",
+    "source_artifact": "shot_06_1798699580691.jpg",
+    "native_size": "756x1344",
+    "references": [
+      "characters/bhima/previews/review-sheet-v1.png"
+    ],
+    "notes": "Bhima alone in torch haze beside an unoccupied master teacher's bow on the earth with a fading pale-gold ember ribbon above the caption-safe lower third."
+  }
+]

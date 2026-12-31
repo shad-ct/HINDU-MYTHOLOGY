@@ -1,23 +1,29 @@
-# S02E07 — Malayalam publishing and cover draft
+# S02E07 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 അന്ധകന്റെ കഥ നാശത്തിൽ അവസാനിച്ചില്ല
 
-## Alternate title
+## Suggested multipart release titles
 
-അന്ധകാസുരൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E07-A**: അന്ധകാസുരൻ — ഭാഗം A: ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും
+- **S02E07-B**: അന്ധകാസുരൻ — ഭാഗം B: അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും
+- **S02E07-C**: അന്ധകാസുരൻ — ഭാഗം C: തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും
 
 ## Copyable description
 
 ```text
-ശിവനെ നേരിട്ട അസുരന്റെ കഥ എല്ലായ്പ്പോഴും മരണത്തിൽ അവസാനിക്കണമെന്നില്ല. ശിവപുരാണത്തിലെ അന്ധകന്റെ കഥയിൽ പശ്ചാത്താപത്തിനും ഒരു സ്ഥാനമുണ്ട്.
+അന്ധകന്റെ കഥ നാശത്തിൽ അവസാനിച്ചില്ല — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവൻ ശിവനെ സ്തുതിച്ച് അഭയം തേടി. പശ്ചാത്താപം സ്വീകരിച്ച ശിവൻ അവന് ഗണങ്ങളിൽ സ്ഥാനം നൽകി. മാറ്റത്തിന് അവസരം ലഭിച്ചു; ചെയ്ത തെറ്റ് അതുകൊണ്ട് ശരിയായില്ല.
+അന്ധകനെക്കുറിച്ച് പുരാണങ്ങളിൽ പല വിവരണങ്ങളുണ്ടെങ്കിലും, ശിവപുരാണത്തിലെ ഈ കഥാശാഖ തുടങ്ങുന്നത് കൈലാസത്തിലെ ഒരു പ്രശാന്തമായ സായാഹ്നത്തിലാണ്. മഞ്ഞിൽ സൂര്യകിരണങ്ങൾ സ്വർണം വിരിക്കുന്ന ആ സമയത്ത്, ധ്യാനത്തിൽ ഇരുന്ന ശിവന്റെ പിന്നിലൂടെ മെല്ലെ നടന്നുവന്ന പാർവതി, സ്നേഹവും കുസൃതിയും കലർത്തി തന്റെ മൃദുവായ കൈപ്പത്തികൾകൊണ്ട് അദ്ദേഹത്തിന്റെ കണ്ണുകൾ പൊത്തിപ്പിടിച്ചു. ഒരൊറ്റ നിമിഷം കൊണ്ട് സൂര്യനും ചന്ദ്രനും നക്ഷത്രങ്ങളും അണഞ്ഞുപോയി; പ്രപഞ്ചമാകെ ശ്വാസം മുട്ടിക്കുന്ന കടുത്ത ഇരുട്ടിൽ മുങ്ങിപ്പോയി. ആ അഗാധമായ അന്ധകാരത്തിൽനിന്ന് ഒരു വിചിത്രമായ ശിശു ഉടലെടുത്തു — അന്ധകൻ!
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+അക്കാലത്ത് സന്താനമില്ലാതെ ആഴത്തിൽ ദുഃഖിച്ചിരുന്ന അസുരരാജാവായ ഹിരണ്യാക്ഷൻ, കഠിനമായ തപസ്സുചെയ്ത് ശിവനോട് ഒരു മകനെ അപേക്ഷിച്ചപ്പോൾ, ഭഗവാൻ ഈ അന്ധനായ കുഞ്ഞിനെ അദ്ദേഹത്തിന്റെ കരങ്ങളിലേക്ക് നൽകി. രാജകൊട്ടാരത്തിലെ തണുത്ത കൽത്തൂണുകൾക്കിടയിൽ വളർന്ന അന്ധകന് വലിയ ബുദ്ധിശക്തിയും മനസ്സിൽ തീക്ഷ്ണമായ അഭിമാനവും ഉണ്ടായിരുന്നു; പക്ഷേ കൊട്ടാരത്തിലെ മറ്റു കുട്ടികളുടെയും മുതിർന്നവരുടെയും പരിഹാസവും അവഗണനയും അവന്റെ മനസ്സിനെ പലപ്പോഴും ആഴത്തിൽ മുറിവേൽപ്പിച്ചു.
+
+ഇവിടെ വളരെ വ്യക്തമായി മനസ്സിലാക്കേണ്ട ഒരു സത്യമുണ്ട്: ജന്മത്തിലെ അന്ധതയായിരുന്നില്ല അവന്റെ പിൽക്കാലതെറ്റുകൾക്ക് കാരണം. തന്നെ ചെറുതായി കാണുന്ന ലോകത്തിനു മുന്നിൽ അമിതമായ ശക്തിയും അംഗീകാരവും പിടിച്ചെടുക്കണമെന്ന അടങ്ങാത്ത വാശിയായിരുന്നു ഉള്ളിൽ വളർന്നത്. ഒടുവിൽ കൊട്ടാരം വിട്ട് ഘോരവനത്തിൽ പോയി കഠിനമായ തപസ്സിലൂടെ അവൻ ബ്രഹ്മാവിൽനിന്ന് കാഴ്ചശക്തിയും തോൽപ്പിക്കാനാവാത്ത വലിയ വരവും നേടിയെടുത്തു; ആ ശക്തി അവനെ അഹങ്കാരിയായ ഒരു അസുരരാജാവാക്കി ഉയർത്തി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-അന്ധകാസുരൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+അന്ധകാസുരൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **യുദ്ധത്തിന് ശേഷമുള്ള മാറ്റം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Andhaka lowers his weapon before Shiva; Parvati upright at the side, not captive; dust and trident silhouette frame a path to repentance. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E07 (അന്ധകാസുരൻ). Andhaka lowers his weapon before Shiva; Parvati upright at the side, not captive; dust and trident silhouette frame a path to repentance. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-07/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-07/PUBLISHING.md).

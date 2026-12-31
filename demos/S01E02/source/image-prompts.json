@@ -1,0 +1,39 @@
+{
+  "method": "Built-in image_gen",
+  "reference_images": [
+    "characters/karna/previews/review-sheet-v1.png",
+    "characters/indra/previews/review-sheet-v1.png"
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "path": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-d2f7a585-50ac-4e92-ade0-fe37d7f58dbc.png",
+      "prompt": "Use case: historical-scene. Asset type: single full-bleed vertical 9:16 cinematic still for Malayalam mythological short S01E02 shot 01. Reference image 1 is Karna identity/costume anchor, image 2 Indra identity only. Use their faces consistently, do not reproduce reference sheet layout. Opening, AFTER the donation: waist-up Karna with NO chest armour and NO earrings, wearing a plain ochre chest cloth and oxblood lower drape, looks resolutely toward camera. At the bottom of the middle third he supports a folded cloth on which rest the removed gold chest armour and exactly two earrings. No wounds, no blood. A quiet cost of generosity. Ancient Indian riverside morning, textured stone, quiet teal river, pale gold haze, realistic cinematic South Asian faces, natural skin, weathered cloth and restrained bronze gold. Photographic film still, human-scale emotional scene. All important action and faces in upper 70 percent, quiet dark lower quarter for later captions. No lettering, no border, no collage, no logos, no modern items, no extra named people, no graphic injury."
+    },
+    {
+      "id": "02",
+      "path": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-6ce266f4-1ddd-4f4f-a8a9-9846f3caf6bc.png",
+      "prompt": "Use case: historical-scene. Asset type: single full-bleed vertical 9:16 cinematic still for Malayalam mythological short S01E02 shot 02. Reference image 1 is Karna identity/costume anchor, image 2 Indra identity only. Use their faces consistently, do not reproduce reference sheet layout. Flashback BEFORE the donation: Karna alone in intact burnished gold sun-medallion chest armour and matching two earrings, standing at sunrise by the river in morning worship, bronze water vessel on a low stone platform, calm heroic three-quarter view, warm sunlight glancing across gold. No weapons needed. Ancient Indian riverside morning, textured stone, quiet teal river, pale gold haze, realistic cinematic South Asian faces, natural skin, weathered cloth and restrained bronze gold. Photographic film still, human-scale emotional scene. All important action and faces in upper 70 percent, quiet dark lower quarter for later captions. No lettering, no border, no collage, no logos, no modern items, no extra named people, no graphic injury."
+    },
+    {
+      "id": "03",
+      "path": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-9836fd87-501c-4cc3-9646-7bba707de179.png",
+      "prompt": "Use case: historical-scene. Asset type: single full-bleed vertical 9:16 cinematic still for Malayalam mythological short S01E02 shot 03. Reference image 1 is Karna identity/costume anchor, image 2 Indra identity only. Use their faces consistently, do not reproduce reference sheet layout. BEFORE donation: Karna left in intact gold armour and earrings faces Indra right disguised as an elderly Brahmin with same underlying face as second reference, aged grey beard, simple unadorned ivory cloth, NO crown, NO royal jewellery, NO weapon. Brahmin extends one open palm asking for armour, Karna listens seriously. Waist-up two-shot at riverside stone platform. Ancient Indian riverside morning, textured stone, quiet teal river, pale gold haze, realistic cinematic South Asian faces, natural skin, weathered cloth and restrained bronze gold. Photographic film still, human-scale emotional scene. All important action and faces in upper 70 percent, quiet dark lower quarter for later captions. No lettering, no border, no collage, no logos, no modern items, no extra named people, no graphic injury."
+    },
+    {
+      "id": "04",
+      "path": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-62971543-a5bf-4c37-b425-10c899d4a5ac.png",
+      "prompt": "Use case: historical-scene. Asset type: ONE full-bleed vertical 9:16 cinematic photographic still for Malayalam mythology video S01E02 shot 04. Reference 1 Karna face, reference 2 Indra face; preserve identities, not sheet layout. AFTER donation: Karna left, same face as reference 1, NO gold armour worn and NO earrings, wears modest plain ochre chest cloth with oxblood lower drape, places removed gold sun-medallion chest armour and exactly two earrings together on folded cloth on a low stone altar between himself and the Brahmin. Indra right disguised as elderly grey-bearded Brahmin, same underlying face as reference 2, ivory simple cloth, NO crown NO royal jewellery, accepts solemnly. Do not show the removal itself. Same ancient Indian riverside morning, weathered low stone platform, teal water, muted gold sunlight, textured real skin, natural human anatomy, restrained cinematic realism. Action and faces in upper 70 percent, quiet lower quarter for captions later. No lettering, borders, grid, collage, logos, modern items, extra named people, blood or wounds."
+    },
+    {
+      "id": "05",
+      "path": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-b7fcc25b-2272-4f9f-8530-ac53358b2700.png",
+      "prompt": "Use case: historical-scene. Asset type: ONE full-bleed vertical 9:16 cinematic photographic still for Malayalam mythology video S01E02 shot 05. Reference 1 Karna face, reference 2 Indra face; preserve identities, not sheet layout. The agreed divine weapon exchange: Indra right revealed as celestial king, same face and compact crown as reference 2, storm-blue and pale gold drapes, offers EXACTLY ONE luminous golden spear-like Shakti to Karna left. Karna has same face as reference 1 but NO chest armour and NO earrings, plain ochre chest cloth oxblood lower drape. Both figures have natural hands, weapon passes horizontally between them in upper middle of frame, spear point angled up safely. Removed armour and two earrings rest on stone platform. Understated divine gold illumination, no explosive magic. Same ancient Indian riverside morning, weathered low stone platform, teal water, muted gold sunlight, textured real skin, natural human anatomy, restrained cinematic realism. Action and faces in upper 70 percent, quiet lower quarter for captions later. No lettering, borders, grid, collage, logos, modern items, extra named people, blood or wounds."
+    },
+    {
+      "id": "06",
+      "path": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-f51e3e42-0586-43dc-bade-9b854070ff14.png",
+      "prompt": "Use case: historical-scene. Asset type: ONE full-bleed vertical 9:16 cinematic photographic still for Malayalam mythology video S01E02 shot 06. Reference 1 Karna face, reference 2 Indra face; preserve identities, not sheet layout. Closing intimate reflective portrait: Karna ALONE same face as reference 1, NO chest armour and NO earrings, modest plain ochre chest cloth oxblood lower drape. Holds EXACTLY ONE luminous golden spear-like Shakti diagonally beside him, studying it gravely, face in upper third, river mist behind, dawn light turning cool, sense of a single costly opportunity. NO bow, NO quiver, NO other weapon, NO armour anywhere on his body. Same ancient Indian riverside morning, weathered low stone platform, teal water, muted gold sunlight, textured real skin, natural human anatomy, restrained cinematic realism. Action and faces in upper 70 percent, quiet lower quarter for captions later. No lettering, borders, grid, collage, logos, modern items, extra named people, blood or wounds."
+    }
+  ]
+}

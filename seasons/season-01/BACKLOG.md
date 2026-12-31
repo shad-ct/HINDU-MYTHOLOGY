@@ -24,3 +24,7 @@ The user explicitly requested complete writing while images continue, then expan
 Resolve source questions in release order, perform Malayalam read-through, audition a voice, retime a pilot, inspect every used state, then build a release buffer. No elapsed writing hours or fixed production dates are claimed. Suggested release cadence is three/week only after readiness. Episode BACKLOG.md files list every dependent task and its rationale.
 
 Earlier logs, where present, remain in BACKLOG_PRE_WRITING.md as historical evidence rather than current status.
+
+## Character render delivery — 2026-12-31T01:52:31+05:30
+
+All 55 subjects in this season's planned source roster now have actual base review sheets in the shared character library. Individual approvals, required alternate states, episode-specific cast audit and scene production remain pending. Tools: built-in imagegen, local record/index helpers, image decoding and checksum validation. Shared characters reuse the same file rather than receiving a conflicting season-specific face.

@@ -1,18 +1,16 @@
-# S06E04 — six-scene shot board
+# S06E04 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 49s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~224s (3.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S06E04-SH01 | 0–9s | Close / 65mm equivalent | EXP-020, EXP-026, EXP-022 | Ganesha regains balance beside mouse, Chandra distant in moonlight; no comic tumble. |
-| S06E04-SH02 | 9–17s | Wide / 28mm equivalent | EXP-026, EXP-020 | Chandra’s proud posture contrasts with Ganesha’s steady gaze. |
-| S06E04-SH03 | 17–25s | Medium / 40mm equivalent | EXP-026, EXP-020 | Moonlight dims symbolically, Chandra lowers his head. |
-| S06E04-SH04 | 25–33s | Medium close / 50mm equivalent | EXP-026, EXP-020 | Chandra apologises with open hands; Ganesha listens calmly. |
-| S06E04-SH05 | 33–42s | Close reaction / 65mm equivalent | EXP-020, EXP-022 | Peaceful moonlit path, Ganesha and mouse safe; no ominous curse graphics. |
-| S06E04-SH06 | 42–49s | Closing wide / 35mm equivalent | EXP-020 | Moonlight falls on blank palm leaves and a stylus. |
+| S06E04-A | 0–70s (est.) | 134w | നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E04-B | 70–140s (est.) | 134w | ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E04-C | 140–224s (est.) | 160w | സ്യമന്തകമണിയുടെ നിഴൽ | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/SHOT_LIST.md).

@@ -1,62 +1,78 @@
-# S04E03 — AI Studio audio copy sheet
+# S04E03 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-നാളെ രാജാവാകേണ്ട രാമൻ, പിറ്റേന്ന് വനത്തിലേക്കു പോകേണ്ടിവന്നു. അയോധ്യയുടെ ആഘോഷം മാറ്റിമറിച്ചത് കൈകേയി ചോദിച്ച രണ്ട് വരങ്ങളായിരുന്നു.
+### S04E03-A — ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദശരഥൻ മുമ്പ് നൽകിയ വാഗ്ദാനം കൈകേയി ഓർമ്മിപ്പിച്ചു. മന്ഥരയുടെ പ്രേരണയും അവളുടെ തീരുമാനത്തെ സ്വാധീനിച്ചു. ഇപ്പോഴാണ് ആ വരങ്ങൾ വേണമെന്ന് കൈകേയി ആവശ്യപ്പെട്ടു.
+<storytelling> വർഷങ്ങൾ കഴിഞ്ഞുപോയി. ഭരതനും ശത്രുഘ്നനും അമ്മാവനായ യുധാജിത്തിനൊപ്പം കേകയദേശത്ത് വിരുന്നിനായി പോയിരുന്ന കാലമായിരുന്നു അത്. കണ്ണാടിയിൽ ചെവിക്കരികിൽ നരച്ച മുടി കണ്ട ദശരഥന് ഇനി വിശ്രമിക്കാമെന്നു തോന്നി. മന്ത്രിമാരെയും ജനപ്രതിനിധികളെയും വിളിച്ചുകൂട്ടിയപ്പോൾ, എല്ലാവരുടെയും ഏകമനസ്സിലുള്ള ആഗ്രഹം രാമനായിരുന്നു — എപ്പോഴും പ്രജകളുടെ സുഖമന്വേഷിക്കുന്നവൻ, കോപമില്ലാതെ ക്ഷമിക്കുന്നവൻ. നാളെ പ്രഭാതത്തിൽ തന്നെ രാമനെ യുവരാജാവായി അഭിഷേകം ചെയ്യാൻ രാജാവ് സന്തോഷത്തോടെ നിശ്ചയിച്ചു. <warm> അയോധ്യ മുഴുവൻ കൊടിതോരണങ്ങളും തൂക്കുവിളക്കുകളും പൂമാലകളുംകൊണ്ട് ഒരു രാത്രികൊണ്ട് ഉത്സവമായി മാറി; അന്നു രാത്രി ഉപവസിച്ചു പ്രാർത്ഥിക്കാൻ ദശരഥൻ രാമനോടും സീതയോടും സ്നേഹത്തോടെ ഉപദേശിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഒന്നാമത്തേത്, ഭരതൻ രാജാവാകണം. രണ്ടാമത്തേത്, രാമൻ പതിനാലു വർഷം വനവാസം പോകണം. ഭരതൻ അവിടെ ഉണ്ടായിരുന്നില്ല; ഇത് അവൻ ആവശ്യപ്പെട്ടതുമല്ല.
+<curious> പട്ടണത്തിലെ ആഘോഷാരവം കണ്ട് ഉമ്മറത്തേക്ക് കയറി കാര്യം തിരക്കിയത് കൈകേയിയുടെ വിശ്വസ്തയായ പരിചാരിക മന്ഥരയായിരുന്നു. അവൾ ഓടിച്ചെന്ന് വാർത്ത പറഞ്ഞപ്പോൾ, കൈകേയി അളവറ്റ സന്തോഷത്തോടെയാണ് പ്രതികരിച്ചത്. എനിക്ക് രാമനും ഭരതനും ഒന്നുപോലെയാണ് എന്ന് പറഞ്ഞ്, അവൾ സ്വന്തം കൈയിലെ രത്നമാല മന്ഥരയ്ക്കു സമ്മാനമായി നൽകി! <tense> പക്ഷേ മന്ഥര ആ മാല ദൂരേക്ക് വലിച്ചെറിഞ്ഞു. അവളുടെ ശരീരഘടനയോ വൈകല്യമോ അല്ല, രാജകൊട്ടാരത്തിന്റെ രാഷ്ട്രീയഭയമാണ് അപ്പോൾ സംസാരിച്ചത് — മണ്ടത്തരമാണ് രാജ്ഞീ! കൗസല്യയുടെ മകൻ സിംഹാസനത്തിലിരുന്നാൽ കൗസല്യയ്ക്കാവും അധികാരം; നിങ്ങളുടെയും ഭരതന്റെയും സ്ഥാനം വെറും സേവകരുടേതാകും. ഭരതനെ നാട്ടിൽ നിന്ന് അകറ്റിനിർത്താൻ രാമൻ മടിക്കില്ലെന്ന് അവൾ വീണ്ടുംവീണ്ടും ഓർമ്മിപ്പിച്ചു.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-ദശരഥൻ തകർന്നു. പക്ഷേ വാക്കിന്റെ ഭാരം രാമൻ ഏറ്റെടുത്തു. രാജാഭിഷേകത്തിനുള്ള വസ്ത്രങ്ങളിൽനിന്ന് വനയാത്രയുടെ തയ്യാറെടുപ്പിലേക്കാണ് അവന്റെ ദിവസം മാറിയത്.
+<solemn> ആ രാഷ്ട്രീയക്കണക്കുകൂട്ടൽ പതിയെ കൈകേയിയുടെ സ്നേഹത്തെ സംശയവും ഭയവുമാക്കി മാറ്റി. പണ്ട് ദേവാസുരയുദ്ധത്തിൽ ശംബരനെന്ന അസുരനോടു ദശരഥൻ പൊരുതിയപ്പോൾ, തേരുരുൾ തകർന്നു വീഴാതിരിക്കാൻ താങ്ങിനിർത്തി ഭർത്താവിന്റെ മുറിവേറ്റ ജീവൻ രക്ഷിച്ച രാത്രി അവളോർത്തു. അന്ന് രാജാവ് നൽകിയ രണ്ട് വരങ്ങൾ ഇപ്പോഴും തേടാതെ കിടപ്പുണ്ട്. <tense> ആഭരണങ്ങളെല്ലാം അഴിച്ചെറിഞ്ഞ് കോപഗൃഹത്തിൽ നിലത്തുകിടന്ന കൈകേയി, ഒടുവിൽ ദശരഥന്റെ മുന്നിൽ ആ രണ്ട് കഠിനാവശ്യങ്ങളും വച്ചു: ഭരതനെ ഉടൻ രാജാവാക്കണം; രാമൻ പതിനാലുവർഷം കാട്ടിലേക്കു പോകണം. ആ ഗൂഢാലോചനയിൽ ഭരതൻ ഒട്ടും പങ്കാളിയായിരുന്നില്ല — അയാളറിയാതെ, അയാളുടെ പേരിൽ എഴുതിയൊരു ദുരന്തമായിരുന്നു അത്.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-സീതയും ലക്ഷ്മണനും ഒപ്പം പോകാൻ തീരുമാനിച്ചു. അയോധ്യയിൽനിന്ന് മൂന്നുപേർ പുറപ്പെട്ടു. ഒരു കുടുംബത്തിന്റെ തീരുമാനം മുഴുവൻ രാജ്യത്തിന്റെയും ജീവിതം മാറ്റി.
+### S04E03-B — തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും
 
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-സിംഹാസനം ഭരതനുവേണ്ടി ശേഷിച്ചു. പക്ഷേ മടങ്ങിയെത്തിയ ഭരതൻ ആ തീരുമാനം അംഗീകരിച്ചോ? അടുത്തത്, അധികാരം സ്വീകരിക്കാൻ വിസമ്മതിച്ച സഹോദരന്റെ കഥ.
+<solemn> രാവിലെ മകനെ രാജാവാക്കാൻ കൊതിച്ച ദശരഥൻ ആ രാത്രിയോടെ പൂർണമായി തകർന്നുപോയി. കൈകേയിയുടെ കാലക്കൽ വീണ് കേണുപേക്ഷിച്ചിട്ടും അവളുടെ തീരുമാനം ഇളകിയില്ല. സത്യസന്ധനായൊരു രാജാവിന് നൽകിയ വാക്ക് തെറ്റിക്കാനാവില്ല; ഒരു പിതാവിന് കണ്മുന്നിലിരുന്ന് മകനെ കാട്ടിലേക്കയയ്ക്കാനും കഴിയില്ല. വാക്കും സ്നേഹവും തമ്മിൽ കീറിമുറിഞ്ഞ ആ മുറിയിലേക്കാണ് പ്രഭാതത്തിൽ രാമൻ എത്തിയത്. <warm> കാര്യങ്ങളെല്ലാം അറിഞ്ഞിട്ടും രാമന്റെ മുഖത്ത് ഒരു നിഴലുപോലും വീണില്ല. അച്ഛൻ നൽകിയ വാക്ക് പാലിക്കാനാണ് മകന്റെ കടമ; ഇന്നുതന്നെ ഞാൻ മരവുരി ധരിച്ച് ദണ്ഡകാരണ്യത്തിലേക്കു പോകാമെന്ന് അവൻ ശാന്തമായി വാക്കുനൽകി.
 
+<softly> ആ വാർത്ത കേട്ട് കൗസല്യ തകർന്നുവീണു; രാമൻ ഇല്ലാത്ത കൊട്ടാരം എനിക്കെന്തിനാണെന്ന് അവൾ വിലപിച്ചു. എങ്കിലും മകന്റെ ധർമ്മം തന്നെയാണ് അവന്റെ കവചമെന്ന് അവൾ കണ്ണീരോടെ ആശീർവദിച്ചു. <tense> എന്നാൽ അടുത്തത് സീതയുടെ മുന്നിലേക്കുള്ള യാത്രയായിരുന്നു. കാട്ടിലെ ദുർഘടങ്ങളും വന്യമൃഗങ്ങളും വിശപ്പും വിവരിച്ച്, സീതയോട് അയോധ്യയിൽ സുരക്ഷിതയായി തുടരാൻ രാമൻ ആവശ്യപ്പെട്ടു. <firm> അപ്പോൾ സീതയുടെ കണ്ണുകളിൽ സ്നേഹത്തേക്കാൾ വലിയൊരു അന്തസ്സ് തിളങ്ങി: അരമനയിലെ സ്വർണം മാത്രമല്ല, കല്ലും മുള്ളും നിറഞ്ഞ പാതയിലും നിങ്ങളുടെ നിഴലായിരിക്കാനാണ് ഞാൻ കൈപിടിച്ചത്; നിങ്ങൾ കൂടെയുള്ള കാട് എനിക്ക് കൊട്ടാരത്തേക്കാൾ മനോഹരമാണ്! അവളുടെ ഉറച്ച വാദത്തിനു മുന്നിൽ ഒടുവിൽ രാമൻ സമ്മതിച്ചു.
+
+<warm> ഒപ്പം ചേരാൻ മുന്നോട്ടുവന്ന ലക്ഷ്മണനെ അമ്മ സുമിത്ര ധൈര്യത്തോടെ അനുഗ്രഹിച്ചു: രാമനെ ദശരഥനായും സീതയെ എന്നെയായും വനത്തെ അയോധ്യയായും കാണൂ മകനേ! <reflective> ലക്ഷ്മണന്റെ ഭാര്യ ഊർമിള അയോധ്യയിലെ കൊട്ടാരത്തിൽ തന്നെ നിശ്ശബ്ദയായി തുടർന്നു. വാല്മീകിരാമായണത്തിൽ പിന്നീടുള്ള കാവ്യങ്ങളിൽ കാണുന്ന പതിനാലുവർഷത്തെ നിദ്രയുടെ കഥയൊന്നുമില്ല; തന്റെ വിരഹം ഉള്ളിലൊതുക്കി കുടുംബത്തിന്റെ ഭാരം താങ്ങിയ ഒരു സ്ത്രീയുടെ ശാന്തമായ കരുത്താണവിടെ തെളിയുന്നത്.
+
+### S04E03-C — ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും
+
+<storytelling> രാജകീയവസ്ത്രങ്ങളും ആഭരണങ്ങളും അഴിച്ചുവച്ച് മരവുരി ധരിച്ച് രാമനും സീതയും ലക്ഷ്മണനും കൊട്ടാരവാതിൽ കടന്നപ്പോൾ, അയോധ്യയുടെ തെരുവുകളാകെ നിലവിളിയാൽ വിറച്ചു. വിശ്വസ്തനായ സാരഥി സുമന്ത്രൻ കണ്ണീരോടെ രഥം തെളിച്ചു. ആയിരക്കണക്കിനു പൗരന്മാർ കാൽനടയായി രഥത്തിനു പിന്നാലെ ഓടി — തിരിഞ്ഞുവരൂ രാമാ! രാമൻ ഇല്ലാത്ത അയോധ്യ ഞങ്ങൾക്കു വേണ്ട, നീ എവിടെയോ അവിടെയാണ് ഞങ്ങളുടെ രാജ്യം! <softly> തമസാനദിയുടെ തീരത്ത് എല്ലാവരും തളർന്നുറങ്ങിയ രാത്രിയിൽ, ജനങ്ങളുടെ ദുഃഖം വീണ്ടും കൂടാതിരിക്കാൻ രാമൻ സുമന്ത്രനോടു രഥം മുന്നോട്ടുപായിക്കാൻ പറഞ്ഞു; തങ്ങളുടെ വഴി തിരിച്ചറിയാതിരിക്കാൻ ചക്രപ്പാടുകൾ ആദ്യം തിരിച്ചുവിട്ട ശേഷമാണ് അവർ തെക്കോട്ടു നീങ്ങിയത്.
+
+<warm> ശൃംഗബേരപുരത്ത് വിശാലമായ ഗംഗാതീരത്തെത്തിയപ്പോൾ നിഷാദരുടെ രാജാവായ ഗുഹൻ അവരെ തുറന്ന കൈകളോടെ എതിരേറ്റ് ചേർത്തുപിടിച്ചു. കിരീടം നഷ്ടപ്പെട്ടപ്പോഴും രാമനെ തന്റെ ആത്മസുഹൃത്തായാണ് ഗുഹൻ കണ്ടത്; അന്നത്തെ രാത്രി ഫലങ്ങളും പായകളും ഭക്ഷണവും ഒരുക്കി, ആർക്കും ഉപദ്രവിക്കാനാവാത്തവിധം താൻ തന്നെ കാവലിരുന്നു. ലക്ഷ്മണനും ഉറങ്ങാതെ അമ്പുകൈയിൽ പിടിച്ചിരുന്ന് ഗുഹനോട്, ദുഃഖം ഒരിക്കലും ധർമ്മത്തെ തോൽപ്പിക്കില്ലെന്നു സംസാരിച്ചു. <softly> പിറ്റേന്ന് പ്രഭാതത്തിൽ ഗുഹൻ തോണിയിൽ അവരെ ഗംഗ കടത്തിവിട്ടു. യാത്രയയപ്പ് കഴിഞ്ഞ് ഒഴിഞ്ഞ രഥവുമായി സുമന്ത്രൻ അയോധ്യയിലേക്കു മടങ്ങിയപ്പോൾ, രാമന്റെ കണ്ണുകളും നനഞ്ഞിരുന്നു.
+
+<storytelling> പ്രയാഗിലെ ഭരദ്വാജമഹർഷിയുടെ ആശ്രമത്തിൽ അവർക്ക് പിതൃതുല്യമായ സ്വീകരണം ലഭിച്ചു. മഹർഷിയുടെ ഉപദേശമനുസരിച്ച്, അത്ര ദൂരെയല്ലാത്ത ചിത്രകൂടപർവതത്തിലെ മന്ദാകിനീനദിയുടെ തീരത്ത് മൂവരും ലളിതമായൊരു പർണശാല പണിതു. <reflective> പുലർച്ചെ പാടുന്ന പക്ഷികളും തെളിഞ്ഞ ജലധാരകളും വനപ്പഴങ്ങളും നിറഞ്ഞ ആ ശാന്തതയിൽ സീതയും രാമനും ലക്ഷ്മണനും ആശ്വാസം കണ്ടെത്തി. എന്നാൽ അപ്പുറത്ത് അയോധ്യയിൽ, ദശരഥൻ മരണത്തിന്റെ തണുത്ത നിഴലിൽ കിടന്ന് വർഷങ്ങൾക്കു മുമ്പത്തെ ഒരു രാത്രി ഓർത്തെടുക്കുകയായിരുന്നു.
+
+### S04E03-D — ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും
+
+<solemn> സുമന്ത്രൻ ഒഴിഞ്ഞ രഥവുമായി അയോധ്യയുടെ കവാടത്തിലൂടെ കടന്നുവന്നപ്പോൾ മാളികകളിലിരുന്ന് സ്ത്രീകൾ അലമുറയിട്ടു. എവിടെയാണ് എന്റെ രാമനും സീതയുമെന്ന് ചോദിച്ച ദശരഥന്റെ അവസാന പ്രതീക്ഷയും സുമന്ത്രന്റെ നിശ്ശബ്ദതയിൽ അണഞ്ഞുപോയി. രാമനെക്കൂടാതെ എനിക്ക് ഈ ശ്വാസം വേണ്ടെന്നു പറഞ്ഞ്, ആ വൃദ്ധരാജാവ് കൗസല്യയുടെ അരികിൽ തളർന്നുകിടന്നു. അപ്പോഴാണ് അർദ്ധരാത്രിയുടെ ഇരുളിൽ, അദ്ദേഹം പഴയൊരു ശാപത്തിന്റെ മുഴക്കം വ്യക്തമായി ഓർത്തെടുത്തത്. <whispering> യുവത്വത്തിൽ താൻ ശബ്ദം മാത്രം കേട്ട് അമ്പെയ്യാൻ വിദഗ്ധനായിരുന്ന കാലം. ഒരു മഴക്കാറുള്ള സന്ധ്യയിൽ സരയൂതീരത്തുനിന്ന് വെള്ളം നിറയുന്ന ശബ്ദം ആനയുടേതെന്നു തെറ്റിദ്ധരിച്ച് താൻ അമ്പെയ്തു.
+
+<softly> ഓടിച്ചെന്നു നോക്കിയപ്പോൾ കുടത്തിനരികെ ചോരവാർന്ന് കിടന്നത് ഒരു മൃഗമല്ല — കാഴ്ചയില്ലാത്ത വൃദ്ധമാതാപിതാക്കൾക്കു വേണ്ടി വെള്ളമെടുക്കാൻ വന്നൊരു ഏകപുത്രനായിരുന്നു, പിന്നീടുള്ള പാരമ്പര്യങ്ങളിൽ ശ്രവണകുമാരൻ എന്നറിയപ്പെട്ട ആ യുവതാപസൻ. ഹൃദയം നുറുങ്ങുന്ന കുറ്റബോധത്തോടെ ദശരഥൻ ആ അന്ധമാതാപിതാക്കളെ കണ്ടെത്തി സത്യം പറഞ്ഞു. മകന്റെ ചിതയൊരുക്കുന്നതിനിടെ, കരഞ്ഞുകലങ്ങിയ ആ പിതാവ് ഒരു വാക്കേ ചൊല്ലിയുള്ളൂ: മകനെ പിരിഞ്ഞ ദുഃഖത്താൽ നീയും ഒരിക്കൽ പ്രാണൻ വെടിയും! <pause> ഇപ്പോൾ ആ ശാപം കൺമുന്നിൽ സത്യമായി. രാമാ... കൗസല്യാ... എനിക്ക് നിങ്ങളെ കാണാനാകുന്നില്ലല്ലോ എന്നൊരു മൃദുശബ്ദത്തോടെ അയോധ്യയുടെ മഹാരാജാവ് അർദ്ധരാത്രിയിൽ നിശ്ശബ്ദനായി.
+
+<tense> പ്രഭാതമായപ്പോൾ കൊട്ടാരമാകെ ആർത്തലച്ചുകരഞ്ഞു. രാജാവില്ലാത്ത നാട് അരാജകത്വത്തിലേക്കു വീഴാതിരിക്കാൻ വസിഷ്ഠൻ രാജാവിന്റെ ശരീരം എണ്ണത്തോണിയിൽ സൂക്ഷിച്ചു. മരണവാർത്ത വെളിപ്പെടുത്താതെ, ഉടൻ മടങ്ങിവരാൻ നിർദേശിച്ചുകൊണ്ട് അതിവേഗദൂതന്മാരെ കേകയത്തിലേക്കു പായിച്ചു. <reflective> അന്ന് രാത്രി വിദൂരമായ കേകയത്തിൽ, ഭരതൻ കടുത്ത ദുഃസ്വപ്നങ്ങൾ കണ്ട് ഞെട്ടിയുണരുകയായിരുന്നു — പിതാവിന്റെ വിയോഗവും സഹോദരന്റെ വനവാസവും ചേർന്നൊരു മഹാഭാരം അവനെ കാത്തിരിക്കുന്നുണ്ടായിരുന്നു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- കൈകേയി — Kaikeyi; test the name in the actual sentence, not in isolation.
-- ദശരഥൻ — King Dasharatha; test the name in the actual sentence, not in isolation.
-- മന്ഥര — Manthara; test the name in the actual sentence, not in isolation.
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- സീത — Sita; test the name in the actual sentence, not in isolation.
-- ലക്ഷ്മണൻ — Lakshmana; test the name in the actual sentence, not in isolation.
+- കൈകേയി — Kaikeyi; audition inside the sentence.
+- ദശരഥൻ — King Dasharatha; audition inside the sentence.
+- മന്ഥര — Manthara; audition inside the sentence.
+- രാമൻ — Rama; audition inside the sentence.
+- സീത — Sita; audition inside the sentence.
+- ലക്ഷ്മണൻ — Lakshmana; audition inside the sentence.
+- Sumantra (സുമന്ത്രൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E03-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E03-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S04E03-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S04E03-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E03-SH05 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E03-SH06 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E03-A | ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 83–112s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E03-B | തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 72–97s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E03-C | ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 71–96s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E03-D | ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 68–93s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 89 (whitespace heuristic). Planning speech range: 39–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **680** (up from 89 in v0.1). Provisional speech range: **294–398s** (4.9–6.6 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

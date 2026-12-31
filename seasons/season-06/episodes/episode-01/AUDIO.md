@@ -1,60 +1,66 @@
-# S06E01 — AI Studio audio copy sheet
+# S06E01 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-സ്വന്തം അമ്മയുടെ നിർദേശം പാലിച്ച് വാതിൽ കാത്ത ബാലൻ. ആരെയും കടത്തിവിട്ടില്ല. പക്ഷേ വന്നത് ശിവനായിരുന്നു. ഈ സംഘർഷത്തിൽനിന്നാണ് ഗണേശന്റെ ജന്മകഥ വളരുന്നത്.
+### S06E01-A — പാർവതി തീർത്ത കാവൽക്കാരൻ
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-പാർവതി സൃഷ്ടിച്ച ബാലനോട് കാവൽ നിൽക്കാൻ പറഞ്ഞു. അവൻ തന്റെ ചുമതല ഗൗരവമായി എടുത്തു. പുറത്തുവന്നവർക്ക് അവന്റെ ബന്ധവും അധികാരവും അറിയില്ലായിരുന്നു.
+<storytelling> ഹിമവാനിലെ മഞ്ഞുമൂടിയ കൊടുമുടികൾക്ക് മുകളിൽ പ്രഭാതരശ്മികൾ പൊന്നിൻചായം വീശുന്ന നേരമായിരുന്നു അത്. തണുത്ത മലങ്കാറ്റിൽ ചന്ദനത്തിന്റെയും ധൂപത്തിന്റെയും നേർത്ത ഗന്ധം കൈലാസത്തിന്റെ കൽമണ്ഡപങ്ങളിലൂടെ ഒഴുകിപ്പരന്നു. ശിവപുരാണത്തിൽ വിവരിക്കുന്ന ആ ഹൃദയസ്പർശിയായ കുടുംബകഥ തുടങ്ങുന്നത് പാർവതിയുടെ ഉള്ളിൽ ഉണർന്ന ഒരു നിഷ്കളങ്കമായ ആഗ്രഹത്തിൽ നിന്നാണ്. നന്ദിയും ശിവന്റെ മറ്റു വിശ്വസ്തഗണങ്ങളും ചുറ്റും കാവൽനിന്നിരുന്നെങ്കിലും, അവരുടെയെല്ലാം ആദ്യവിശ്വസ്തതയും അനുസരണവും എന്നും ശിവനോടായിരുന്നു. ഒരു ശ്വാസമകലെ നിന്നാലും തന്റെ മനസ്സറിഞ്ഞ് പ്രവർത്തിക്കുന്ന, തന്റേതുമാത്രമായ ഒരു കാവൽക്കാരനെയും പ്രിയപുത്രനെയും പാർവതിയുടെ ഹൃദയം ആഴത്തിൽ കൊതിച്ചു. <pause>
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-തർക്കം ഏറ്റുമുട്ടലായി. ബാലൻ കൊല്ലപ്പെട്ടു എന്നാണ് ഈ ശൈവപതിപ്പ് പറയുന്നത്. പാർവതിയുടെ ദുഃഖവും പ്രതിഷേധവും ആ ദുരന്തത്തിന്റെ ആഴം വെളിപ്പെടുത്തി.
+<warm> ആ നിശ്ശബ്ദമായ പ്രഭാതത്തിൽ പാർവതി തന്റെ ഉള്ളംകൈയിൽ മഞ്ഞളും ചന്ദനവും സുഗന്ധമാർന്ന മണ്ണും ചേർത്ത് സാവധാനം കുഴച്ചെടുത്തു. ഒരു അമ്മയുടെ വാത്സല്യവും കരുതലും ഓരോ വിരൽത്തുമ്പിലൂടെയും പകർന്ന് അവൾ മിഴിവുറ്റൊരു ബാലനെ രൂപപ്പെടുത്തി. തേജസ്സാർന്ന മുഖവും നിർഭയമായ കണ്ണുകളും നിഷ്കളങ്കമായ പുഞ്ചിരിയുമുള്ള ആ രൂപത്തിലേക്ക് പാർവതി ജീവന്റെ ചൂടും പ്രകാശവും ഊതിനിറച്ചു. പതുക്കെ കണ്ണുതുറന്ന കുട്ടി ആദ്യമായി കണ്ടത് കരുണയും സ്നേഹവും തുളുമ്പുന്ന തന്റെ അമ്മയുടെ മുഖമായിരുന്നു. അമ്മേ എന്ന ആ ആദ്യവിളിയിൽ കൈലാസത്തിലെ മഞ്ഞുതുള്ളികൾ പോലും പൊൻതിളക്കം നേടിയതുപോലെ തോന്നി; ആ നിമിഷം മുതൽ അവന്റെ കൊച്ചുലോകം മുഴുവൻ ആ അമ്മയുടെ ശബ്ദത്തിലും വാക്കിലും ഒതുങ്ങിനിന്നു. <softly>
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-പാർവതിയുടെ വേദന അംഗീകരിക്കപ്പെട്ടു. ബാലനെ തിരികെ കൊണ്ടുവരാനുള്ള ശ്രമത്തിൽ ആനയുടെ തല ചേർത്ത് ജീവിപ്പിച്ചു എന്നാണ് കഥ. പുതിയ രൂപം അപമാനമല്ല, ദൈവിക തിരിച്ചറിവായി.
+<reverent> ഭംഗിയുള്ള പട്ടുവസ്ത്രങ്ങളും തിളങ്ങുന്ന ആഭരണങ്ങളും കൈയിൽ ചെറിയൊരു ചൂരൽദണ്ഡും അവനു നൽകി പാർവതി കുളിമുറിയുടെ വാതിൽക്കൽ കൊണ്ടുനിർത്തി. ആർദ്രതയോടെയും ഉറപ്പോടെയും അവൾ ആജ്ഞാപിച്ചു: കുഞ്ഞേ, ഞാൻ കുളികഴിഞ്ഞു പുറത്തുവരുന്നതുവരെ ആരെയും — എത്ര വലിയവരായാലും, എത്ര പ്രശസ്തരായാലും — അകത്തേക്കു കടത്താൻ അനുവദിക്കരുത്. അമ്മയുടെ സ്നേഹം നിറഞ്ഞ ആ നോട്ടത്തിൽ ബാലന്റെ കണ്ണുകൾ അഭിമാനത്തോടെ തിളങ്ങി. <firm> അമ്മ ഏൽപ്പിച്ച ആ കർത്തവ്യം സ്വന്തം പ്രാണനെക്കാൾ വലുതായി അവൻ ഹൃദയത്തിൽ ഏറ്റെടുത്തു. മഞ്ഞുതുള്ളികൾ ഇറ്റുവീഴുന്ന ആ തണുത്ത കൽവാതിൽക്കൽ, ചെറിയ ദണ്ഡു മുറുകെപ്പിടിച്ച്, പതറാത്ത കണ്ണുകളോടെ അവൻ ഏകാഗ്രമായി നിലകൊണ്ടു. കൈലാസത്തിന്റെ ആ ശാന്തമായ പ്രഭാതം ഒരു വലിയ കുടുംബപരീക്ഷണത്തിനായി കാത്തുനിൽക്കുകയാണെന്ന് അപ്പോൾ ആരും ഊഹിച്ചതുപോലുമില്ല. <pause>
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-ഗണങ്ങളുടെ അധിപനായി ഗണേശൻ സ്വീകരിക്കപ്പെട്ടു. ആദരത്തോടെ ആദ്യം സ്മരിക്കപ്പെടുന്ന ദേവനായും ഭക്തർ കാണുന്നു. തകർന്ന കുടുംബവലയത്തിൽ പുനഃസ്ഥാപനം നടന്നു.
+### S06E01-B — വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പുതിയ തിരിച്ചറിവിന്റെ കഥ ഇവിടെ അവസാനിക്കുന്നു. അടുത്തത്, ലോകം ചുറ്റാനുള്ള മത്സരത്തിൽ ഗണേശൻ കണ്ടെത്തിയ മറ്റൊരു വഴി.
+<storytelling> നേരം മുന്നോട്ടു നീങ്ങവേ, ദീർഘമായ ധ്യാനവും യാത്രയും കഴിഞ്ഞ് ശിവൻ മടങ്ങിയെത്തി. പിന്നിൽ നന്ദിയും ശിവഗണങ്ങളും ശാന്തരായി കൈലാസത്തിന്റെ തിരുമുറ്റത്തേക്ക് നടന്നു. സ്വന്തം ഗൃഹത്തിനുള്ളിലേക്ക് കടക്കാൻ മുന്നോട്ടു നീങ്ങിയ ശിവനെ വാതിൽക്കൽ നിന്ന ചെറിയ ബാലൻ നിർഭയമായി കൈയുയർത്തി തടഞ്ഞു. ചാരംപൂശിയ ആ ജടാധാരി തന്റെ സ്വന്തം പിതാവാണെന്ന് ആ കുഞ്ഞിന് ഒട്ടും അറിയില്ലായിരുന്നു; അവന്റെ ചിന്തയിലും വിശ്വസ്തതയിലും അമ്മയുടെ ഒരൊറ്റ വാക്ക് മാത്രമായിരുന്നു തെളിഞ്ഞുനിന്നത്. <curious> ആദ്യം നേരിയ കൗതുകത്തോടെയും പിന്നെ ഉറച്ച ശബ്ദത്തോടെയും ശിവൻ വഴിമാറാൻ ആവശ്യപ്പെട്ടിട്ടും ബാലൻ ഇഞ്ചുപോലും പിന്നോട്ടു മാറിയില്ല.
 
+<tense> സ്വന്തം നാഥനെ തടയാൻ തുനിഞ്ഞ അപരിചിതനായ കുട്ടിയെ കണ്ട് നന്ദിയും ശിവഗണങ്ങളും അമ്പരപ്പും കോപവും കലർന്ന് മുന്നോട്ടു കുതിച്ചു. കൈലാസത്തിന്റെ ശാന്തമായ മഞ്ഞുമുറ്റത്ത് ശബ്ദവും പൊടിപടലങ്ങളും ഉയർന്നു. എന്നാൽ ആയുധധാരികളായ പരിചയസമ്പന്നരായ ഗണങ്ങളെപ്പോലും ആ ബാലൻ തന്റെ ചെറിയ ദണ്ഡുകൊണ്ട് ധീരമായി ചെറുത്തുപിടിച്ചു. ഓരോ തവണയും അമ്മയുടെ വാതിൽക്കലുള്ള കാവൽവിളക്കുപോലെ അവൻ പതറാതെ നിലകൊണ്ടു. <pause> ആരുടെയെങ്കിലും അഹങ്കാരത്തേക്കാൾ, തെറ്റിദ്ധാരണയും വ്യത്യസ്ത കടമകളും അധികാരബോധവും ഒത്തുചേർന്ന് നിമിഷങ്ങൾക്കുള്ളിൽ അവിടെയൊരു കൊടുങ്കാറ്റായി വളർന്നു. അടക്കാനാവാത്ത കോപത്തോടെ ശിവന്റെ കരം ഉയർന്നു; ഒരു മിന്നൽപ്പിണർ പോലുള്ള ഘോരനിമിഷത്തിനൊടുവിൽ കൈലാസമാകെ ഞെട്ടിപ്പിക്കുന്ന നിശ്ശബ്ദത പടർന്നു. ബാലന്റെ ചെറിയ ചൂരൽദണ്ഡ് തണുത്ത കല്ലിലേക്ക് ഉരുണ്ടുവീണു.
+
+<solemn> പുറത്തെ ആരവവും പെട്ടെന്നുള്ള കനത്ത മൗനവും കേട്ട് അകത്തുനിന്ന് ഓടിയിറങ്ങിയ പാർവതി കണ്ടത് ചലനമറ്റുകിടക്കുന്ന തന്റെ പൊന്നോമനയെയാണ്. ഒരു നിമിഷം അവളുടെ ശ്വാസം നിലച്ചപോലെ തോന്നി; പിന്നീട് തകർന്ന അമ്മഹൃദയത്തിൽ നിന്ന് ആകാശവും ഭൂമിയും വിറപ്പിക്കുന്ന മഹാദുഃഖവും കോപാഗ്നിയും ഉണർന്നു. പർവതങ്ങൾ കുലുങ്ങി, സമുദ്രങ്ങൾ ഇളകിമറിഞ്ഞു, മേഘങ്ങൾ കറുത്തിരുണ്ട് കൊടുങ്കാറ്റ് വീശി. ലോകം തകരാൻ പോകുന്നുവെന്ന ഭയത്താൽ ദേവന്മാരും ഋഷിവര്യന്മാരും കൈലാസത്തിലേക്ക് ഓടിയെത്തി, വിറയ്ക്കുന്ന കൈകൾ കൂപ്പി പാർവതിയുടെ പാദങ്ങളിൽ വീണ് കരുണയ്ക്കായി യാചിച്ചു. <pause> അമ്മയുടെ ആ നിലവിളിയും കണ്ണീരും ശിവന്റെ ഹൃദയത്തെ ആഴത്തിൽ ഉലച്ചു. തന്റെ മകന്റെ ധർമ്മനിഷ്ഠ തിരിച്ചറിഞ്ഞ ആ നിമിഷം ശിവനെ പുതിയൊരു നിശ്ചയത്തിലേക്ക് നയിച്ചു.
+
+### S06E01-C — ആനത്തലയും പ്രഥമപൂജ്യസ്ഥാനവും
+
+<solemn> വേദനയിൽ വിറച്ച പാർവതിയെയും ഭയന്നൊതുങ്ങിയ പ്രപഞ്ചത്തെയും സാക്ഷിയാക്കി ശിവൻ ആർദ്രവും ഉറച്ചതുമായ വാക്കുനൽകി: നീ കരയരുത്, നിന്റെ പ്രിയമകൻ വീണ്ടും ജീവിക്കും; ലോകത്തിൽ എല്ലാവരെക്കാളും ആദ്യം ആദരിക്കപ്പെടുന്ന ഉന്നതസ്ഥാനവും അവന് ലഭിക്കും. ആ വാക്കുകൾ കേട്ടതോടെ കൈലാസത്തിന് മുകളിൽ വീശിയിരുന്ന കൊടുങ്കാറ്റ് മെല്ലെ ശമിക്കാൻ തുടങ്ങി. <pause> ശിവന്റെ ആജ്ഞ ലഭിച്ച ഉടനെ ഗണങ്ങൾ വേഗതയിൽ വടക്കൻ ദിക്കിലേക്ക് കുതിച്ചു; വടക്കോട്ട് തലവെച്ചുറങ്ങുന്ന ആദ്യത്തെ ജീവിയുടെ ശിരസ്സുമായി തിരികെയെത്താനായിരുന്നു നിർദേശം. മഞ്ഞുപുതച്ച താഴ്വരകളും നിശ്ശബ്ദമായ മലയിടുക്കുകളും കടന്ന്, ഒടുവിൽ അവർ കാട്ടിനുള്ളിൽ ശാന്തമായി ഉറങ്ങിക്കിടന്ന ഒരു ആനയെ കണ്ടെത്തി. ആഴമാർന്ന ഭയഭക്തിയോടെയും മൗനത്തോടെയും അവർ ആ ശിരസ്സ് കൈലാസത്തിലെ തിരുമുറ്റത്തേക്ക് എത്തിച്ചു.
+
+<reverent> ശിവന്റെ ദിവ്യസ്പർശനവും മന്ത്രോച്ചാരണവും ആ തണുത്ത അന്തരീക്ഷമാകെ മൃദുവായ സ്വർണ്ണപ്രകാശം നിറച്ചു. ക്രമേണ ശാന്തമായ ആ പ്രകാശപ്രവാഹത്തിലൂടെ, ആനയുടെ ഗംഭീരവും ശാന്തവുമായ ശിരസ്സോടെ ആ ബാലനിലേക്ക് വീണ്ടും പ്രാണന്റെ ചൂടും ജീവന്റെ താളവും തിരിച്ചെത്തി. കാറ്റുപിടിച്ച മരച്ചില്ലകൾ നിശ്ചലമായി; കരുണയും വിവേകവും നിറഞ്ഞ അവന്റെ കണ്ണുകൾ മെല്ലെ തുറന്നു. <warm> ആനന്ദാശ്രുക്കൾ തുടച്ചുകൊണ്ട് പാർവതി തന്റെ മകനെ മാറോട് ചേർത്ത് ഗാഢമായി ആലിംഗനം ചെയ്തു; ആഴമേറിയ വേദനയുടെ മുകളിൽ സ്നേഹത്തിന്റെ പുതിയൊരു പുലരി ഉദിച്ചു. അമ്മയുടെ തോളിൽ കൈവച്ച ബാലൻ ശാന്തമായി പുഞ്ചിരിച്ചു.
+
+<softly> പിന്നീട് ശിവൻ അവന്റെ ശിരസ്സിൽ വാത്സല്യത്തോടെ കൈവെച്ച് ദേവന്മാരും മുനിമാരും കേൾക്കെ പ്രഖ്യാപിച്ചു: അമ്മയുടെ വാക്കിനായി ഉറച്ചുനിന്ന ഈ ധീരൻ ഇനി മുതൽ എല്ലാ ഗണങ്ങളുടെയും അധിപനായ ഗണപതിയാണ്; ഏതൊരു ശുഭകർമ്മത്തിനും യാത്രയ്ക്കും പ്രാർത്ഥനയ്ക്കും മുമ്പ് ലോകം ആദ്യം വിളിക്കുന്ന പ്രഥമപൂജ്യനും ഇവൻതന്നെയായിരിക്കും! നന്ദിയും ഗണങ്ങളും ആദരവോടെ ശിരസ്സു നമിച്ച് പുതിയ നായകനെ വണങ്ങി. ആനത്തലയുടെയും പുനഃസ്ഥാപനത്തിന്റെയും ഈ കൈലാസകഥ ഇവിടെ ശാന്തമായി പൂർണ്ണമാകുന്നു; ഒറ്റക്കൊമ്പിന്റെയും മൂഷികവാഹനത്തിന്റെയും പ്രിയസഹോദരനായ കാർത്തികേയന്റെയും വേറിട്ട കഥകൾ ഇനി മുന്നോട്ടുള്ള വഴികളിൽ നമ്മളെ കാത്തിരിക്കുകയാണ്. <reflective>
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഗണേശൻ — Ganesha; test the name in the actual sentence, not in isolation.
-- പാർവതി — Parvati; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- നന്ദി — Nandi; test the name in the actual sentence, not in isolation.
+- ഗണേശൻ — Ganesha; audition inside the sentence.
+- പാർവതി — Parvati; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- നന്ദി — Nandi; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S06E01-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E01-SH02 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E01-SH03 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E01-SH04 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E01-SH05 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E01-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S06E01-A | പാർവതി തീർത്ത കാവൽക്കാരൻ | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 87–118s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E01-B | വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 87–118s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E01-C | ആനത്തലയും പ്രഥമപൂജ്യസ്ഥാനവും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 81–109s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 93 (whitespace heuristic). Planning speech range: 40–54 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **585** (up from 93 in v0.1). Provisional speech range: **255–345s** (4.2–5.8 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

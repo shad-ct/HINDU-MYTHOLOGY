@@ -1,10 +1,10 @@
-# S08E05 — രുരുവും പ്രമദ്വരയും
+# S08E05 — രുരുവും പ്രമദ്വരയും (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
+**Status: v0.3 deep storytelling draft (3 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
-[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md)
+[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/README.md)
 
-[STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
+[PARTS](PARTS.md) · [STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
 
 ## Episode purpose
 
@@ -12,18 +12,28 @@ A love-and-life-restoration tale turns into a lesson against indiscriminate kill
 
 World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake.
 
-Proposed video title: **രുരുവിന്റെ ദുഃഖം എല്ലാവരോടുമുള്ള കോപമായപ്പോൾ**
+Proposed base title: **രുരുവിന്റെ ദുഃഖം എല്ലാവരോടുമുള്ള കോപമായപ്പോൾ** (multipart release titles in [PUBLISHING.md](PUBLISHING.md))
 
-Six authored scenes; 91 whitespace-separated Malayalam words; planning board 53 seconds at a provisional 120 words/minute plus pauses. This is not a measured audio runtime. The original 45–55 second aim is retained where practical; use up to 119 seconds when needed, or edit after listening.
+## v0.3 deep storytelling summary
 
-## Story and production status
+- Preserved episode ID: `S08E05` (linked to the original roadmap and character registry)
+- Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
+- Spoken Malayalam words: **498 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/README.md), 5.47×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **217–293s total** (3.6–4.9 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
-The complete voice-over is in SCRIPT.md; AI Studio copy blocks are in AUDIO.md and AUDIO_CLEAN.md. CAST.md distinguishes on-screen shot assignments from optional/context roles. No thumbnail, episode image, animation, narration or music is asserted to exist.
+## Parts overview
 
-## Immediate research issue
+| Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
+| --- | --- | --- | --- | --- |
+| S08E05-A | [സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും](parts/part-a.md) | 159 | 69–94s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E05-B | [പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും](parts/part-b.md) | 165 | 72–97s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E05-C | [ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും](parts/part-c.md) | 174 | 76–102s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+
+## Immediate research / tradition issue
 
 No snakebite first aid or claim that human lifespan can literally be donated. Do not label every snake venomous. Avoid violence instructions.
 
 ## Next action
 
-Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.

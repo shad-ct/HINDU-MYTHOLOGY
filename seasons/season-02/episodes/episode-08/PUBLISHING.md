@@ -1,23 +1,30 @@
-# S02E08 — Malayalam publishing and cover draft
+# S02E08 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ജലന്ധരന്റെ യുദ്ധവും വൃന്ദയുടെ വേദനയും
 
-## Alternate title
+## Suggested multipart release titles
 
-ജലന്ധരൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E08-A**: ജലന്ധരൻ — ഭാഗം A: അഗ്നിയിൽനിന്ന് ഉദിച്ച കടൽമകനും വൃന്ദയും
+- **S02E08-B**: ജലന്ധരൻ — ഭാഗം B: അമൃതത്തർക്കവും നീണ്ടുനിന്ന കൈലാസയുദ്ധവും
+- **S02E08-C**: ജലന്ധരൻ — ഭാഗം C: വഞ്ചനയുടെ നിഴലും തകർന്ന വിശ്വാസവും
+- **S02E08-D**: ജലന്ധരൻ — ഭാഗം D: വൃന്ദയുടെ ശാപവും വിജയത്തിന്റെ മറുവശവും
 
 ## Copyable description
 
 ```text
-ജലന്ധരന്റെ തോൽവി ഒരു യുദ്ധത്തിന്റെ അവസാനം മാത്രമായിരുന്നില്ല. അതിനുപിന്നിൽ വൃന്ദയുടെ തകർന്ന വിശ്വാസവുമുണ്ടായിരുന്നു. ശിവപുരാണത്തിലെ ഈ കഥയ്ക്ക് വേദനയുള്ള ഒരു മറുവശമുണ്ട്.
+ജലന്ധരന്റെ യുദ്ധവും വൃന്ദയുടെ വേദനയും — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-യുദ്ധഭൂമിയിൽ ശിവൻ ജലന്ധരനെ വധിച്ചു. ദേവന്മാർക്ക് ആശ്വാസമായ ആ അവസാനം, വൃന്ദയുടെ അനുഭവത്തെ ഇല്ലാതാക്കുന്നില്ല. ഒരേ സംഭവത്തിന് വ്യത്യസ്ത വേദനകളുണ്ട്.
+ശിവപുരാണത്തിലെ ഈ ഗൗരവമേറിയ കഥയുടെ തുടക്കം പ്രപഞ്ചം വിറപ്പിച്ച ഒരു അഗ്നിസ്ഫുലിംഗത്തിലാണ്. ഒരിക്കൽ ശിവനിൽനിന്ന് ഉയർന്ന ഉഗ്രമായ കോപാഗ്നി, പ്രപഞ്ചത്തെ ദഹിപ്പിക്കാതിരിക്കാൻ ആഴമേറിയ സമുദ്രത്തിലേക്ക് വീണു. ഗംഗയുടെ ശുദ്ധമായ ഒഴുക്കും കടലിന്റെ ഉപ്പുതിരകളും ചേരുന്ന പുണ്യസംഗമത്തിൽവച്ച് ആ അഗ്നി തണുത്ത് തേജസ്സാർന്ന ഒരു ശിശുവായി മാറി! ആ കുഞ്ഞിന്റെ കരച്ചിൽ ദിക്കുകളാകെ മുഴങ്ങിയപ്പോൾ ബ്രഹ്മാവ് പ്രത്യക്ഷപ്പെട്ട് അവന് ജലന്ധരൻ എന്നു പേരിട്ടു. സമുദ്രദേവൻ അവനെ സ്വന്തം മകനെപ്പോലെ സ്നേഹിച്ചുവളർത്തി; പിന്നീട് അസുരലോകത്തിന്റെ ബുദ്ധിമാനായ ഗുരു ശുക്രാചാര്യരുടെ ശിക്ഷണത്തിൽ ജലന്ധരൻ അസാധാരണബലമുള്ള ഒരു അസുരരാജാവായി വളർന്നു.
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആ പ്രതാപത്തിന്റെ നടുവിൽ ശാന്തവും തെളിഞ്ഞതുമായ ഒരു വെളിച്ചമായിരുന്നു അവന്റെ ഭാര്യ വൃന്ദ. കാലനേമി എന്ന അസുരന്റെ മകളായ വൃന്ദ, വിഷ്ണുഭക്തയും നിഷ്കളങ്കയും ഭർത്താവിനോട് അളവറ്റ വിശ്വാസവും സ്നേഹവുമുള്ളവളുമായിരുന്നു. അവളുടെ നിത്യപ്രാർത്ഥനകളും ഹൃദയത്തിലെ കളങ്കമില്ലാത്ത നിഷ്ഠയുമായിരുന്നു ജലന്ധരന്റെ കൊട്ടാരത്തിനകത്തെ ഏറ്റവും വലിയ ആത്മീയകരുത്ത്.
+
+എന്നാൽ കൊട്ടാരത്തിലെ അധികാരചർച്ചകളിൽ പഴയൊരു മുറിവ് വീണ്ടും തുറന്നു: ക്ഷീരസമുദ്രം കടഞ്ഞെടുത്തപ്പോൾ ലക്ഷ്മീദേവിയെയും വിലയേറിയ രത്നങ്ങളെയും ദേവന്മാർ സ്വന്തമാക്കിയല്ലോ! സമുദ്രദേവന്റെ മകനായതിനാൽ തനിക്ക് ലക്ഷ്മിയോട് സഹോദരബന്ധമുണ്ടെന്നും, സമുദ്രത്തിന്റെ സ്വത്തുക്കളിൽ അസുരന്മാർക്കും അവകാശമുണ്ടെന്നും ജലന്ധരൻ വാദിച്ചു. ദൂതന്മാർ കയറിയിറങ്ങിയ ആ പഴയ അമൃതത്തർക്കത്തിന്റെ കനൽ, അധികം വൈകാതെ ഒരു വലിയ യുദ്ധമായി ആളിക്കത്തി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-ജലന്ധരൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ജലന്ധരൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വിജയത്തിന്റെ മറുവശം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Vrinda in foreground recognises a false likeness; Jalandhara’s distant war silhouette and Shiva beyond; her grief and anger lead the image. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E08 (ജലന്ധരൻ). Vrinda in foreground recognises a false likeness; Jalandhara’s distant war silhouette and Shiva beyond; her grief and anger lead the image. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/PUBLISHING.md).

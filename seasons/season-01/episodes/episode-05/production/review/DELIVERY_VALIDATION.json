@@ -1,0 +1,15 @@
+{
+  "episode": "S01E05",
+  "video": "production/exports/S01E05-effects-captioned.mp4",
+  "checks": [
+    "1080x1920, 24 fps, H.264-compatible 4:2:0 portrait video",
+    "Full video/audio decode completed without errors",
+    "8 ordered image assets exist and decode",
+    "Episode handoff documents and local file links verified",
+    "Supplied 2_47PM narration preserved byte-for-byte"
+  ],
+  "duration_seconds": 66.708008,
+  "audio_status": "supplied narration plus ducked sound effects",
+  "recording_sha256": "44467e7bf5b15b8316b18b690b76f31e774877cce81191136fa2053d8788135d",
+  "caption_review": "Acoustic phrase timing; listening review remains outstanding."
+}

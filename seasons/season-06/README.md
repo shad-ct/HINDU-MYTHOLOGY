@@ -1,31 +1,31 @@
-# Season 06 — ഗണേശനും കാർത്തികേയനും
+# Season 06 — ഗണേശനും കാർത്തികേയനും (v0.3 Deep Storytelling Multipart)
 
-**9 complete written episode packages, editorial draft v0.1.** Source checking, native Malayalam review, asset approval, audio and video production remain open.
+**9 episode IDs expanded into 28 named sub-episode parts (4031 Malayalam words, up from 766 in v0.1).** No 1-minute or 2-minute ceiling applies. Earlier short drafts are preserved in [archive/pre-detail-rewrite/seasons/season-06](../../archive/pre-detail-rewrite/seasons/season-06/README.md).
 
 [Series bible](../../planning/SERIES_BIBLE.md) · [Backlog](BACKLOG.md) · [Story bible](STORY_BIBLE.md) · [Season cast](CAST.md) · [Audio index](AUDIO_INDEX.md)
 
 ## Narrative flow
 
-Ganesha’s restored identity → wisdom in a family challenge → humility in hospitality → repair after ridicule → understanding before writing → Kartikeya’s nurturing origins → responsibility in battle → Tamil Surapadman tradition → a separately labelled Palani return to the family-race motif.
+Deep v0.3 multipart collection (9 episodes, 28 parts). Separates Sanskrit Puranic motifs from Tamil devotional/Palani traditions: Ganesha’s creation, conflict & restoration → family-circumambulation wisdom (distinct from Palani) → Kubera’s pride & hospitality → Chandra’s mockery & Syamantaka link → Vyasa’s scribe appendix (Parts A–C) plus separate Brahmanda Purana Parashurama/Ekadanta broken-tusk tradition (Part D) → Kartikeya’s multi-tradition origins & Krittikas → Taraka’s boon & mission → Tamil Kanda Puranam Surapadman, Virabahu, peacock & rooster → Palani’s fruit-of-wisdom motif, Valli & Devasena.
 
-## Episode packages
+## Expanded episodes and parts
 
-| Episode | Topic | Main story / production choice | Script | Audio |
-| --- | --- | --- | --- | --- |
-| S06E01 | [ഗണേശന്റെ ജനനം](episodes/episode-01/README.md) | Parvati’s guardian becomes elephant-headed Ganesha after a catastrophic family conflict and restoration; no graphic beheading. | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
-| S06E02 | [ലോകം ചുറ്റിയ ഗണേശൻ](episodes/episode-02/README.md) | Use the Sanskrit-family circumambulation wisdom tale without merging it with the later Palani fruit-and-renunciation telling. | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
-| S06E03 | [ഗണേശനും കുബേരനും](episodes/episode-03/README.md) | Label a popular devotional tale about generosity versus display; exact Purana attribution remains open. | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
-| S06E04 | [ഗണേശനും ചന്ദ്രനും](episodes/episode-04/README.md) | A devotional curse-and-remission tale examines humiliation; do not present festival sight restrictions as a scientific risk. | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
-| S06E05 | [വ്യാസന്റെ എഴുത്തുകാരൻ](episodes/episode-05/README.md) | A clearly labelled later scribal legend explores understanding before transcription. Do not claim the story appears in all Mahabharata manuscripts. | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
-| S06E06 | [കാർത്തികേയന്റെ ജനനം](episodes/episode-06/README.md) | Choose a labelled Skanda birth synthesis for drafting; exact Shaiva and Tamil sequences must be reconciled before final recording. | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
-| S06E07 | [താരകാസുരവധം](episodes/episode-07/README.md) | Kartikeya accepts responsibility for confronting a boon-protected adversary; no exact infant age as fact. | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
-| S06E08 | [സൂരപദ്മൻ](episodes/episode-08/README.md) | A Tamil Kanda Puranam retelling ends with transformation into vehicle and emblem; this is separate from the Taraka battle. | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
-| S06E09 | [പാലനിയും ജ്ഞാനപ്പഴവും](episodes/episode-09/README.md) | Explicitly revisit the world-circuit motif through the Tamil Palani fruit tradition, now centred on Murugan’s disappointment and renunciation. | [Script](episodes/episode-09/SCRIPT.md) | [Audio](episodes/episode-09/AUDIO.md) |
+| Episode | Topic | Parts | Words (v0.1 → v0.3) | Parts index | Script | Audio |
+| --- | --- | --- | --- | --- | --- | --- |
+| S06E01 | [ഗണേശന്റെ ജനനം](episodes/episode-01/README.md) | 3 (`A`–`C`) | 93 → **585** | [PARTS](episodes/episode-01/PARTS.md) | [Script](episodes/episode-01/SCRIPT.md) | [Audio](episodes/episode-01/AUDIO.md) |
+| S06E02 | [ലോകം ചുറ്റിയ ഗണേശൻ](episodes/episode-02/README.md) | 3 (`A`–`C`) | 80 → **496** | [PARTS](episodes/episode-02/PARTS.md) | [Script](episodes/episode-02/SCRIPT.md) | [Audio](episodes/episode-02/AUDIO.md) |
+| S06E03 | [ഗണേശനും കുബേരനും](episodes/episode-03/README.md) | 3 (`A`–`C`) | 88 → **457** | [PARTS](episodes/episode-03/PARTS.md) | [Script](episodes/episode-03/SCRIPT.md) | [Audio](episodes/episode-03/AUDIO.md) |
+| S06E04 | [ഗണേശനും ചന്ദ്രനും](episodes/episode-04/README.md) | 3 (`A`–`C`) | 83 → **428** | [PARTS](episodes/episode-04/PARTS.md) | [Script](episodes/episode-04/SCRIPT.md) | [Audio](episodes/episode-04/AUDIO.md) |
+| S06E05 | [വ്യാസന്റെ എഴുത്തുകാരൻ](episodes/episode-05/README.md) | 4 (`A`–`D`) | 86 → **599** | [PARTS](episodes/episode-05/PARTS.md) | [Script](episodes/episode-05/SCRIPT.md) | [Audio](episodes/episode-05/AUDIO.md) |
+| S06E06 | [കാർത്തികേയന്റെ ജനനം](episodes/episode-06/README.md) | 3 (`A`–`C`) | 84 → **399** | [PARTS](episodes/episode-06/PARTS.md) | [Script](episodes/episode-06/SCRIPT.md) | [Audio](episodes/episode-06/AUDIO.md) |
+| S06E07 | [താരകാസുരവധം](episodes/episode-07/README.md) | 3 (`A`–`C`) | 81 → **341** | [PARTS](episodes/episode-07/PARTS.md) | [Script](episodes/episode-07/SCRIPT.md) | [Audio](episodes/episode-07/AUDIO.md) |
+| S06E08 | [സൂരപദ്മൻ](episodes/episode-08/README.md) | 3 (`A`–`C`) | 84 → **351** | [PARTS](episodes/episode-08/PARTS.md) | [Script](episodes/episode-08/SCRIPT.md) | [Audio](episodes/episode-08/AUDIO.md) |
+| S06E09 | [പാലനിയും ജ്ഞാനപ്പഴവും](episodes/episode-09/README.md) | 3 (`A`–`C`) | 87 → **375** | [PARTS](episodes/episode-09/PARTS.md) | [Script](episodes/episode-09/SCRIPT.md) | [Audio](episodes/episode-09/AUDIO.md) |
 
 ## Character scope
 
-18 cast records including optional/context mentions; [CAST.md](CAST.md) distinguishes exact episode roles. Reuse existing CH identities across seasons; added EXP identities are separately tracked without changing the background render queue.
+18 registered CH/EXP cast records (plus additional newly foregrounded v0.3 figures listed in [CAST.md](CAST.md) pending registry review).
 
-## Release proposal
+## Release planning
 
-At three releases/week, this season occupies about 3 weeks. This is a scheduling proposal, not booked publication. Script/voice/source and media approvals must precede any launch. No exact dates selected.
+At 3 part-releases/week, these **28 parts** span roughly **10 weeks** (provisional proposal only; no dates booked). Previous v0.1 packages remain preserved under `archive/pre-detail-rewrite/`.

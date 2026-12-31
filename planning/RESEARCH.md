@@ -31,4 +31,6 @@ Research date: 2026-12-30. Sources support the specific points below; their pres
 
 ## Open research
 
+Generated image labels are not evidence. The Upapandava ensemble sheet printed unsolicited exact ages and personal names; use U1–U5 until names/spellings, parentage and age presentation have been checked against the selected edition. Keep these labels out of narration and metadata until verified.
+
 Verify the Shaiva versions for Markandeya, Andhaka and Jalandhara/Vrinda; Barbarika's selected tradition; all episode-specific weapon and relationship details; and the age/scene suitability of supporting cast. Source drafts are leads, not verified citations. Existing favicon links are not reliable source references.

@@ -1,6 +1,6 @@
-# S02E08 — source decisions and unresolved claims
+# S02E08 — source decisions and unresolved claims (v0.3 deep storytelling)
 
-**Draft adaptation, not a verified edition or a historical claim.** No translation text has been copied into the original Malayalam narration.
+**Draft adaptation — exact edition/verse verification remains open.** Expanded v0.2 adds explicit tradition labels in narration so viewers can distinguish separate textual and regional accounts.
 
 ## Narrative basis
 
@@ -13,21 +13,17 @@ Shiva Purana, Rudra-samhita, Yuddha-khanda, chapters 23–24 inspected; origin c
 | [Shiva Purana 2.5.23](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226164.html) | chapter opened; Vrinda deception and curse |
 | [Shiva Purana 2.5.24](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226165.html) | chapter opened; Shiva’s wheel and Jalandhara death |
 
-Local user-supplied reference: [02.md roadmap](../../../../archive/originals/02.md). The original season2.md is empty; this package is newly authored.
+Local reference: [02.md roadmap](../../../../archive/originals/02.md).
 
-## Specific issue to resolve
+## Specific tradition/continuity issue to resolve
 
 No explicit sexual staging. Name deception and loss of consent without euphemistic victory framing. Do not silently swap Vrinda and Tulasi stories; the plant-origin ending is outside this short. Exact boon mechanics pending.
 
-## Claim and version checklist
+## Expanded v0.3 subplot check checklist
 
-- Locate the actual passage in a named edition, not just a contents page or search snippet.
-- Verify relationships, boon/weapon conditions, form changes and event order used in the six scenes.
-- Record any intentionally excluded subplot and distinguish popular/regional additions.
-- Check paraphrased dialogue against meaning; do not label it a direct quote.
-- Have a fluent Malayalam reviewer read aloud for idiom, name pronunciation and respectful tone.
-- Resolve iconography only to the level needed for each on-screen state.
+- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–D.
+- Confirm each spoken tradition qualifier matches the chosen primary edition before locking audio.
+- Review all newly foregrounded characters in [CAST.md](CAST.md) before visual generation.
+- Complete native Malayalam read-aloud check.
 
-## Lock record
-
-Edition/version chosen: provisional above. Exact verses checked: see actual checking level, otherwise pending. Reviewer/date: pending. Approved script version: none. Researcher must update this record before production lock.
+Preserved v0.1 sources record: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/SOURCES.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/SOURCES.md).

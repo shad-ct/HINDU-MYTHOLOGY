@@ -1,38 +1,29 @@
-# S02E08 — work log and production backlog
+# S02E08 — work log and production backlog (v0.3)
 
-Written package v0.1 recorded at 2026-12-31T01:39:08+05:30. No elapsed authoring duration measured.
+Updated at 2026-12-31T18:58:43+05:30.
 
-| Task | Current state | Why / how / evidence |
+## Version history
+
+| Version | Structure | Spoken words | Status | Archive |
+| --- | --- | --- | --- | --- |
+| v0.1 | 6 short beats (target <1–2 min) | 91 | Superseded, preserved | [archive/pre-detail-rewrite](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/README.md) |
+| **v0.3** | **4 named parts (`A`–`D`), no runtime cap** | **500** (5.49× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../../../archive/pre-v03-deep-rewrite/season02.txt)) |
+
+## Tasks and state
+
+| Task | Current state | Evidence / dependency |
 | --- | --- | --- |
-| Preserve or propose topic | Written | ജലന്ധരൻ; position 8 in season 2 |
-| Define story, world, consequence | Written draft | STORY.md; original editorial staging |
-| Write complete Malayalam narration | Written draft | SCRIPT.md; six linked scenes, one narrator |
-| Prepare AI Studio copy text and expressions | Written draft | AUDIO.md plus clean block in AUDIO_CLEAN.md |
-| Map scene cast and states | Written draft | CAST.md; stable CH/EXP IDs and per-shot links |
-| Specify stills, motion, cover and metadata | Written draft | VISUALS, ANIMATION, SHOT_LIST, CAPTIONS and PUBLISHING |
-| Verify named source passages | Partial / pending | SOURCES.md states exactly what was opened; no inferred verification |
-| Review Malayalam idiom and performance | Pending | Native read-through and name audition |
-| Review existing identities; render missing states | Pending | Parallel character process; no new render triggered here |
-| Audition and generate narration | Pending | User’s AI Studio workflow; record actual voice/settings and duration |
-| Retime storyboard and captions | Pending | Depends on real narration, no fabricated timings |
-| Generate and inspect episode stills/animation | Pending | Approved references plus prompts, anatomy/continuity pass |
-| Assemble and quality-check final video | Pending | Phone readability, audio mix, source consistency |
-| Approve and publish | Pending | No date, upload or approval inferred |
+| Expand story, subplots, side characters and links | Written draft (v0.3) | [PARTS.md](PARTS.md), [STORY.md](STORY.md), [SCRIPT.md](SCRIPT.md) |
+| Split into named recordable parts with inline `<expression>` tags | Written draft (v0.3) | `parts/part-*.md`, `parts/PART_*_TAGGED.txt`, [AUDIO.md](AUDIO.md) |
+| Remove <1-min / <2-min runtime limit | Applied (v0.3) | Provisional 217–295s; final runtime follows audio |
+| Preserve v0.1 short draft | Complete | [archive/pre-detail-rewrite](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/README.md) |
+| Verify primary verses for all added subplots | Open / partial | [SOURCES.md](SOURCES.md) |
+| Native Malayalam read-through & name audition | Pending | Pronunciation list in [AUDIO.md](AUDIO.md) |
+| Review new v0.3 character mentions for registry | Pending | [CAST.md](CAST.md) |
+| Record AI Studio narration (audio-first) | Pending | Copy from `parts/PART_*_TAGGED.txt` or [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) |
+| Build timed visuals, effects, CC0 SFX & captions | Pending | Depends on supplied recording; follow POST_PRODUCTION_STANDARD.md |
+| Approve and publish | Pending | No dates or uploads booked |
 
-## Work and decision log
+## Rationale
 
-1. Latest user instruction opened writing in parallel with ongoing image generation; earlier character-first writing hold superseded.
-2. Authored the six narrative beats and English production staging; preserved original episode order for Seasons 1–5 and proposed later lists visibly.
-3. Generated linked Markdown from authored data using local Python 3; generation means document rendering only.
-4. Sources were mapped with actual read/search/failed-fetch states; source-dependent revisions stay open.
-5. Structural links, six-shot coverage, cast IDs and source archive integrity are checked in the writing validation report. This is not a claim of native-language or theological approval.
-
-## Next action and dependency
-
-No explicit sexual staging. Name deception and loss of consent without euphemistic victory framing. Do not silently swap Vrinda and Tulasi stories; the plant-origin ending is outside this short. Exact boon mechanics pending.
-
-First resolve this source issue and the read-aloud review. Then select the earliest missing state reference, test narration and make a pilot. Do not book publication before pilot throughput is known.
-
-## Tools and timeline
-
-Original writing; rg and filesystem reads for supplied drafts; web search/open for source leads; Python 3 for repeatable Markdown rendering and structural validation; Git for local checkpoints. No audio/image/video model called by this workflow. Estimates are relative planning only; elapsed work and future dates are not fabricated.
+User requested full story detail, side characters, subplots, and connections from Season 2 onward, removing the short-runtime ceiling and allowing named multipart episodes while keeping earlier drafts preserved.

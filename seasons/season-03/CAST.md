@@ -1,6 +1,6 @@
-# Season 03 — full cast and episode states
+# Season 03 — full cast and v0.3 deep storytelling mentions
 
-| ID | Character | Episodes and states |
+| ID | Character | Episodes and states (base CH/EXP registry) |
 | --- | --- | --- |
 | CH-091 | [അക്രൂരൻ / Akrura](../../characters/akrura/DESIGN.md) | [S03E04](episodes/episode-04/CAST.md): adult court envoy/devotee, travel garment then wet prayer state |
 | CH-080 | [ബലരാമൻ / Balarama](../../characters/balarama/DESIGN.md) | [S03E04](episodes/episode-04/CAST.md): adolescent elder brother, same travel stage |
@@ -29,3 +29,11 @@
 | CH-061 | [വിഷ്ണു / Vishnu](../../characters/vishnu/DESIGN.md) | [S03E04](episodes/episode-04/CAST.md): cosmic vision as Krishna identity, not a fourth traveller |
 | CH-082 | [യശോദ / Yashoda](../../characters/yashoda/DESIGN.md) | [S03E01](episodes/episode-01/CAST.md): mother, alarm then protective relief · [S03E02](episodes/episode-02/CAST.md): optional anxious bank reaction · [S03E03](episodes/episode-03/CAST.md): sheltering mother · [S03E05](episodes/episode-05/CAST.md): mother, absence and longing |
 | CH-017 | [യുധിഷ്ഠിരൻ / Yudhishthira](../../characters/yudhishthira/DESIGN.md) | [S03E07](episodes/episode-07/CAST.md): host king, ritual court state |
+
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- [S03E01](episodes/episode-01/CAST.md): Yogamaya (യോഗമായ); Gargamuni (ഗർഗമുനി); Nalakuvara & Manigriva (നളകൂബരനും മണിഗ്രീവനും); Upananda (ഉപനന്ദൻ); Shakata & Trinavarta (ശകടം, തൃണാവർത്തൻ)
+- [S03E02](episodes/episode-02/CAST.md): Saubhari Muni (സൗഭരിമുനി)
+- [S03E04](episodes/episode-04/CAST.md): Chanura & Mushtika (ചാണൂരൻ, മുഷ്ടികൻ); Kuvalayapida (കുവലയാപീഡം); Ugrasena (ഉഗ്രസേനൻ)
+- [S03E06](episodes/episode-06/CAST.md): Bhagadatta (ഭഗദത്തൻ); Satrajit (സത്രാജിത്ത്); Jambavati (ജാംബവതി); Kalayavana (കാലയവനൻ)
+- [S03E07](episodes/episode-07/CAST.md): Jarasandha (ജരാസന്ധൻ)

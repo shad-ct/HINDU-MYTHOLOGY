@@ -1,18 +1,17 @@
-# S08E01 — six-scene shot board
+# S08E01 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~401s (6.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S08E01-SH01 | 0–9s | Close / 65mm equivalent | EXP-051, CH-044 | Young Nachiketas faces seated Yama, empty space gives scale without fear. |
-| S08E01-SH02 | 9–18s | Wide / 28mm equivalent | EXP-051, EXP-052 | Father and son in separate memory frame, then child safely seated at a quiet threshold. |
-| S08E01-SH03 | 18–26s | Medium / 40mm equivalent | EXP-051, CH-044 | Yama listens as Nachiketas gestures away from symbolic gifts. |
-| S08E01-SH04 | 26–34s | Medium close / 50mm equivalent | CH-044, EXP-051 | Teacher and student at eye level, two unmarked paths in the distant doorway as metaphor. |
-| S08E01-SH05 | 34–43s | Close reaction / 65mm equivalent | CH-044, EXP-051 | Quiet teaching tableau, no literal soul diagram. |
-| S08E01-SH06 | 43–51s | Closing wide / 35mm equivalent | EXP-051 | Hall light dissolves to a simple forest-school doorway. |
+| S08E01-A | 0–99s (est.) | 192w | വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E01-B | 99–206s (est.) | 209w | മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E01-C | 206–309s (est.) | 200w | മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E01-D | 309–401s (est.) | 179w | രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/SHOT_LIST.md).

@@ -1,23 +1,32 @@
-# S05E01 — Malayalam publishing and cover draft
+# S05E01 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 മഹിഷാസുരനെ നേരിട്ട ദേവി
 
-## Alternate title
+## Suggested multipart release titles
 
-മഹിഷാസുരമർദ്ദിനി: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E01-A**: മഹിഷാസുരമർദ്ദിനി — ഭാഗം A: കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും
+- **S05E01-B**: മഹിഷാസുരമർദ്ദിനി — ഭാഗം B: ദേവതേജസ്സുകൾ ഒത്തുചേർന്ന ആ നിമിഷം
+- **S05E01-C**: മഹിഷാസുരമർദ്ദിനി — ഭാഗം C: ചിക്ഷുരനും ചാമരനും വീണ പോരാട്ടഭൂമി
+- **S05E01-D**: മഹിഷാസുരമർദ്ദിനി — ഭാഗം D: രൂപങ്ങൾ മാറിയ മഹിഷനും ദേവന്മാരുടെ സ്തുതിയും
 
 ## Copyable description
 
 ```text
-ദേവന്മാർക്ക് തടയാനാകാത്ത മഹിഷാസുരൻ. അവനെ നേരിടാൻ പ്രത്യക്ഷപ്പെട്ടത് ദേവിയായിരുന്നു. ദേവീമാഹാത്മ്യത്തിലെ ഈ കഥയിൽ ശക്തിക്ക് സ്ത്രീരൂപം കേന്ദ്രസ്ഥാനത്ത് വരുന്നു.
+മഹിഷാസുരനെ നേരിട്ട ദേവി — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ ദേവി മഹിഷാസുരനെ വധിച്ചു. ദേവന്മാർ ആശ്വാസം കണ്ടെത്തി. മഹിഷാസുരമർദ്ദിനി എന്ന രൂപത്തിൽ ഈ വിജയം ഭക്തിപാരമ്പര്യത്തിൽ ഓർമ്മിക്കപ്പെടുന്നു.
+നിശ്ശബ്ദമായ ഒരു വനത്തിന്റെ ആഴത്തിൽ, പച്ചിലച്ചാർത്തുകൾക്കിടയിലൂടെ പ്രഭാതസൂര്യന്റെ സ്വർണ്ണക്കിരണങ്ങൾ ഇറങ്ങിവരുന്ന ഒരു ശാന്തമായ ആശ്രമമുണ്ട്. വേദമന്ത്രങ്ങളുടെ മൃദുലമായ മുഴക്കവും ഹോമപുകയുടെ നേരിയ മണവും മഞ്ഞിനോടൊപ്പം ഒഴുകിനടക്കുന്ന ആ അങ്കണത്തിൽ മേധസ്സുമഹർഷി ശാന്തമായി ഇരിക്കുന്നു. മാൻപേടകൾ പേടിയില്ലാതെ അലയുന്ന ആ ആശ്രമമുറ്റത്തേക്ക് ഒരു പകൽ, രാജ്യവും കിരീടവും നഷ്ടപ്പെട്ട് മനസ്സ് തളർന്ന സുരഥൻ എന്ന രാജാവ് എത്തുകയാണ്. സ്വന്തം ശത്രുക്കൾക്ക് മുന്നിൽ പരാജയപ്പെട്ടതിനേക്കാൾ, വർഷങ്ങളോളം വിശ്വസിച്ച മന്ത്രിമാർ തന്നെ വഞ്ചിച്ച് അധികാരം തട്ടിയെടുത്തതാണ് അദ്ദേഹത്തിന്റെ നെഞ്ചിൽ തീ കോരിയിട്ടത്. വേട്ടയാടാനെന്ന വ്യാജേന ഒറ്റയ്ക്ക് കുതിരപ്പുറത്ത് കാട്ടിലേക്കിറങ്ങിയ ആ രാജാവിന്, കൊട്ടാരം വിട്ടിറങ്ങിയിട്ടും ഒരു നിമിഷത്തെ സമാധാനം പോലും കിട്ടിയില്ല.
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+കാട്ടിലെ മരച്ചുവട്ടിൽ ഇരുന്ന സുരഥന്റെ മനസ്സിൽ വീണ്ടും വീണ്ടും ഉയർന്നത് വിചിത്രമായ ചിന്തകളായിരുന്നു. തന്റെ ആനയ്ക്ക് നേരത്തിന് തീറ്റ കിട്ടുന്നുണ്ടോ? പൂർവ്വികർ സൂക്ഷിച്ച ഖജനാവ് ആ ദുഷ്ടന്മാർ നശിപ്പിക്കുകയാണോ? തന്നെ പുറത്താക്കിയ പ്രജകൾ ഇന്ന് സന്തോഷത്തോടെ ജീവിക്കുന്നുണ്ടോ? അതേ ആശ്രമത്തിന്റെ ഒരു കോണിൽ, മുഖത്ത് ആഴമേറിയ വേദനയുമായി മറ്റൊരാൾ കൂടി വന്നിരുന്നു — സമാധി എന്ന സമ്പന്നവ്യാപാരി. ധനമോഹം തലയ്ക്കുപിടിച്ച സ്വന്തം ഭാര്യയും മക്കളും കൂടി അയാളെ വീട്ടിൽനിന്ന് ഇറക്കിവിട്ടിരിക്കുകയായിരുന്നു. എന്നിട്ടും ആ വൃദ്ധന്റെ ഹൃദയം ചോദിച്ചത് ഒന്നുമാത്രമായിരുന്നു: അവർക്ക് വിഷമമൊന്നുമില്ലല്ലോ, അവർ സുഖമായിരിക്കുന്നുണ്ടാകുമോ?
+
+രണ്ടുപേരും കൂടി മേധസ്സുമഹർഷിയുടെ പാദങ്ങളിൽ നമസ്കരിച്ച് ഒരേയൊരു ചോദ്യം വച്ചു. അറിഞ്ഞിട്ടും, തങ്ങളെ ചതിച്ചവരോടും വേദനിപ്പിച്ചവരോടും തന്നെയാണ് ഈ മനസ്സ് ഇങ്ങനെ കുടുങ്ങിപ്പോകുന്നതെന്തുകൊണ്ടാണ്? മഹർഷി കാരുണ്യത്തോടെ മന്ദഹസിച്ചു. പ്രപഞ്ചത്തെത്തന്നെ മോഹത്തിന്റെ നൂലിൽ കോർക്കുന്ന മഹാമായയുടെ ലീലയായിരുന്നു അത്; ജ്ഞാനികളുടെ മനസ്സിനെപ്പോലും വലിച്ചടുപ്പിക്കുന്ന അദൃശ്യമായ ശക്തി. ആ ശക്തിയുടെ സ്വരൂപം വിവരിക്കാനാണ് ദേവീമാഹാത്മ്യം പിറന്നത്. മഹർഷിയുടെ ചൊല്ലിൽ ആദ്യം വരുന്നത് പ്രളയകാലത്തെ മധുകൈടഭകഥയാണെങ്കിലും, ആ പ്രവാഹത്തിലേക്ക് ഇവിടെ നമ്മൾ കടക്കുന്നത് സ്വർഗ്ഗത്തെത്തന്നെ വിറപ്പിച്ച മഹിഷാസുരന്റെ യുദ്ധഭൂമിയിൽനിന്നാണ്.
+
+അണയാത്ത ആ ചോദ്യം കാട്ടിലെ കാറ്റിൽ ഇപ്പോഴും മുഴങ്ങുന്നുണ്ട്. മരച്ചില്ലകൾക്കിടയിലെ നിഴലുകൾ നീങ്ങുമ്പോൾ, നമുക്കും ആ പഴയ യുദ്ധഭൂമിയുടെ ആകാശത്തേക്ക് തിരിയാം — ഇരുട്ട് മൂന്ന് ലോകങ്ങളെയും വിഴുങ്ങിയ നേരത്ത് ഒരു പെൺതേജസ്സ് എങ്ങനെയാണ് പ്രകാശമായി ഉദിച്ചതെന്ന് കാണാം.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-മഹിഷാസുരമർദ്ദിനി എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+മഹിഷാസുരമർദ്ദിനി എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ദേവി നേരിട്ട മഹിഷൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Durga on her lion faces buffalo-form Mahisha across dust, fixed weapons clearly separated and face readable. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E01 (മഹിഷാസുരമർദ്ദിനി). Durga on her lion faces buffalo-form Mahisha across dust, fixed weapons clearly separated and face readable. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-01/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-01/PUBLISHING.md).

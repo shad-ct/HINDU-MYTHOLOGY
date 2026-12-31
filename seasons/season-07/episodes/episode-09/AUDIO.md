@@ -1,60 +1,68 @@
-# S07E09 — AI Studio audio copy sheet
+# S07E09 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അതിഥിയെ കാത്തിരുന്ന രാജാവ് ഒരു തുള്ളി വെള്ളം കുടിച്ചു. അതിൽനിന്ന് വലിയൊരു കോപവും ഭീഷണിയും ഉയർന്നു. അംബരീഷന്റെയും ദുർവാസാവിന്റെയും കഥ അങ്ങനെയാണ് തുടങ്ങുന്നത്.
+### S07E09-A — ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വ്രതം അവസാനിപ്പിക്കേണ്ട സമയം അടുത്തിരുന്നു. പക്ഷേ അതിഥിയായ ദുർവാസാവ് മടങ്ങിയെത്തിയില്ല. അതിഥിയാദരവും ആചാരസമയവും തമ്മിൽ അംബരീഷൻ കുടുങ്ങി.
+<storytelling> വൈവസ്വതമനുവിന്റെ ശ്രേഷ്ഠമായ വംശത്തിൽ പിറന്ന മഹാനായ ഭക്തചക്രവർത്തിയായിരുന്നു അംബരീഷൻ. മൂന്നു ലോകവും അസൂയപ്പെടുന്ന വലിയ സമ്പത്തും സാമ്രാജ്യവും ഉണ്ടായിട്ടും, അദ്ദേഹം മനസ്സുകൊണ്ട് ഒരു എളിയ സന്യാസിയെപ്പോലെ വിനയത്തോടുകൂടിയാണ് ജീവിച്ചത്. ആ രാജാവിന്റെ നിഷ്കളങ്കഭക്തിയിൽ സംപ്രീതനായ വിഷ്ണു, അദ്ദേഹത്തിന്റെ കാവലിനായി തന്റെ ദിവ്യമായ സുദർശനചക്രത്തെത്തന്നെ നിശ്ശബ്ദമായി നിയോഗിച്ചിരുന്നു എന്നാണ് ഭാഗവതം ഒമ്പതാം സ്കന്ധം പറയുന്നത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഉപദേശമനുസരിച്ച് വെള്ളം മാത്രം സ്വീകരിച്ചു. മടങ്ങിയെത്തിയ ദുർവാസാവ് അത് അപമാനമായി കണ്ടു. കോപത്തോടെ രാജാവിനെതിരെ ദിവ്യഭീഷണി ഉയർത്തി എന്നാണ് വിവരണം.
+<warm> ഒരിക്കൽ ഒരു മുഴുവൻ വർഷം നീണ്ടുനിന്ന കഠിനമായ ഏകാദശിവ്രതം യമുനാതീരത്തെ ശാന്തമായ മധുവനത്തിൽ പൂർത്തിയാക്കി, ദ്വാദശിയുടെ പുണ്യനിമിഷങ്ങളിൽ വ്രതം മുറിക്കാനിരിക്കുകയായിരുന്നു അംബരീഷൻ. ദാനവും നമസ്കാരവും കഴിഞ്ഞ് അടുക്കളയിൽ ഭക്ഷണം ഒരുങ്ങിനിന്ന ആ പ്രഭാതത്തിലാണ്, കോപിഷ്ഠനായ മുനി ദുർവാസാവ് അപ്രതീക്ഷിതമായി അതിഥിയായെത്തിയത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വിഷ്ണുവിന്റെ സുദർശനം അംബരീഷനെ സംരക്ഷിച്ചു. ദുർവാസാവിനെ പിന്തുടർന്നപ്പോൾ അദ്ദേഹം ദൈവസഹായം തേടി. പരിഹാരത്തിന് രാജാവിനരികിലേക്ക് മടങ്ങേണ്ടിവന്നു.
+<softly> രാജാവ് എഴുന്നേറ്റു സാഷ്ടാംഗം നമിച്ചു ഹൃദയപൂർവം അദ്ദേഹത്തെ ഭക്ഷണത്തിന് ക്ഷണിച്ചു. സന്തോഷത്തോടെ സമ്മതിച്ച മുനി സ്നാനത്തിനായി യമുനയിലേക്കു പോയെങ്കിലും, ഉച്ചതിരിഞ്ഞിട്ടും മടങ്ങിവന്നില്ല. <tense> വല്ലാത്തൊരു ധർമസങ്കടത്തിലായി അംബരീഷൻ! ദ്വാദശി തീരുന്നതിനു മുമ്പ് വ്രതം മുറിച്ചില്ലെങ്കിൽ വ്രതധർമം തകരും; അതിഥിക്കു മുമ്പ് ഭക്ഷണം കഴിച്ചാൽ ആതിഥ്യധർമവും തകരും! <thoughtful> ഈ വിഷമസന്ധിയിൽ പണ്ഡിതന്മാരുടെ ഉപദേശപ്രകാരം അംബരീഷൻ ഒരു തുള്ളി ശുദ്ധജലം മാത്രം കുടിച്ചു — ഭക്ഷണമല്ലാത്ത ജലത്തിലൂടെ ഇരുധർമങ്ങളും കാക്കാനുള്ള അതിസൂക്ഷ്മമായൊരു പുരാണപരിഹാരം.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-അംബരീഷൻ പ്രതികാരം ആഗ്രഹിച്ചില്ല. ദുർവാസാവിന്റെ രക്ഷയ്ക്കായി പ്രാർത്ഥിച്ചു. ക്ഷമയും വിനയവും കൊണ്ട് സംഘർഷം അവസാനിച്ചു; അതിഥിയെ വീണ്ടും ആദരവോടെ സ്വീകരിച്ചു.
+### S07E09-B — കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ കഥയിൽ അവസാന വാക്ക് കോപത്തിന്റേതല്ല. അടുത്തത്, പുരാണങ്ങൾ ഭാവിയിലേക്ക് നോക്കുന്ന കൽക്കിരൂപം. അത് ഒരു തീയതിപ്രവചനമായി കാണേണ്ടതില്ല.
+<tense> യമുനയിൽനിന്ന് മടങ്ങിയെത്തിയ ദുർവാസാവ് സംഭവിച്ചതെല്ലാം അറിഞ്ഞമാത്രയിൽ കോപത്താൽ തീപോലെ ജ്വലിച്ചു. തന്നെ കാത്തിരിക്കാതെ രാജാവ് മനഃപൂർവം അപമാനിച്ചുവെന്നു തെറ്റിദ്ധരിച്ച്, തന്റെ ജടയിൽനിന്ന് ഒരു ചുരുൾ പറിച്ചെടുത്ത് നിലത്തടിച്ചു! ആ നിമിഷം കൃത്യ എന്ന ഭീകരമായ അഗ്നിശക്തി അലറിക്കൊണ്ട് അംബരീഷന് നേരെ പാഞ്ഞടുത്തു.
 
+<solemn> എന്നാൽ ആ പ്രപഞ്ചം വിറയ്ക്കുന്ന ഭീഷണിക്കുമുന്നിലും രാജാവ് ഒരടിപോലും പിൻവാങ്ങിയില്ല; കൈകൂപ്പി കണ്ണടച്ച് നിശ്ചലനായി ഭഗവാനെ ധ്യാനിച്ചുനിന്നു. അടുത്ത നിമിഷം സ്വർണപ്രകാശം ചൊരിഞ്ഞുകൊണ്ട് സുദർശനചക്രം കൃത്യയെ നിമിഷനേരംകൊണ്ട് അലിയിച്ചുകളഞ്ഞു; പിന്നീട് ചുട്ടുപൊള്ളുന്ന തേജസ്സോടെ ദുർവാസാവിനെ പിന്തുടരാൻ തുടങ്ങി!
+
+<pause> ജീവൻ രക്ഷിക്കാൻ ഓടിയ മുനി ആദ്യം ബ്രഹ്മാവിന്റെ അടുത്തെത്തി അഭയം ചോദിച്ചു; എന്നാൽ എനിക്ക് സുദർശനത്തെ തടയാനാവില്ലെന്ന് ബ്രഹ്മാവ് നിസ്സഹായനായി കൈമലർത്തി. തുടർന്ന് കൈലാസത്തിലെത്തിയപ്പോൾ ശിവനും അതേ സത്യം പറഞ്ഞു തലകുനിച്ചു. <reverent> അവസാനം തളർന്ന് ശ്വാസം മുട്ടി വൈകുണ്ഠത്തിലെത്തിയ ദുർവാസാവ് വിഷ്ണുവിന്റെ പാദങ്ങളിൽ വീണു കരഞ്ഞു. അപ്പോൾ ഭഗവാൻ പറഞ്ഞ വാക്കുകളാണ് ഈ കഥയുടെ ഹൃദയം: മുനിയേ, ഞാൻ സ്വതന്ത്രനല്ല; എന്റെ ഭക്തന്മാരുടെ നിർമലമായ ഹൃദയത്തിന് ഞാൻ കീഴ്പ്പെട്ടിരിക്കുന്നു! അങ്ങയ്ക്ക് രക്ഷ വേണമെങ്കിൽ, അങ്ങ് അപമാനിച്ച ആ അംബരീഷന്റെ അടുത്തേക്കുതന്നെ മടങ്ങിച്ചെല്ലൂ!
+
+### S07E09-C — ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ
+
+<softly> അഹങ്കാരം പൂർണമായി ഉരുകിപ്പോയ ദുർവാസാവ് വിറയ്ക്കുന്ന പാദങ്ങളോടെ അംബരീഷന്റെ ശാന്തമായ മന്ദിരത്തിലേക്ക് മടങ്ങിയെത്തി, കണ്ണീരോടെ അദ്ദേഹത്തിന്റെ കാൽക്കൽ വീണു. പക്ഷേ ആ നിമിഷം രാജാവിന്റെ മുഖത്ത് വിജയത്തിന്റെ ചെറിയൊരു നിഴൽപോലും ഉണ്ടായിരുന്നില്ല! വേദനയോടെ ഓടിപ്പിടിച്ച് മുനിയെ പിടിച്ചെഴുന്നേൽപ്പിച്ച് അംബരീഷൻ സുദർശനത്തിനോട് കരഞ്ഞു പ്രാർത്ഥിച്ചു: എന്റെ ജീവിതത്തിൽ എന്തെങ്കിലും പുണ്യമുണ്ടെങ്കിൽ, അത് ഇപ്പോൾ ഈ മുനിയെ സംരക്ഷിക്കട്ടെ!
+
+<warm> സുദർശനചക്രം ശാന്തമായി മറഞ്ഞപ്പോൾ, മറ്റൊരു വിസ്മയവും മുനിക്കു മുന്നിൽ വെളിപ്പെട്ടു. ലോകങ്ങൾ മുഴുവൻ ദുർവാസാവ് പ്രാണരക്ഷാർഥം ഓടിനടന്ന ആ മുഴുവൻ ഒരു വർഷക്കാലവും, അംബരീഷൻ ഒരു വറ്റ് ചോറുപോലും തൊടാതെ തന്റെ അതിഥി മടങ്ങിവരുമെന്ന് കാത്തിരിക്കുകയായിരുന്നു! ആ എളിമ കണ്ടു ലജ്ജയും സ്നേഹവും ചേർന്ന് മുനിയുടെ കണ്ണുകൾ നിറഞ്ഞു; രാജാവിന്റെ വാത്സല്യപൂർവമായ ആതിഥ്യത്തിൽ അവർ ഒരുമിച്ചിരുന്ന് ആഹാരം പങ്കിട്ടു.
+
+<reflective> കോപത്തിന് മുന്നിൽ വിനയം ജയിച്ച ഈ കഥയെ ഒരു ആധുനികആരോഗ്യനിർദേശമായോ സന്യാസിമാരെല്ലാം കോപിഷ്ഠരാണെന്ന മുൻവിധിയായോ അല്ല നാം കേൾക്കേണ്ടത്; മറിച്ച് അഹങ്കാരത്തെ കീഴ്പ്പെടുത്തുന്ന കരുണയുടെയും ക്ഷമയുടെയും മനോഹരചിത്രമായാണ്. <softly> ഇനി, യുഗങ്ങൾ കടന്ന് ഭാവിയുടെ പ്രഭാതത്തിലേക്ക് നോക്കുന്ന വിഷ്ണുസീസണിന്റെ അവസാനകഥയിലേക്ക് — കൽക്കിയിലേക്ക് — നമുക്ക് നടക്കാം.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- അംബരീഷൻ — Ambarisha; test the name in the actual sentence, not in isolation.
-- ദുർവാസാവ് — Durvasa; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
-- ദേവഗണം — Devas; test the name in the actual sentence, not in isolation.
+- അംബരീഷൻ — Ambarisha; audition inside the sentence.
+- ദുർവാസാവ് — Durvasa; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
+- ദേവഗണം — Devas; audition inside the sentence.
+- Kritya (കൃത്യ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Brahma & Shiva (ബ്രഹ്മാവ്, ശിവൻ — chase stations) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S07E09-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E09-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E09-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E09-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E09-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E09-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S07E09-A | ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 50–68s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E09-B | കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 50–69s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E09-C | ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 50–68s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 86 (whitespace heuristic). Planning speech range: 37–50 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **346** (up from 86 in v0.1). Provisional speech range: **150–205s** (2.5–3.4 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

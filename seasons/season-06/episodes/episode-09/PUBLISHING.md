@@ -1,23 +1,27 @@
-# S06E09 — Malayalam publishing and cover draft
+# S06E09 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 പഴത്തിനപ്പുറം പാലനിയിലെ മുരുകൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-പാലനിയും ജ്ഞാനപ്പഴവും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E09-A**: പാലനിയും ജ്ഞാനപ്പഴവും — ഭാഗം A: നാരദന്റെ ജ്ഞാനപ്പഴവും മുരുകന്റെ വേദനയും
+- **S06E09-B**: പാലനിയും ജ്ഞാനപ്പഴവും — ഭാഗം B: പാലനിയിലെ ലാളിത്യവും “പഴം നീ” എന്ന വിളിയും
+- **S06E09-C**: പാലനിയും ജ്ഞാനപ്പഴവും — ഭാഗം C: വള്ളിയുടെ കാടും രണ്ടു സഹോദരന്മാരുടെ വഴികളും
 
 ## Copyable description
 
 ```text
-ലോകം ചുറ്റിയിട്ടും പഴം ലഭിക്കാത്ത മുരുകൻ. നിരാശയിൽനിന്ന് പാലനിയിലെ ത്യാഗരൂപത്തിലേക്ക് കഥ നീങ്ങുന്നു. ഇത് തമിഴ് ജ്ഞാനപ്പഴപാരമ്പര്യത്തിന്റെ അവതരണമാണ്.
+പഴത്തിനപ്പുറം പാലനിയിലെ മുരുകൻ — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-പഴത്തിന്റെ വിലയിൽനിന്ന് ജ്ഞാനത്തിന്റെ അർത്ഥത്തിലേക്ക് പാരമ്പര്യം തിരിയുന്നു. ഈ കഥയെ മുമ്പത്തെ ലോകപ്രദക്ഷിണപതിപ്പുമായി കലർത്താതെ, സ്വന്തം ഭക്തിപശ്ചാത്തലത്തിൽ കാണണം.
+വെള്ളിമഞ്ഞ് ചുറ്റിനിൽക്കുന്ന കൈലാസത്തിന്റെ തിരുമുറ്റത്ത് ഒരിക്കൽ നാരദമഹർഷി ഒരു അമൂല്യമായ സമ്മാനവുമായി എത്തി — പകുത്തുനൽകാനാവാത്ത, സുഗന്ധം പൊഴിക്കുന്ന ഒരൊറ്റ ജ്ഞാനപ്പഴം! ആ സ്വർണ്ണപ്പഴം കീറിമുറിച്ചാൽ അതിന്റെ പൂർണ്ണതയും മഹിമയും നഷ്ടപ്പെടുമെന്നതിനാൽ ശിവപാർവതിമാർ വീണ്ടും ലോകം ചുറ്റുന്നൊരു മത്സരം പ്രഖ്യാപിച്ചു. രണ്ടാമതൊന്ന് ആലോചിക്കാതെ മുരുകൻ തന്റെ മയിലിലേറി മേഘങ്ങൾക്കും മരുഭൂമികൾക്കും സമുദ്രങ്ങൾക്കും മുകളിലൂടെ ആത്മാർത്ഥമായി പറന്നകന്നു. അവിടെ നിന്ന ഗണപതിയാകട്ടെ മാതാപിതാക്കളെ ഭക്തിയോടെ മൂന്നു തവണ പ്രദക്ഷിണം ചെയ്ത് ആ ജ്ഞാനപ്പഴം സ്വന്തമാക്കി.
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഈ പ്രദക്ഷിണചിന്ത മുമ്പത്തെ സംസ്കൃതകുടുംബകഥയിൽ നമ്മൾ കണ്ടതാണെങ്കിലും, തമിഴ് പാലനിപാരമ്പര്യത്തിന്റെ ഹൃദയം തുടിക്കുന്നത് തികച്ചും വേറിട്ടൊരു വികാരത്തിലാണ്. കാറ്റും മഴയും കൊടുങ്കാറ്റുകളും കടന്ന് നീണ്ട യാത്ര പൂർത്തിയാക്കി, നിറഞ്ഞ അഭിമാനത്തോടെയും പ്രതീക്ഷയോടെയും തിരിച്ചെത്തിയ മുരുകന്റെ കണ്ണുകൾ ആദ്യം കണ്ടത് സഹോദരന്റെ കൈയിലിരിക്കുന്ന ആ പഴമായിരുന്നു! അസൂയയോ ക്രൂരതയോ അല്ല, ആഴമേറിയൊരു മനുഷ്യവേദനയായിരുന്നു ആ യുവഹൃദയത്തെ ഉലച്ചുകളഞ്ഞത്: എന്റെ ആത്മാർത്ഥമായ അധ്വാനവും സത്യസന്ധമായ യാത്രയും എന്തുകൊണ്ടാണ് ആരും കാണാതെപോയത്? സമ്മാനം നഷ്ടപ്പെട്ടതിനെക്കാൾ അവനെ മുറിവേൽപ്പിച്ചത്, തന്റെ കഠിനാധ്വാനം അംഗീകരിക്കപ്പെടാതിരുന്ന ആ നിശ്ശബ്ദവേദനയായിരുന്നു. കൈലാസത്തിന്റെ തിളങ്ങുന്ന സ്വർണ്ണവിളക്കുകൾ അന്ന് അവന്റെ കണ്ണുകൾക്ക് മങ്ങിയതുപോലെ തോന്നി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +30,14 @@
 
 ## Pinned discussion prompt
 
-പാലനിയും ജ്ഞാനപ്പഴവും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+പാലനിയും ജ്ഞാനപ്പഴവും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **പഴത്തിനപ്പുറം ജ്ഞാനം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Murugan stands on Palani hill with staff and simple cloth, fruit memory distant and parents below; no ornate war armour. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E09 (പാലനിയും ജ്ഞാനപ്പഴവും). Murugan stands on Palani hill with staff and simple cloth, fruit memory distant and parents below; no ornate war armour. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-09/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-09/PUBLISHING.md).

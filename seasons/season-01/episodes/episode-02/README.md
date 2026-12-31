@@ -1,3 +1,5 @@
+**Next production step:** Send the full expression-tagged Malayalam script in chat, then use the user’s AI Studio recording before any new video or visual generation. Existing written drafts are retained.
+
 # S01E02 — കർണ്ണൻ
 
 **Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
@@ -27,3 +29,7 @@ No graphic armour removal. Surya warning is reported in narration; his appearanc
 ## Next action
 
 Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+
+## Recorded-audio production cut
+
+The supplied `Generated Audio December 31, 2026 - 10_26AM.wav` measures 72.2 seconds. The audio-first production cut, six generated scene assets, portrait cover, editable caption files and rebuild sources are in [demos/S01E02](../../../../demos/S01E02/README.md). This supersedes the provisional 48-second board for this cut. The supplied recording and earlier written drafts remain preserved. The production uses animated stills, without added music or sound effects; caption timing is phrase-level and documented in that delivery folder.

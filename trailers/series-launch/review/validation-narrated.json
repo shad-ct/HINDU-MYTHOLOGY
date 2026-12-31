@@ -1,0 +1,10 @@
+{
+  "duration": 34.0,
+  "full_decode": "passed",
+  "voice_source": "User supplied Generated Audio December 31, 2026 - 10_04AM.wav, copied unchanged",
+  "voice_speed": 1,
+  "voice_trimmed": false,
+  "caption_timing": "Phrase estimates guided by waveform pauses; listening alignment review remains pending",
+  "audio_listening": "Unavailable; technical decoding and waveform checks used",
+  "sha256": "fc15e608123563824d1c030152580c9f8152c21375cee0948b8d83a0dc61966a"
+}

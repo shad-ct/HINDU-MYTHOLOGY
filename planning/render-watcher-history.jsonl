@@ -1,0 +1,3 @@
+{"previous_record": {"pid": 268972, "started_at": "2026-12-30T19:47:24.249959+05:30", "purpose": "refresh local gallery until finite 146-image queue finishes"}, "checked_at": "2026-12-31T01:16:40.661565+05:30", "status": "not running at resume"}
+{"pid": 16288, "started_at": "2026-12-31T01:16:40.663081+05:30", "purpose": "refresh local gallery until finite full-roster image queue finishes"}
+{"checked_at": "2026-12-31T01:47:02.272778+05:30", "pid": 16288, "status": "all 154 base images present; watcher finished or stopped before final delivery verification"}

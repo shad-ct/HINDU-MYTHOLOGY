@@ -1,10 +1,10 @@
-# S06E03 — ഗണേശനും കുബേരനും
+# S06E03 — ഗണേശനും കുബേരനും (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
+**Status: v0.3 deep storytelling draft (3 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
-[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md)
+[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/README.md)
 
-[STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
+[PARTS](PARTS.md) · [STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
 
 ## Episode purpose
 
@@ -12,18 +12,28 @@ Label a popular devotional tale about generosity versus display; exact Purana at
 
 World: Kubera’s ornate Alaka dining hall contrasted with a modest household offering; food styled respectfully without waste spectacle.
 
-Proposed video title: **കുബേരന്റെ വിരുന്ന് മതിയാകാതെ വന്നപ്പോൾ**
+Proposed base title: **കുബേരന്റെ വിരുന്ന് മതിയാകാതെ വന്നപ്പോൾ** (multipart release titles in [PUBLISHING.md](PUBLISHING.md))
 
-Six authored scenes; 88 whitespace-separated Malayalam words; planning board 51 seconds at a provisional 120 words/minute plus pauses. This is not a measured audio runtime. The original 45–55 second aim is retained where practical; use up to 119 seconds when needed, or edit after listening.
+## v0.3 deep storytelling summary
 
-## Story and production status
+- Preserved episode ID: `S06E03` (linked to the original roadmap and character registry)
+- Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
+- Spoken Malayalam words: **457 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/README.md), 5.19×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **200–271s total** (3.3–4.5 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
-The complete voice-over is in SCRIPT.md; AI Studio copy blocks are in AUDIO.md and AUDIO_CLEAN.md. CAST.md distinguishes on-screen shot assignments from optional/context roles. No thumbnail, episode image, animation, narration or music is asserted to exist.
+## Parts overview
 
-## Immediate research issue
+| Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
+| --- | --- | --- | --- | --- |
+| S06E03-A | [അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന്](parts/part-a.md) | 158 | 69–93s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E03-B | [തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും](parts/part-b.md) | 148 | 65–89s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E03-C | [ഒരു പിടി അവില് പകർന്ന തൃപ്തി](parts/part-c.md) | 151 | 66–89s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+
+## Immediate research / tradition issue
 
 Do not invent a Purana citation. Appetite is mythic; no eating challenge or mockery of body size. Avoid asserting one leaf/handful version as universal.
 
 ## Next action
 
-Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.

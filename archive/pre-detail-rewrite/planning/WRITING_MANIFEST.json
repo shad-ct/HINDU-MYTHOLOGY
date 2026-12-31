@@ -1,0 +1,5866 @@
+{
+  "generated_at": "2026-12-31T01:39:08+05:30",
+  "scope": "eight seasons, 80 authored six-scene drafts",
+  "media_generated": false,
+  "episodes": [
+    {
+      "code": "S01E01",
+      "season": 1,
+      "episode": 1,
+      "topic": "ഏകലവ്യൻ",
+      "words": 82,
+      "board_seconds": 48,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-01",
+      "cast": [
+        "CH-001",
+        "CH-002",
+        "CH-003"
+      ],
+      "shots": [
+        {
+          "id": "S01E01-SH01",
+          "cast": [
+            "CH-001"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E01-SH02",
+          "cast": [
+            "CH-001",
+            "CH-002"
+          ],
+          "start": 8,
+          "end": 15
+        },
+        {
+          "id": "S01E01-SH03",
+          "cast": [
+            "CH-001"
+          ],
+          "start": 15,
+          "end": 23
+        },
+        {
+          "id": "S01E01-SH04",
+          "cast": [
+            "CH-001",
+            "CH-002",
+            "CH-003"
+          ],
+          "start": 23,
+          "end": 30
+        },
+        {
+          "id": "S01E01-SH05",
+          "cast": [
+            "CH-001",
+            "CH-002"
+          ],
+          "start": 30,
+          "end": 38
+        },
+        {
+          "id": "S01E01-SH06",
+          "cast": [
+            "CH-001"
+          ],
+          "start": 38,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "code": "S01E02",
+      "season": 1,
+      "episode": 2,
+      "topic": "കർണ്ണൻ",
+      "words": 82,
+      "board_seconds": 48,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-02",
+      "cast": [
+        "CH-004",
+        "CH-007",
+        "CH-006"
+      ],
+      "shots": [
+        {
+          "id": "S01E02-SH01",
+          "cast": [
+            "CH-004"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E02-SH02",
+          "cast": [
+            "CH-004"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S01E02-SH03",
+          "cast": [
+            "CH-004",
+            "CH-007"
+          ],
+          "start": 16,
+          "end": 24
+        },
+        {
+          "id": "S01E02-SH04",
+          "cast": [
+            "CH-004",
+            "CH-007"
+          ],
+          "start": 24,
+          "end": 31
+        },
+        {
+          "id": "S01E02-SH05",
+          "cast": [
+            "CH-004",
+            "CH-007"
+          ],
+          "start": 31,
+          "end": 40
+        },
+        {
+          "id": "S01E02-SH06",
+          "cast": [
+            "CH-004"
+          ],
+          "start": 40,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "code": "S01E03",
+      "season": 1,
+      "episode": 3,
+      "topic": "അഭിമന്യു",
+      "words": 85,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-03",
+      "cast": [
+        "CH-010",
+        "CH-017",
+        "CH-012",
+        "CH-002"
+      ],
+      "shots": [
+        {
+          "id": "S01E03-SH01",
+          "cast": [
+            "CH-010"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E03-SH02",
+          "cast": [
+            "CH-010",
+            "CH-017"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S01E03-SH03",
+          "cast": [
+            "CH-010",
+            "CH-017"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S01E03-SH04",
+          "cast": [
+            "CH-012",
+            "CH-017",
+            "CH-010"
+          ],
+          "start": 25,
+          "end": 32
+        },
+        {
+          "id": "S01E03-SH05",
+          "cast": [
+            "CH-010"
+          ],
+          "start": 32,
+          "end": 40
+        },
+        {
+          "id": "S01E03-SH06",
+          "cast": [
+            "CH-010"
+          ],
+          "start": 40,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S01E04",
+      "season": 1,
+      "episode": 4,
+      "topic": "ഘടോൽക്കചൻ",
+      "words": 84,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-04",
+      "cast": [
+        "CH-015",
+        "CH-004",
+        "CH-016",
+        "CH-013",
+        "CH-079"
+      ],
+      "shots": [
+        {
+          "id": "S01E04-SH01",
+          "cast": [
+            "CH-004",
+            "CH-015"
+          ],
+          "start": 0,
+          "end": 7
+        },
+        {
+          "id": "S01E04-SH02",
+          "cast": [
+            "CH-015",
+            "CH-013"
+          ],
+          "start": 7,
+          "end": 15
+        },
+        {
+          "id": "S01E04-SH03",
+          "cast": [
+            "CH-016",
+            "CH-004"
+          ],
+          "start": 15,
+          "end": 24
+        },
+        {
+          "id": "S01E04-SH04",
+          "cast": [
+            "CH-004",
+            "CH-015"
+          ],
+          "start": 24,
+          "end": 31
+        },
+        {
+          "id": "S01E04-SH05",
+          "cast": [
+            "CH-013",
+            "CH-079",
+            "CH-015"
+          ],
+          "start": 31,
+          "end": 40
+        },
+        {
+          "id": "S01E04-SH06",
+          "cast": [
+            "CH-013"
+          ],
+          "start": 40,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S01E05",
+      "season": 1,
+      "episode": 5,
+      "topic": "ദ്രോണാചാര്യർ",
+      "words": 85,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-05",
+      "cast": [
+        "CH-002",
+        "CH-013",
+        "CH-017",
+        "CH-024",
+        "CH-052",
+        "CH-079"
+      ],
+      "shots": [
+        {
+          "id": "S01E05-SH01",
+          "cast": [
+            "CH-002",
+            "CH-052"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S01E05-SH02",
+          "cast": [
+            "CH-002",
+            "CH-079",
+            "CH-017"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S01E05-SH03",
+          "cast": [
+            "CH-013",
+            "CH-002",
+            "CH-017"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S01E05-SH04",
+          "cast": [
+            "CH-017",
+            "CH-002"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S01E05-SH05",
+          "cast": [
+            "CH-002",
+            "CH-024"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S01E05-SH06",
+          "cast": [
+            "CH-002"
+          ],
+          "start": 42,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S01E06",
+      "season": 1,
+      "episode": 6,
+      "topic": "അശ്വത്ഥാമാവ്",
+      "words": 86,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-06",
+      "cast": [
+        "CH-021",
+        "CH-022",
+        "CH-023",
+        "CH-020",
+        "CH-079",
+        "CH-003",
+        "CH-053",
+        "CH-024"
+      ],
+      "shots": [
+        {
+          "id": "S01E06-SH01",
+          "cast": [
+            "CH-021"
+          ],
+          "start": 0,
+          "end": 7
+        },
+        {
+          "id": "S01E06-SH02",
+          "cast": [
+            "CH-021",
+            "CH-022",
+            "CH-023"
+          ],
+          "start": 7,
+          "end": 16
+        },
+        {
+          "id": "S01E06-SH03",
+          "cast": [
+            "CH-020"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S01E06-SH04",
+          "cast": [
+            "CH-021",
+            "CH-003",
+            "CH-079"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S01E06-SH05",
+          "cast": [
+            "CH-021"
+          ],
+          "start": 33,
+          "end": 41
+        },
+        {
+          "id": "S01E06-SH06",
+          "cast": [
+            "CH-021"
+          ],
+          "start": 41,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S01E07",
+      "season": 1,
+      "episode": 7,
+      "topic": "യക്ഷപ്രശ്നം",
+      "words": 92,
+      "board_seconds": 55,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-07",
+      "cast": [
+        "CH-017",
+        "CH-018",
+        "CH-019",
+        "CH-003",
+        "CH-013",
+        "CH-050"
+      ],
+      "shots": [
+        {
+          "id": "S01E07-SH01",
+          "cast": [
+            "CH-017",
+            "CH-018",
+            "CH-019",
+            "CH-003",
+            "CH-013"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E07-SH02",
+          "cast": [
+            "CH-018"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S01E07-SH03",
+          "cast": [
+            "CH-017"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S01E07-SH04",
+          "cast": [
+            "CH-017"
+          ],
+          "start": 26,
+          "end": 36
+        },
+        {
+          "id": "S01E07-SH05",
+          "cast": [
+            "CH-017",
+            "CH-018",
+            "CH-050"
+          ],
+          "start": 36,
+          "end": 45
+        },
+        {
+          "id": "S01E07-SH06",
+          "cast": [
+            "CH-017",
+            "CH-018",
+            "CH-019",
+            "CH-003",
+            "CH-013",
+            "CH-050"
+          ],
+          "start": 45,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "code": "S01E08",
+      "season": 1,
+      "episode": 8,
+      "topic": "നളനും ദമയന്തിയും",
+      "words": 90,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-08",
+      "cast": [
+        "CH-035",
+        "CH-036",
+        "CH-038",
+        "CH-039",
+        "CH-040",
+        "CH-037"
+      ],
+      "shots": [
+        {
+          "id": "S01E08-SH01",
+          "cast": [
+            "CH-036",
+            "CH-035"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E08-SH02",
+          "cast": [
+            "CH-035",
+            "CH-036",
+            "CH-038"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S01E08-SH03",
+          "cast": [
+            "CH-036"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S01E08-SH04",
+          "cast": [
+            "CH-035",
+            "CH-040"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S01E08-SH05",
+          "cast": [
+            "CH-036",
+            "CH-035"
+          ],
+          "start": 33,
+          "end": 43
+        },
+        {
+          "id": "S01E08-SH06",
+          "cast": [
+            "CH-036",
+            "CH-035"
+          ],
+          "start": 43,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S01E09",
+      "season": 1,
+      "episode": 9,
+      "topic": "സാവിത്രിയും സത്യവാനും",
+      "words": 91,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-09",
+      "cast": [
+        "CH-042",
+        "CH-043",
+        "CH-044",
+        "CH-047",
+        "CH-046"
+      ],
+      "shots": [
+        {
+          "id": "S01E09-SH01",
+          "cast": [
+            "CH-042",
+            "CH-044"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E09-SH02",
+          "cast": [
+            "CH-042",
+            "CH-043",
+            "CH-047"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S01E09-SH03",
+          "cast": [
+            "CH-042",
+            "CH-043",
+            "CH-044"
+          ],
+          "start": 16,
+          "end": 24
+        },
+        {
+          "id": "S01E09-SH04",
+          "cast": [
+            "CH-042",
+            "CH-044"
+          ],
+          "start": 24,
+          "end": 33
+        },
+        {
+          "id": "S01E09-SH05",
+          "cast": [
+            "CH-042",
+            "CH-044"
+          ],
+          "start": 33,
+          "end": 43
+        },
+        {
+          "id": "S01E09-SH06",
+          "cast": [
+            "CH-042",
+            "CH-043"
+          ],
+          "start": 43,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S01E10",
+      "season": 1,
+      "episode": 10,
+      "topic": "അംബയും ശിഖണ്ഡിയും",
+      "words": 90,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-10",
+      "cast": [
+        "CH-029",
+        "CH-032",
+        "CH-026",
+        "CH-055",
+        "CH-025",
+        "CH-003"
+      ],
+      "shots": [
+        {
+          "id": "S01E10-SH01",
+          "cast": [
+            "CH-025",
+            "CH-003",
+            "CH-026"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E10-SH02",
+          "cast": [
+            "CH-029",
+            "CH-026"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S01E10-SH03",
+          "cast": [
+            "CH-029",
+            "CH-032"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S01E10-SH04",
+          "cast": [
+            "CH-029",
+            "CH-055"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S01E10-SH05",
+          "cast": [
+            "CH-025",
+            "CH-003",
+            "CH-026"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S01E10-SH06",
+          "cast": [
+            "CH-026",
+            "CH-025"
+          ],
+          "start": 43,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S01E11",
+      "season": 1,
+      "episode": 11,
+      "topic": "ഭീഷ്മർ",
+      "words": 86,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-11",
+      "cast": [
+        "CH-026",
+        "CH-027",
+        "CH-025",
+        "CH-003",
+        "CH-017"
+      ],
+      "shots": [
+        {
+          "id": "S01E11-SH01",
+          "cast": [
+            "CH-026"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S01E11-SH02",
+          "cast": [
+            "CH-026",
+            "CH-027"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S01E11-SH03",
+          "cast": [
+            "CH-026",
+            "CH-027"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S01E11-SH04",
+          "cast": [
+            "CH-025",
+            "CH-003",
+            "CH-026"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S01E11-SH05",
+          "cast": [
+            "CH-017",
+            "CH-026"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S01E11-SH06",
+          "cast": [
+            "CH-026"
+          ],
+          "start": 42,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S01E12",
+      "season": 1,
+      "episode": 12,
+      "topic": "ബർബരീകൻ",
+      "words": 97,
+      "board_seconds": 57,
+      "status": "editorial-draft",
+      "folder": "seasons/season-01/episodes/episode-12",
+      "cast": [
+        "CH-048",
+        "CH-079",
+        "CH-049"
+      ],
+      "shots": [
+        {
+          "id": "S01E12-SH01",
+          "cast": [
+            "CH-048"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S01E12-SH02",
+          "cast": [
+            "CH-048"
+          ],
+          "start": 9,
+          "end": 19
+        },
+        {
+          "id": "S01E12-SH03",
+          "cast": [
+            "CH-048"
+          ],
+          "start": 19,
+          "end": 29
+        },
+        {
+          "id": "S01E12-SH04",
+          "cast": [
+            "CH-048",
+            "CH-079"
+          ],
+          "start": 29,
+          "end": 39
+        },
+        {
+          "id": "S01E12-SH05",
+          "cast": [
+            "CH-079"
+          ],
+          "start": 39,
+          "end": 48
+        },
+        {
+          "id": "S01E12-SH06",
+          "cast": [
+            "CH-048"
+          ],
+          "start": 48,
+          "end": 57
+        }
+      ]
+    },
+    {
+      "code": "S02E01",
+      "season": 2,
+      "episode": 1,
+      "topic": "മാർക്കണ്ഡേയൻ",
+      "words": 82,
+      "board_seconds": 48,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-01",
+      "cast": [
+        "CH-057",
+        "CH-055",
+        "CH-044",
+        "CH-058",
+        "CH-059"
+      ],
+      "shots": [
+        {
+          "id": "S02E01-SH01",
+          "cast": [
+            "CH-057"
+          ],
+          "start": 0,
+          "end": 7
+        },
+        {
+          "id": "S02E01-SH02",
+          "cast": [
+            "CH-057"
+          ],
+          "start": 7,
+          "end": 15
+        },
+        {
+          "id": "S02E01-SH03",
+          "cast": [
+            "CH-057",
+            "CH-044"
+          ],
+          "start": 15,
+          "end": 23
+        },
+        {
+          "id": "S02E01-SH04",
+          "cast": [
+            "CH-055",
+            "CH-057",
+            "CH-044"
+          ],
+          "start": 23,
+          "end": 32
+        },
+        {
+          "id": "S02E01-SH05",
+          "cast": [
+            "CH-057",
+            "CH-055",
+            "CH-044"
+          ],
+          "start": 32,
+          "end": 40
+        },
+        {
+          "id": "S02E01-SH06",
+          "cast": [
+            "CH-057"
+          ],
+          "start": 40,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "code": "S02E02",
+      "season": 2,
+      "episode": 2,
+      "topic": "വൃകാസുരൻ",
+      "words": 87,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-02",
+      "cast": [
+        "CH-060",
+        "CH-055",
+        "CH-061"
+      ],
+      "shots": [
+        {
+          "id": "S02E02-SH01",
+          "cast": [
+            "CH-060",
+            "CH-055"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S02E02-SH02",
+          "cast": [
+            "CH-055",
+            "CH-060"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S02E02-SH03",
+          "cast": [
+            "CH-061",
+            "CH-060"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S02E02-SH04",
+          "cast": [
+            "CH-061",
+            "CH-060"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S02E02-SH05",
+          "cast": [
+            "CH-060"
+          ],
+          "start": 34,
+          "end": 42
+        },
+        {
+          "id": "S02E02-SH06",
+          "cast": [
+            "CH-061"
+          ],
+          "start": 42,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S02E03",
+      "season": 2,
+      "episode": 3,
+      "topic": "നീലകണ്ഠൻ",
+      "words": 88,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-03",
+      "cast": [
+        "CH-055",
+        "CH-056",
+        "CH-062",
+        "CH-063",
+        "CH-064",
+        "CH-065"
+      ],
+      "shots": [
+        {
+          "id": "S02E03-SH01",
+          "cast": [
+            "CH-055"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S02E03-SH02",
+          "cast": [
+            "CH-062",
+            "CH-063",
+            "CH-064",
+            "CH-065"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S02E03-SH03",
+          "cast": [
+            "CH-062",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S02E03-SH04",
+          "cast": [
+            "CH-055"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S02E03-SH05",
+          "cast": [
+            "CH-055",
+            "CH-056",
+            "CH-062"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S02E03-SH06",
+          "cast": [
+            "CH-055"
+          ],
+          "start": 42,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S02E04",
+      "season": 2,
+      "episode": 4,
+      "topic": "ഗംഗാവതരണം",
+      "words": 93,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-04",
+      "cast": [
+        "CH-066",
+        "CH-028",
+        "CH-055",
+        "CH-067",
+        "CH-068"
+      ],
+      "shots": [
+        {
+          "id": "S02E04-SH01",
+          "cast": [
+            "CH-055",
+            "CH-028"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S02E04-SH02",
+          "cast": [
+            "CH-066"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S02E04-SH03",
+          "cast": [
+            "CH-066",
+            "CH-055",
+            "CH-028"
+          ],
+          "start": 17,
+          "end": 27
+        },
+        {
+          "id": "S02E04-SH04",
+          "cast": [
+            "CH-055",
+            "CH-028"
+          ],
+          "start": 27,
+          "end": 36
+        },
+        {
+          "id": "S02E04-SH05",
+          "cast": [
+            "CH-066",
+            "CH-028"
+          ],
+          "start": 36,
+          "end": 45
+        },
+        {
+          "id": "S02E04-SH06",
+          "cast": [
+            "CH-066"
+          ],
+          "start": 45,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S02E05",
+      "season": 2,
+      "episode": 5,
+      "topic": "കിരാതാർജുനീയം",
+      "words": 93,
+      "board_seconds": 55,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-05",
+      "cast": [
+        "CH-003",
+        "CH-055",
+        "CH-056",
+        "CH-054"
+      ],
+      "shots": [
+        {
+          "id": "S02E05-SH01",
+          "cast": [
+            "CH-003",
+            "CH-055"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S02E05-SH02",
+          "cast": [
+            "CH-003",
+            "CH-055",
+            "CH-054"
+          ],
+          "start": 10,
+          "end": 19
+        },
+        {
+          "id": "S02E05-SH03",
+          "cast": [
+            "CH-003",
+            "CH-055"
+          ],
+          "start": 19,
+          "end": 28
+        },
+        {
+          "id": "S02E05-SH04",
+          "cast": [
+            "CH-003",
+            "CH-055"
+          ],
+          "start": 28,
+          "end": 37
+        },
+        {
+          "id": "S02E05-SH05",
+          "cast": [
+            "CH-003",
+            "CH-055"
+          ],
+          "start": 37,
+          "end": 46
+        },
+        {
+          "id": "S02E05-SH06",
+          "cast": [
+            "CH-003",
+            "CH-055"
+          ],
+          "start": 46,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "code": "S02E06",
+      "season": 2,
+      "episode": 6,
+      "topic": "രാവണനും കൈലാസവും",
+      "words": 88,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-06",
+      "cast": [
+        "CH-070",
+        "CH-055",
+        "CH-056",
+        "CH-071"
+      ],
+      "shots": [
+        {
+          "id": "S02E06-SH01",
+          "cast": [
+            "CH-070",
+            "CH-055"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S02E06-SH02",
+          "cast": [
+            "CH-070",
+            "CH-071"
+          ],
+          "start": 10,
+          "end": 17
+        },
+        {
+          "id": "S02E06-SH03",
+          "cast": [
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S02E06-SH04",
+          "cast": [
+            "CH-070"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S02E06-SH05",
+          "cast": [
+            "CH-070",
+            "CH-055"
+          ],
+          "start": 33,
+          "end": 43
+        },
+        {
+          "id": "S02E06-SH06",
+          "cast": [
+            "CH-070"
+          ],
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S02E07",
+      "season": 2,
+      "episode": 7,
+      "topic": "അന്ധകാസുരൻ",
+      "words": 89,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-07",
+      "cast": [
+        "CH-072",
+        "CH-055",
+        "CH-056",
+        "CH-063"
+      ],
+      "shots": [
+        {
+          "id": "S02E07-SH01",
+          "cast": [
+            "CH-072",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S02E07-SH02",
+          "cast": [
+            "CH-072",
+            "CH-056",
+            "CH-063"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S02E07-SH03",
+          "cast": [
+            "CH-055",
+            "CH-072"
+          ],
+          "start": 16,
+          "end": 23
+        },
+        {
+          "id": "S02E07-SH04",
+          "cast": [
+            "CH-072",
+            "CH-055"
+          ],
+          "start": 23,
+          "end": 33
+        },
+        {
+          "id": "S02E07-SH05",
+          "cast": [
+            "CH-072",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 33,
+          "end": 44
+        },
+        {
+          "id": "S02E07-SH06",
+          "cast": [
+            "CH-072",
+            "CH-055"
+          ],
+          "start": 44,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S02E08",
+      "season": 2,
+      "episode": 8,
+      "topic": "ജലന്ധരൻ",
+      "words": 91,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-02/episodes/episode-08",
+      "cast": [
+        "CH-075",
+        "CH-076",
+        "CH-061",
+        "CH-055",
+        "CH-078"
+      ],
+      "shots": [
+        {
+          "id": "S02E08-SH01",
+          "cast": [
+            "CH-076"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S02E08-SH02",
+          "cast": [
+            "CH-075",
+            "CH-055"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S02E08-SH03",
+          "cast": [
+            "CH-076",
+            "CH-061"
+          ],
+          "start": 18,
+          "end": 27
+        },
+        {
+          "id": "S02E08-SH04",
+          "cast": [
+            "CH-076",
+            "CH-061"
+          ],
+          "start": 27,
+          "end": 36
+        },
+        {
+          "id": "S02E08-SH05",
+          "cast": [
+            "CH-055",
+            "CH-075",
+            "CH-076"
+          ],
+          "start": 36,
+          "end": 45
+        },
+        {
+          "id": "S02E08-SH06",
+          "cast": [
+            "CH-076"
+          ],
+          "start": 45,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S03E01",
+      "season": 3,
+      "episode": 1,
+      "topic": "പൂതനാവധം",
+      "words": 88,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-01",
+      "cast": [
+        "CH-079",
+        "CH-086",
+        "CH-082",
+        "CH-081",
+        "CH-083"
+      ],
+      "shots": [
+        {
+          "id": "S03E01-SH01",
+          "cast": [
+            "CH-086",
+            "CH-079"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S03E01-SH02",
+          "cast": [
+            "CH-086",
+            "CH-082"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S03E01-SH03",
+          "cast": [
+            "CH-086",
+            "CH-079"
+          ],
+          "start": 17,
+          "end": 27
+        },
+        {
+          "id": "S03E01-SH04",
+          "cast": [
+            "CH-086",
+            "CH-082",
+            "CH-079"
+          ],
+          "start": 27,
+          "end": 34
+        },
+        {
+          "id": "S03E01-SH05",
+          "cast": [
+            "CH-082",
+            "CH-079"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S03E01-SH06",
+          "cast": [
+            "CH-082",
+            "CH-079"
+          ],
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S03E02",
+      "season": 3,
+      "episode": 2,
+      "topic": "കാലിയമർദ്ദനം",
+      "words": 90,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-02",
+      "cast": [
+        "CH-079",
+        "CH-087",
+        "CH-088",
+        "CH-090",
+        "CH-082"
+      ],
+      "shots": [
+        {
+          "id": "S03E02-SH01",
+          "cast": [
+            "CH-079",
+            "CH-087"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S03E02-SH02",
+          "cast": [
+            "CH-079",
+            "CH-090"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S03E02-SH03",
+          "cast": [
+            "CH-079",
+            "CH-087"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S03E02-SH04",
+          "cast": [
+            "CH-079",
+            "CH-087",
+            "CH-088"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S03E02-SH05",
+          "cast": [
+            "CH-079",
+            "CH-087",
+            "CH-088"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S03E02-SH06",
+          "cast": [
+            "CH-079",
+            "CH-090"
+          ],
+          "start": 43,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S03E03",
+      "season": 3,
+      "episode": 3,
+      "topic": "ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ",
+      "words": 84,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-03",
+      "cast": [
+        "CH-079",
+        "CH-081",
+        "CH-007",
+        "CH-082",
+        "CH-090"
+      ],
+      "shots": [
+        {
+          "id": "S03E03-SH01",
+          "cast": [
+            "CH-079",
+            "CH-081",
+            "CH-082",
+            "CH-090"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S03E03-SH02",
+          "cast": [
+            "CH-079",
+            "CH-081"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S03E03-SH03",
+          "cast": [
+            "CH-007",
+            "CH-081",
+            "CH-082"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S03E03-SH04",
+          "cast": [
+            "CH-079",
+            "CH-081",
+            "CH-082",
+            "CH-090"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S03E03-SH05",
+          "cast": [
+            "CH-079",
+            "CH-007",
+            "CH-081"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S03E03-SH06",
+          "cast": [
+            "CH-079",
+            "CH-081"
+          ],
+          "start": 42,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S03E04",
+      "season": 3,
+      "episode": 4,
+      "topic": "അക്രൂരന്റെ യാത്ര",
+      "words": 89,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-04",
+      "cast": [
+        "CH-091",
+        "CH-079",
+        "CH-080",
+        "CH-094",
+        "CH-081",
+        "CH-061"
+      ],
+      "shots": [
+        {
+          "id": "S03E04-SH01",
+          "cast": [
+            "CH-091",
+            "CH-079",
+            "CH-080"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S03E04-SH02",
+          "cast": [
+            "CH-091",
+            "CH-079",
+            "CH-080"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S03E04-SH03",
+          "cast": [
+            "CH-091",
+            "CH-079",
+            "CH-080",
+            "CH-094",
+            "CH-081"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S03E04-SH04",
+          "cast": [
+            "CH-091",
+            "CH-061"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S03E04-SH05",
+          "cast": [
+            "CH-091",
+            "CH-079",
+            "CH-080"
+          ],
+          "start": 34,
+          "end": 42
+        },
+        {
+          "id": "S03E04-SH06",
+          "cast": [
+            "CH-094"
+          ],
+          "start": 42,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S03E05",
+      "season": 3,
+      "episode": 5,
+      "topic": "ഉദ്ധവനും ഗോപികമാരും",
+      "words": 90,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-05",
+      "cast": [
+        "CH-092",
+        "CH-079",
+        "CH-094",
+        "CH-081",
+        "CH-082"
+      ],
+      "shots": [
+        {
+          "id": "S03E05-SH01",
+          "cast": [
+            "CH-092"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S03E05-SH02",
+          "cast": [
+            "CH-079",
+            "CH-092"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S03E05-SH03",
+          "cast": [
+            "CH-092",
+            "CH-081",
+            "CH-082",
+            "CH-094"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S03E05-SH04",
+          "cast": [
+            "CH-092",
+            "CH-094"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S03E05-SH05",
+          "cast": [
+            "CH-092",
+            "CH-094"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S03E05-SH06",
+          "cast": [
+            "CH-092",
+            "CH-094"
+          ],
+          "start": 43,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S03E06",
+      "season": 3,
+      "episode": 6,
+      "topic": "നരകാസുരവധം",
+      "words": 84,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-06",
+      "cast": [
+        "CH-079",
+        "CH-097",
+        "CH-089",
+        "CH-099",
+        "CH-096",
+        "CH-098",
+        "CH-101"
+      ],
+      "shots": [
+        {
+          "id": "S03E06-SH01",
+          "cast": [
+            "CH-101"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S03E06-SH02",
+          "cast": [
+            "CH-079",
+            "CH-097",
+            "CH-089"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S03E06-SH03",
+          "cast": [
+            "CH-079",
+            "CH-097",
+            "CH-089",
+            "CH-099",
+            "CH-096"
+          ],
+          "start": 16,
+          "end": 24
+        },
+        {
+          "id": "S03E06-SH04",
+          "cast": [
+            "CH-079",
+            "CH-096",
+            "CH-097"
+          ],
+          "start": 24,
+          "end": 33
+        },
+        {
+          "id": "S03E06-SH05",
+          "cast": [
+            "CH-098",
+            "CH-079",
+            "CH-101"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S03E06-SH06",
+          "cast": [
+            "CH-101"
+          ],
+          "start": 42,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S03E07",
+      "season": 3,
+      "episode": 7,
+      "topic": "ശിശുപാലവധം",
+      "words": 84,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-07",
+      "cast": [
+        "CH-102",
+        "CH-079",
+        "CH-017",
+        "CH-019",
+        "CH-103"
+      ],
+      "shots": [
+        {
+          "id": "S03E07-SH01",
+          "cast": [
+            "CH-102",
+            "CH-079"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S03E07-SH02",
+          "cast": [
+            "CH-017",
+            "CH-019",
+            "CH-079",
+            "CH-102"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S03E07-SH03",
+          "cast": [
+            "CH-102",
+            "CH-079"
+          ],
+          "start": 17,
+          "end": 24
+        },
+        {
+          "id": "S03E07-SH04",
+          "cast": [
+            "CH-103",
+            "CH-079",
+            "CH-102"
+          ],
+          "start": 24,
+          "end": 33
+        },
+        {
+          "id": "S03E07-SH05",
+          "cast": [
+            "CH-079",
+            "CH-102"
+          ],
+          "start": 33,
+          "end": 41
+        },
+        {
+          "id": "S03E07-SH06",
+          "cast": [
+            "CH-079"
+          ],
+          "start": 41,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S03E08",
+      "season": 3,
+      "episode": 8,
+      "topic": "കുചേലനും കൃഷ്ണനും",
+      "words": 88,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-03/episodes/episode-08",
+      "cast": [
+        "CH-105",
+        "CH-106",
+        "CH-079",
+        "CH-108"
+      ],
+      "shots": [
+        {
+          "id": "S03E08-SH01",
+          "cast": [
+            "CH-105",
+            "CH-079"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S03E08-SH02",
+          "cast": [
+            "CH-105",
+            "CH-106"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S03E08-SH03",
+          "cast": [
+            "CH-079",
+            "CH-105",
+            "CH-108"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S03E08-SH04",
+          "cast": [
+            "CH-079",
+            "CH-105"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S03E08-SH05",
+          "cast": [
+            "CH-105",
+            "CH-106"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S03E08-SH06",
+          "cast": [
+            "CH-079",
+            "CH-105"
+          ],
+          "start": 43,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S04E01",
+      "season": 4,
+      "episode": 1,
+      "topic": "അഹല്യ",
+      "words": 85,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-01",
+      "cast": [
+        "CH-123",
+        "CH-109",
+        "CH-111",
+        "CH-122",
+        "CH-124"
+      ],
+      "shots": [
+        {
+          "id": "S04E01-SH01",
+          "cast": [
+            "CH-123"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E01-SH02",
+          "cast": [
+            "CH-109",
+            "CH-111",
+            "CH-122"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S04E01-SH03",
+          "cast": [
+            "CH-123"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S04E01-SH04",
+          "cast": [
+            "CH-123",
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S04E01-SH05",
+          "cast": [
+            "CH-123",
+            "CH-124",
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 33,
+          "end": 41
+        },
+        {
+          "id": "S04E01-SH06",
+          "cast": [
+            "CH-123"
+          ],
+          "start": 41,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S04E02",
+      "season": 4,
+      "episode": 2,
+      "topic": "ശിവധനുസ്സും സീതാസ്വയംവരവും",
+      "words": 87,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-02",
+      "cast": [
+        "CH-109",
+        "CH-110",
+        "CH-125",
+        "CH-111",
+        "CH-122"
+      ],
+      "shots": [
+        {
+          "id": "S04E02-SH01",
+          "cast": [
+            "CH-109"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S04E02-SH02",
+          "cast": [
+            "CH-125",
+            "CH-110"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S04E02-SH03",
+          "cast": [
+            "CH-109",
+            "CH-111",
+            "CH-122"
+          ],
+          "start": 18,
+          "end": 25
+        },
+        {
+          "id": "S04E02-SH04",
+          "cast": [
+            "CH-109",
+            "CH-125",
+            "CH-110"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S04E02-SH05",
+          "cast": [
+            "CH-110",
+            "CH-109",
+            "CH-125"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S04E02-SH06",
+          "cast": [
+            "CH-109",
+            "CH-110"
+          ],
+          "start": 42,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S04E03",
+      "season": 4,
+      "episode": 3,
+      "topic": "കൈകേയിയുടെ രണ്ട് വരങ്ങൾ",
+      "words": 89,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-03",
+      "cast": [
+        "CH-115",
+        "CH-114",
+        "CH-118",
+        "CH-109",
+        "CH-110",
+        "CH-111"
+      ],
+      "shots": [
+        {
+          "id": "S04E03-SH01",
+          "cast": [
+            "CH-109"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E03-SH02",
+          "cast": [
+            "CH-115",
+            "CH-114",
+            "CH-118"
+          ],
+          "start": 8,
+          "end": 18
+        },
+        {
+          "id": "S04E03-SH03",
+          "cast": [
+            "CH-115",
+            "CH-114"
+          ],
+          "start": 18,
+          "end": 27
+        },
+        {
+          "id": "S04E03-SH04",
+          "cast": [
+            "CH-109",
+            "CH-114"
+          ],
+          "start": 27,
+          "end": 35
+        },
+        {
+          "id": "S04E03-SH05",
+          "cast": [
+            "CH-109",
+            "CH-110",
+            "CH-111"
+          ],
+          "start": 35,
+          "end": 44
+        },
+        {
+          "id": "S04E03-SH06",
+          "cast": [
+            "CH-109"
+          ],
+          "start": 44,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S04E04",
+      "season": 4,
+      "episode": 4,
+      "topic": "ഭരതന്റെ ത്യാഗം",
+      "words": 90,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-04",
+      "cast": [
+        "CH-112",
+        "CH-109",
+        "CH-110",
+        "CH-111",
+        "CH-115",
+        "CH-113"
+      ],
+      "shots": [
+        {
+          "id": "S04E04-SH01",
+          "cast": [
+            "CH-112"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E04-SH02",
+          "cast": [
+            "CH-112",
+            "CH-115"
+          ],
+          "start": 8,
+          "end": 18
+        },
+        {
+          "id": "S04E04-SH03",
+          "cast": [
+            "CH-112",
+            "CH-109",
+            "CH-110",
+            "CH-111"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S04E04-SH04",
+          "cast": [
+            "CH-109",
+            "CH-112"
+          ],
+          "start": 26,
+          "end": 35
+        },
+        {
+          "id": "S04E04-SH05",
+          "cast": [
+            "CH-112"
+          ],
+          "start": 35,
+          "end": 43
+        },
+        {
+          "id": "S04E04-SH06",
+          "cast": [
+            "CH-112"
+          ],
+          "start": 43,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S04E05",
+      "season": 4,
+      "episode": 5,
+      "topic": "ജടായുവിന്റെ പോരാട്ടം",
+      "words": 88,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-05",
+      "cast": [
+        "CH-126",
+        "CH-110",
+        "CH-070",
+        "CH-109",
+        "CH-111"
+      ],
+      "shots": [
+        {
+          "id": "S04E05-SH01",
+          "cast": [
+            "CH-126",
+            "CH-070",
+            "CH-110"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S04E05-SH02",
+          "cast": [
+            "CH-110",
+            "CH-126",
+            "CH-070"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S04E05-SH03",
+          "cast": [
+            "CH-126",
+            "CH-070"
+          ],
+          "start": 17,
+          "end": 27
+        },
+        {
+          "id": "S04E05-SH04",
+          "cast": [
+            "CH-126",
+            "CH-070",
+            "CH-110"
+          ],
+          "start": 27,
+          "end": 36
+        },
+        {
+          "id": "S04E05-SH05",
+          "cast": [
+            "CH-109",
+            "CH-111",
+            "CH-126"
+          ],
+          "start": 36,
+          "end": 45
+        },
+        {
+          "id": "S04E05-SH06",
+          "cast": [
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 45,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S04E06",
+      "season": 4,
+      "episode": 6,
+      "topic": "ശബരിയുടെ കാത്തിരിപ്പ്",
+      "words": 93,
+      "board_seconds": 55,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-06",
+      "cast": [
+        "CH-127",
+        "CH-109",
+        "CH-111",
+        "CH-128"
+      ],
+      "shots": [
+        {
+          "id": "S04E06-SH01",
+          "cast": [
+            "CH-127",
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E06-SH02",
+          "cast": [
+            "CH-127"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S04E06-SH03",
+          "cast": [
+            "CH-127",
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S04E06-SH04",
+          "cast": [
+            "CH-127",
+            "CH-109"
+          ],
+          "start": 25,
+          "end": 36
+        },
+        {
+          "id": "S04E06-SH05",
+          "cast": [
+            "CH-127",
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 36,
+          "end": 46
+        },
+        {
+          "id": "S04E06-SH06",
+          "cast": [
+            "CH-127"
+          ],
+          "start": 46,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "code": "S04E07",
+      "season": 4,
+      "episode": 7,
+      "topic": "ഹനുമാനും രാമനും",
+      "words": 90,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-07",
+      "cast": [
+        "CH-130",
+        "CH-109",
+        "CH-111",
+        "CH-131"
+      ],
+      "shots": [
+        {
+          "id": "S04E07-SH01",
+          "cast": [
+            "CH-130",
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S04E07-SH02",
+          "cast": [
+            "CH-131",
+            "CH-130"
+          ],
+          "start": 10,
+          "end": 18
+        },
+        {
+          "id": "S04E07-SH03",
+          "cast": [
+            "CH-130",
+            "CH-109",
+            "CH-111"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S04E07-SH04",
+          "cast": [
+            "CH-111",
+            "CH-109",
+            "CH-130"
+          ],
+          "start": 26,
+          "end": 36
+        },
+        {
+          "id": "S04E07-SH05",
+          "cast": [
+            "CH-130",
+            "CH-109",
+            "CH-111",
+            "CH-131"
+          ],
+          "start": 36,
+          "end": 44
+        },
+        {
+          "id": "S04E07-SH06",
+          "cast": [
+            "CH-130",
+            "CH-109",
+            "CH-111",
+            "CH-131"
+          ],
+          "start": 44,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S04E08",
+      "season": 4,
+      "episode": 8,
+      "topic": "വാലിവധം",
+      "words": 94,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-08",
+      "cast": [
+        "CH-132",
+        "CH-131",
+        "CH-109",
+        "CH-133",
+        "CH-134"
+      ],
+      "shots": [
+        {
+          "id": "S04E08-SH01",
+          "cast": [
+            "CH-132",
+            "CH-109"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S04E08-SH02",
+          "cast": [
+            "CH-109",
+            "CH-131"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S04E08-SH03",
+          "cast": [
+            "CH-109",
+            "CH-131",
+            "CH-132"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S04E08-SH04",
+          "cast": [
+            "CH-109",
+            "CH-132",
+            "CH-131"
+          ],
+          "start": 26,
+          "end": 36
+        },
+        {
+          "id": "S04E08-SH05",
+          "cast": [
+            "CH-133",
+            "CH-134",
+            "CH-132",
+            "CH-131"
+          ],
+          "start": 36,
+          "end": 45
+        },
+        {
+          "id": "S04E08-SH06",
+          "cast": [
+            "CH-131"
+          ],
+          "start": 45,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S04E09",
+      "season": 4,
+      "episode": 9,
+      "topic": "ഹനുമാന്റെ ലങ്കായാത്ര",
+      "words": 82,
+      "board_seconds": 48,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-09",
+      "cast": [
+        "CH-130",
+        "CH-135",
+        "CH-152",
+        "CH-151",
+        "CH-150"
+      ],
+      "shots": [
+        {
+          "id": "S04E09-SH01",
+          "cast": [
+            "CH-130",
+            "CH-135"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E09-SH02",
+          "cast": [
+            "CH-135",
+            "CH-130"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S04E09-SH03",
+          "cast": [
+            "CH-130",
+            "CH-152"
+          ],
+          "start": 16,
+          "end": 23
+        },
+        {
+          "id": "S04E09-SH04",
+          "cast": [
+            "CH-130",
+            "CH-151",
+            "CH-150"
+          ],
+          "start": 23,
+          "end": 32
+        },
+        {
+          "id": "S04E09-SH05",
+          "cast": [
+            "CH-130"
+          ],
+          "start": 32,
+          "end": 40
+        },
+        {
+          "id": "S04E09-SH06",
+          "cast": [
+            "CH-130"
+          ],
+          "start": 40,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "code": "S04E10",
+      "season": 4,
+      "episode": 10,
+      "topic": "അശോകവനത്തിലെ സീത",
+      "words": 94,
+      "board_seconds": 55,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-10",
+      "cast": [
+        "CH-110",
+        "CH-130",
+        "CH-142"
+      ],
+      "shots": [
+        {
+          "id": "S04E10-SH01",
+          "cast": [
+            "CH-130",
+            "CH-110"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S04E10-SH02",
+          "cast": [
+            "CH-110",
+            "CH-130"
+          ],
+          "start": 10,
+          "end": 19
+        },
+        {
+          "id": "S04E10-SH03",
+          "cast": [
+            "CH-110",
+            "CH-130"
+          ],
+          "start": 19,
+          "end": 28
+        },
+        {
+          "id": "S04E10-SH04",
+          "cast": [
+            "CH-110",
+            "CH-130"
+          ],
+          "start": 28,
+          "end": 38
+        },
+        {
+          "id": "S04E10-SH05",
+          "cast": [
+            "CH-110",
+            "CH-130"
+          ],
+          "start": 38,
+          "end": 47
+        },
+        {
+          "id": "S04E10-SH06",
+          "cast": [
+            "CH-110",
+            "CH-130"
+          ],
+          "start": 47,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "code": "S04E11",
+      "season": 4,
+      "episode": 11,
+      "topic": "ലങ്കാദഹനം",
+      "words": 85,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-11",
+      "cast": [
+        "CH-130",
+        "CH-070",
+        "CH-141",
+        "CH-139",
+        "CH-110"
+      ],
+      "shots": [
+        {
+          "id": "S04E11-SH01",
+          "cast": [
+            "CH-130"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E11-SH02",
+          "cast": [
+            "CH-130",
+            "CH-070"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S04E11-SH03",
+          "cast": [
+            "CH-139",
+            "CH-070",
+            "CH-130"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S04E11-SH04",
+          "cast": [
+            "CH-130"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S04E11-SH05",
+          "cast": [
+            "CH-130",
+            "CH-110"
+          ],
+          "start": 34,
+          "end": 42
+        },
+        {
+          "id": "S04E11-SH06",
+          "cast": [
+            "CH-130"
+          ],
+          "start": 42,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S04E12",
+      "season": 4,
+      "episode": 12,
+      "topic": "വിഭീഷണന്റെ ശരണാഗതി",
+      "words": 84,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-12",
+      "cast": [
+        "CH-139",
+        "CH-070",
+        "CH-109",
+        "CH-131",
+        "CH-130"
+      ],
+      "shots": [
+        {
+          "id": "S04E12-SH01",
+          "cast": [
+            "CH-139",
+            "CH-131"
+          ],
+          "start": 0,
+          "end": 7
+        },
+        {
+          "id": "S04E12-SH02",
+          "cast": [
+            "CH-139",
+            "CH-070"
+          ],
+          "start": 7,
+          "end": 15
+        },
+        {
+          "id": "S04E12-SH03",
+          "cast": [
+            "CH-139",
+            "CH-131",
+            "CH-109"
+          ],
+          "start": 15,
+          "end": 24
+        },
+        {
+          "id": "S04E12-SH04",
+          "cast": [
+            "CH-109",
+            "CH-130",
+            "CH-131"
+          ],
+          "start": 24,
+          "end": 32
+        },
+        {
+          "id": "S04E12-SH05",
+          "cast": [
+            "CH-109",
+            "CH-139"
+          ],
+          "start": 32,
+          "end": 40
+        },
+        {
+          "id": "S04E12-SH06",
+          "cast": [
+            "CH-109",
+            "CH-139",
+            "CH-130",
+            "CH-131"
+          ],
+          "start": 40,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S04E13",
+      "season": 4,
+      "episode": 13,
+      "topic": "രാമസേതു",
+      "words": 88,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-13",
+      "cast": [
+        "CH-109",
+        "CH-136",
+        "CH-137",
+        "CH-130",
+        "CH-131",
+        "CH-078"
+      ],
+      "shots": [
+        {
+          "id": "S04E13-SH01",
+          "cast": [
+            "CH-109",
+            "CH-136",
+            "CH-131"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E13-SH02",
+          "cast": [
+            "CH-109",
+            "CH-136"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S04E13-SH03",
+          "cast": [
+            "CH-137",
+            "CH-130",
+            "CH-136"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S04E13-SH04",
+          "cast": [
+            "CH-136",
+            "CH-137"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S04E13-SH05",
+          "cast": [
+            "CH-109",
+            "CH-131",
+            "CH-130",
+            "CH-136"
+          ],
+          "start": 34,
+          "end": 44
+        },
+        {
+          "id": "S04E13-SH06",
+          "cast": [
+            "CH-109",
+            "CH-130"
+          ],
+          "start": 44,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S04E14",
+      "season": 4,
+      "episode": 14,
+      "topic": "കുംഭകർണ്ണൻ",
+      "words": 84,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-14",
+      "cast": [
+        "CH-140",
+        "CH-070",
+        "CH-109",
+        "CH-139",
+        "CH-130"
+      ],
+      "shots": [
+        {
+          "id": "S04E14-SH01",
+          "cast": [
+            "CH-140",
+            "CH-070"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S04E14-SH02",
+          "cast": [
+            "CH-140"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S04E14-SH03",
+          "cast": [
+            "CH-140",
+            "CH-070"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S04E14-SH04",
+          "cast": [
+            "CH-140",
+            "CH-130"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S04E14-SH05",
+          "cast": [
+            "CH-109",
+            "CH-140",
+            "CH-070"
+          ],
+          "start": 33,
+          "end": 43
+        },
+        {
+          "id": "S04E14-SH06",
+          "cast": [
+            "CH-070"
+          ],
+          "start": 43,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S04E15",
+      "season": 4,
+      "episode": 15,
+      "topic": "രാവണവധം",
+      "words": 87,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-15",
+      "cast": [
+        "CH-109",
+        "CH-070",
+        "CH-154",
+        "CH-139",
+        "CH-138",
+        "CH-130"
+      ],
+      "shots": [
+        {
+          "id": "S04E15-SH01",
+          "cast": [
+            "CH-109",
+            "CH-070"
+          ],
+          "start": 0,
+          "end": 11
+        },
+        {
+          "id": "S04E15-SH02",
+          "cast": [
+            "CH-154",
+            "CH-109",
+            "CH-070"
+          ],
+          "start": 11,
+          "end": 20
+        },
+        {
+          "id": "S04E15-SH03",
+          "cast": [
+            "CH-109",
+            "CH-070"
+          ],
+          "start": 20,
+          "end": 29
+        },
+        {
+          "id": "S04E15-SH04",
+          "cast": [
+            "CH-138",
+            "CH-139"
+          ],
+          "start": 29,
+          "end": 37
+        },
+        {
+          "id": "S04E15-SH05",
+          "cast": [
+            "CH-109",
+            "CH-139"
+          ],
+          "start": 37,
+          "end": 44
+        },
+        {
+          "id": "S04E15-SH06",
+          "cast": [
+            "CH-130"
+          ],
+          "start": 44,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S04E16",
+      "season": 4,
+      "episode": 16,
+      "topic": "അഗ്നിപരീക്ഷ",
+      "words": 92,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-16",
+      "cast": [
+        "CH-110",
+        "CH-109",
+        "CH-111",
+        "CH-153",
+        "CH-130"
+      ],
+      "shots": [
+        {
+          "id": "S04E16-SH01",
+          "cast": [
+            "CH-110",
+            "CH-109"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S04E16-SH02",
+          "cast": [
+            "CH-109",
+            "CH-110",
+            "CH-111",
+            "CH-130"
+          ],
+          "start": 10,
+          "end": 19
+        },
+        {
+          "id": "S04E16-SH03",
+          "cast": [
+            "CH-110"
+          ],
+          "start": 19,
+          "end": 27
+        },
+        {
+          "id": "S04E16-SH04",
+          "cast": [
+            "CH-110"
+          ],
+          "start": 27,
+          "end": 37
+        },
+        {
+          "id": "S04E16-SH05",
+          "cast": [
+            "CH-153",
+            "CH-110",
+            "CH-109"
+          ],
+          "start": 37,
+          "end": 46
+        },
+        {
+          "id": "S04E16-SH06",
+          "cast": [
+            "CH-110",
+            "CH-109"
+          ],
+          "start": 46,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S04E17",
+      "season": 4,
+      "episode": 17,
+      "topic": "രാമപട്ടാഭിഷേകം",
+      "words": 93,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-04/episodes/episode-17",
+      "cast": [
+        "CH-109",
+        "CH-110",
+        "CH-111",
+        "CH-112",
+        "CH-113",
+        "CH-130",
+        "CH-139",
+        "CH-131"
+      ],
+      "shots": [
+        {
+          "id": "S04E17-SH01",
+          "cast": [
+            "CH-109",
+            "CH-110",
+            "CH-111",
+            "CH-130"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S04E17-SH02",
+          "cast": [
+            "CH-109",
+            "CH-110",
+            "CH-111",
+            "CH-130",
+            "CH-139",
+            "CH-131"
+          ],
+          "start": 9,
+          "end": 19
+        },
+        {
+          "id": "S04E17-SH03",
+          "cast": [
+            "CH-112",
+            "CH-109",
+            "CH-113"
+          ],
+          "start": 19,
+          "end": 28
+        },
+        {
+          "id": "S04E17-SH04",
+          "cast": [
+            "CH-109",
+            "CH-110",
+            "CH-111",
+            "CH-112",
+            "CH-113",
+            "CH-130",
+            "CH-131"
+          ],
+          "start": 28,
+          "end": 37
+        },
+        {
+          "id": "S04E17-SH05",
+          "cast": [
+            "CH-109",
+            "CH-110",
+            "CH-112",
+            "CH-111"
+          ],
+          "start": 37,
+          "end": 46
+        },
+        {
+          "id": "S04E17-SH06",
+          "cast": [
+            "CH-110"
+          ],
+          "start": 46,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S05E01",
+      "season": 5,
+      "episode": 1,
+      "topic": "മഹിഷാസുരമർദ്ദിനി",
+      "words": 77,
+      "board_seconds": 46,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-01",
+      "cast": [
+        "EXP-001",
+        "EXP-002",
+        "CH-007",
+        "CH-062"
+      ],
+      "shots": [
+        {
+          "id": "S05E01-SH01",
+          "cast": [
+            "EXP-001",
+            "EXP-002"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S05E01-SH02",
+          "cast": [
+            "CH-062",
+            "CH-007",
+            "EXP-001"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S05E01-SH03",
+          "cast": [
+            "EXP-001"
+          ],
+          "start": 16,
+          "end": 22
+        },
+        {
+          "id": "S05E01-SH04",
+          "cast": [
+            "EXP-001",
+            "EXP-002"
+          ],
+          "start": 22,
+          "end": 30
+        },
+        {
+          "id": "S05E01-SH05",
+          "cast": [
+            "EXP-001",
+            "CH-062"
+          ],
+          "start": 30,
+          "end": 38
+        },
+        {
+          "id": "S05E01-SH06",
+          "cast": [
+            "EXP-001"
+          ],
+          "start": 38,
+          "end": 46
+        }
+      ]
+    },
+    {
+      "code": "S05E02",
+      "season": 5,
+      "episode": 2,
+      "topic": "മധുകൈടഭന്മാർ",
+      "words": 90,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-02",
+      "cast": [
+        "EXP-003",
+        "CH-061",
+        "EXP-030",
+        "CH-074",
+        "EXP-004",
+        "EXP-005"
+      ],
+      "shots": [
+        {
+          "id": "S05E02-SH01",
+          "cast": [
+            "CH-074",
+            "EXP-004",
+            "EXP-005",
+            "CH-061"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S05E02-SH02",
+          "cast": [
+            "EXP-003",
+            "CH-061"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S05E02-SH03",
+          "cast": [
+            "CH-061",
+            "EXP-004",
+            "EXP-005"
+          ],
+          "start": 16,
+          "end": 25
+        },
+        {
+          "id": "S05E02-SH04",
+          "cast": [
+            "CH-061",
+            "EXP-004",
+            "EXP-005"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S05E02-SH05",
+          "cast": [
+            "CH-061",
+            "CH-074",
+            "EXP-003"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S05E02-SH06",
+          "cast": [
+            "EXP-003"
+          ],
+          "start": 43,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S05E03",
+      "season": 5,
+      "episode": 3,
+      "topic": "രക്തബീജൻ",
+      "words": 83,
+      "board_seconds": 48,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-03",
+      "cast": [
+        "EXP-001",
+        "EXP-006",
+        "EXP-007",
+        "EXP-012"
+      ],
+      "shots": [
+        {
+          "id": "S05E03-SH01",
+          "cast": [
+            "EXP-007"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S05E03-SH02",
+          "cast": [
+            "EXP-001",
+            "EXP-012",
+            "EXP-007"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S05E03-SH03",
+          "cast": [
+            "EXP-001",
+            "EXP-006"
+          ],
+          "start": 16,
+          "end": 23
+        },
+        {
+          "id": "S05E03-SH04",
+          "cast": [
+            "EXP-006",
+            "EXP-007"
+          ],
+          "start": 23,
+          "end": 33
+        },
+        {
+          "id": "S05E03-SH05",
+          "cast": [
+            "EXP-001",
+            "EXP-006",
+            "EXP-012"
+          ],
+          "start": 33,
+          "end": 41
+        },
+        {
+          "id": "S05E03-SH06",
+          "cast": [
+            "EXP-001"
+          ],
+          "start": 41,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "code": "S05E04",
+      "season": 5,
+      "episode": 4,
+      "topic": "ശുംഭനും നിശുംഭനും",
+      "words": 85,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-04",
+      "cast": [
+        "EXP-001",
+        "EXP-008",
+        "EXP-009",
+        "EXP-006",
+        "CH-062"
+      ],
+      "shots": [
+        {
+          "id": "S05E04-SH01",
+          "cast": [
+            "EXP-001"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S05E04-SH02",
+          "cast": [
+            "EXP-008",
+            "EXP-009"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S05E04-SH03",
+          "cast": [
+            "EXP-001",
+            "EXP-008",
+            "EXP-009"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S05E04-SH04",
+          "cast": [
+            "EXP-001",
+            "EXP-008",
+            "EXP-009",
+            "EXP-006"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S05E04-SH05",
+          "cast": [
+            "EXP-001",
+            "EXP-008",
+            "CH-062"
+          ],
+          "start": 34,
+          "end": 42
+        },
+        {
+          "id": "S05E04-SH06",
+          "cast": [
+            "EXP-001"
+          ],
+          "start": 42,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S05E05",
+      "season": 5,
+      "episode": 5,
+      "topic": "കാളിയുടെ ജനനം",
+      "words": 90,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-05",
+      "cast": [
+        "EXP-001",
+        "EXP-006",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "shots": [
+        {
+          "id": "S05E05-SH01",
+          "cast": [
+            "EXP-001",
+            "EXP-006"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S05E05-SH02",
+          "cast": [
+            "EXP-010",
+            "EXP-011",
+            "EXP-001"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S05E05-SH03",
+          "cast": [
+            "EXP-001",
+            "EXP-006"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S05E05-SH04",
+          "cast": [
+            "EXP-006",
+            "EXP-001"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S05E05-SH05",
+          "cast": [
+            "EXP-006",
+            "EXP-010",
+            "EXP-011"
+          ],
+          "start": 34,
+          "end": 44
+        },
+        {
+          "id": "S05E05-SH06",
+          "cast": [
+            "EXP-006",
+            "EXP-001"
+          ],
+          "start": 44,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S05E06",
+      "season": 5,
+      "episode": 6,
+      "topic": "ചണ്ഡനും മുണ്ഡനും",
+      "words": 88,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-06",
+      "cast": [
+        "EXP-006",
+        "EXP-001",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "shots": [
+        {
+          "id": "S05E06-SH01",
+          "cast": [
+            "EXP-006",
+            "EXP-001"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S05E06-SH02",
+          "cast": [
+            "EXP-010",
+            "EXP-011",
+            "EXP-006"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S05E06-SH03",
+          "cast": [
+            "EXP-010",
+            "EXP-011",
+            "EXP-006"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S05E06-SH04",
+          "cast": [
+            "EXP-006",
+            "EXP-001"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S05E06-SH05",
+          "cast": [
+            "EXP-006",
+            "EXP-001"
+          ],
+          "start": 34,
+          "end": 44
+        },
+        {
+          "id": "S05E06-SH06",
+          "cast": [
+            "EXP-001"
+          ],
+          "start": 44,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S05E07",
+      "season": 5,
+      "episode": 7,
+      "topic": "സതിയും ദക്ഷയാഗവും",
+      "words": 86,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-07",
+      "cast": [
+        "EXP-013",
+        "EXP-014",
+        "CH-055",
+        "EXP-015",
+        "CH-062"
+      ],
+      "shots": [
+        {
+          "id": "S05E07-SH01",
+          "cast": [
+            "EXP-013",
+            "EXP-014"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S05E07-SH02",
+          "cast": [
+            "EXP-013",
+            "EXP-014",
+            "CH-062"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S05E07-SH03",
+          "cast": [
+            "EXP-013"
+          ],
+          "start": 18,
+          "end": 27
+        },
+        {
+          "id": "S05E07-SH04",
+          "cast": [
+            "CH-055",
+            "EXP-015"
+          ],
+          "start": 27,
+          "end": 36
+        },
+        {
+          "id": "S05E07-SH05",
+          "cast": [
+            "EXP-014",
+            "CH-055"
+          ],
+          "start": 36,
+          "end": 44
+        },
+        {
+          "id": "S05E07-SH06",
+          "cast": [
+            "CH-055"
+          ],
+          "start": 44,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S05E08",
+      "season": 5,
+      "episode": 8,
+      "topic": "പാർവതിയുടെ തപസ്സ്",
+      "words": 92,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-05/episodes/episode-08",
+      "cast": [
+        "CH-056",
+        "CH-055",
+        "EXP-016",
+        "EXP-017",
+        "EXP-018",
+        "EXP-019"
+      ],
+      "shots": [
+        {
+          "id": "S05E08-SH01",
+          "cast": [
+            "CH-056"
+          ],
+          "start": 0,
+          "end": 11
+        },
+        {
+          "id": "S05E08-SH02",
+          "cast": [
+            "CH-056",
+            "EXP-016",
+            "EXP-017",
+            "CH-055"
+          ],
+          "start": 11,
+          "end": 19
+        },
+        {
+          "id": "S05E08-SH03",
+          "cast": [
+            "CH-056"
+          ],
+          "start": 19,
+          "end": 27
+        },
+        {
+          "id": "S05E08-SH04",
+          "cast": [
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 27,
+          "end": 36
+        },
+        {
+          "id": "S05E08-SH05",
+          "cast": [
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 36,
+          "end": 45
+        },
+        {
+          "id": "S05E08-SH06",
+          "cast": [
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 45,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S06E01",
+      "season": 6,
+      "episode": 1,
+      "topic": "ഗണേശന്റെ ജനനം",
+      "words": 93,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-01",
+      "cast": [
+        "EXP-020",
+        "CH-056",
+        "CH-055",
+        "CH-071"
+      ],
+      "shots": [
+        {
+          "id": "S06E01-SH01",
+          "cast": [
+            "EXP-020",
+            "CH-055"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S06E01-SH02",
+          "cast": [
+            "CH-056",
+            "EXP-020"
+          ],
+          "start": 10,
+          "end": 19
+        },
+        {
+          "id": "S06E01-SH03",
+          "cast": [
+            "CH-056",
+            "CH-055"
+          ],
+          "start": 19,
+          "end": 28
+        },
+        {
+          "id": "S06E01-SH04",
+          "cast": [
+            "EXP-020",
+            "CH-056",
+            "CH-055"
+          ],
+          "start": 28,
+          "end": 38
+        },
+        {
+          "id": "S06E01-SH05",
+          "cast": [
+            "EXP-020",
+            "CH-056",
+            "CH-055",
+            "CH-071"
+          ],
+          "start": 38,
+          "end": 46
+        },
+        {
+          "id": "S06E01-SH06",
+          "cast": [
+            "EXP-020"
+          ],
+          "start": 46,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S06E02",
+      "season": 6,
+      "episode": 2,
+      "topic": "ലോകം ചുറ്റിയ ഗണേശൻ",
+      "words": 80,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-02",
+      "cast": [
+        "EXP-020",
+        "EXP-021",
+        "CH-056",
+        "CH-055",
+        "EXP-022",
+        "EXP-023"
+      ],
+      "shots": [
+        {
+          "id": "S06E02-SH01",
+          "cast": [
+            "EXP-020",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S06E02-SH02",
+          "cast": [
+            "EXP-020",
+            "EXP-021",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S06E02-SH03",
+          "cast": [
+            "EXP-021",
+            "EXP-023",
+            "EXP-020",
+            "EXP-022"
+          ],
+          "start": 16,
+          "end": 24
+        },
+        {
+          "id": "S06E02-SH04",
+          "cast": [
+            "EXP-020",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 24,
+          "end": 33
+        },
+        {
+          "id": "S06E02-SH05",
+          "cast": [
+            "EXP-020",
+            "EXP-021",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 33,
+          "end": 41
+        },
+        {
+          "id": "S06E02-SH06",
+          "cast": [
+            "EXP-020"
+          ],
+          "start": 41,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S06E03",
+      "season": 6,
+      "episode": 3,
+      "topic": "ഗണേശനും കുബേരനും",
+      "words": 88,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-03",
+      "cast": [
+        "EXP-020",
+        "EXP-025",
+        "CH-055",
+        "CH-056"
+      ],
+      "shots": [
+        {
+          "id": "S06E03-SH01",
+          "cast": [
+            "EXP-025",
+            "EXP-020"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S06E03-SH02",
+          "cast": [
+            "EXP-025",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S06E03-SH03",
+          "cast": [
+            "EXP-020",
+            "EXP-025"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S06E03-SH04",
+          "cast": [
+            "EXP-025",
+            "EXP-020"
+          ],
+          "start": 26,
+          "end": 35
+        },
+        {
+          "id": "S06E03-SH05",
+          "cast": [
+            "EXP-025",
+            "EXP-020"
+          ],
+          "start": 35,
+          "end": 43
+        },
+        {
+          "id": "S06E03-SH06",
+          "cast": [
+            "EXP-020"
+          ],
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S06E04",
+      "season": 6,
+      "episode": 4,
+      "topic": "ഗണേശനും ചന്ദ്രനും",
+      "words": 83,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-04",
+      "cast": [
+        "EXP-020",
+        "EXP-026",
+        "EXP-022"
+      ],
+      "shots": [
+        {
+          "id": "S06E04-SH01",
+          "cast": [
+            "EXP-020",
+            "EXP-026",
+            "EXP-022"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S06E04-SH02",
+          "cast": [
+            "EXP-026",
+            "EXP-020"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S06E04-SH03",
+          "cast": [
+            "EXP-026",
+            "EXP-020"
+          ],
+          "start": 17,
+          "end": 25
+        },
+        {
+          "id": "S06E04-SH04",
+          "cast": [
+            "EXP-026",
+            "EXP-020"
+          ],
+          "start": 25,
+          "end": 33
+        },
+        {
+          "id": "S06E04-SH05",
+          "cast": [
+            "EXP-020",
+            "EXP-022"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S06E04-SH06",
+          "cast": [
+            "EXP-020"
+          ],
+          "start": 42,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S06E05",
+      "season": 6,
+      "episode": 5,
+      "topic": "വ്യാസന്റെ എഴുത്തുകാരൻ",
+      "words": 86,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-05",
+      "cast": [
+        "EXP-027",
+        "EXP-020"
+      ],
+      "shots": [
+        {
+          "id": "S06E05-SH01",
+          "cast": [
+            "EXP-027",
+            "EXP-020"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S06E05-SH02",
+          "cast": [
+            "EXP-027",
+            "EXP-020"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S06E05-SH03",
+          "cast": [
+            "EXP-020",
+            "EXP-027"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S06E05-SH04",
+          "cast": [
+            "EXP-020",
+            "EXP-027"
+          ],
+          "start": 26,
+          "end": 35
+        },
+        {
+          "id": "S06E05-SH05",
+          "cast": [
+            "EXP-020",
+            "EXP-027"
+          ],
+          "start": 35,
+          "end": 44
+        },
+        {
+          "id": "S06E05-SH06",
+          "cast": [
+            "EXP-020"
+          ],
+          "start": 44,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S06E06",
+      "season": 6,
+      "episode": 6,
+      "topic": "കാർത്തികേയന്റെ ജനനം",
+      "words": 84,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-06",
+      "cast": [
+        "EXP-021",
+        "CH-055",
+        "CH-056",
+        "CH-153",
+        "CH-028",
+        "EXP-024"
+      ],
+      "shots": [
+        {
+          "id": "S06E06-SH01",
+          "cast": [
+            "EXP-021",
+            "EXP-024"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S06E06-SH02",
+          "cast": [
+            "CH-055"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S06E06-SH03",
+          "cast": [
+            "CH-153",
+            "CH-028"
+          ],
+          "start": 17,
+          "end": 27
+        },
+        {
+          "id": "S06E06-SH04",
+          "cast": [
+            "CH-056",
+            "EXP-021",
+            "EXP-024"
+          ],
+          "start": 27,
+          "end": 35
+        },
+        {
+          "id": "S06E06-SH05",
+          "cast": [
+            "EXP-021"
+          ],
+          "start": 35,
+          "end": 44
+        },
+        {
+          "id": "S06E06-SH06",
+          "cast": [
+            "EXP-021"
+          ],
+          "start": 44,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S06E07",
+      "season": 6,
+      "episode": 7,
+      "topic": "താരകാസുരവധം",
+      "words": 81,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-07",
+      "cast": [
+        "EXP-021",
+        "EXP-028",
+        "CH-007",
+        "CH-062",
+        "CH-056"
+      ],
+      "shots": [
+        {
+          "id": "S06E07-SH01",
+          "cast": [
+            "EXP-021",
+            "CH-007",
+            "CH-062"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S06E07-SH02",
+          "cast": [
+            "EXP-028"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S06E07-SH03",
+          "cast": [
+            "EXP-021",
+            "CH-062"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S06E07-SH04",
+          "cast": [
+            "EXP-021",
+            "EXP-028"
+          ],
+          "start": 26,
+          "end": 33
+        },
+        {
+          "id": "S06E07-SH05",
+          "cast": [
+            "EXP-021",
+            "EXP-028",
+            "CH-062"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S06E07-SH06",
+          "cast": [
+            "EXP-021"
+          ],
+          "start": 42,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S06E08",
+      "season": 6,
+      "episode": 8,
+      "topic": "സൂരപദ്മൻ",
+      "words": 84,
+      "board_seconds": 49,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-08",
+      "cast": [
+        "EXP-021",
+        "EXP-029",
+        "EXP-023",
+        "CH-056"
+      ],
+      "shots": [
+        {
+          "id": "S06E08-SH01",
+          "cast": [
+            "EXP-021",
+            "EXP-023"
+          ],
+          "start": 0,
+          "end": 7
+        },
+        {
+          "id": "S06E08-SH02",
+          "cast": [
+            "EXP-029",
+            "EXP-021"
+          ],
+          "start": 7,
+          "end": 16
+        },
+        {
+          "id": "S06E08-SH03",
+          "cast": [
+            "EXP-029",
+            "EXP-021"
+          ],
+          "start": 16,
+          "end": 24
+        },
+        {
+          "id": "S06E08-SH04",
+          "cast": [
+            "EXP-029",
+            "EXP-021"
+          ],
+          "start": 24,
+          "end": 32
+        },
+        {
+          "id": "S06E08-SH05",
+          "cast": [
+            "EXP-021",
+            "EXP-023"
+          ],
+          "start": 32,
+          "end": 41
+        },
+        {
+          "id": "S06E08-SH06",
+          "cast": [
+            "EXP-021"
+          ],
+          "start": 41,
+          "end": 49
+        }
+      ]
+    },
+    {
+      "code": "S06E09",
+      "season": 6,
+      "episode": 9,
+      "topic": "പാലനിയും ജ്ഞാനപ്പഴവും",
+      "words": 87,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-06/episodes/episode-09",
+      "cast": [
+        "EXP-021",
+        "EXP-020",
+        "CH-047",
+        "CH-055",
+        "CH-056",
+        "EXP-023"
+      ],
+      "shots": [
+        {
+          "id": "S06E09-SH01",
+          "cast": [
+            "EXP-021"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S06E09-SH02",
+          "cast": [
+            "CH-047",
+            "CH-055",
+            "CH-056",
+            "EXP-020",
+            "EXP-021"
+          ],
+          "start": 8,
+          "end": 17
+        },
+        {
+          "id": "S06E09-SH03",
+          "cast": [
+            "EXP-021",
+            "EXP-023",
+            "EXP-020"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S06E09-SH04",
+          "cast": [
+            "EXP-021"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S06E09-SH05",
+          "cast": [
+            "EXP-021",
+            "CH-055",
+            "CH-056"
+          ],
+          "start": 34,
+          "end": 42
+        },
+        {
+          "id": "S06E09-SH06",
+          "cast": [
+            "EXP-021"
+          ],
+          "start": 42,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S07E01",
+      "season": 7,
+      "episode": 1,
+      "topic": "മത്സ്യാവതാരം",
+      "words": 91,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-01",
+      "cast": [
+        "EXP-031",
+        "EXP-032",
+        "CH-061",
+        "EXP-033"
+      ],
+      "shots": [
+        {
+          "id": "S07E01-SH01",
+          "cast": [
+            "EXP-031",
+            "EXP-032"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S07E01-SH02",
+          "cast": [
+            "EXP-031",
+            "EXP-032"
+          ],
+          "start": 10,
+          "end": 19
+        },
+        {
+          "id": "S07E01-SH03",
+          "cast": [
+            "EXP-032",
+            "EXP-033"
+          ],
+          "start": 19,
+          "end": 28
+        },
+        {
+          "id": "S07E01-SH04",
+          "cast": [
+            "EXP-031",
+            "EXP-032",
+            "EXP-033"
+          ],
+          "start": 28,
+          "end": 37
+        },
+        {
+          "id": "S07E01-SH05",
+          "cast": [
+            "EXP-031",
+            "EXP-032"
+          ],
+          "start": 37,
+          "end": 46
+        },
+        {
+          "id": "S07E01-SH06",
+          "cast": [
+            "EXP-031"
+          ],
+          "start": 46,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S07E02",
+      "season": 7,
+      "episode": 2,
+      "topic": "കൂർമ്മാവതാരം",
+      "words": 89,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-02",
+      "cast": [
+        "EXP-034",
+        "CH-065",
+        "CH-064",
+        "CH-062",
+        "CH-063",
+        "CH-061"
+      ],
+      "shots": [
+        {
+          "id": "S07E02-SH01",
+          "cast": [
+            "CH-065",
+            "CH-062",
+            "CH-063",
+            "EXP-034"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S07E02-SH02",
+          "cast": [
+            "CH-062",
+            "CH-063",
+            "CH-065",
+            "CH-064"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S07E02-SH03",
+          "cast": [
+            "EXP-034",
+            "CH-065"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S07E02-SH04",
+          "cast": [
+            "EXP-034",
+            "CH-062",
+            "CH-063",
+            "CH-064"
+          ],
+          "start": 26,
+          "end": 36
+        },
+        {
+          "id": "S07E02-SH05",
+          "cast": [
+            "EXP-034"
+          ],
+          "start": 36,
+          "end": 44
+        },
+        {
+          "id": "S07E02-SH06",
+          "cast": [
+            "EXP-034"
+          ],
+          "start": 44,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S07E03",
+      "season": 7,
+      "episode": 3,
+      "topic": "വരാഹാവതാരം",
+      "words": 81,
+      "board_seconds": 48,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-03",
+      "cast": [
+        "EXP-035",
+        "CH-098",
+        "CH-073",
+        "CH-074"
+      ],
+      "shots": [
+        {
+          "id": "S07E03-SH01",
+          "cast": [
+            "EXP-035",
+            "CH-098"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S07E03-SH02",
+          "cast": [
+            "CH-074",
+            "CH-073"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S07E03-SH03",
+          "cast": [
+            "EXP-035",
+            "CH-098",
+            "CH-073"
+          ],
+          "start": 16,
+          "end": 23
+        },
+        {
+          "id": "S07E03-SH04",
+          "cast": [
+            "EXP-035",
+            "CH-073"
+          ],
+          "start": 23,
+          "end": 31
+        },
+        {
+          "id": "S07E03-SH05",
+          "cast": [
+            "CH-098",
+            "EXP-035"
+          ],
+          "start": 31,
+          "end": 41
+        },
+        {
+          "id": "S07E03-SH06",
+          "cast": [
+            "EXP-035"
+          ],
+          "start": 41,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "code": "S07E04",
+      "season": 7,
+      "episode": 4,
+      "topic": "നരസിംഹാവതാരം",
+      "words": 88,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-04",
+      "cast": [
+        "EXP-036",
+        "EXP-038",
+        "EXP-037",
+        "CH-074"
+      ],
+      "shots": [
+        {
+          "id": "S07E04-SH01",
+          "cast": [
+            "EXP-037",
+            "EXP-038"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S07E04-SH02",
+          "cast": [
+            "EXP-038",
+            "EXP-037"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S07E04-SH03",
+          "cast": [
+            "EXP-036",
+            "EXP-037"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S07E04-SH04",
+          "cast": [
+            "EXP-036",
+            "EXP-037"
+          ],
+          "start": 26,
+          "end": 35
+        },
+        {
+          "id": "S07E04-SH05",
+          "cast": [
+            "EXP-038",
+            "EXP-036"
+          ],
+          "start": 35,
+          "end": 43
+        },
+        {
+          "id": "S07E04-SH06",
+          "cast": [
+            "EXP-038"
+          ],
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S07E05",
+      "season": 7,
+      "episode": 5,
+      "topic": "വാമനനും മഹാബലിയും",
+      "words": 87,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-05",
+      "cast": [
+        "EXP-039",
+        "EXP-040",
+        "EXP-041",
+        "CH-061"
+      ],
+      "shots": [
+        {
+          "id": "S07E05-SH01",
+          "cast": [
+            "EXP-039",
+            "EXP-040"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S07E05-SH02",
+          "cast": [
+            "EXP-039",
+            "EXP-040",
+            "EXP-041"
+          ],
+          "start": 10,
+          "end": 18
+        },
+        {
+          "id": "S07E05-SH03",
+          "cast": [
+            "EXP-039"
+          ],
+          "start": 18,
+          "end": 27
+        },
+        {
+          "id": "S07E05-SH04",
+          "cast": [
+            "EXP-040",
+            "EXP-039"
+          ],
+          "start": 27,
+          "end": 36
+        },
+        {
+          "id": "S07E05-SH05",
+          "cast": [
+            "EXP-040",
+            "EXP-039"
+          ],
+          "start": 36,
+          "end": 45
+        },
+        {
+          "id": "S07E05-SH06",
+          "cast": [
+            "EXP-040"
+          ],
+          "start": 45,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S07E06",
+      "season": 7,
+      "episode": 6,
+      "topic": "ഗജേന്ദ്രമോക്ഷം",
+      "words": 84,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-06",
+      "cast": [
+        "EXP-042",
+        "EXP-043",
+        "CH-061",
+        "CH-089"
+      ],
+      "shots": [
+        {
+          "id": "S07E06-SH01",
+          "cast": [
+            "EXP-042"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S07E06-SH02",
+          "cast": [
+            "EXP-042",
+            "EXP-043"
+          ],
+          "start": 9,
+          "end": 16
+        },
+        {
+          "id": "S07E06-SH03",
+          "cast": [
+            "EXP-042"
+          ],
+          "start": 16,
+          "end": 24
+        },
+        {
+          "id": "S07E06-SH04",
+          "cast": [
+            "CH-061",
+            "CH-089",
+            "EXP-042"
+          ],
+          "start": 24,
+          "end": 33
+        },
+        {
+          "id": "S07E06-SH05",
+          "cast": [
+            "EXP-042",
+            "CH-061"
+          ],
+          "start": 33,
+          "end": 42
+        },
+        {
+          "id": "S07E06-SH06",
+          "cast": [
+            "EXP-042"
+          ],
+          "start": 42,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S07E07",
+      "season": 7,
+      "episode": 7,
+      "topic": "മോഹിനിയും അമൃതവും",
+      "words": 79,
+      "board_seconds": 47,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-07",
+      "cast": [
+        "EXP-044",
+        "CH-062",
+        "CH-063",
+        "EXP-045",
+        "CH-061"
+      ],
+      "shots": [
+        {
+          "id": "S07E07-SH01",
+          "cast": [
+            "EXP-044",
+            "CH-062",
+            "CH-063"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S07E07-SH02",
+          "cast": [
+            "EXP-045",
+            "CH-063"
+          ],
+          "start": 8,
+          "end": 16
+        },
+        {
+          "id": "S07E07-SH03",
+          "cast": [
+            "EXP-044",
+            "CH-063"
+          ],
+          "start": 16,
+          "end": 24
+        },
+        {
+          "id": "S07E07-SH04",
+          "cast": [
+            "EXP-044",
+            "CH-062",
+            "CH-063"
+          ],
+          "start": 24,
+          "end": 32
+        },
+        {
+          "id": "S07E07-SH05",
+          "cast": [
+            "EXP-044",
+            "CH-062"
+          ],
+          "start": 32,
+          "end": 40
+        },
+        {
+          "id": "S07E07-SH06",
+          "cast": [
+            "EXP-044"
+          ],
+          "start": 40,
+          "end": 47
+        }
+      ]
+    },
+    {
+      "code": "S07E08",
+      "season": 7,
+      "episode": 8,
+      "topic": "ധ്രുവൻ",
+      "words": 85,
+      "board_seconds": 50,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-08",
+      "cast": [
+        "EXP-046",
+        "EXP-047",
+        "CH-047",
+        "CH-061"
+      ],
+      "shots": [
+        {
+          "id": "S07E08-SH01",
+          "cast": [
+            "EXP-046"
+          ],
+          "start": 0,
+          "end": 7
+        },
+        {
+          "id": "S07E08-SH02",
+          "cast": [
+            "EXP-047",
+            "EXP-046"
+          ],
+          "start": 7,
+          "end": 15
+        },
+        {
+          "id": "S07E08-SH03",
+          "cast": [
+            "CH-047",
+            "EXP-046"
+          ],
+          "start": 15,
+          "end": 25
+        },
+        {
+          "id": "S07E08-SH04",
+          "cast": [
+            "CH-061",
+            "EXP-046"
+          ],
+          "start": 25,
+          "end": 34
+        },
+        {
+          "id": "S07E08-SH05",
+          "cast": [
+            "EXP-046"
+          ],
+          "start": 34,
+          "end": 42
+        },
+        {
+          "id": "S07E08-SH06",
+          "cast": [
+            "EXP-046"
+          ],
+          "start": 42,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "code": "S07E09",
+      "season": 7,
+      "episode": 9,
+      "topic": "അംബരീഷനും ദുർവാസാവും",
+      "words": 86,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-09",
+      "cast": [
+        "EXP-048",
+        "EXP-049",
+        "CH-061",
+        "CH-062"
+      ],
+      "shots": [
+        {
+          "id": "S07E09-SH01",
+          "cast": [
+            "EXP-048",
+            "EXP-049"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S07E09-SH02",
+          "cast": [
+            "EXP-048"
+          ],
+          "start": 10,
+          "end": 18
+        },
+        {
+          "id": "S07E09-SH03",
+          "cast": [
+            "EXP-049",
+            "EXP-048"
+          ],
+          "start": 18,
+          "end": 27
+        },
+        {
+          "id": "S07E09-SH04",
+          "cast": [
+            "EXP-049",
+            "CH-061"
+          ],
+          "start": 27,
+          "end": 34
+        },
+        {
+          "id": "S07E09-SH05",
+          "cast": [
+            "EXP-048",
+            "EXP-049"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S07E09-SH06",
+          "cast": [
+            "EXP-048"
+          ],
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S07E10",
+      "season": 7,
+      "episode": 10,
+      "topic": "കൽക്കി",
+      "words": 91,
+      "board_seconds": 54,
+      "status": "editorial-draft",
+      "folder": "seasons/season-07/episodes/episode-10",
+      "cast": [
+        "EXP-050",
+        "CH-061"
+      ],
+      "shots": [
+        {
+          "id": "S07E10-SH01",
+          "cast": [
+            "EXP-050"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S07E10-SH02",
+          "cast": [
+            "EXP-050"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S07E10-SH03",
+          "cast": [
+            "EXP-050"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S07E10-SH04",
+          "cast": [
+            "EXP-050"
+          ],
+          "start": 26,
+          "end": 35
+        },
+        {
+          "id": "S07E10-SH05",
+          "cast": [
+            "EXP-050"
+          ],
+          "start": 35,
+          "end": 44
+        },
+        {
+          "id": "S07E10-SH06",
+          "cast": [
+            "EXP-050"
+          ],
+          "start": 44,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "code": "S08E01",
+      "season": 8,
+      "episode": 1,
+      "topic": "നചികേതസ്",
+      "words": 87,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-01",
+      "cast": [
+        "EXP-051",
+        "EXP-052",
+        "CH-044"
+      ],
+      "shots": [
+        {
+          "id": "S08E01-SH01",
+          "cast": [
+            "EXP-051",
+            "CH-044"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S08E01-SH02",
+          "cast": [
+            "EXP-051",
+            "EXP-052"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S08E01-SH03",
+          "cast": [
+            "EXP-051",
+            "CH-044"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S08E01-SH04",
+          "cast": [
+            "CH-044",
+            "EXP-051"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S08E01-SH05",
+          "cast": [
+            "CH-044",
+            "EXP-051"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S08E01-SH06",
+          "cast": [
+            "EXP-051"
+          ],
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S08E02",
+      "season": 8,
+      "episode": 2,
+      "topic": "സത്യകാമ ജാബാലൻ",
+      "words": 92,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-02",
+      "cast": [
+        "EXP-053",
+        "EXP-054",
+        "EXP-055"
+      ],
+      "shots": [
+        {
+          "id": "S08E02-SH01",
+          "cast": [
+            "EXP-053",
+            "EXP-055"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S08E02-SH02",
+          "cast": [
+            "EXP-054",
+            "EXP-053"
+          ],
+          "start": 10,
+          "end": 20
+        },
+        {
+          "id": "S08E02-SH03",
+          "cast": [
+            "EXP-053",
+            "EXP-055"
+          ],
+          "start": 20,
+          "end": 28
+        },
+        {
+          "id": "S08E02-SH04",
+          "cast": [
+            "EXP-053",
+            "EXP-055"
+          ],
+          "start": 28,
+          "end": 37
+        },
+        {
+          "id": "S08E02-SH05",
+          "cast": [
+            "EXP-053"
+          ],
+          "start": 37,
+          "end": 46
+        },
+        {
+          "id": "S08E02-SH06",
+          "cast": [
+            "EXP-053"
+          ],
+          "start": 46,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S08E03",
+      "season": 8,
+      "episode": 3,
+      "topic": "ദധീചി",
+      "words": 91,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-03",
+      "cast": [
+        "EXP-056",
+        "CH-007",
+        "CH-062",
+        "EXP-057"
+      ],
+      "shots": [
+        {
+          "id": "S08E03-SH01",
+          "cast": [
+            "EXP-056"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S08E03-SH02",
+          "cast": [
+            "CH-007",
+            "CH-062",
+            "EXP-056"
+          ],
+          "start": 10,
+          "end": 18
+        },
+        {
+          "id": "S08E03-SH03",
+          "cast": [
+            "EXP-056",
+            "CH-007"
+          ],
+          "start": 18,
+          "end": 28
+        },
+        {
+          "id": "S08E03-SH04",
+          "cast": [
+            "EXP-056"
+          ],
+          "start": 28,
+          "end": 36
+        },
+        {
+          "id": "S08E03-SH05",
+          "cast": [
+            "CH-007",
+            "EXP-057"
+          ],
+          "start": 36,
+          "end": 46
+        },
+        {
+          "id": "S08E03-SH06",
+          "cast": [
+            "EXP-056"
+          ],
+          "start": 46,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S08E04",
+      "season": 8,
+      "episode": 4,
+      "topic": "സുകന്യയും ച്യവനനും",
+      "words": 86,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-04",
+      "cast": [
+        "EXP-058",
+        "EXP-059",
+        "EXP-060",
+        "EXP-061"
+      ],
+      "shots": [
+        {
+          "id": "S08E04-SH01",
+          "cast": [
+            "EXP-058",
+            "EXP-059",
+            "EXP-060"
+          ],
+          "start": 0,
+          "end": 8
+        },
+        {
+          "id": "S08E04-SH02",
+          "cast": [
+            "EXP-058",
+            "EXP-059",
+            "EXP-061"
+          ],
+          "start": 8,
+          "end": 18
+        },
+        {
+          "id": "S08E04-SH03",
+          "cast": [
+            "EXP-058",
+            "EXP-059",
+            "EXP-060"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S08E04-SH04",
+          "cast": [
+            "EXP-058",
+            "EXP-059",
+            "EXP-060"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S08E04-SH05",
+          "cast": [
+            "EXP-058",
+            "EXP-059",
+            "EXP-060"
+          ],
+          "start": 34,
+          "end": 42
+        },
+        {
+          "id": "S08E04-SH06",
+          "cast": [
+            "EXP-058"
+          ],
+          "start": 42,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S08E05",
+      "season": 8,
+      "episode": 5,
+      "topic": "രുരുവും പ്രമദ്വരയും",
+      "words": 91,
+      "board_seconds": 53,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-05",
+      "cast": [
+        "EXP-062",
+        "EXP-063",
+        "EXP-064",
+        "EXP-065"
+      ],
+      "shots": [
+        {
+          "id": "S08E05-SH01",
+          "cast": [
+            "EXP-062",
+            "EXP-064"
+          ],
+          "start": 0,
+          "end": 10
+        },
+        {
+          "id": "S08E05-SH02",
+          "cast": [
+            "EXP-063",
+            "EXP-062"
+          ],
+          "start": 10,
+          "end": 18
+        },
+        {
+          "id": "S08E05-SH03",
+          "cast": [
+            "EXP-065",
+            "EXP-062",
+            "EXP-063"
+          ],
+          "start": 18,
+          "end": 27
+        },
+        {
+          "id": "S08E05-SH04",
+          "cast": [
+            "EXP-062",
+            "EXP-064"
+          ],
+          "start": 27,
+          "end": 35
+        },
+        {
+          "id": "S08E05-SH05",
+          "cast": [
+            "EXP-062",
+            "EXP-064"
+          ],
+          "start": 35,
+          "end": 44
+        },
+        {
+          "id": "S08E05-SH06",
+          "cast": [
+            "EXP-062",
+            "EXP-063"
+          ],
+          "start": 44,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "code": "S08E06",
+      "season": 8,
+      "episode": 6,
+      "topic": "ആസ്തീകനും സർപ്പസത്രവും",
+      "words": 88,
+      "board_seconds": 51,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-06",
+      "cast": [
+        "EXP-066",
+        "EXP-067",
+        "EXP-068",
+        "CH-007",
+        "EXP-069"
+      ],
+      "shots": [
+        {
+          "id": "S08E06-SH01",
+          "cast": [
+            "EXP-066",
+            "EXP-067"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S08E06-SH02",
+          "cast": [
+            "EXP-067",
+            "EXP-068"
+          ],
+          "start": 9,
+          "end": 18
+        },
+        {
+          "id": "S08E06-SH03",
+          "cast": [
+            "EXP-066",
+            "EXP-068"
+          ],
+          "start": 18,
+          "end": 26
+        },
+        {
+          "id": "S08E06-SH04",
+          "cast": [
+            "EXP-066",
+            "EXP-067"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S08E06-SH05",
+          "cast": [
+            "EXP-066",
+            "EXP-067",
+            "EXP-068"
+          ],
+          "start": 34,
+          "end": 43
+        },
+        {
+          "id": "S08E06-SH06",
+          "cast": [
+            "EXP-066"
+          ],
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "code": "S08E07",
+      "season": 8,
+      "episode": 7,
+      "topic": "നാറാണത്തുഭ്രാന്തൻ",
+      "words": 89,
+      "board_seconds": 52,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-07",
+      "cast": [
+        "EXP-070",
+        "EXP-071"
+      ],
+      "shots": [
+        {
+          "id": "S08E07-SH01",
+          "cast": [
+            "EXP-070"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S08E07-SH02",
+          "cast": [
+            "EXP-070",
+            "EXP-071"
+          ],
+          "start": 9,
+          "end": 17
+        },
+        {
+          "id": "S08E07-SH03",
+          "cast": [
+            "EXP-070"
+          ],
+          "start": 17,
+          "end": 26
+        },
+        {
+          "id": "S08E07-SH04",
+          "cast": [
+            "EXP-070"
+          ],
+          "start": 26,
+          "end": 34
+        },
+        {
+          "id": "S08E07-SH05",
+          "cast": [
+            "EXP-070"
+          ],
+          "start": 34,
+          "end": 44
+        },
+        {
+          "id": "S08E07-SH06",
+          "cast": [
+            "EXP-070"
+          ],
+          "start": 44,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "code": "S08E08",
+      "season": 8,
+      "episode": 8,
+      "topic": "കണ്ണപ്പനായനാർ",
+      "words": 106,
+      "board_seconds": 61,
+      "status": "editorial-draft",
+      "folder": "seasons/season-08/episodes/episode-08",
+      "cast": [
+        "EXP-072",
+        "CH-055",
+        "EXP-073"
+      ],
+      "shots": [
+        {
+          "id": "S08E08-SH01",
+          "cast": [
+            "EXP-072"
+          ],
+          "start": 0,
+          "end": 9
+        },
+        {
+          "id": "S08E08-SH02",
+          "cast": [
+            "EXP-072"
+          ],
+          "start": 9,
+          "end": 19
+        },
+        {
+          "id": "S08E08-SH03",
+          "cast": [
+            "EXP-073",
+            "EXP-072"
+          ],
+          "start": 19,
+          "end": 29
+        },
+        {
+          "id": "S08E08-SH04",
+          "cast": [
+            "EXP-072"
+          ],
+          "start": 29,
+          "end": 41
+        },
+        {
+          "id": "S08E08-SH05",
+          "cast": [
+            "CH-055",
+            "EXP-072",
+            "EXP-073"
+          ],
+          "start": 41,
+          "end": 50
+        },
+        {
+          "id": "S08E08-SH06",
+          "cast": [
+            "EXP-072"
+          ],
+          "start": 50,
+          "end": 61
+        }
+      ]
+    }
+  ]
+}

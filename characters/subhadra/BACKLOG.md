@@ -30,3 +30,14 @@ No user-requested changes recorded yet.
 ## Full-roster render entry — 2026-12-30T19:22:26+05:30
 
 Generated an actual individual preview using built-in imagegen; saved image, exact prompt, result metadata and checksum under previews. Reason: the user requested all 154 subjects, not only the first eight. Structural file checks passed; detailed visual review and approval remain pending.
+
+## Full-roster delivery verification — 2026-12-31T01:52:31+05:30
+
+- Actual base-sheet preview: `review-sheet-v1.png` in previews. Later revisions, if present, have their own logs and saved timestamps.
+- Generation started: 2026-12-30T19:20:58+05:30.
+- Saved to project: 2026-12-30T19:22:26+05:30.
+- Queue/generation/tool-delivery/save interval: 88.0 seconds; not human work duration.
+- Tools: built-in imagegen; local Python record/index helpers; Pillow and SHA-256 for file verification.
+- Reason: fulfil the explicit request for all 154 actual previews after the first eight were insufficient.
+- Verification: image decoding, non-uniform content, provenance and unique image bytes checked in the full delivery validation.
+- Remaining: detailed visual/continuity review, user approval, alternate states and scene-specific assets. See previews/GENERATION_LOG.md for observations.

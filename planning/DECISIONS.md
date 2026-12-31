@@ -1,3 +1,40 @@
+# Post-production v2, branding & `finish/` catalog standard — 2026-12-31
+
+Reconfirmed and expanded during S01E05 v2 (`ep5-v2/` using `2_47PM` WAV; earlier `production/` build preserved separately):
+
+- **Signature Ep 3/4 branding overlay:** All branded `clean` and `captioned` exports reuse the `കഥാനേരം` / `S01 / EXX` / gold-hairline / footer-title layout, rendering Latin codes in **`DejaVuSans.ttf`** (never `NotoSansMalayalam`, preventing tofu boxes `□`), with stronger daytime top scrim + soft Gaussian drop shadow and smooth fade-in/fade-out.
+- **Character animation, VFX, grading & transitions:** Localized C¹ `cv2.remap` character/cloth/flag/creature animation, volumetric sun shafts, rolling mist/dust, 3-layer parallax particles, progressive story-arc LUTs, and story-motivated visual transitions (dust-sweep, wind whip, shadow dip, sharp emotional cut, soft exhale dissolve, cool mist dissolve, fade-through-black).
+- **Audio & SFX mastering:** Stereo `48 kHz` sidechain-ducked mix combining the untouched narration WAV, dynamically act-shaped outdoor ambience (bow snap excluded), and real CC0 SFX cues placed in measured breath pauses — calibrated to **`-16.0 LUFS` integrated, true peak `≤ -2.0 dBFS`**, with `CREDITS-sfx.txt` and 5 waveform proof PNGs.
+- **Consolidated finished folder:** Root [finish/](../finish/) holds copied final narrated videos and thumbnails named `s01ep01`…`s01ep05` (plus the series trailer) alongside a single catalog [finish/README.md](../finish/README.md) with all file specs, titles, descriptions, and hashtags. Silent previews (`S01E06`–`S01E12`) stay out of `finish/` until narrated and completed.
+
+Full spec: [POST_PRODUCTION_STANDARD.md](POST_PRODUCTION_STANDARD.md).
+
+---
+
+# Detail rewrite & multipart structure decision — Seasons 2–8 (v0.2)
+
+The user explicitly directed that from **Season 2 onward** (S02–S08), scripts must stop reading like quick under-one-minute reminders and instead explain **full world-story context, side characters, lineages, subplots, causal connections, and tradition distinctions**:
+
+- **No short-runtime limit for Seasons 2–8:** Remove the 45–55 second target and the <2-minute ceiling. Runtime follows the story and measured AI Studio recording.
+- **Named multipart sub-episodes:** Preserve existing episode IDs (`S02E01`–`S08E08`) for roadmap and registry continuity, and expand each into deeply dramatized named parts (`Part A`–`Part E`, **236 parts total**, **38,736 spoken Malayalam words** vs 11,489 in v0.2 and 5,961 in v0.1).
+- **Version preservation:** Previous v0.1 short drafts and pre-update root `season2.md`–`season6.md` live in `archive/pre-detail-rewrite/`; v0.2 summary scripts live in `archive/pre-v03-deep-rewrite/`. Season 1, existing exports, `characters/registry.json`, and `characters/ASSETS.json` remain untouched.
+- **Audio-first & effects defaults preserved:** Record inline `<expression>`-tagged scripts in Google AI Studio before generating part visuals/video, and apply scene-appropriate animation/grading/effects/CC0 SFX per `POST_PRODUCTION_STANDARD.md`.
+- **Additional character mentions:** Figures newly foregrounded in v0.2 narration are listed in each episode's `CAST.md` for future registry review without mutating the active image queue.
+
+---
+
+# Current post-production preference — S01E03 onward
+
+The user requests scene-appropriate effects, animation, cinematic filters and sound design for Episode 3 and future videos. They explicitly chose to leave Episodes 1–2 and the existing trailer as delivered. Follow [the post-production standard](POST_PRODUCTION_STANDARD.md), retain the audio-first workflow and save enhanced exports separately. Editing does not guarantee removal of a platform-generated-content label.
+
+**Audio before video — current user instruction:** Send the full Malayalam `<expression>`-tagged script in chat first. Use the supplied AI Studio recording to establish timing before generating the video and supporting visuals. Do not default to a music-only video first. See [project instructions](../AGENTS.md) and [audio standard](AUDIO_EXPRESSION_STANDARD.md).
+
+**Audio script preference:** Use inline English `<expression>` tags (for example `<chuckle>`, `<softly>`, `<pause>`) within Malayalam narration. See [the project standard](AUDIO_EXPRESSION_STANDARD.md). `AUDIO.md` section 2 and `AUDIO_TAGGED.txt` are the primary expressive copies; keep clean narration as a companion.
+
+# Audio-first production order — applies from episode 2 onward
+
+Send the complete Malayalam script in chat with inline English `<expression>` tags before generating any new episode/trailer video or supporting visuals. The user records in Google AI Studio; measure the supplied recording and build picture/captions around it. Do not default to music-only media first. Already supplied audio or an explicit user exception satisfies the relevant step; no separate approval gate is added. Preserve original recordings and earlier exports. See [AGENTS.md](../AGENTS.md) and [audio standard](AUDIO_EXPRESSION_STANDARD.md).
+
 # Active scope update — writing all eight seasons
 
 The latest user instruction supersedes the earlier character-first writing hold below. Write complete detailed packages now while background image generation continues. Scope is the existing eight-season roadmap, expanded into 80 draft episodes. Every episode includes Malayalam AI Studio narration and expression directions. Keep all source-dependent decisions open; no finalisation or approval is inferred. See [series bible](SERIES_BIBLE.md), [dashboard](WRITING_DASHBOARD.md) and [project backlog](../BACKLOG.md).

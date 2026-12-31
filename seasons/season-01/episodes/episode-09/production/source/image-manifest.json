@@ -1,0 +1,168 @@
+[
+  {
+    "id": "S01E09-SH01",
+    "old_board_estimate": "0–8s",
+    "lens": "Close / 65mm equivalent",
+    "cast_ids": [
+      "CH-042",
+      "CH-044"
+    ],
+    "staging": "Savitri follows Yama along a dusk-lit forest path; respectful distance between them.",
+    "episode": "S01E09",
+    "episode_number": 9,
+    "order": 1,
+    "asset": "production/assets/S01E09-SH01-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH01. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Savitri follows Yama along a dusk-lit forest path; respectful distance between them. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-b570f98d-37c4-4339-824f-8839cee09cc0.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2587976,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E09-SH02",
+    "old_board_estimate": "8–16s",
+    "lens": "Wide / 28mm equivalent",
+    "cast_ids": [
+      "CH-042",
+      "CH-043",
+      "CH-047"
+    ],
+    "staging": "Earlier hermitage moment with Narada; Savitri and Satyavan listen together.",
+    "episode": "S01E09",
+    "episode_number": 9,
+    "order": 2,
+    "asset": "production/assets/S01E09-SH02-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH02. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Earlier hermitage moment with Narada; Savitri and Satyavan listen together. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Satyavan: Young adult forest-dwelling prince; brown skin, soft square face, dark wavy hair, lean working build. Faded green and raw cotton, modest belt and separate woodcutting tool. Gentle affection and fatigue; dignified simple living. Episode state: adult forest-dweller; resting then revived. Narada: Ageless mature sage; brown skin, long lively face, alert eyes, hair in traditional high knot. Saffron and pale cream, simple beads, separate veena. Curious, compassionate and occasionally playful; no comic buffoon caricature. Instrument design is visual only, no song reconstruction. Episode state: prophecy scene, optional inset. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyavan/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/narada/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-305f82fc-4a7e-49de-ad22-3f6ba5c3f089.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2528063,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E09-SH03",
+    "old_board_estimate": "16–24s",
+    "lens": "Medium / 40mm equivalent",
+    "cast_ids": [
+      "CH-042",
+      "CH-043",
+      "CH-044"
+    ],
+    "staging": "Satyavan rests in Savitri’s lap; Yama appears at a respectful distance, no extracted soul anatomy.",
+    "episode": "S01E09",
+    "episode_number": 9,
+    "order": 3,
+    "asset": "production/assets/S01E09-SH03-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH03. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Satyavan rests in Savitri’s lap; Yama appears at a respectful distance, no extracted soul anatomy. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Satyavan: Young adult forest-dwelling prince; brown skin, soft square face, dark wavy hair, lean working build. Faded green and raw cotton, modest belt and separate woodcutting tool. Gentle affection and fatigue; dignified simple living. Episode state: adult forest-dweller; resting then revived. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyavan/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-2bbcd913-a1da-4f69-8d27-339aa30c8fbe.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2569304,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E09-SH04",
+    "old_board_estimate": "24–33s",
+    "lens": "Medium close / 50mm equivalent",
+    "cast_ids": [
+      "CH-042",
+      "CH-044"
+    ],
+    "staging": "Yama turns to listen, Savitri upright with open hands.",
+    "episode": "S01E09",
+    "episode_number": 9,
+    "order": 4,
+    "asset": "production/assets/S01E09-SH04-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH04. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Yama turns to listen, Savitri upright with open hands. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-ebaddb7b-1c9f-47a3-b5ae-37b78a121bc6.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2723262,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E09-SH05",
+    "old_board_estimate": "33–43s",
+    "lens": "Close reaction / 65mm equivalent",
+    "cast_ids": [
+      "CH-042",
+      "CH-044"
+    ],
+    "staging": "Two figures face each other at the path’s threshold; light returns toward the forest clearing.",
+    "episode": "S01E09",
+    "episode_number": 9,
+    "order": 5,
+    "asset": "production/assets/S01E09-SH05-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH05. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Two figures face each other at the path’s threshold; light returns toward the forest clearing. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Yama: Mature deity; deep brown skin, powerful composed face, dark moustache, broad steady stance. Deep red and aged bronze garments, compact crown; noose and staff separate. Serious impartial attention and compassion. Buffalo is a separate mount asset; not a grim-reaper skeleton. Episode state: dignified cosmic judge with noose; not a horror monster. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-006d74a6-7851-4d33-849e-1b1cb8bf1d08.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2618332,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E09-SH06",
+    "old_board_estimate": "43–53s",
+    "lens": "Closing wide / 35mm equivalent",
+    "cast_ids": [
+      "CH-042",
+      "CH-043"
+    ],
+    "staging": "Return to original tree; Satyavan sits up and Savitri holds his hand.",
+    "episode": "S01E09",
+    "episode_number": 9,
+    "order": 6,
+    "asset": "production/assets/S01E09-SH06-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E09, shot S01E09-SH06. World: Forest hermitage and woodland path: morning companionship, a still clearing where Satyavan collapses, a dusk-toned threshold path for the encounter, return to the same tree. Exact moment: Return to original tree; Satyavan sits up and Savitri holds his hand. Identity/state anchors: Savitri: Adult woman; warm brown skin, oval face, steady expressive eyes, long practical braid. Ochre-red and ivory drapery with modest gold jewellery. Compassionate focus, exhaustion and unbroken resolve; no ornamental helplessness while confronting Yama. Episode state: adult married ascetic/forest dress; grief, resolve, relief. Satyavan: Young adult forest-dwelling prince; brown skin, soft square face, dark wavy hair, lean working build. Faded green and raw cotton, modest belt and separate woodcutting tool. Gentle affection and fatigue; dignified simple living. Episode state: adult forest-dweller; resting then revived. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/savitri/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyavan/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-7e9ce98c-6c4e-4f47-b7d4-e916cc9cd2d1.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2680741,
+    "review_state": "awaiting visual QA"
+  }
+]

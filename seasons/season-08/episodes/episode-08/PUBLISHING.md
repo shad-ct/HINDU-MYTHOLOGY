@@ -1,23 +1,30 @@
-# S08E08 — Malayalam publishing and cover draft
+# S08E08 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 കണ്ണപ്പന്റെ ഭക്തിയിലെ കരുതൽ
 
-## Alternate title
+## Suggested multipart release titles
 
-കണ്ണപ്പനായനാർ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E08-A**: കണ്ണപ്പനായനാർ — ഭാഗം A: വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും
+- **S08E08-B**: കണ്ണപ്പനായനാർ — ഭാഗം B: ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും
+- **S08E08-C**: കണ്ണപ്പനായനാർ — ഭാഗം C: പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും
+- **S08E08-D**: കണ്ണപ്പനായനാർ — ഭാഗം D: എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും
 
 ## Copyable description
 
 ```text
-ആചാരങ്ങളുടെ ഭാഷ പഠിച്ചിട്ടില്ലാത്ത വേട്ടക്കാരൻ. പക്ഷേ ശിവനെ സ്നേഹത്തോടെ പരിപാലിക്കാൻ അറിയാമായിരുന്നു. തമിഴ് ഭക്തിപാരമ്പര്യത്തിലെ കണ്ണപ്പനായനാരുടെ കഥയാണ് ഈ സീസണിന്റെ അവസാനം.
+കണ്ണപ്പന്റെ ഭക്തിയിലെ കരുതൽ — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ശിവൻ ഇടപെട്ട് ഭക്തനെ സംരക്ഷിച്ചുവെന്നാണ് അവസാനം. കണ്ണപ്പൻ ഭക്തനായനാരായി ആദരിക്കപ്പെട്ടു. അനുകരിക്കേണ്ട ശരീരപീഡനമല്ല, സ്നേഹത്തെ അംഗീകരിക്കുന്ന പൗരാണിക അത്ഭുതമാണ് ഇത്.
+ചന്ദനത്തെന്നലും കാട്ടുപൂക്കളുടെ ഗന്ധവും വീശുന്ന തമിഴ്നാട്ടിലെ കാളഹസ്തി കുന്നുകളിലേക്കാണ് നമ്മൾ എത്തിച്ചേരുന്നത്: സേക്കിഴാരുടെ അനശ്വരമായ പെരിയപുരാണത്തിലെ അറുപത്തിമൂന്ന് നായനാർമാരിൽ ഏറ്റവും സ്നേഹനിർഭരമായി ഓർമ്മിക്കപ്പെടുന്ന കണ്ണപ്പനായനാരുടെ കഥ! ഉടുപ്പൂരിലെ വേട്ടക്കാരൻ മൂപ്പനായ നാഗന്റെ തന്റേടമുള്ള, കരുണയുള്ള മകനായി വളർന്ന തിണ്ണൻ എന്ന യുവാവായിരുന്നു അദ്ദേഹം. ചെറുപ്പംതൊട്ടേ കാടും കുന്നും കാറ്റും ചെന്നായ്ക്കളുടെ ഓരിയിടലുമായിരുന്നു അവന്റെ പരിചിതലോകം. കൂട്ടുകാരായ നാണനോടും കാടനോടും കൂടി പച്ചപ്പിടിച്ച കാട്ടിലൂടെ മഞ്ഞുപൊഴിയുന്ന പുലരിയിൽ നായാട്ടിനു പോയപ്പോഴാണ്, വള്ളിപ്പടർപ്പുകൾക്കിടയിൽ ശാന്തമായി ഇരിക്കുന്ന പുരാതനമായ കുടുമിത്തേവർ എന്ന ശിവലിംഗത്തെ തിണ്ണൻ ആദ്യമായി കണ്ടത്.
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആ നിമിഷംതന്നെ, വേദങ്ങളോ ആഗമമന്ത്രങ്ങളോ ഒന്നും പഠിച്ചിട്ടില്ലാത്ത ആ വേട്ടക്കാരന്റെ നെഞ്ചിൽ, വാക്കുകൾക്കതീതമായ ഒരു സ്നേഹപ്രവാഹം പൊട്ടിപ്പുറപ്പെട്ടു! ഓടിപ്പോയി നാണനും കാടനും വിളിച്ചിട്ടും അവന്റെ കണ്ണുകൾ ആ കൽവിഗ്രഹത്തിൽനിന്ന് മാറിയില്ല. ഈ തണുത്ത കാട്ടിൽ ഇനി ഈ തമ്പുരാനെ തനിയെ വിട്ടുപോകാൻ അവനു മനസ്സുവന്നില്ല! തനിക്കറിയാവുന്ന ഏറ്റവും ശുദ്ധമായ, നിഷ്കളങ്കമായ കരുതലോടെ അവൻ അരുവിയിലെ തണുത്ത വെള്ളം കൊണ്ടുവന്ന് ലിംഗത്തെ കുളിപ്പിച്ചു; കാട്ടിലെ സുഗന്ധമുള്ള പൂക്കൾ ശേഖരിച്ച് വാത്സല്യത്തോടെ ചാർത്തി.
+
+തനിക്ക് ഏറ്റവും പ്രിയപ്പെട്ടതും വിലപ്പെട്ടതുമായി തോന്നിയ വേട്ടക്കാരന്റെ കാട്ടുഭക്ഷണസമർപ്പണവും അവൻ അഗാധമായ സ്നേഹത്തോടെ അർപ്പിച്ചു. പാരമ്പര്യത്തിലെ ഈ വേട്ടഭക്ഷണവിശദാംശത്തെ അപമാനിക്കാതെയും പരിഹസിക്കാതെയും, ഞെട്ടിപ്പിക്കുന്ന ആഘാതമാക്കാതെയും, ഒരു മനുഷ്യന്റെ ആത്മാർത്ഥമായ സ്നേഹസമ്മാനമായി ആദരവോടെയാണ് നമ്മൾ സ്മരിക്കുന്നത്. രാത്രിയുടെ കനത്ത ഇരുട്ടിൽ വന്യമൃഗങ്ങളിൽനിന്ന് തന്റെ ദൈവത്തെ കാക്കാൻ, വില്ലും അരികിൽവച്ച് അവൻ കണ്ണിമയ്ക്കാതെ ഉറങ്ങാതെ കാവലിരുന്നു!
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-കണ്ണപ്പനായനാർ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കണ്ണപ്പനായനാർ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ആചാരത്തിനപ്പുറം കരുതൽ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kannappa offers water and forest flowers to a Shiva linga, warm protective light behind; both eyes intact. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E08 (കണ്ണപ്പനായനാർ). Kannappa offers water and forest flowers to a Shiva linga, warm protective light behind; both eyes intact. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/PUBLISHING.md).

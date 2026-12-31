@@ -1,4 +1,4 @@
-"""Season 2 authored draft; selected traditions remain reviewable."""
+"""Season 2 v0.1 metadata source; active v0.2 expanded multipart scripts are in planning/writing/expanded/season02.txt (built via tools/build_expanded_seasons.py)."""
 EPISODES = [
  dict(n=1,topic='മാർക്കണ്ഡേയൻ',title='മാർക്കണ്ഡേയനെ തേടി യമൻ വന്നപ്പോൾ',
  premise='An explicitly labelled Shaiva devotional account centres a young devotee confronting the foretold end of his life. Divine protection is a narrative event, not a guarantee about real illness or death.',

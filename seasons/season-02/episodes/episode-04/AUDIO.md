@@ -1,61 +1,80 @@
-# S02E04 — AI Studio audio copy sheet
+# S02E04 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-സ്വർഗത്തിൽനിന്ന് ഗംഗ നേരെ പതിച്ചാൽ ഭൂമിക്ക് ആ ശക്തി താങ്ങാനാകില്ല. നദിയെ കൊണ്ടുവരുന്നതു മാത്രം പോരാ; ഒഴുക്കിനെ താങ്ങാനും ഒരാൾ വേണമായിരുന്നു.
+### S02E04-A — സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും
 
-[ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ.]
-പൂർവികരുടെ മോക്ഷത്തിനായി ഭഗീരഥൻ തപസ്സുചെയ്തു. തലമുറകളായി തീരാതെ നിന്ന ആഗ്രഹം പൂർത്തിയാക്കാനായിരുന്നു ശ്രമം. ഗംഗയുടെ വരവിന് അനുമതി ലഭിച്ചു.
+<storytelling> ഗംഗയെ ഭൂമിയിലേക്കെത്തിച്ച കഥ ഒരൊറ്റ രാജാവിന്റെ പെട്ടെന്നുണ്ടായ ആഗ്രഹമായിരുന്നില്ല; വിണ്ടുകീറിയ മണ്ണും പഴയ ശിലകളും തലമുറകളോളം കാത്തുനിന്ന ഒരു വലിയ കടത്തിന്റെ കഥയായിരുന്നു. വാല്മീകിരാമായണത്തിലെ ബാലകാണ്ഡമനുസരിച്ച്, അയോധ്യയുടെ പൂർവികനായ സഗരരാജാവ് മഹത്തായ ഒരു അശ്വമേധയാഗം നടത്തി. ലോകം മുഴുവൻ പ്രശംസിച്ച ആ യാഗത്തിന്റെ മുഴക്കം ദിക്കുകളെങ്ങും നിറഞ്ഞപ്പോൾ, രാജ്യമെങ്ങും അലഞ്ഞുനടന്നിരുന്ന വിശുദ്ധമായ യാഗക്കുതിര പൊടുന്നനെ അപ്രത്യക്ഷമായി. <tense> അമ്പരന്ന സഗരൻ തന്റെ അറുപതിനായിരം പുത്രന്മാരെയും ആ കുതിരയെ തേടി നാനാദിക്കിലേക്കും അയച്ചു. തോൽവി സമ്മതിക്കാതെ അവർ കാടും മലയും സമുദ്രതീരവും അരിച്ചുപെറുക്കി. ഒടുവിൽ ഭൂമിയുടെ മേൽത്തട്ടിൽ ഒരിടത്തും കാണാതായപ്പോൾ, ആ യുവരാജാക്കന്മാർ കോപത്തോടെയും തിരക്കോടെയും മണ്ണും പാറയും കുഴിച്ച് പാതാളത്തിന്റെ ആഴങ്ങളിലേക്ക് കടന്നു.
 
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-പക്ഷേ മഹാശക്തിയോടെ വരുന്ന ഗംഗയെ ആര് സ്വീകരിക്കും? ഭഗീരഥൻ ശിവനെ അഭയം പ്രാപിച്ചു. ശിവൻ തന്റെ ജടയിൽ ആ പ്രവാഹത്തെ സ്വീകരിക്കാൻ സമ്മതിച്ചു.
+<storytelling> പൊടിയും വിയർപ്പും മൂടിയ അവരുടെ കണ്ണുകൾ, ദീർഘമായ ഇരുട്ടിലൂടെ നടന്ന്, ഒടുവിൽ ആഴങ്ങളിലെ ശാന്തവും തണുത്തതുമായ ഒരു ആശ്രമഗുഹയിൽ എത്തി. അവിടെ വിളക്കിന്റെ മങ്ങിയ വെളിച്ചത്തിൽ, വർഷങ്ങൾ നീണ്ട ആഴമേറിയ ധ്യാനത്തിൽ ശാന്തനായി കണ്ണടച്ചിരിക്കുന്ന കപിലമഹർഷിയെ അവർ കണ്ടു. <curious> ഗുഹയ്ക്ക് അരികിലായി, ഒന്നുമറിയാത്തതുപോലെ ശാന്തമായി പുല്ലുതിന്നു നിൽക്കുന്നുണ്ടായിരുന്നു കാണാതായ ആ യാഗക്കുതിര!
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-ഗംഗ പതിച്ചു. ശിവന്റെ ജടയിൽ ആ ശക്തി ഒതുങ്ങി. അവിടെനിന്ന് നിയന്ത്രിതമായ ഒഴുക്കായി നദി ഭൂമിയിലേക്കിറങ്ങി എന്നാണ് രാമായണത്തിലെ ഈ കഥ.
+<solemn> എന്നാൽ ഒന്ന് നിന്നു ചോദിക്കാനോ സത്യം തിരക്കാനോ ആ രാജകുമാരന്മാർക്ക് ക്ഷമയുണ്ടായിരുന്നില്ല. രാജാധികാരത്തിന്റെ അഹങ്കാരവും നീണ്ട തിരച്ചിലിന്റെ ക്ഷീണവും കോപവുമായി മാറിയപ്പോൾ, അവർ മഹർഷിയെ കുതിരയെ മോഷ്ടിച്ച കള്ളനെന്ന് വിളിച്ച് ആക്രോശിച്ചുകൊണ്ട് പാഞ്ഞടുത്തു. കപിലൻ ഒരു ചതിയനോ ക്രൂരനോ ആയിരുന്നില്ല; ആഴമേറിയ തപസ്സ് കടുത്ത അപമാനത്താൽ തകർക്കപ്പെട്ടപ്പോൾ ആ മഹർഷിയുടെ കണ്ണുകൾ പതുക്കെ തുറന്നു. <pause> ആ നിമിഷത്തിൽ ഉയർന്ന തപസ്സിന്റെ ഉഗ്രതേജസ്സ്, ക്രുദ്ധരായ സഗരപുത്രന്മാരെ മുഴുവൻ നിശ്ശബ്ദമായ ഒരു കൂട്ടം ചാരമാക്കി മാറ്റി. പാതാളഗുഹയിൽ വീണ്ടും ആഴമുള്ള മൗനം പടർന്നു.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ഭഗീരഥൻ മുന്നിൽ നടന്നു; ഗംഗ പിന്തുടർന്നു. പൂർവികരുടെ മോചനത്തിലേക്ക് ആ യാത്ര എത്തി. ദീർഘമായ പരിശ്രമത്തിന് ഒടുവിൽ ഫലം ലഭിച്ചു.
+### S02E04-B — തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അതിശക്തിയെ ഭൂമിക്ക് ജീവൻ നൽകുന്ന ഒഴുക്കാക്കി മാറ്റിയ കഥ. അടുത്തത്, ദിവ്യാസ്ത്രം തേടിയ അർജുനന്റെ മുന്നിൽ ഒരു വേട്ടക്കാരൻ വന്നപ്പോൾ.
+<softly> ദിവസങ്ങൾ ആഴ്ചകളായി മാറിയിട്ടും മക്കൾ ആരും മടങ്ങിവരാതിരുന്നപ്പോൾ വാർധക്യം തളർത്തിയ സഗരന്റെ ഹൃദയം നുറുങ്ങിപ്പോയി. കൊട്ടാരത്തിൽ ഒരു ഭീകരശൂന്യത പടർന്നു. ഒടുവിൽ അദ്ദേഹത്തിന്റെ ശാന്തനായ പൗത്രൻ അംശുമാൻ ആ ദുർഘടമായ പാതയിലൂടെ പിതൃവ്യന്മാരെ തേടി പുറപ്പെട്ടു. പാതാളഗുഹയിൽ ചാരക്കൂമ്പാരമായി മാറിയ അവരുടെ നിശ്ശബ്ദമായ അവശിഷ്ടങ്ങൾ കണ്ടപ്പോൾ ആ യുവാവിന്റെ കണ്ണുകൾ നിറഞ്ഞു; എങ്കിലും കപിലമഹർഷിയുടെ മുന്നിൽ അവൻ കോപത്തോടെയല്ല, കൂപ്പുകൈകളോടും നിറഞ്ഞ വിനയത്തോടുമാണ് തലകുനിച്ചത്. <warm> ആ യുവാവിന്റെ ശാന്തതയിലും ആദരവിലും അലിഞ്ഞ കപിലൻ യാഗക്കുതിരയെ സന്തോഷത്തോടെ തിരികെ നൽകി; കൂടെ ദീർഘമായ ഒരു ആശ്വാസവാക്കും പറഞ്ഞു: സ്വർഗത്തിൽ ഒഴുകുന്ന ഗംഗാജലം ഈ ചാരത്തിൽ തൊടുന്ന നാൾ, നിന്റെ പൂർവികർക്ക് നിത്യശാന്തിയും മോചനവും ലഭിക്കും.
 
+<storytelling> എന്നാൽ സ്വർഗത്തിലെ പുഴയെ ഭൂമിയിലേക്കെത്തിക്കുക ഒരിക്കലും എളുപ്പമായിരുന്നില്ല. കുതിരയെ തിരികെയെത്തിച്ച് സഗരന്റെ യാഗം പൂർത്തിയാക്കിയശേഷം അംശുമാൻ രാജ്യഭാരം കൈമാറി ആയുഷ്കാലം മുഴുവൻ തപസ്സുചെയ്തു; പക്ഷേ ആകാശം നിശ്ശബ്ദമായിരുന്നു. പിന്നീട് അദ്ദേഹത്തിന്റെ മകൻ ദിലീപനും രാജസിംഹാസനം ഉപേക്ഷിച്ച് കാട്ടിൽ പ്രാർത്ഥനയിൽ മുഴുകി; എങ്കിലും തലമുറകളുടെ ആ ദൗത്യം അദ്ദേഹത്തിനും പൂർത്തിയാക്കാനായില്ല.
+
+<solemn> ഒടുവിൽ ആ ഭാരമേറിയ സ്വപ്നം ദിലീപന്റെ മകനായ ഭഗീരഥന്റെ തോളിൽ വന്നുവിണു. കൊട്ടാരത്തിലെ പട്ടുവിരിപ്പുകളും സംഗീതവും സുഖഭോഗങ്ങളും ഉപേക്ഷിച്ച്, വെറും കൽത്തറയിലും മഞ്ഞിലും തപസ്സിരിക്കാൻ ആ യുവാവ് ഉറച്ച തീരുമാനമെടുത്തു. <pause> കത്തുന്ന വേനലിൽ അഗ്നിക്കു നടുവിലും, തണുത്തുറയുന്ന മഞ്ഞിൽ തുറന്ന ആകാശത്തിനു കീഴിലും അവൻ കണ്ണടയ്ക്കാതെ പ്രാർത്ഥിച്ചു. തലമുറകളുടെ കണ്ണീരിന്റെ ഭാരം കണ്ടുനിന്ന ബ്രഹ്മാവ് ഒടുവിൽ പ്രസന്നനായി പ്രത്യക്ഷപ്പെട്ടു; ഗംഗയ്ക്ക് ഭൂമിയിലേക്ക് ഇറങ്ങാൻ അനുവാദം നൽകി!
+
+### S02E04-C — സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ
+
+<tense> സന്തോഷം നിറഞ്ഞ ആ വാക്കുകൾക്കുള്ളിൽത്തന്നെ വലിയൊരു അപകടം ഒളിഞ്ഞുകിടന്നിരുന്നു. സ്വർഗത്തിൽനിന്ന് അത്യുഗ്രമായ വേഗത്തിൽ ഗംഗ ഭൂമിയിലേക്ക് പതിച്ചാൽ എന്തു സംഭവിക്കും? കുന്നുകളും പർവതങ്ങളും പിളർന്നുപോകും, നാടുകളും കാടുകളും ഒരൊറ്റ പ്രളയത്തിൽ മുങ്ങും, ഭൂമിക്ക് ആ ആഘാതം താങ്ങാനാവില്ല! ബ്രഹ്മാവ് തന്നെ ഭഗീരഥന് മുന്നറിയിപ്പ് നൽകി: ആ അസാധാരണപ്രവാഹത്തെ താങ്ങാൻ ഈ പ്രപഞ്ചത്തിൽ ഒരാൾക്കേ കഴിയൂ — കൈലാസനാഥനായ ശിവന്!
+
+<storytelling> ഒരൊറ്റ പ്രാർത്ഥനകൊണ്ട് തീരുന്ന യാത്രയായിരുന്നില്ല ഭഗീരഥന്റേത്. വീണ്ടും അവിടുന്ന് നിരാശപ്പെടാതെ കൈലാസത്തെ ലക്ഷ്യമാക്കി രണ്ടാമതൊരു കഠിനതപസ്സ് തുടങ്ങി. മാസങ്ങളോളം ഒറ്റക്കാലിൽ നിശ്ചലനായി നിന്ന ആ രാജാവിന്റെ അചഞ്ചലമായ സ്നേഹത്തിലും പൂർവികരോടുള്ള കടപ്പാടിലും ശിവൻ മനസ്സലിഞ്ഞു. ആ സ്വർഗീയനദിയെ സ്വന്തം ശിരസ്സിൽ സ്വീകരിക്കാമെന്ന് ഭഗവാൻ ശാന്തമായി സമ്മതിച്ചു.
+
+<reverent> ഹിമാലയത്തിന്റെ കറുത്ത മേഘങ്ങൾ പിളർന്ന് ഗംഗ ആകാശത്തുനിന്ന് താഴേക്ക് ചാടി! അളവില്ലാത്ത വെളുത്ത പ്രവാഹം, ഇടിമുഴക്കം പോലുള്ള ശബ്ദം — തന്റെ അജയ്യമായ ശക്തിക്ക് മുന്നിൽ ശിവന്റെ തലപോലും കുനിയുമോ എന്നൊരു ചെറിയ അഹങ്കാരം പോലും ആ കുതിപ്പിൽ ഉണ്ടായിരുന്നുവെന്ന് കഥകൾ വിവരിക്കുന്നു. <pause> എന്നാൽ ആ ഭീമാകാരമായ വെള്ളപ്രവാഹം ശിവന്റെ ജടകളിൽ തൊട്ട ആ നിമിഷം, അതിന്റെ കാഠിന്യവും ധിക്കാരവും അലിഞ്ഞുപോയി. അഹങ്കരിച്ച ഗംഗ ആ കെട്ടിക്കിടന്ന ജടകളുടെ ഇടനാഴികളിലൂടെ വഴിതെറ്റി വർഷങ്ങളോളം ചുറ്റിത്തിരിഞ്ഞു; ഒരു തുള്ളിപോലും താഴെ ഭൂമിയിൽ പതിച്ചില്ല! <softly> ഒടുവിൽ ഭഗീരഥൻ വീണ്ടും കണ്ണീരോടെ ശിവന്റെ കാൽക്കൽ വീണ് അപേക്ഷിച്ചപ്പോഴാണ്, ഭഗവാൻ തന്റെ ജടയിൽനിന്ന് ഒരു ചെറിയ ഇഴയഴിച്ച് നിയന്ത്രിതവും ശാന്തവുമായ വെള്ളിനൂൽപോലെ ഗംഗയെ ഭൂമിയിലേക്കൊഴുക്കിയത്.
+
+### S02E04-D — ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും
+
+<storytelling> മുന്നിൽ വേഗതയേറിയ തേരുമായി ഭഗീരഥൻ, പിന്നാലെ പാറകളിൽ തട്ടി ചിരിച്ചു നൃത്തംവച്ചൊഴുകുന്ന ഗംഗ! മലനിരകളും പാറക്കെട്ടുകളും പൊടിനിറഞ്ഞ സമതലങ്ങളും കടന്ന് ആ അദ്ഭുതയാത്ര മുന്നേറിയപ്പോഴും തടസ്സങ്ങൾ തീർന്നിരുന്നില്ല. വഴിയിലെ ശാന്തവും ധൂപസുഗന്ധം നിറഞ്ഞതുമായ ഒരു ആശ്രമത്തിൽ ജഹ്നുമഹർഷി മഹത്തായ ഒരു യാഗം നടത്തുകയായിരുന്നു. ആവേശത്തിൽ പടർന്നൊഴുകിയ ഗംഗാധാര അറിയാതെ ആ യാഗശാലയ്ക്കകത്തേക്ക് കയറി; പവിത്രമായ ഹോമാഗ്നികൾ അണഞ്ഞു, പൂജാസാമഗ്രികളും ഒരുക്കങ്ങളും മുഴുവൻ വെള്ളത്തിൽ ചിതറിപ്പോയി. <tense> ക്ഷുഭിതനായ ജഹ്നുമഹർഷി ഒരു നിമിഷം കൊണ്ട് ആ നദിയെ മുഴുവൻ തന്റെ ഉള്ളംകയ്യിലാക്കി കുടിച്ചുതീർത്തു! പൊടുന്നനെ മുന്നോട്ടുള്ള വഴി മുഴുവൻ വരണ്ടുണങ്ങി. മൂന്നു തലമുറകളുടെ പ്രയത്നം കൈയെത്തും ദൂരത്തുവച്ച് തകർന്നുപോയതുപോലെ ഭഗീരഥൻ തരിച്ചിരുന്നു.
+
+<warm> എന്നാൽ കോപമോ വാദമോ അല്ല, വിനയമാണ് വീണ്ടും ഭഗീരഥന്റെ വഴിയായത്. അദ്ദേഹം ജഹ്നുമഹർഷിയുടെ പാദങ്ങളിൽ വീണ് തന്റെ പൂർവികരുടെ കഥയും വർഷങ്ങളുടെ വേദനയും പറഞ്ഞ് വിനയപൂർവം മാപ്പിരന്നു. ആ ആത്മാർഥതയിൽ മഹർഷിയുടെ കോപം അലിഞ്ഞുപോയി; സ്വന്തം ചെവിയിലൂടെ ഗംഗയെ അദ്ദേഹം വീണ്ടും പുറത്തുവിട്ടു. അന്നുമുതൽ ഗംഗയ്ക്ക് ജഹ്നുവിന്റെ മകളെന്ന അർത്ഥത്തിൽ ജാഹ്നവി എന്ന സുന്ദരമായ പേരും ലഭിച്ചു. <reflective> ഒരാളുടെ മഹത്തായ ലക്ഷ്യം മറ്റൊരാളുടെ ജീവിതത്തെയും സമാധാനത്തെയും ബാധിക്കുമ്പോൾ, അവിടെ വീണ്ടും ക്ഷമയും അപേക്ഷയും വേണമെന്ന സൗമ്യമായ പാഠം ആ വഴിത്തിരിവിൽ ഒളിഞ്ഞിരിക്കുന്നു.
+
+<reverent> ഒടുവിൽ ആ വെള്ളിനൂൽ പാതാളത്തിലെത്തി, സഗരപുത്രന്മാരുടെ നിശ്ശബ്ദമായ ചാരത്തെ മൃദുവായി തഴുകി. അനേകം തലമുറകളുടെ ആത്മദുഃഖം ശാന്തമായി അലിഞ്ഞുപോയി. <softly> ഒരു മനുഷ്യന്റെ തലമുറകൾ നീണ്ട നിരന്തരപ്രയത്നത്തിന് നാം ഇന്നും ഭഗീരഥപ്രയത്നം എന്നു വിളിക്കുന്നത് അതുകൊണ്ടാണ്. ഇനി, യുദ്ധഭൂമിക്കുവേണ്ടി ദിവ്യാസ്ത്രം തേടി കാട്ടിൽ തപസ്സിരുന്ന അർജുനൻ ഒരു നിഗൂഢനായ വേട്ടക്കാരനെ കണ്ടുമുട്ടിയ കഥയിലേക്ക്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഭഗീരഥൻ — Bhagiratha; test the name in the actual sentence, not in isolation.
-- ഗംഗാദേവി — Ganga; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- സഗരൻ — King Sagara; test the name in the actual sentence, not in isolation.
-- സഗരപുത്രന്മാർ — Sagara's sons; test the name in the actual sentence, not in isolation.
+- ഭഗീരഥൻ — Bhagiratha; audition inside the sentence.
+- ഗംഗാദേവി — Ganga; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- സഗരൻ — King Sagara; audition inside the sentence.
+- സഗരപുത്രന്മാർ — Sagara's sons; audition inside the sentence.
+- Amshuman (അംശുമാൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Dilipa (ദിലീപൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Jahnu (ജഹ്നുമഹർഷി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Kapila (കപിലമഹർഷി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S02E04-SH01 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S02E04-SH02 | ഉറച്ച ശബ്ദത്തിൽ, ശാന്തമായി; പ്രധാന വാക്കുകൾക്ക് മിതമായ ഊന്നൽ. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E04-SH03 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S02E04-SH04 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S02E04-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S02E04-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S02E04-A | സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 72–98s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E04-B | തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 67–92s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E04-C | സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 66–90s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E04-D | ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 71–96s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 93 (whitespace heuristic). Planning speech range: 40–54 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **638** (up from 93 in v0.1). Provisional speech range: **276–376s** (4.6–6.3 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

@@ -1,23 +1,31 @@
-# S04E10 — Malayalam publishing and cover draft
+# S04E10 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 സീതയുടെ മുന്നിലെത്തിയ രാമന്റെ മോതിരം
 
-## Alternate title
+## Suggested multipart release titles
 
-അശോകവനത്തിലെ സീത: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E10-A**: അശോകവനത്തിലെ സീത — ഭാഗം A: ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും
+- **S04E10-B**: അശോകവനത്തിലെ സീത — ഭാഗം B: മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും
+- **S04E10-C**: അശോകവനത്തിലെ സീത — ഭാഗം C: സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും
 
 ## Copyable description
 
 ```text
-ലങ്കയിൽ സീതയുടെ മുന്നിലെത്തിയത് ചെറിയൊരു മോതിരം. പക്ഷേ അത് കൊണ്ടുവന്ന വാർത്ത വലുതായിരുന്നു: രാമൻ അവളെ അന്വേഷിക്കുന്നു. ഹനുമാൻ വെറും പരിചയമില്ലാത്ത സന്ദർശകനല്ല.
+സീതയുടെ മുന്നിലെത്തിയ രാമന്റെ മോതിരം — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-പകരം രാമനുള്ള സന്ദേശവും ചൂഡാമണിയും നൽകി. താൻ ജീവനോടെയുണ്ടെന്ന സാക്ഷ്യവുമായി ഹനുമാൻ മടങ്ങണം. ഇരുവരുടെയും കൂടിക്കാഴ്ച പ്രതീക്ഷയ്ക്ക് രൂപം നൽകി.
+നിലാവു പടർന്ന അശോകവനത്തിൽ ചുവന്ന അശോകപ്പൂക്കൾക്കു താഴെ, ശിംശപാവൃക്ഷത്തിന്റെ ചുവട്ടിൽ സീത തനിച്ചിരിക്കുകയായിരുന്നു. മാസങ്ങൾ നീണ്ട വേർപാടും കാത്തിരിപ്പും അവളുടെ മുഖത്ത് കറുത്ത നിഴലുകൾ വീഴ്ത്തിയിട്ടുണ്ടെങ്കിലും കണ്ണുകളിലെ ഉറപ്പ് കെട്ടുപോയിരുന്നില്ല. അന്ന് രാത്രി, വിളക്കുകളുടെയും വാദ്യഘോഷങ്ങളുടെയും അകമ്പടിയോടെ രാവണൻ ആർഭാടത്തോടും അഹങ്കാരത്തോടും കൂടെ അവിടെയെത്തി. സ്നേഹമെന്ന പേരിൽ അവൻ മുന്നോട്ടുവച്ച ഭീഷണികൾക്കും, അനുവദിച്ച സമയപരിധിക്കും മുന്നിൽ സീത തലകുനിച്ചില്ല. ഒരു ചെറിയ പുൽക്കൊടി മുന്നിൽ വച്ചുകൊണ്ട്, അന്യന്റെ ഭാര്യയെ ചതിയിലൂടെ തട്ടിയെടുത്ത രാജാവിന്റെ ഗർവിനെ അവൾ നേരിട്ട് ചോദ്യം ചെയ്തു; രാമന്റെ അസ്ത്രങ്ങൾ ലങ്കയിലെത്തുന്ന ദിവസം അകലെയല്ലെന്ന് അവൾ നിർഭയമായി ഓർമിപ്പിച്ചു.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+രാവണൻ കോപത്തോടെ പിന്മാറിയതിനു പിന്നാലെ കാവൽക്കാരികളായ രാക്ഷസിമാർ സീതയ്ക്കു ചുറ്റും കൂടി, കടുത്ത വാക്കുകളാൽ അവളെ ഭയപ്പെടുത്തി സമ്മതിപ്പിക്കാൻ ശ്രമിച്ചു. കല്ലുപോലെ കഠിനമായ ആ അന്തരീക്ഷത്തിൽ പെട്ടെന്ന് വ്യത്യസ്തമായൊരു ശബ്ദം ഉയർന്നു. വൃദ്ധയായ ത്രിജടയായിരുന്നു അത്. താൻ കണ്ട ഭയാനകമായ സ്വപ്നം അവൾ മറ്റുള്ളവരോടു വിവരിച്ചു; രാവണന്റെ നശിച്ച കൊട്ടാരവും കീഴടങ്ങിയ അഹങ്കാരവും, വെണ്മയാർന്ന വസ്ത്രത്തിൽ ജയിച്ചെത്തുന്ന രാമനും, പ്രകാശത്തോടെ മടങ്ങുന്ന സീതയും ആ സ്വപ്നത്തിൽ തെളിഞ്ഞുനിന്നിരുന്നു. അതുകൊണ്ട് സീതയെ ഉപദ്രവിക്കരുതെന്ന് അവൾ കാവൽക്കാർക്ക് കർശനമുന്നറിയിപ്പു നൽകി. വിവിധ രാമായണങ്ങളിൽ ത്രിജടയുടെ കുടുംബബന്ധം വ്യത്യസ്തമായി പറഞ്ഞുകാണാമെങ്കിലും, ഇവിടെ അവൾ ശത്രുപാളയത്തിനുള്ളിൽ ഉണർന്ന മനുഷ്യത്വത്തിന്റെ അപൂർവശബ്ദമാണ്.
+
+കാവൽക്കാരികളെല്ലാം നിദ്രയിലേക്ക് വഴുതിവീണപ്പോൾ, ശിംശപാവൃക്ഷത്തിന്റെ ഇലച്ചാർത്തുകൾക്കിടയിൽ ഒളിച്ചിരുന്ന ഹനുമാൻ പതിയെ താഴേക്ക് നോക്കി. ഭയത്തിന്റെയും ചതിയുടെയും നിഴലിൽ കഴിയുന്ന സീതയുടെ മുന്നിലേക്ക് അപരിചിതനായൊരു വാനരന്റെ രൂപത്തിൽ പെട്ടെന്ന് ഇറങ്ങിച്ചെന്നാൽ, അവളുടെ വേദനയും ഭീതിയും വർധിക്കുമെന്ന് അവൻ തിരിച്ചറിഞ്ഞു. തന്റെ ശബ്ദവും ഭാഷയും പോലും ശ്രദ്ധയോടെ തിരഞ്ഞെടുത്ത്, ഹനുമാൻ മരക്കൊമ്പിലിരുന്ന് മധുരമായ, ശാന്തമായ സ്വരത്തിൽ രാമന്റെ കഥ പറഞ്ഞുതുടങ്ങി. അയോധ്യയിലെ കൊട്ടാരവും, ദശരഥന്റെ സത്യവും, വനവാസത്തിന്റെ കഷ്ടപ്പാടുകളും, പഞ്ചവടിയിലെ ആ വേർപാടും നിലാവെട്ടത്തിലൂടെ ഇലകളിൽ പതിയെ ഒഴുകി.
+
+ആ വിജനമായ രാത്രിയിൽ, ശത്രുനഗരത്തിന്റെ മധ്യത്തിൽ രാമനാമം ഉച്ചരിക്കുന്ന സ്വരം കേട്ട് സീത ഞെട്ടി തലയുയർത്തി നോക്കി. ഒരു നിമിഷം അവളുടെ ഹൃദയത്തിൽ ആനന്ദം തുളുമ്പി; പക്ഷേ അടുത്ത നിമിഷംതന്നെ കനത്ത സംശയം അവളെ പിടിച്ചുലച്ചു. പഞ്ചവടിയിൽ ശാന്തനായ സന്യാസിയുടെ വേഷത്തിൽ ചതിവു നടത്തിയ രാവണന്റെ മറ്റൊരു മായാവേഷമാകുമോ ഈ കേൾക്കുന്നതും? അനുഭവിച്ച വഞ്ചനയുടെ മുറിവ് അവളുടെ ആ ഭയത്തെ തീർത്തും ന്യായീകരിക്കുന്നതായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-അശോകവനത്തിലെ സീത എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+അശോകവനത്തിലെ സീത എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ആ മോതിരം പറഞ്ഞ വാർത്ത**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Sita studies the ring in Hanuman’s open palm under the ashoka tree; both faces lit gently, no romantic framing. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E10 (അശോകവനത്തിലെ സീത). Sita studies the ring in Hanuman’s open palm under the ashoka tree; both faces lit gently, no romantic framing. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-10/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-10/PUBLISHING.md).

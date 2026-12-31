@@ -1,23 +1,29 @@
-# S07E10 — Malayalam publishing and cover draft
+# S07E10 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 കൽക്കി: പുരാണം ഭാവിയെക്കുറിച്ച് പറയുമ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-കൽക്കി: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E10-A**: കൽക്കി — ഭാഗം A: യുഗചക്രവും കലിയുഗത്തിന്റെ പുരാണചിത്രവും
+- **S07E10-B**: കൽക്കി — ഭാഗം B: ശംഭലഗ്രാമവും വിഷ്ണുയശസ്സും
+- **S07E10-C**: കൽക്കി — ഭാഗം C: പുനഃസ്ഥാപനവും നമ്മുടെ ഉത്തരവാദിത്തവും
 
 ## Copyable description
 
 ```text
-കൽക്കി എപ്പോൾ വരും? പുരാണകഥയെ ഒരു കലണ്ടർ തീയതിയാക്കുമ്പോൾ അതിന്റെ സ്വഭാവം മാറും. ഇവിടെ കേൾക്കുന്നത് ഭാഗവതത്തിലെ ഭാവിയെക്കുറിച്ചുള്ള ദൈവിക വിവരണമാണ്.
+കൽക്കി: പുരാണം ഭാവിയെക്കുറിച്ച് പറയുമ്പോൾ — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഭാവിയെക്കുറിച്ചുള്ള ഈ ചിത്രം, ഇപ്പോഴത്തെ ഉത്തരവാദിത്തവും ഓർമ്മിപ്പിക്കുന്നു. സത്യവും നീതിയും നമ്മൾ എങ്ങനെ പാലിക്കുന്നു എന്ന ചോദ്യം തീയതിയേക്കാൾ അടുത്തതാണ്.
+വിഷ്ണുവിന്റെ രക്ഷാകഥകളിലെല്ലാം നമ്മൾ പഴയ യുഗങ്ങളുടെ കടലുകളിലൂടെയും വനങ്ങളിലൂടെയും സഞ്ചരിച്ചു; എന്നാൽ ഈ സീസണിന്റെ അവസാന അധ്യായം വിദൂരമായൊരു പ്രഭാതത്തിലേക്കാണ് കണ്ണുനട്ടിരിക്കുന്നത്. പുരാണകാലസങ്കൽപപ്രകാരം സമയം ഒരു നേർരേഖയല്ല, നാലു വലിയ ഋതുക്കളിലൂടെ കറങ്ങുന്നൊരു ചക്രമാണ്: സത്യം, ത്രേത, ദ്വാപരം, പിന്നെ കലി. ധർമത്തിന്റെ തിളക്കം പതിയെ മങ്ങിപ്പോകുന്ന കലിയുഗത്തിന്റെ ഇരുണ്ട, വിഷാദപൂർണമായ ചിത്രമാണ് ഭാഗവതം പന്ത്രണ്ടാം സ്കന്ധത്തിലെ രണ്ടാം അധ്യായം നമ്മുടെ മുന്നിൽ വരച്ചുവയ്ക്കുന്നത്.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+വാക്കുകൾക്ക് വില നഷ്ടപ്പെടുന്നതും, വിശ്വാസം പുലർകാലത്തെ മഞ്ഞുപോലെ ഉരുകുന്നതും, അത്യാർത്തി സിംഹാസനങ്ങളിൽ കയറിയിരിക്കുന്നതും, ഭരണാധികാരികൾ സ്വാർഥരായി മാറി പ്രജകളുടെ വേദന മറക്കുന്നതുമായ ഒരു കാലത്തെ പുരാണകവികൾ വേദനയോടെയാണ് വർണിക്കുന്നത്. നിഷ്കളങ്കതയുടെയും കാരുണ്യത്തിന്റെയും ശബ്ദം ചന്തകളിൽനിന്ന് പതുക്കെ മാഞ്ഞുപോകുന്നൊരു ലോകചിത്രമാണത്.
+
+എന്നാൽ ഇവിടെ ഒരു സത്യം നമ്മൾ തെളിമയോടെ ഓർക്കണം: ഇത് ഏതെങ്കിലും കലണ്ടർ തീയതി നോക്കി ഭയപ്പെടാനുള്ള ഒരു ലോകാവസാനപ്രവചനമല്ല; ഇന്നത്തെ ഏതെങ്കിലും ഒരു മതത്തെയോ, രാജ്യത്തെയോ, രാഷ്ട്രീയപ്പാർട്ടിയെയോ, ജീവിച്ചിരിക്കുന്ന വ്യക്തിയെയോ ചൂണ്ടിക്കാട്ടുന്ന പാഠവുമല്ല. മനുഷ്യസ്വഭാവത്തിന്റെ വീഴ്ചകളെയും ഉയർച്ചകളെയും യുഗങ്ങളുടെ വലിയ കണ്ണാടിയിൽ കാണിച്ചുതരുന്നൊരു പ്രാചീന പുരാണദർശനം മാത്രമാണിത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-കൽക്കി എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കൽക്കി എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഭാവിയെ നോക്കുന്ന പുരാണം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kalki on a white horse at dawn, sword lowered, ruined abstract landscape giving way to light; no modern enemy symbols. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E10 (കൽക്കി). Kalki on a white horse at dawn, sword lowered, ruined abstract landscape giving way to light; no modern enemy symbols. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-10/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-10/PUBLISHING.md).

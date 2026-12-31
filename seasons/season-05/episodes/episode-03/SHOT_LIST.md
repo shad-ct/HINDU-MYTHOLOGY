@@ -1,18 +1,16 @@
-# S05E03 — six-scene shot board
+# S05E03 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 48s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~303s (5.0 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S05E03-SH01 | 0–8s | Close / 65mm equivalent | EXP-007 | Raktabija before repeating shadow forms; red particles hover without wounds. |
-| S05E03-SH02 | 8–16s | Wide / 28mm equivalent | EXP-001, EXP-012, EXP-007 | Durga and distinct Matrikas assess expanding silhouettes. |
-| S05E03-SH03 | 16–23s | Medium / 40mm equivalent | EXP-001, EXP-006 | Durga signals Kali; abstract red light held above battlefield. |
-| S05E03-SH04 | 23–33s | Medium close / 50mm equivalent | EXP-006, EXP-007 | Kali moves across symbolic red light trails, no mouth or injury close-up. |
-| S05E03-SH05 | 33–41s | Close reaction / 65mm equivalent | EXP-001, EXP-006, EXP-012 | Shadow copies fade, Raktabija’s standard falls, goddesses remain steady. |
-| S05E03-SH06 | 41–48s | Closing wide / 35mm equivalent | EXP-001 | Cleared battlefield reveals two distant royal banners. |
+| S05E03-A | 0–101s (est.) | 196w | രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E03-B | 101–203s (est.) | 196w | ഓരോ തുള്ളിയിലും മുളയ്ക്കുന്ന പ്രതികൾ | Expand into 3–6 shots after AI Studio WAV is measured |
+| S05E03-C | 203–303s (est.) | 194w | തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-03/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-03/SHOT_LIST.md).

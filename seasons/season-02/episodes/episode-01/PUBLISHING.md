@@ -1,23 +1,29 @@
-# S02E01 — Malayalam publishing and cover draft
+# S02E01 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 മാർക്കണ്ഡേയനെ തേടി യമൻ വന്നപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-മാർക്കണ്ഡേയൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E01-A**: മാർക്കണ്ഡേയൻ — ഭാഗം A: മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും
+- **S02E01-B**: മാർക്കണ്ഡേയൻ — ഭാഗം B: സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും
+- **S02E01-C**: മാർക്കണ്ഡേയൻ — ഭാഗം C: കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും
 
 ## Copyable description
 
 ```text
-മരണം അടുത്തെത്തിയപ്പോൾ മാർക്കണ്ഡേയൻ ഓടിയില്ല. ശിവലിംഗത്തിനരികിൽ നിന്നു. ശൈവഭക്തിപാരമ്പര്യത്തിൽ പറയുന്ന ഈ കഥ, ഭയത്തിനുമുന്നിലെ വിശ്വാസത്തെക്കുറിച്ചാണ്.
+മാർക്കണ്ഡേയനെ തേടി യമൻ വന്നപ്പോൾ — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-മാർക്കണ്ഡേയൻ രക്ഷിക്കപ്പെട്ടു എന്നാണ് കഥ. അവന്റെ പ്രാർത്ഥനയുടെ കേന്ദ്രത്തിലുണ്ടായിരുന്നത് മരണത്തെ പരിഹസിക്കുന്ന ധൈര്യമല്ല; ഭയപ്പെട്ടിട്ടും കൈവിടാത്ത വിശ്വാസമായിരുന്നു.
+പച്ചമരങ്ങളുടെ തണലും നനഞ്ഞ മണ്ണിന്റെ സുഗന്ധവും കൂവളത്തിലകളുടെ മണവും നിറഞ്ഞ ഒരു ശാന്തമായ കാട്ടാശ്രമത്തിലായിരുന്നു മൃകണ്ഡുമഹർഷിയും ഭാര്യ മരുദ്വതിയും ജീവിച്ചിരുന്നത്. എല്ലാ സായാഹ്നത്തിലും മുറ്റത്തെ പഴയ ശിലാലിംഗത്തിനുമുന്നിൽ അവർ ഒരു ചെറിയ മൺവിളക്ക് കൊളുത്തിവയ്ക്കും. കാറ്റു വീശുമ്പോൾ ആ വിളക്കിന്റെ നാളം മെല്ലെ വിറയ്ക്കും; അതുപോലെയായിരുന്നു അവരുടെ ഹൃദയങ്ങളിൽ കാലങ്ങളായി അടക്കിപ്പിടിച്ചിരുന്ന ഒരു ആഗ്രഹവും. അകലെയുള്ള ആശ്രമങ്ങളിൽനിന്ന് കുട്ടികളുടെ ചിരിയും കളിയും ഉയർന്നുകേൾക്കുമ്പോഴെല്ലാം മരുദ്വതിയുടെ കണ്ണുകൾ നിറയും. ആരുമറിയാതെ സാരിത്തുമ്പാൽ കണ്ണീർ തുടയ്ക്കുന്ന ഭാര്യയെ മൃകണ്ഡു നിശ്ശബ്ദനായി നോക്കി കൈകളിൽ തലോടും.
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ശൈവഭക്തിപാരമ്പര്യത്തിലെ ഈ ഹൃദയസ്പർശിയായ കഥ പ്രകാരം, വർഷങ്ങൾ നീണ്ട തീവ്രമായ പ്രാർത്ഥനയ്ക്കും വ്രതങ്ങൾക്കും ഒടുവിൽ ശിവൻ അവരുടെ മുന്നിൽ പ്രസന്നനായി പ്രത്യക്ഷപ്പെട്ടു. ഒരു കുഞ്ഞിനായി വിറയ്ക്കുന്ന കൈകളോടെ നിന്ന ദമ്പതികൾക്ക് മുന്നിൽ ഭഗവാൻ അസാധാരണമായ ഒരു തിരഞ്ഞെടുപ്പ് വച്ചു. അധികം അറിവോ നന്മയോ ഇല്ലാത്ത, എന്നാൽ ദീർഘകാലം ജീവിക്കുന്ന ഒരു മകനാണോ നിങ്ങൾക്ക് വേണ്ടത്? അതോ ലോകത്തിന് മുഴുവൻ വെളിച്ചം പകരുന്ന, വിവേകവും ഭക്തിയും കാരുണ്യവും നിറഞ്ഞ, എന്നാൽ വളരെ കുറച്ചുകാലം മാത്രം ഈ ഭൂമിയിൽ ജീവിക്കുന്ന ഉത്തമനായ ഒരു മകനാണോ? ആ ചോദ്യത്തിനുമുന്നിൽ ആശ്രമത്തിലെ കാറ്റുപോലും ഒരു നിമിഷം നിശ്ചലമായി. മൃകണ്ഡുവും മരുദ്വതിയും പരസ്പരം കണ്ണുകളിലേക്ക് ആഴത്തിൽ നോക്കി. ആ നോട്ടത്തിൽ ഒരു മാതാപിതാക്കളുടെ കടുത്ത വേദനയും, അതേസമയം ഉദാത്തമായ ഒരു തീരുമാനത്തിന്റെ കരുത്തും ഉണ്ടായിരുന്നു. അവർ രണ്ടാമത്തെ അനുഗ്രഹമാണ് സ്വീകരിച്ചത്.
+
+മാസങ്ങൾക്കകം ആശ്രമത്തിലെ നിശ്ശബ്ദതയെ കീറിമുറിച്ച് ഒരു കുഞ്ഞിന്റെ കരച്ചിൽ മുഴങ്ങി. ആ മകന് അവർ മാർക്കണ്ഡേയൻ എന്നു പേരിട്ടു. വളർന്നുതുടങ്ങിയപ്പോൾ അവന്റെ ചിരി മുറ്റത്തെ പക്ഷികളെപ്പോലും ആകർഷിച്ചു; തേൻപോലെ മധുരമായി സംസാരിച്ച അവൻ വേദങ്ങളും ധർമവും അതിവേഗം ഹൃദിസ്ഥമാക്കി. പക്ഷേ അവന്റെ ഓരോ പിറന്നാളും കടന്നുപോകുമ്പോൾ, ആഹ്ലാദത്തിന്റെ തിരശ്ശീലയ്ക്ക് പിന്നിൽ പറയാതെ ഒളിപ്പിച്ചു വച്ച ഒരു വേദനയും ആ വീട്ടിൽ നിശ്ശബ്ദമായി വളരുകയായിരുന്നു. പല ഭക്തിപാരമ്പര്യങ്ങളും പതിനാറാം വയസ്സിനെ അവന്റെ ആയുസ്സിന്റെ അതിരായി പറയുന്നു. മകൻ ഉറങ്ങുമ്പോൾ അവന്റെ നെറ്റിയിൽ മെല്ലെ മുത്തമിട്ട് മരുദ്വതി കരഞ്ഞു; ആ മൺവിളക്കിന്റെ നാളം പോലെതന്നെ അവന്റെ ജീവനും പൊലിഞ്ഞുപോകുമോ എന്ന ഭയം ആ അമ്മയെ ഉള്ളിൽനിന്ന് ഉലച്ചു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-മാർക്കണ്ഡേയൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+മാർക്കണ്ഡേയൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **മരണത്തെ നേരിട്ട ഭക്തൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Young Markandeya beside a linga, Shiva’s protective silhouette behind, Yama at doorway; no noose tightened around a neck. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E01 (മാർക്കണ്ഡേയൻ). Young Markandeya beside a linga, Shiva’s protective silhouette behind, Yama at doorway; no noose tightened around a neck. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-01/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-01/PUBLISHING.md).

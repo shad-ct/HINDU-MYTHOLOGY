@@ -1,61 +1,50 @@
-# S07E07 — story, world and continuity
+# S07E07 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/STORY.md)
 
 Distinguish Mohini at nectar distribution from the Vrikasura brahmachari story; desire and trust are staged without objectification.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Bhagavata Purana 8.8–9; Rahu subplot omitted until a registered visual role and passage audit are added.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S07E07-A — ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും
 
-### 1. S07E07-SH01
+പാലാഴിമഥനത്തിന്റെ അലകടലിൽനിന്ന് സ്വർണത്തിളക്കമുള്ള അമൃതകലശവുമായി ധന്വന്തരി ഉയർന്നുവന്ന ആ നിമിഷം ഓർക്കുക. ക്ഷീണിച്ച ദേവന്മാരും ആർത്തിയുള്ള അസുരന്മാരും ശ്വാസമടക്കി നിന്ന ആ സായാഹ്നത്തിൽ, പെട്ടെന്ന് അസുരന്മാർ ആ കലശം തട്ടിപ്പറിച്ച് കടൽത്തീരത്തേക്ക് ഓടിമറഞ്ഞു. എന്നാൽ വിജയത്തിന്റെ ആഘോഷം നിമിഷങ്ങൾക്കകം ഭീകരമായൊരു തർക്കമായി പൊട്ടിത്തെറിച്ചു: ആര് ആദ്യം കുടിക്കണം? എനിക്കാണ് കൂടുതൽ വേണ്ടത്! എന്നിങ്ങനെ പരസ്പരം സംശയിച്ചും തള്ളിയിട്ടും അവർ വഴക്കിടാൻ തുടങ്ങി.
 
-അമൃതം ലഭിച്ചിട്ടും അത് കൈവശം നിലനിൽക്കുമോ? സമുദ്രമഥനത്തിനുശേഷം ദേവന്മാരും അസുരന്മാരും അതിനായി തർക്കിച്ചു. അപ്പോഴാണ് മോഹിനി പ്രത്യക്ഷപ്പെട്ടത്.
+ആ ആർത്തിയുടെയും കോലാഹലത്തിന്റെയും നടുവിലേക്കാണ് ശാന്തമായ ചുവടുകളോടെ വിഷ്ണുവിന്റെ മോഹിനീരൂപം കടന്നുവന്നത്. തിളങ്ങുന്ന വസ്ത്രാലങ്കാരങ്ങളോ ചലച്ചിത്രനൃത്തമോ അല്ല ഇവിടെ കഥയുടെ ജീവൻ; കോലാഹലങ്ങളെ ഒറ്റ നോട്ടത്താൽ നിശ്ശബ്ദമാക്കിയ ഗൗരവവും പ്രൗഢിയും സമചിത്തതയുമാണ് മോഹിനിയുടെ യഥാർത്ഥസൗന്ദര്യം. ആ സ്വരത്തിലെ ശാന്തതയിൽ വഴക്കിട്ടിരുന്ന അസുരന്മാർ ഒരു നിമിഷം സ്തബ്ധരായി നിന്നുപോയി; കലശം മുറുകെ പിടിച്ചിരുന്ന അവരുടെ കൈകൾ മെല്ലെ അയഞ്ഞു.
 
-Staging: One nectar vessel between two tense groups, Mohini approaches calmly.
+ഇവിടെ നാം ഒരു പ്രധാന വേർതിരിവ് മനസ്സിൽ തെളിമയോടെ വയ്ക്കണം. രണ്ടാം സീസണിൽ വൃകാസുരന്റെ അഹങ്കാരത്തെ നേരിട്ട വിഷ്ണു ഒരു യുവബ്രഹ്മചാരിയായാണ് വന്നതെന്ന് നാം പ്രത്യേകം കണ്ടതാണ്; ഇവിടെ അമൃതത്തിനായി കലഹിക്കുന്ന സഭയിലേക്ക് എത്തുന്ന മോഹിനി അതിൽനിന്ന് തികച്ചും വേറിട്ട മറ്റൊരു അവതാരഭാവമാണ്. സ്ത്രീസൗന്ദര്യം ചതിയുടെ രൂപമാണെന്ന ചുരുങ്ങിയ സന്ദേശമല്ല ഈ കഥ നൽകുന്നത്; മറിച്ച്, അമിതമായ അത്യാർത്തിയും പരസ്പരവിശ്വാസമില്ലായ്മയും മനുഷ്യന്റെ സ്വന്തം വിവേകത്തെത്തന്നെ എങ്ങനെ ഇരുളിലാക്കുന്നു എന്നതിന്റെ സൂക്ഷ്മമായൊരു പാഠമാണ്. അങ്ങനെ ആ അമൂല്യകലശം ഇനി ആരുടെ കൈകളിലേക്കാണ് പോകുന്നത് എന്ന് നമുക്ക് നോക്കാം.
 
-### 2. S07E07-SH02
+### S07E07-B — രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും
 
-ധന്വന്തരിയോടൊപ്പം ഉയർന്നുവന്ന അമൃതം അസുരന്മാർ സ്വന്തമാക്കി. പക്ഷേ പങ്കിടുന്നതിനെക്കുറിച്ച് അവർക്കിടയിൽ തന്നെ ഐക്യമില്ലായിരുന്നു. വിജയം പുതിയൊരു തർക്കമായി.
+ഞാനീ അമൃതം ആർക്കും പക്ഷഭേദമില്ലാതെ പങ്കിട്ടുനൽകാം എന്ന മോഹിനിയുടെ ശാന്തമായ വാക്കുകളിൽ അസുരന്മാർ മയങ്ങിപ്പോയി; ഒരു ചിന്തയോ ജാഗ്രതയോ ഇല്ലാതെ അവർ ആ അമൂല്യകലശം അവളുടെ കൈകളിൽ ഏൽപ്പിച്ചു. മോഹിനി ശാന്തമായി ദേവന്മാരെയും അസുരന്മാരെയും കടൽത്തീരത്ത് വേറിട്ട രണ്ട് നിരകളായി ഇരുത്തി. ചിട്ടയും അച്ചടക്കവും നിറഞ്ഞ ആ ക്രമീകരണത്തിനൊടുവിൽ, മന്ദസ്മിതത്തോടെ അവൾ ആദ്യം ദേവന്മാരുടെ നിരയിലേക്ക് തിരിഞ്ഞ് സ്വർണക്കലശം ചരിക്കാൻ തുടങ്ങി.
 
-Staging: Dhanvantari’s vessel changes custody through cut, asuras argue at respectful distance.
+എന്നാൽ അസുരന്മാരുടെ ഇടയിൽനിന്ന് സ്വർഭാനുവെന്ന കൗശലക്കാരൻ ആർക്കും സംശയം തോന്നാതെ ദേവവേഷം ധരിച്ച്, ദേവന്മാരുടെ നിരയിൽ സൂര്യനും ചന്ദ്രനും നടുവിൽ നിശ്ശബ്ദമായി ചെന്നിരുന്നു. ആരും അറിയാതെ താനും അനശ്വരനാകുമെന്ന് കരുതി അവൻ ആ സ്വർണപ്പാത്രത്തിലേക്ക് കൈനീട്ടി. സ്വർണത്തുള്ളികൾ ഒഴുകുന്ന അമൃതം അവന്റെ ചുണ്ടുകളിൽ തൊട്ടതും, തൊട്ടടുത്തിരുന്ന സൂര്യചന്ദ്രന്മാർ ഞെട്ടലോടെ വിഷ്ണുവിന് ആംഗ്യം കാണിച്ചു! ഒരൊറ്റ നിമിഷത്തിൽ സമുദ്രതീരത്തെ കാറ്റും തിരമാലകളും നിശ്ചലമായി.
 
-### 3. S07E07-SH03
+അടുത്ത നിമിഷം സുദർശനത്തിന്റെ തേജസ്സുള്ള ഇടപെടലുണ്ടായി; ഭീകരമായ ശിരച്ഛേദത്തിന്റെ ക്രൂരദൃശ്യങ്ങൾക്കപ്പുറം, അമൃതം നുകർന്ന ആ ചൈതന്യം രാഹുവും കേതുവും എന്ന രണ്ട് ഗ്രഹണപ്രതീകങ്ങളായി പിരിഞ്ഞു എന്നാണ് പുരാണം പാടുന്നത്. അന്നുമുതൽ സൂര്യചന്ദ്രന്മാരെ ഇടയ്ക്കിടെ നിഴലിലാക്കുന്ന ആ വൈരത്തിന്റെ കഥ ആധുനികജ്യോതിശാസ്ത്രത്തിലെ ഗ്രഹണകാരണമായി കാണേണ്ടതില്ല; മറിച്ച് പ്രകൃതിയിലെ നിഗൂഢതകൾക്ക് പുരാണം നൽകിയ കാവ്യാത്മകഭാവനയുടെ മനോഹരമായ അടയാളമായാണ് അത് ആസ്വദിക്കേണ്ടത്. കടൽത്തീരത്ത് ഇരുട്ടു വീഴുമ്പോൾ മറ്റൊരു കൊടുങ്കാറ്റ് ഉണരുകയായിരുന്നു.
 
-വിഷ്ണുവിന്റെ മോഹിനീരൂപം വിതരണം ഏറ്റെടുക്കാമെന്ന് പറഞ്ഞു. അസുരന്മാർ സമ്മതിച്ചു. ഇവിടെ ആകർഷണത്തോടൊപ്പം തീരുമാനത്തിലെ ജാഗ്രതക്കുറവും കഥ മുന്നിൽവയ്ക്കുന്നു.
+### S07E07-C — യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും
 
-Staging: Mohini gestures toward orderly seating, asuras hand over the vessel.
+അവസാനതുള്ളി അമൃതവും ദേവന്മാരിലേക്ക് ഒഴുകിക്കഴിഞ്ഞപ്പോൾ, മോഹിനി തന്റെ യഥാർഥ വിഷ്ണുരൂപം വെളിപ്പെടുത്തി ആകാശത്തേക്ക് അപ്രത്യക്ഷനായി. തങ്ങൾ സ്വന്തം അത്യാർത്തിയാൽ തോൽപ്പിക്കപ്പെട്ടത് തിരിച്ചറിഞ്ഞ അസുരന്മാർ, കടുത്ത ക്രോധത്തോടെ ആർത്തുവിളിച്ച് ആയുധങ്ങളുമെടുത്ത് വീണ്ടും കടൽത്തീരത്തേക്ക് പാഞ്ഞുവന്നു. എന്നാൽ അമൃതത്തിന്റെ ഉന്മേഷവും പുതിയ ഐക്യവും ധൈര്യവും നേടിയ ദേവന്മാർ ഇന്ദ്രന്റെ നേതൃത്വത്തിൽ ശക്തമായി തിരിച്ചടിക്കുകയും നഷ്ടപ്പെട്ട സ്വർഗലോകം വീണ്ടെടുക്കുകയും ചെയ്തു; ശാപത്താൽ മങ്ങിയ വിളക്കുകൾ അങ്ങനെ വീണ്ടും സ്വർഗത്തിൽ തെളിഞ്ഞു.
 
-### 4. S07E07-SH04
+ഇവിടെ നാം ആദരവോടെയും തെളിമയോടെയും ശ്രദ്ധിക്കേണ്ട ഒരു പ്രധാന പാരമ്പര്യഅതിർത്തി കൂടിയുണ്ട്. അമൃതവിതരണത്തിന്റെയും രാഹുകേതുവിന്റെയും ഈ പാലാഴിക്കഥ ഭാഗവതത്തിൽ ഈ ഘട്ടത്തോടെ പൂർണമായി അവസാനിക്കുന്നു. പിന്നീട് മറ്റൊരു സന്ദർഭത്തിൽ ശിവൻ മോഹിനീരൂപം കാണാൻ ആഗ്രഹിക്കുന്നതും, അതിൽനിന്ന് ദക്ഷിണേന്ത്യയിലെയും കേരളത്തിലെയും ഭക്തിപാരമ്പര്യങ്ങളിൽ ഏറെ പ്രിയപ്പെട്ട ശാസ്താവിന്റെയും അയ്യപ്പന്റെയും ജന്മചക്രം ഉണരുന്നതും തികച്ചും വേറിട്ടൊരു പിൽക്കാല അധ്യായമാണ്.
 
-രണ്ടു പക്ഷങ്ങളെയും വേർതിരിച്ചിരുത്തി. തുടർന്ന് അമൃതം ദേവന്മാർക്കാണ് നൽകിയതെന്ന് ഭാഗവതം പറയുന്നു. കൈമാറിയ അധികാരം അസുരന്മാർക്ക് തിരികെ പിടിക്കാനായില്ല.
+ഈ രണ്ട് ഘട്ടങ്ങളെയും ഒരൊറ്റ സംഭവമായി കുഴയ്ക്കാതെ വെവ്വേറെ കേൾക്കുമ്പോഴാണ് ഓരോ കഥയുടെയും ആത്മീയസൗന്ദര്യവും ആഖ്യാനവ്യക്തതയും തെളിഞ്ഞുനിൽക്കുന്നത്. ഇനി, അമൃതത്തിനായുള്ള ആ കൊടുങ്കാറ്റിൽനിന്നും ദേവാസുരയുദ്ധത്തിന്റെ ആരവങ്ങളിൽനിന്നും അകന്നുമാറി, ഒരു രാജകൊട്ടാരത്തിൽ അപമാനിക്കപ്പെട്ട് കാട്ടിലേക്ക് നടന്ന അഞ്ചുവയസ്സുകാരന്റെ നിശ്ചയദാർഢ്യത്തിലേക്ക് — ധ്രുവന്റെ ശാന്തമായ കാട്ടുപാതയിലേക്ക് — നമുക്ക് നടക്കാം.
 
-Staging: Two clear seating lines, Mohini serves devas; vessel remains one.
-
-### 5. S07E07-SH05
-
-അമൃതവിതരണത്തിന്റെ ഈ ഭാഗം ദേവന്മാർക്ക് അനുകൂലമായി അവസാനിച്ചു. വൃകാസുരന്റെ കഥയിലെ യുവബ്രഹ്മചാരി ഇതല്ല; രണ്ടു സംഭവങ്ങളും വ്യത്യസ്ത അവതരണങ്ങളാണ്.
-
-Staging: Nectar vessel rests after distribution, Mohini’s Vishnu identity suggested by light.
-
-### 6. S07E07-SH06
-
-ഇനി അമൃതത്തിനായുള്ള മത്സരത്തിൽനിന്ന് ഒരു ബാലന്റെ മനസ്സിലേക്ക്. അപമാനത്തിന്റെ വേദനയുമായി കാട്ടിലേക്കുപോയ ധ്രുവന്റെ കഥ അടുത്തത്.
-
-Staging: Vessel light dissolves to a lone forest path beneath stars.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 No sexualised camera or copied dance. No claim feminine beauty itself is deceitful; this is a specific divine strategy. No Rahu decapitation cameo.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 79 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 401 words** (5.08×), removing the earlier <1-min / <2-min ceiling.

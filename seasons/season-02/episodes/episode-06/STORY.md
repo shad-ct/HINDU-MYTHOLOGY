@@ -1,61 +1,50 @@
-# S02E06 — story, world and continuity
+# S02E06 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-06/STORY.md)
 
 Ravana’s attempt to move the mountain turns pride into helplessness and supplication. Do not quote or reconstruct a musical Shiva Tandava performance.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Ramayana, Uttara Kanda Ravana/Kailasa episode; version and sarga numbering pending. Hymn attribution requires a separate source decision.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Kailasa foothills, rocky underside and Shiva/Parvati summit; use a clear vertical geography so toe, mountain and trapped hands are coherent.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S02E06-A — പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും
 
-### 1. S02E06-SH01
+രാമായണത്തിലെ ഉത്തരകാണ്ഡപാരമ്പര്യപ്രകാരം, ലങ്കാധിപനായ രാവണൻ തന്റെ ശക്തിയുടെയും വിജയത്തിന്റെയും ഉച്ചകോടിയിൽ നിൽക്കുന്ന കാലമായിരുന്നു അത്. സ്വന്തം അർധസഹോദരനും ധനപതിയുമായ കുബേരനെപ്പോലും തോൽപ്പിച്ച് പുഷ്പകവിമാനം കൈക്കലാക്കിയ രാവണൻ, സ്വർണനിറമുള്ള ആ വിമാനത്തിൽ മേഘങ്ങളെ പിളർത്തി ആകാശത്തിലൂടെ വിജയലഹരിയിൽ പാറുകയാണ്. അഹങ്കാരം നിറഞ്ഞ ആ യാത്ര ചെന്നെത്തിയത് മഞ്ഞിൽ പൊതിഞ്ഞ, സൂര്യപ്രകാശത്തിൽ വെള്ളിപോലെ തിളങ്ങുന്ന കൈലാസപർവതത്തിന്റെ താഴ്വരയിലായിരുന്നു. എന്നാൽ അവിടെവച്ച് ആ ദിവ്യവിമാനം പെട്ടെന്ന് ആകാശത്ത് നിശ്ചലമായി; രാവണൻ എത്ര ആക്രോശിച്ചിട്ടും ആജ്ഞാപിച്ചിട്ടും ഒരിഞ്ചുപോലും മുന്നോട്ടുനീങ്ങിയില്ല!
 
-ഒരു പർവതം ഉയർത്താൻ ശ്രമിച്ച രാവണനെ തടഞ്ഞത് ശിവന്റെ ഒരു കാൽവിരലിന്റെ സമ്മർദം. കൈലാസത്തിലെ ഈ കഥയിൽ ശക്തിയും അഹങ്കാരവും നേർക്കുനേർ വരുന്നു.
+താഴെയുള്ള പാറപ്പാതയുടെ വക്കിൽ ശിവന്റെ വിശ്വസ്തകാവൽക്കാരനായ നന്ദി ശാന്തമായി കൈയുയർത്തി തടഞ്ഞു. ഉറച്ചതും ഗൗരവമേറിയതുമായ സ്വരത്തിൽ നന്ദി പറഞ്ഞു: ഇത് സാക്ഷാൽ ശിവപാർവതിമാരുടെ വിശ്രമസ്ഥലമാണ്; ആരും ഇതിനപ്പുറത്തേക്ക് കടന്നുപോകരുത്. ഇവിടെവച്ച് ആദരവോടെ മടങ്ങിപ്പോവുക. പക്ഷേ കുബേരനെയും ദേവന്മാരെയും വിറപ്പിച്ച രാവണന് ചെറിയൊരു തടസ്സം പോലും സഹിക്കാനായില്ല. അനുസരിക്കുന്നതിനു പകരം അഹങ്കാരത്തോടെ പൊട്ടിച്ചിരിച്ചുകൊണ്ട് അവൻ നന്ദിയുടെ മുഖരൂപത്തെ പരിഹസിച്ചു.
 
-Staging: Ravana strains beneath mountain base; Shiva sits far above with one foot grounded.
+ആ തണുത്ത മലനിരകളെ പെട്ടെന്ന് നിശ്ശബ്ദമാക്കുന്ന ഒരു ഉറച്ച ശാപമായിരുന്നു നന്ദിയുടെ മറുപടി: നീ പരിഹസിച്ച എന്റെ മുഖമുള്ള വാനരന്മാർതന്നെയാകും ഒരുനാൾ നിന്റെ പ്രബലമായ വംശത്തിന്റെ നാശത്തിന് കാരണം! പിന്നീട് രാമായണത്തിലെ വാനരസഖ്യത്തിലേക്കുള്ള ആഴമുള്ള ആ മുന്നറിയിപ്പ് കേൾക്കാനോ മനസ്സിലാക്കാനോ രാവണൻ തയ്യാറായില്ല. ശാന്തമായി വഴിമാറിപ്പോകുന്നതിന് പകരം, തന്റെ യാത്ര തടഞ്ഞ ഈ മഹാപർവതത്തെത്തന്നെ വേരോടെ പറിച്ചെടുക്കാൻ അവൻ ഭ്രാന്തമായി തീരുമാനിച്ചു.
 
-### 2. S02E06-SH02
+### S02E06-B — വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും
 
-തന്റെ ബലത്തിൽ അഭിമാനിച്ച രാവണൻ കൈലാസത്തിലെത്തി. വഴിയിലെ തടസ്സമായി പർവതത്തെ കണ്ടപ്പോൾ, അതിനെത്തന്നെ ഉയർത്താനാണ് ശ്രമിച്ചത്.
+പുഷ്പകവിമാനത്തിൽനിന്നിറങ്ങി രാവണൻ കൈലാസത്തിന്റെ തണുത്ത പാറയിടുക്കുകളിൽ കാൽനട്ടു നിന്നു. ഇരുപത് കരങ്ങളും കൽപ്പാളികൾക്കടിയിലേക്ക് ആഴത്തിൽ തിരുകി, തന്റെ സർവബലവും ശ്വാസവും സമാഹരിച്ച് ആ പടുകൂറ്റൻ പർവതത്തെ മുകളിലേക്ക് ഉയർത്താൻ അവൻ ശ്രമിച്ചു. അവന്റെ ഞരമ്പുകൾ ഇരുമ്പുകമ്പികൾ പോലെ മുറുകി. പാറക്കഷണങ്ങൾ പൊട്ടിത്തകർന്ന് മലഞ്ചെരിവുകളിലൂടെ ഉരുണ്ടുവീണു; താഴ്വരയിലെ പഴയ മഞ്ഞുമരങ്ങൾ ഒടിഞ്ഞുവീണു; ആകാശം മുട്ടെ പൊടിയുയർന്നു — പ്രപഞ്ചംപോലെ ഉറച്ച കൈലാസം ആകെ കുലുങ്ങി!
 
-Staging: Ravana approaches rocky Kailasa; Nandi watches at the path without comic expression.
+മുകളിൽ ഹിമശൃംഗത്തിൽ സ്വസ്ഥമായിരുന്ന പാർവതി ആ അസാധാരണമായ വിറയലിൽ പെട്ടെന്ന് ഭയന്നുപോയി. ഒരിക്കലും ഉലയില്ലെന്നു കരുതിയ സുരക്ഷിതസ്ഥാനം ആടിയുലഞ്ഞപ്പോൾ, കണ്ണുകളിൽ അമ്പരപ്പോടെ അവർ മെല്ലെ ശിവനോട് ചേർന്നിരുന്നു, ആ തോളിൽ മുറുകെ പിടിച്ചു. പക്ഷേ ശിവൻ കോപത്തോടെ ത്രിശൂലമെടുക്കുകയോ യുദ്ധത്തിന് എഴുന്നേൽക്കുകയോ ചെയ്തില്ല. ആത്മനിയന്ത്രണത്തിന്റെ ആ ശാന്തമായ സമുദ്രം തന്റെ ഒരു കാൽവിരൽ മാത്രം മെല്ലെ പാറയിലേക്ക് അമർത്തി. ആ ഒരൊറ്റ ചലനം! പ്രപഞ്ചത്തിന്റെ മുഴുവൻ ഭാരവുമുള്ള കൈലാസം ഞൊടിയിടയിൽ താഴേക്കമർന്നു. അതുവരെ അഹങ്കാരത്തോടെ അലറിയ രാവണന്റെ ഇരുപത് കൈകളും ആ മലയ്ക്കടിയിൽ അമർന്ന് അനങ്ങാനാവാതെ കുടുങ്ങിപ്പോയി.
 
-### 3. S02E06-SH03
+കഠിനമായ അക്രമദൃശ്യങ്ങൾക്കപ്പുറം, ആ പടുകൂറ്റൻ ഭാരത്തിനുമുന്നിൽ രാവണൻ അനുഭവിച്ച നിസ്സഹായതയായിരുന്നു ആ നിമിഷത്തിന്റെ യഥാർഥ ശക്തി. ലോകത്തെ മുഴുവൻ കീഴടക്കിയ മഹാബലവാനായ രാജാവ് ഇപ്പോൾ ഒരൊറ്റ വിരലിന്റെ ശാന്തമായ ഭാരത്തിന് മുന്നിൽ തകർന്നുനിന്നു. വേദനയും ഞെട്ടലും ചേർന്ന് അവൻ ആർത്തുവിളിച്ചു; ആ നിലവിളി മൂന്നു ലോകങ്ങളിലെയും ഗുഹകളിൽ ഭയാനകമായി പ്രതിധ്വനിച്ചു.
 
-കൈലാസം കുലുങ്ങി. പാർവതി ശിവനോടടുത്തു. പക്ഷേ ശിവൻ യുദ്ധത്തിനായി എഴുന്നേറ്റില്ല. പർവതത്തെ കാൽവിരലാൽ താഴേക്ക് അമർത്തി എന്നാണ് കഥ.
+### S02E06-C — സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും
 
-Staging: Summit two-shot; Parvati reacts to vibration, Shiva remains composed and lowers toe.
+പാറയുടെ അടിയിൽ കുടുങ്ങി വേദനകൊണ്ട് പിടഞ്ഞ രാവണന്റെ അരികിലേക്ക് ഭയന്നുവിറച്ച മന്ത്രിമാർ ഓടിയെത്തി. ആയുധമോ കൈബലമോ കൊണ്ട് ഈ ഭാരം ഒരിഞ്ചുപോലും മാറ്റാനാവില്ലെന്നും, ഇവിടെനിന്ന് രക്ഷപ്പെടാനുള്ള ഒരേയൊരു വഴി ശിവന്റെ കരുണയാണെന്നും, അതിനാൽ അഹങ്കാരം വെടിഞ്ഞ് അദ്ദേഹത്തെ ഹൃദയപൂർവം സ്തുതിക്കണമെന്നും അവർ വിനയത്തോടെ ഉപദേശിച്ചു. അപ്പോൾ വിജയാഘോഷമായിട്ടല്ല, സ്വന്തം പരിധി തിരിച്ചറിഞ്ഞ് മോചനം യാചിക്കുന്ന ഒരു മനുഷ്യന്റെ ആഴമുള്ള പ്രാർത്ഥനയായി രാവണന്റെ സ്തുതികൾ ഉയർന്നു. ശിവതാണ്ഡവപാരമ്പര്യവുമായി ഭക്തർ ഈ നിമിഷത്തെ ചേർത്തുപറയാറുണ്ട്; ആ ശാന്തവും ശക്തവുമായ സ്തുതിയുടെ മുന്നിൽ കൈലാസത്തിന്റെ കാഠിന്യം അലിഞ്ഞു.
 
-### 4. S02E06-SH04
+ഒടുവിൽ ശിവൻ കരുണയോടെ പുഞ്ചിരിച്ചുകൊണ്ട് തന്റെ കാൽവിരൽ മെല്ലെ ഉയർത്തി. മോചിതനായ രാവണൻ തളർന്ന് തലകുനിച്ച് ആ തണുത്ത മണ്ണിൽ മുട്ടുകുത്തി നിന്നു. അവന്റെ അചഞ്ചലമായ ഭക്തിയിലും അഗാധമായ പാണ്ഡിത്യത്തിലും പ്രസന്നനായ ഭഗവാൻ ചന്ദ്രഹാസമെന്ന ദിവ്യമായ വാൾ അനുഗ്രഹിച്ചു നൽകി; ഒരൊറ്റ മുന്നറിയിപ്പോടെ: ഇതിനെ ഒരിക്കലും അഹങ്കാരത്തോടെ അവമതിക്കരുത്. ലോകം നടുക്കിയ ആ നിലവിളിയുമായി ചേർത്തുപറഞ്ഞാണ് അവന് രാവണൻ എന്ന പേരു ലഭിച്ചതെന്നും ഈ പാരമ്പര്യം വിവരിക്കുന്നു.
 
-രാവണന്റെ കൈകൾ താഴെ കുടുങ്ങി. ഉയർത്താമെന്നു കരുതിയ ഭാരം അവനെ അനങ്ങാൻ അനുവദിച്ചില്ല. മഹാബലവാന്റെ അഹങ്കാരം നിസ്സഹായതയായി മാറി.
+പക്ഷേ ആ ഒരൊറ്റ അനുഭവംകൊണ്ട് അവന്റെ ഭാവി മുഴുവൻ ശുദ്ധമായില്ലെന്നതാണ് ഈ കഥയിലെ ഏറ്റവും വേദനിപ്പിക്കുന്ന സത്യം. വലിയ ഭക്തിയും, അഗാധമായ പഠിപ്പും, അസാധാരണമായ ശക്തിയും ഒരേ ഹൃദയത്തിൽ ഉണ്ടായിരുന്നിട്ടും, അഹങ്കാരം മറികടക്കാൻ കഴിയാത്ത ഒരാൾക്ക് മറ്റൊരാളുടെ അവകാശം ലംഘിക്കാനാകും — കൈലാസത്തിനടിയിൽ സ്തുതിപാടിയ അതേ കൈകളാണ് പിൽക്കാലത്ത് സീതയെ അപഹരിച്ചതും. ഇനി, പാർവതിയുടെ കളിയായ ഒരു സ്പർശത്തിൽനിന്നുയർന്ന ഇരുട്ടിൽ ജനിച്ച അന്ധകന്റെ കഥയിലേക്ക്.
 
-Staging: Ravana’s face and braced shoulders beneath rock; hands hidden safely behind ledge.
-
-### 5. S02E06-SH05
-
-അവൻ ശിവനെ സ്തുതിച്ച് അഭയം തേടി. ഒടുവിൽ മോചനം ലഭിച്ചു. പർവതം ഉയർത്തിയ വിജയമല്ല, സ്വന്തം പരിധി അറിഞ്ഞ അനുഭവമാണ് അവിടെ ശേഷിച്ചത്.
-
-Staging: Ravana bows at foothill after release; no broken limbs, no musical performance.
-
-### 6. S02E06-SH06
-
-കൈലാസം അവിടെത്തന്നെ നിന്നു. മാറിയത് രാവണന്റെ നിലപാടായിരുന്നു. അടുത്തത്, ശിവനെ നേരിട്ട അന്ധകന്റെ കഥയും അതിലെ പശ്ചാത്താപത്തിന്റെ അവസരവും.
-
-Staging: Still Kailasa under evening light; Ravana leaves in silhouette.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 No song, chant transcription or recognisable tune. Narration may say he praised Shiva, but does not assert every popular composition’s authorship. Avoid graphic crushed hands.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 88 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-06/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-06/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 433 words** (4.92×), removing the earlier <1-min / <2-min ceiling.

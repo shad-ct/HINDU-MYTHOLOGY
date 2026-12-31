@@ -1,61 +1,50 @@
-# S04E07 — story, world and continuity
+# S04E07 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/STORY.md)
 
 The alliance starts with careful speech and mutual recognition; Hanuman first approaches as Sugriva’s envoy, not a random follower who has always travelled with Rama.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Valmiki Ramayana, Kishkindha Kanda 2–4; speech observations and disguise details to verify.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S04E07-A — ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും
 
-### 1. S04E07-SH01
+ഋഷ്യമൂകപർവതത്തിന് ഒരു വലിയ രഹസ്യമുണ്ടായിരുന്നു. പണ്ട് ദുന്ദുഭിയെന്ന ഭീമൻ രാക്ഷസനെ വധിച്ചതിന്റെ അഹങ്കാരത്തിൽ വാലി എറിഞ്ഞ അവന്റെ വലിയ ശരീരം ഒരു യോജന അകലെ വീണു; അതിൽനിന്ന് തെറിച്ച ചോരത്തുള്ളികൾ ഈ മലമുകളിലെ മതംഗമുനിയുടെ ആശ്രമഭൂമിയെ അശുദ്ധമാക്കി. കോപിച്ച മുനി ശപിച്ചു: ഈ പർവതത്തിൽ കാലുകുത്തിയാൽ വാലിയുടെ തല പിളർന്നുപോകും. ആ ഒരൊറ്റ ശാപമാണ് പുറത്താക്കപ്പെട്ട സുഗ്രീവന് അവിടെ ഭയമില്ലാതൊരു അഭയം നൽകിയത്.
 
-രാമൻ ഹനുമാനെ ആദ്യം കണ്ടപ്പോൾ, മുന്നിൽ നിന്നത് സൈന്യവുമായി വന്ന യോദ്ധാവായിരുന്നില്ല. ശ്രദ്ധയോടെ സംസാരിക്കുന്ന ഒരു ദൂതനായിരുന്നു. ആ വാക്കുകളിൽ വിശ്വാസം തുടങ്ങി.
+പക്ഷേ വാലി മറ്റാരെയെങ്കിലും അയച്ചോ എന്ന ഭയത്തിലാണ് സുഗ്രീവൻ ഹനുമാനെ അയച്ചത്. സാധാരണ സന്യാസിയുടെ വേഷത്തിൽ, അല്പവും ധിക്കാരമില്ലാതെ സമീപിച്ച ഹനുമാൻ രാമന്റെ ശാന്തമായ ഭാവവും ലക്ഷ്മണന്റെ ജാഗ്രതയും ശ്രദ്ധിച്ചശേഷം കുശലമന്വേഷിച്ചു: മുനികളെപ്പോലെ മരവുരിയും, വീരന്മാരെപ്പോലെ ദിവ്യവില്ലുകളും; ആരാണ് നിങ്ങൾ? എന്തിനാണ് ഈ ദുർഘടകാട്ടിൽ അലയുന്നത്? ആ വാക്കുകൾ കേട്ടുനിന്ന രാമന്റെ മുഖത്ത് ആദ്യമായി ഒരൽപം പ്രകാശം പടർന്നു. രാമൻ ലക്ഷ്മണനോട് ശാന്തമായി പറഞ്ഞു: ഈ ദൂതന്റെ ഭാഷയിലെ ശുദ്ധിയും ശബ്ദത്തിന്റെ മധുരതയും തെളിഞ്ഞ യുക്തിയും നോക്കൂ; ഋഗ്-യജുർ-സാമവേദങ്ങളും വ്യാകരണവും ആഴത്തിൽ പഠിക്കാത്ത ആർക്കും ഒരു തെറ്റുമില്ലാതെ ഇത്ര ഭംഗിയായി സംസാരിക്കാൻ കഴിയില്ല!
 
-Staging: Hanuman in ascetic envoy disguise greets two armed travellers with open hands.
+വിശ്വാസം മുളപൊട്ടിയപ്പോൾ ലക്ഷ്മണൻ തങ്ങളുടെ മുഴുവൻ കഥയും തുറന്നുപറഞ്ഞു — അയോധ്യയിലെ വനവാസവും, പഞ്ചവടിയിലെ ദുരന്തവും, സീതയുടെ അപഹരണവും, കബന്ധന്റെ വാക്കുകളും. തന്റെ രാജാവായ സുഗ്രീവനും ഇതേ ദുഃഖത്തിലാണെന്ന് അറിഞ്ഞ ഹനുമാൻ, സ്വന്തം വാനരരൂപം വെളിപ്പെടുത്തി ആദരത്തോടെ അവരെ സുഗ്രീവന്റെ സന്നിധിയിലേക്കു നയിച്ചു. അത് ഒറ്റനോട്ടത്തിലുള്ള അന്ധവിശ്വാസമായിരുന്നില്ല — തികഞ്ഞ ബുദ്ധിശക്തിയും നയതന്ത്രവും പരസ്പരമുള്ള ആദരവും ചേർന്നൊരു അപൂർവസംഗമമായിരുന്നു.
 
-### 2. S04E07-SH02
+### S04E07-B — ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും
 
-ഋഷ്യമൂകത്തിനരികിൽ രാമനും ലക്ഷ്മണനും എത്തിയപ്പോൾ സുഗ്രീവൻ ആശങ്കപ്പെട്ടു. വാലി അയച്ചവരാണോ അവർ? സത്യം അറിയാൻ ഹനുമാനെ അയച്ചു.
+മലമുകളിലെ തെളിഞ്ഞ പാറപ്പുറത്ത് സുഗ്രീവനെ കണ്ടപ്പോൾ ഹനുമാൻ ഉണങ്ങിയ മരക്കഷണങ്ങൾ കടഞ്ഞ് അഗ്നികൂട്ടി. ആ ഹോമാഗ്നിയെ സാക്ഷിയാക്കി രാമനും സുഗ്രീവനും കൈകൾ കോർത്ത് ചുറ്റിനടന്നു — ഇനി നിന്റെ സന്തോഷം എന്റേതാണ്, നിന്റെ വേദനയും എന്റേതു തന്നെ! സീതയെ കണ്ടെത്താൻ സുഗ്രീവനും, നഷ്ടപ്പെട്ട രാജ്യവും അന്തസ്സും തിരിച്ചുപിടിക്കാൻ രാമനും പരസ്പരം വാക്കുനൽകി. മുറിവേറ്റ രണ്ടു ജീവിതങ്ങൾ ഒരൊറ്റ ലക്ഷ്യത്തിനായി ഒന്നിച്ച നിമിഷമായിരുന്നു അത്.
 
-Staging: Sugriva watches from high rocks while Hanuman prepares to descend.
+വിശ്വാസത്തിന്റെ ആദ്യ അടയാളമെന്നോണം, സുഗ്രീവൻ ഗുഹയ്ക്കകത്തുനിന്ന് പട്ടുവസ്ത്രത്തിൽ പൊതിഞ്ഞൊരു കെട്ടെടുത്തു രാമനു നൽകി. പണ്ടൊരു ദിവസം ആകാശത്തിലൂടെ ഒരു രാക്ഷസൻ വലിച്ചുകൊണ്ടുപോയ സ്ത്രീ, ഞങ്ങൾ അഞ്ചുപേർ ഇവിടെ ഇരിക്കുന്നത് താഴെ കണ്ടപ്പോൾ കരഞ്ഞുകൊണ്ട് എറിഞ്ഞുതന്ന പൊതിയാണിതെന്നു സുഗ്രീവൻ പറഞ്ഞു. അതു തുറന്ന നിമിഷം രാമന്റെ ധൈര്യം മുഴുവൻ ഉടഞ്ഞുവീണു — പട്ടുവസ്ത്രം നെഞ്ചോടുചേർത്ത് അവൻ വിങ്ങിപ്പൊട്ടി, കണ്ണുനീർ മൂടിയ കണ്ണുകളോടെ കൈകൾ വിറച്ചു. അത് സീതയുടെ ആഭരണങ്ങളായിരുന്നു.
 
-### 3. S04E07-SH03
+വിങ്ങുന്ന ശബ്ദത്തോടെ രാമൻ ചോദിച്ചു: ലക്ഷ്മണാ, ഇതവളുടെ ആഭരണങ്ങളല്ലേ? ലക്ഷ്മണന്റെ മറുപടി രാമായണത്തിലെ ഏറ്റവും മനോഹരമായ നിമിഷങ്ങളിലൊന്നാണ് — ജ്യേഷ്ഠാ, എനിക്ക് അവളുടെ കൈവളകളോ കമ്മലുകളോ അറിയില്ല; പക്ഷേ ഈ കാൽച്ചിലമ്പുകൾ ഞാൻ വ്യക്തമായി തിരിച്ചറിയുന്നു. എന്നും രാവിലെ ഞാൻ അവളുടെ കാൽക്കൽ നമസ്കരിച്ചിരുന്നത് ഇവ കണ്ടാണല്ലോ! ആ വാക്കുകളിൽ തിളങ്ങിയത് അളവറ്റ ആദരവും സഹോദരസ്നേഹവുമായിരുന്നു. പാതാളത്തിൽ പോലും തിരഞ്ഞ് സീതയെ വീണ്ടെടുക്കുമെന്ന് സുഗ്രീവൻ വാക്കുനൽകി; തുടർന്നാണ് വാലിയുമായുള്ള തന്റെ പിളർന്ന സഹോദരബന്ധത്തിന്റെ കഥ അയാൾ തുറന്നുപറഞ്ഞത്.
 
-വേഷംമാറി സമീപിച്ച ഹനുമാൻ അവരുടെ യാത്രയെക്കുറിച്ച് ചോദിച്ചു. ഭാഷയിലെ വ്യക്തതയും വിനയവും രാമനെ ആകർഷിച്ചു. സംശയം സംഭാഷണത്തിലൂടെ മാറിത്തുടങ്ങി.
+### S04E07-C — മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും
 
-Staging: Eye-level three-shot, Hanuman speaks without aggressive gestures, Rama listens.
+കിഷ്കിന്ധയിൽ ഒരിക്കൽ അളവറ്റ സ്നേഹത്തോടെ കഴിഞ്ഞിരുന്ന രണ്ട് സഹോദരന്മാരായിരുന്നു വാലിയും സുഗ്രീവനും. ഒരു നിലാവുള്ള രാത്രിയിൽ പഴയ ശത്രുതയുടെ പകയുമായി മായാവി എന്ന അസുരൻ കിഷ്കിന്ധയുടെ കോട്ടവാതിൽക്കൽ വന്ന് വാലിയെ യുദ്ധത്തിനു വെല്ലുവിളിച്ചു. കോപത്തോടെ ചാടിവീണ വാലിയുടെ പിന്നാലെ വിശ്വസ്തനായ സുഗ്രീവനും ഓടി. പേടിച്ചോടിയ മായാവി പുല്ലുമൂടിയ വലിയൊരു ഗുഹയ്ക്കകത്തേക്കു പാഞ്ഞുകയറി. എന്നെ കാത്ത് ഇവിടെ പുറത്തുനിൽക്കൂ എന്ന് നിർദേശിച്ച് വാലി ആ ഇരുണ്ട ഗുഹയ്ക്കുള്ളിലേക്കിറങ്ങി.
 
-### 4. S04E07-SH04
+ഒരു വർഷം മുഴുവൻ കടന്നുപോയി — മഴയും വെയിലും മാറിമാറി വന്നു. ഗുഹയ്ക്കകത്തുനിന്ന് വാലിയുടെ ശബ്ദം കേട്ടില്ല; ഒടുവിൽ ഒരുനാൾ രാക്ഷസന്റെ ഉച്ചത്തിലുള്ള അലർച്ചയും നുരഞ്ഞൊഴുകുന്ന കടുത്ത ചോരയും ഗുഹാമുഖത്തുകൂടെ പുറത്തേക്കൊഴുകി. സഹോദരൻ കൊല്ലപ്പെട്ടെന്നു ഭയന്ന് സുഗ്രീവൻ നെഞ്ചത്തടിച്ചു കരഞ്ഞു. രക്തദാഹിയായ ആ അസുരൻ പുറത്തിറങ്ങി കിഷ്കിന്ധയെ നശിപ്പിക്കാതിരിക്കാൻ വലിയൊരു പാറകൊണ്ട് ഗുഹാമുഖം അടച്ചുകൊണ്ട് അയാൾ മടങ്ങി. നാടിനെ രക്ഷിക്കാൻ മന്ത്രിമാരുടെ നിർബന്ധത്താൽ ദുഃഖത്തോടെ രാജ്യഭാരവും ഏറ്റെടുത്തു.
 
-ലക്ഷ്മണൻ സീതയുടെ തിരച്ചിലും തങ്ങളുടെ അവസ്ഥയും വിശദീകരിച്ചു. ഹനുമാൻ സുഗ്രീവന്റെ ദുഃഖവും പറഞ്ഞു. സഹായം വേണ്ട രണ്ടു പക്ഷങ്ങൾക്ക് ഒരുമിക്കാനുള്ള വഴി തെളിഞ്ഞു.
+എന്നാൽ മായാവിയെ വധിച്ച് ജീവനോടെ തിരിച്ചെത്തിയ വാലി കണ്ടത് അടച്ച ഗുഹയും സിംഹാസനത്തിലിരിക്കുന്ന സഹോദരനുമായിരുന്നു. കോപംകൊണ്ട് കത്തിജ്വലിച്ച വാലി, അതു മനഃപൂർവമായ വഞ്ചനയായി വായിച്ചു. സുഗ്രീവന്റെ കരച്ചിലും ക്ഷമാപണങ്ങളും കേട്ടില്ല; അവനെ രാജ്യത്തുനിന്ന് അടിച്ചോടിച്ചു, സുഗ്രീവന്റെ ഭാര്യ രുമയെയും സ്വന്തം അന്തഃപുരത്തിലേക്കു പിടിച്ചുവച്ചു. ഗുഹയ്ക്കു പുറത്തുനിന്നവന്റെ സത്യമായ ഭയവും, അകത്തുനിന്ന് മടങ്ങിയവന്റെ കഠിനമായ തെറ്റിദ്ധാരണയും ചേർന്നാണ് ആ കുടുംബത്തെ പിളർത്തിയത്. എങ്കിലും സുഗ്രീവന്റെ ഭാര്യയെ അപഹരിച്ച് അയാളെ വേട്ടയാടിയ അനീതി, രാമന്റെ മനസ്സിൽ മാറ്റാനാവാത്ത തീരുമാനമായി ഉറച്ചു.
 
-Staging: Lakshmana explains, Rama and Hanuman turn toward distant refuge.
-
-### 5. S04E07-SH05
-
-ഹനുമാൻ അവരെ സുഗ്രീവനരികിലേക്ക് കൊണ്ടുപോയി. ആ കൂടിക്കാഴ്ച സഖ്യമായി വളർന്നു. പിന്നീട് ലങ്കയിലേക്കെത്തുന്ന ദൗത്യത്തിന്റെ ആദ്യ ബന്ധം അവിടെയായിരുന്നു.
-
-Staging: Hanuman leads travellers to Sugriva; friendly but cautious greeting.
-
-### 6. S04E07-SH06
-
-വിശ്വാസം തുടങ്ങിയത് ഒരു നല്ല സംഭാഷണത്തിലൂടെയാണ്. പക്ഷേ ആ സഖ്യത്തിന്റെ അടുത്ത തീരുമാനം എളുപ്പമല്ല. അടുത്തത്, വാലിവധത്തിലെ കഠിനമായ ചോദ്യം.
-
-Staging: Four figures share a small fire; cut to two opposing forest paths.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 No automatic mace-wielding greeting during the disguised envoy scene. Keep vanara anatomy consistent after reveal; tail not clipped through costume.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 90 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 451 words** (5.01×), removing the earlier <1-min / <2-min ceiling.

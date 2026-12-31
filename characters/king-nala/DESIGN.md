@@ -35,13 +35,13 @@ Create a 9:16 full-body portrait with face readable at phone size, then a chest-
 
 ## Preview
 
-No rendered preview yet. Generation is tracked in the series render backlog.
+![നളൻ — രാജാവ് — current generated draft](previews/review-sheet-v1.png)
 
 ## Asset inventory
 
 | Asset | State | File |
 | --- | --- | --- |
-| review-sheet | Planned; no image generated | — |
+| review-sheet | Generated draft; approval pending | [review-sheet-v1.png](previews/review-sheet-v1.png) |
 | portrait | Planned; no image generated | — |
 | turnaround | Planned; no image generated | — |
 | expressions | Planned; no image generated | — |

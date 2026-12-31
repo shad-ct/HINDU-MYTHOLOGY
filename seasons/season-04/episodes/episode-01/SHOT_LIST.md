@@ -1,18 +1,17 @@
-# S04E01 — six-scene shot board
+# S04E01 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 49s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~378s (6.3 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E01-SH01 | 0–8s | Close / 65mm equivalent | CH-123 | Empty-looking hermitage doorway with Ahalya suggested by a soft human silhouette, no statue. |
-| S04E01-SH02 | 8–16s | Wide / 28mm equivalent | CH-109, CH-111, CH-122 | Three travellers pause outside the overgrown hermitage. |
-| S04E01-SH03 | 16–25s | Medium / 40mm equivalent | CH-123 | Ahalya alone beside old altar; no reenactment of sexual deception. |
-| S04E01-SH04 | 25–33s | Medium close / 50mm equivalent | CH-123, CH-109, CH-111 | Ahalya becomes fully visible through a cut, princes greet with lowered heads. |
-| S04E01-SH05 | 33–41s | Close reaction / 65mm equivalent | CH-123, CH-124, CH-109, CH-111 | Ahalya offers water; Gautama returns at the threshold, no forced romantic pose. |
-| S04E01-SH06 | 41–49s | Closing wide / 35mm equivalent | CH-123 | Water vessel catches light; match cut to an immense ceremonial bow. |
+| S04E01-A | 0–97s (est.) | 189w | അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E01-B | 97–193s (est.) | 189w | വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E01-C | 193–288s (est.) | 186w | ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E01-D | 288–378s (est.) | 174w | മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/SHOT_LIST.md).

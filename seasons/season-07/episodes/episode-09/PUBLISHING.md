@@ -1,23 +1,29 @@
-# S07E09 — Malayalam publishing and cover draft
+# S07E09 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 അംബരീഷന്റെ വിനയത്തിന് മുന്നിലെ കോപം
 
-## Alternate title
+## Suggested multipart release titles
 
-അംബരീഷനും ദുർവാസാവും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E09-A**: അംബരീഷനും ദുർവാസാവും — ഭാഗം A: ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും
+- **S07E09-B**: അംബരീഷനും ദുർവാസാവും — ഭാഗം B: കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും
+- **S07E09-C**: അംബരീഷനും ദുർവാസാവും — ഭാഗം C: ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ
 
 ## Copyable description
 
 ```text
-അതിഥിയെ കാത്തിരുന്ന രാജാവ് ഒരു തുള്ളി വെള്ളം കുടിച്ചു. അതിൽനിന്ന് വലിയൊരു കോപവും ഭീഷണിയും ഉയർന്നു. അംബരീഷന്റെയും ദുർവാസാവിന്റെയും കഥ അങ്ങനെയാണ് തുടങ്ങുന്നത്.
+അംബരീഷന്റെ വിനയത്തിന് മുന്നിലെ കോപം — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അംബരീഷൻ പ്രതികാരം ആഗ്രഹിച്ചില്ല. ദുർവാസാവിന്റെ രക്ഷയ്ക്കായി പ്രാർത്ഥിച്ചു. ക്ഷമയും വിനയവും കൊണ്ട് സംഘർഷം അവസാനിച്ചു; അതിഥിയെ വീണ്ടും ആദരവോടെ സ്വീകരിച്ചു.
+വൈവസ്വതമനുവിന്റെ ശ്രേഷ്ഠമായ വംശത്തിൽ പിറന്ന മഹാനായ ഭക്തചക്രവർത്തിയായിരുന്നു അംബരീഷൻ. മൂന്നു ലോകവും അസൂയപ്പെടുന്ന വലിയ സമ്പത്തും സാമ്രാജ്യവും ഉണ്ടായിട്ടും, അദ്ദേഹം മനസ്സുകൊണ്ട് ഒരു എളിയ സന്യാസിയെപ്പോലെ വിനയത്തോടുകൂടിയാണ് ജീവിച്ചത്. ആ രാജാവിന്റെ നിഷ്കളങ്കഭക്തിയിൽ സംപ്രീതനായ വിഷ്ണു, അദ്ദേഹത്തിന്റെ കാവലിനായി തന്റെ ദിവ്യമായ സുദർശനചക്രത്തെത്തന്നെ നിശ്ശബ്ദമായി നിയോഗിച്ചിരുന്നു എന്നാണ് ഭാഗവതം ഒമ്പതാം സ്കന്ധം പറയുന്നത്.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഒരിക്കൽ ഒരു മുഴുവൻ വർഷം നീണ്ടുനിന്ന കഠിനമായ ഏകാദശിവ്രതം യമുനാതീരത്തെ ശാന്തമായ മധുവനത്തിൽ പൂർത്തിയാക്കി, ദ്വാദശിയുടെ പുണ്യനിമിഷങ്ങളിൽ വ്രതം മുറിക്കാനിരിക്കുകയായിരുന്നു അംബരീഷൻ. ദാനവും നമസ്കാരവും കഴിഞ്ഞ് അടുക്കളയിൽ ഭക്ഷണം ഒരുങ്ങിനിന്ന ആ പ്രഭാതത്തിലാണ്, കോപിഷ്ഠനായ മുനി ദുർവാസാവ് അപ്രതീക്ഷിതമായി അതിഥിയായെത്തിയത്.
+
+രാജാവ് എഴുന്നേറ്റു സാഷ്ടാംഗം നമിച്ചു ഹൃദയപൂർവം അദ്ദേഹത്തെ ഭക്ഷണത്തിന് ക്ഷണിച്ചു. സന്തോഷത്തോടെ സമ്മതിച്ച മുനി സ്നാനത്തിനായി യമുനയിലേക്കു പോയെങ്കിലും, ഉച്ചതിരിഞ്ഞിട്ടും മടങ്ങിവന്നില്ല. വല്ലാത്തൊരു ധർമസങ്കടത്തിലായി അംബരീഷൻ! ദ്വാദശി തീരുന്നതിനു മുമ്പ് വ്രതം മുറിച്ചില്ലെങ്കിൽ വ്രതധർമം തകരും; അതിഥിക്കു മുമ്പ് ഭക്ഷണം കഴിച്ചാൽ ആതിഥ്യധർമവും തകരും! ഈ വിഷമസന്ധിയിൽ പണ്ഡിതന്മാരുടെ ഉപദേശപ്രകാരം അംബരീഷൻ ഒരു തുള്ളി ശുദ്ധജലം മാത്രം കുടിച്ചു — ഭക്ഷണമല്ലാത്ത ജലത്തിലൂടെ ഇരുധർമങ്ങളും കാക്കാനുള്ള അതിസൂക്ഷ്മമായൊരു പുരാണപരിഹാരം.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-അംബരീഷനും ദുർവാസാവും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+അംബരീഷനും ദുർവാസാവും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **കോപത്തിന് മറുപടി വിനയം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Ambarisha stands with a small water cup as Durvasa returns; a restrained circular light behind suggests protection. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E09 (അംബരീഷനും ദുർവാസാവും). Ambarisha stands with a small water cup as Durvasa returns; a restrained circular light behind suggests protection. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-09/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-09/PUBLISHING.md).

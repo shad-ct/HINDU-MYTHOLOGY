@@ -1,0 +1,14 @@
+{
+  "video": "S01E01-narrated.mp4",
+  "duration_seconds": 67.708333,
+  "full_decode": "passed",
+  "width": 1080,
+  "height": 1920,
+  "fps": "24/1",
+  "audio_sample_rate": 48000,
+  "timing_method": "Script-length sentence estimates snapped to detected waveform pauses; native-language listening review remains pending. Speech-recognition alignment was unreliable and is not used.",
+  "speech_source": "User-provided recording, silence-trimmed and sped up 1.10x; no additional speech speed change",
+  "music": "Original existing score retimed to the new picture, mixed quietly with voice-driven ducking",
+  "listening_review": "Audio listening unavailable; waveform/decoding and automatic script/timing checks used",
+  "sha256": "6b5e5e0990b52fc83e417506b8934a30e4cde4cc83be029d998f0e5f86b3b81f"
+}

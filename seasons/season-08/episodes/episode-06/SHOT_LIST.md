@@ -1,18 +1,17 @@
-# S08E06 — six-scene shot board
+# S08E06 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~330s (5.5 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S08E06-SH01 | 0–9s | Close / 65mm equivalent | EXP-066, EXP-067 | Astika at ritual boundary, Janamejaya beside symbolic altar light. |
-| S08E06-SH02 | 9–18s | Wide / 28mm equivalent | EXP-067, EXP-068 | Janamejaya’s grief before an empty father’s seat, Takshaka only a distant serpent silhouette. |
-| S08E06-SH03 | 18–26s | Medium / 40mm equivalent | EXP-066, EXP-068 | Astika approaches respectfully, serpent shadows in smoke remain abstract. |
-| S08E06-SH04 | 26–34s | Medium close / 50mm equivalent | EXP-066, EXP-067 | Young sage speaks with empty hands, king listens reluctantly. |
-| S08E06-SH05 | 34–43s | Close reaction / 65mm equivalent | EXP-066, EXP-067, EXP-068 | Altar flame dims, king lowers his hand, serpent moves into safe forest. |
-| S08E06-SH06 | 43–51s | Closing wide / 35mm equivalent | EXP-066 | Ritual smoke clears into a Kerala hill at morning. |
+| S08E06-A | 0–89s (est.) | 173w | കദ്രുവിന്റെ ശാപവും ആസ്തീകന്റെ ജനനവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E06-B | 89–173s (est.) | 163w | പരീക്ഷിത്തിന്റെ ശാപവും തക്ഷകനും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E06-C | 173–249s (est.) | 147w | ജനമേജയന്റെ സർപ്പസത്രവും ഇന്ദ്രസഭയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E06-D | 249–330s (est.) | 156w | നിർത്താൻ പറഞ്ഞ വരവും ഇതിഹാസത്തിന്റെ തുടക്കവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-06/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-06/SHOT_LIST.md).

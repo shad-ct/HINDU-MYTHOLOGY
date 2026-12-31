@@ -1,18 +1,16 @@
-# S04E04 — six-scene shot board
+# S04E04 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 52s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~262s (4.4 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E04-SH01 | 0–8s | Close / 65mm equivalent | CH-112 | Bharata holds two wooden sandals before the throne, wearing simple regent cloth. |
-| S04E04-SH02 | 8–18s | Wide / 28mm equivalent | CH-112, CH-115 | Bharata faces a bereaved palace; Kaikeyi sits apart, not demonised. |
-| S04E04-SH03 | 18–26s | Medium / 40mm equivalent | CH-112, CH-109, CH-110, CH-111 | Forest meeting, Bharata and Rama at same eye height; Sita and Lakshmana nearby. |
-| S04E04-SH04 | 26–35s | Medium close / 50mm equivalent | CH-109, CH-112 | Rama speaks calmly, Bharata listens with tears held back. |
-| S04E04-SH05 | 35–43s | Close reaction / 65mm equivalent | CH-112 | Sandals placed ceremonially; dissolve to Bharata hearing petitioners at Nandigrama in plain cloth. |
-| S04E04-SH06 | 43–52s | Closing wide / 35mm equivalent | CH-112 | Sandals in steady lamplight dissolve to forest canopy and a large wing silhouette. |
+| S04E04-A | 0–91s (est.) | 178w | ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E04-B | 91–183s (est.) | 178w | മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E04-C | 183–262s (est.) | 153w | പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/SHOT_LIST.md).

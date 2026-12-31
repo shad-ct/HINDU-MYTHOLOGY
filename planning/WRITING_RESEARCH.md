@@ -1,6 +1,20 @@
 # Writing research and revision queue
 
-**Current state: mapped/partly checked; no episode is finalised.** All 80 episodes have individual SOURCES.md records and an explicit source-sensitive issue. Their linked queue is in [the writing dashboard](WRITING_DASHBOARD.md). The earlier [research ledger](RESEARCH.md) remains historical evidence, not a blanket certificate for the expanded series.
+**Current state: mapped/partly checked; no episode is finalised.** Seasons 2–8 are now expanded to **v0.2 multipart drafts (68 episodes, 219 named parts)**, adding side characters, lineages, subplots and explicit spoken tradition distinctions. All 80 episodes have individual `SOURCES.md` records and explicit open issues. Their linked queue is in [the writing dashboard](WRITING_DASHBOARD.md). The earlier [research ledger](RESEARCH.md) and [v0.1 snapshot](../archive/pre-detail-rewrite/) remain preserved.
+
+## Additional v0.2 verification leads added (2026-12-31)
+
+| Episode | v0.2 expanded subplot verified at summary level | Limit / remaining audit |
+| --- | --- | --- |
+| S07E03 | Jaya–Vijaya curse, Kashyapa/Diti and Varaha context (`Bhagavata 3.13–19`) | Mapped/indexed; full verse check pending |
+| S07E08 | Uttama's death, Yaksha battle, Svayambhuva Manu's counsel, Kubera's boon (`Bhagavata 4.10–12`) | Web search summary verified; full chapter reading pending |
+| S08E04 | Chyavana/Sukanya, Ashvins' Soma share, Indra's paralyzed arm (`Bhagavata 9.3`) | Web search summary verified; *Mada* explicitly separated as Mahabharata Vana Parva variant |
+| S08E05 | Ruru (son of Pramati/Ghritachi, grandson of Chyavana), Pramadvara (Sthulakesha's foster daughter), Dundubha = Sage Sahasrapad cursed by Khagama (`Mahabharata Adi Parva / Pauloma`) | Web search summary verified; direct verse audit pending |
+| S08E08 | Kannappa Nayanar: birth name Thinnan, father Nagan (Uduppur), companions Nanan & Kadan, priest Sivagochariar (`Periya Puranam` by Sekkizhar) | Web search summary verified; Tamil verse audit pending; animal offering mentioned respectfully without graphic detail |
+
+## New v0.2 character mentions pending registry review
+
+Expanded S02–S08 narration foregrounds additional backstory figures (such as Hayagriva, Kayadhu, Shanda/Amarka, Indradyumna, Huhu, Swarbhanu, Uttanapada, Suruchi, Uttama, Vindhyavali, Vajashravasa, Sthulakesha, Sahasrapad, Khagama, Jaratkaru, Shamika, Shringi, Vararuchi/Panthirukulam, Thinnan/Nagan/Nanan/Kadan/Sivagochariar, plus S02–S06 figures like Amshuman, Dilipa, Jahnu, Yogamaya, Shatananda, Kabandha, Trijata, Suratha, Samadhi, Medhas, Virabahu, Valli, Devasena). Each episode's `CAST.md` lists them explicitly without modifying `characters/registry.json` or `characters/EXPANSION_REGISTRY.json`. Assign permanent IDs and decide on-screen vs mention-only roles before visual generation.
 
 ## What the source labels mean
 

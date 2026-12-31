@@ -1,0 +1,10 @@
+{
+  "sample_rate": 24000,
+  "samples": 1483440,
+  "duration_seconds": 61.81,
+  "peak_dbfs": -2.1204813257654913,
+  "clipped_samples": 0,
+  "original_recording_preserved": true,
+  "audio_processing": "AAC encoding only; no retiming, silence removal, music or added effects",
+  "source_sha256": "05de162de8dd0d13677d554721a3bbf090f5b37eb4ced6079858e57351f9e6f8"
+}

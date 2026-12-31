@@ -1,60 +1,69 @@
-# S08E05 — AI Studio audio copy sheet
+# S08E05 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-പ്രമദ്വരയെ നഷ്ടപ്പെട്ട ദുഃഖത്തിൽ രുരു എല്ലാ പാമ്പുകളെയും ശത്രുവായി കണ്ടു. പക്ഷേ അവന്റെ മുന്നിൽ വന്ന ഒരു പാമ്പ് ആ തീരുമാനം ചോദ്യംചെയ്തു.
+### S08E05-A — സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-പാമ്പുകടിയേറ്റ് പ്രമദ്വര മരിച്ചുവെന്നാണ് മഹാഭാരതത്തിലെ ഈ ഉപകഥ. രുരു തകർന്നു. അവളെ തിരികെ ലഭിക്കണമെന്ന ആഗ്രഹത്തിൽ സഹായം തേടി.
+<storytelling> മഹാഭാരതത്തിലെ ആദിപർവത്തിലുള്ള പൗലോമപർവത്തിലെ ഈ കഥ നേരിട്ട് കഴിഞ്ഞ ച്യവനന്റെയും സുകന്യയുടെയും കുടുംബവുമായി കണ്ണിചേരുന്നതാണ്! ച്യവനനും സുകന്യയ്ക്കും പിറന്ന മകനായ പ്രമതിക്ക്, ഘൃതാചി എന്ന അപ്സരസ്സിൽ ജനിച്ച തേജസ്വിയായ മകനാണ് രുരു. അതായത് സുകന്യയുടെയും ച്യവനന്റെയും സ്വന്തം പൗത്രൻ. ഇളംവെയിൽ വീണ ആശ്രമമുറ്റത്ത് വേദപഠനവും ലളിതജീവിതവും കണ്ട് വളർന്ന ശാന്തനും സ്നേഹസമ്പന്നനുമായ യുവാവ്. <warm> മറുവശത്ത് കാടിന്റെ മറ്റൊരു കോണിൽ, അപ്സരസ്സായ മേനകയ്ക്കും ഗന്ധർവനായ വിശ്വാവസുവിനും ജനിച്ച ഒരു പിഞ്ചുകുഞ്ഞ് വള്ളിപ്പടർപ്പുകൾക്കിടയിൽ ഉപേക്ഷിക്കപ്പെട്ടു. ആ കുഞ്ഞിന്റെ കരച്ചിൽ കേട്ട് ഓടിയെത്തിയ സ്ഥൂലകേശമഹർഷി, കരളലിയുന്ന വാത്സല്യത്തോടെ അവളെ എടുത്തുവളർത്തി; വസന്തകാലത്തെ പുലരിപോലെ പ്രകാശവും സന്തോഷവും വിതറുന്ന അവളായിരുന്നു പ്രമദ്വര.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-സ്വന്തം ആയുസ്സിന്റെ പകുതി നൽകാമെന്ന് അവൻ സമ്മതിച്ചു. ദിവ്യ ഇടപെടലിലൂടെ പ്രമദ്വര ജീവിച്ചു എന്നാണ് കഥ. ഇത് പൗരാണിക അത്ഭുതവിവരണമാണ്.
+<storytelling> യുവത്വത്തിലേക്കു കടന്ന രുരുവും പ്രമദ്വരയും പരസ്പരം സ്നേഹിച്ചു; സ്ഥൂലകേശമഹർഷി കണ്ണീരണിഞ്ഞ സന്തോഷത്തോടെ അവരുടെ വിവാഹം ഉറപ്പിച്ചു. ആശ്രമമുറ്റം ചാണകം മെഴുകി വൃത്തിയാക്കി, കുരുത്തോലകളും മുല്ലമാലകളും തൂക്കി ആഹ്ലാദത്തോടെ ഒരുങ്ങുകയാണ്. കാട്ടിലെ പക്ഷികളും പൂക്കളുംപോലും ആ സന്തോഷത്തിൽ പങ്കുചേരുന്നതുപോലെ തോന്നി; എല്ലാവരുടെയും മുഖത്ത് പ്രസന്നതയും പ്രതീക്ഷയും നിറഞ്ഞിരുന്നു. <curious> എന്നാൽ സന്തോഷം ഏറ്റവും ഉയർന്നുനിന്ന നിമിഷത്തിലാണ് കാറ്റിന്റെ ഗതി പെട്ടെന്ന് മാറിയത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പക്ഷേ രുരുവിന്റെ കോപം മാറിയില്ല. കണ്ട പാമ്പുകളെയെല്ലാം കൊല്ലാൻ തുടങ്ങി. ഒരു ജീവിയുടെ പ്രവൃത്തി മുഴുവൻ ജീവിവർഗത്തിനുമേൽ ചുമത്തി.
+<pause> <tense> വിവാഹത്തിന് വെറും ഏതാനും ദിവസങ്ങൾ മാത്രം ബാക്കിനിൽക്കെ, പച്ചപ്പുൽമേട്ടിലൂടെ കൂട്ടുകാരുമൊത്ത് ചിരിച്ചുകൊണ്ട് ഓടിക്കളിച്ച പ്രമദ്വര അറിയാതെ പുല്ലിൽ ചുരുണ്ടുകിടന്ന ഒരു വിഷപ്പാമ്പിനെ ചവിട്ടി! പെട്ടെന്നൊരു നടുക്കം; അവളുടെ പൊട്ടിച്ചിരി വായുവിൽ മുറിഞ്ഞുവീണു. <softly> ഒരു നിമിഷത്തെ വേദനയും ചലനമില്ലായ്മയും; ഭീകരദൃശ്യങ്ങളുടെ വിവരണം നമുക്കവിടെ ആവശ്യമില്ല. എന്നാൽ ആ ശുഭകരമായ പ്രഭാതത്തിൽ ആശ്രമത്തിലെ മംഗളവിളക്കുകളെല്ലാം നിശ്ശബ്ദമായി കരിഞ്ഞുപോയതും, പൂമാലകൾ നിലത്ത് വാടിവീണതും, രുരുവിന്റെ ലോകമാകെ ഒറ്റനിമിഷംകൊണ്ട് ഇരുട്ടിലാണ്ടതും ആഴത്തിൽ നമ്മൾ അറിയുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദുന്ദുഭൻ എന്ന നിരുപദ്രവിയായ സർപ്പം അവനോട് സംസാരിച്ചു. എല്ലാവരും ഒരുപോലെയല്ലെന്ന് ഓർമ്മിപ്പിച്ചു. രുരു കേട്ടു; കോപത്തിന് പകരം വിവേചനത്തിന് വഴിതുറന്നു.
+### S08E05-B — പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പ്രമദ്വരയുടെ ജീവൻ തിരികെ ലഭിച്ചതിനൊപ്പം, രുരുവിന് മറ്റൊരു തിരിച്ചറിവും വന്നു. അടുത്തത്, സർപ്പങ്ങളെ മുഴുവൻ നശിപ്പിക്കാൻ തുടങ്ങിയ യാഗം തടഞ്ഞ ആസ്തീകൻ.
+<solemn> പൊട്ടിക്കരഞ്ഞുകൊണ്ട് രുരു ആൾത്തിരക്കിൽനിന്ന് അകന്ന് ഏകാന്തമായ കാട്ടിലേക്ക് ഓടിപ്പോയി. മരത്തണലിലെ പുൽമേട്ടിൽ വീണ് ആകാശത്തേക്കു നോക്കി അവൻ വിലപിച്ചു; തന്റെ ഓരോ ശ്വാസവും മുറിഞ്ഞുപോകുന്നതുപോലെ തോന്നി, അവളില്ലാത്ത ഒരു ജീവിതത്തെക്കുറിച്ച് ആലോചിക്കാൻപോലും അവന്റെ നെഞ്ചിനു കഴിയുമായിരുന്നില്ല. <softly> ആ അഗാധമായ ദുഃഖം കണ്ട് കാറ്റിന്റെ തണുപ്പുപോലെ, യമധർമ്മരാജന്റെ ശാന്തനായ ഒരു ദൂതൻ മുന്നിൽ പ്രത്യക്ഷപ്പെട്ടു. ദൂതൻ മൃദുവായി പറഞ്ഞു: മരണപ്പെട്ട ഒരാളെ തിരികെ കൊണ്ടുവരാൻ എളുപ്പമല്ല; എന്നാൽ നിന്റെ സ്വന്തം ആയുസ്സിന്റെ പകുതി പ്രമദ്വരയ്ക്കു വിട്ടുകൊടുക്കാൻ നീ തയ്യാറാണോ? എങ്കിൽ അവൾ വീണ്ടും ജീവിതത്തിലേക്കു മടങ്ങും!
 
+<pause> ഒരു ക്ഷണംപോലും ചിന്തിക്കാനോ സ്വന്തം നഷ്ടം കണക്കുകൂട്ടാനോ രുരു നിന്നില്ല. ഹൃദയത്തിൽനിന്ന് ഉതിർന്നുവീണതുപോലെ അവൻ ഉടനെ സമ്മതിച്ചു: എന്റെ ആയുസ്സിന്റെ പകുതി അവളുടെ ജീവനായി ഞാൻ നൽകുന്നു! <warm> ആ ദിവ്യാനുഗ്രഹത്താൽ, ആശ്രമത്തിൽ നിശ്ചലയായി കിടന്നിരുന്ന പ്രമദ്വര മെല്ലെ ദീർഘനിശ്വാസമെടുത്ത്, ആഴമുള്ള ഉറക്കത്തിൽനിന്നെഴുന്നേറ്റതുപോലെ കണ്ണുതുറന്ന് ചിരിച്ചു! പ്രമദ്വരയുടെ മുഖത്തെ ആ ഇളംചുവപ്പ് കണ്ട രുരുവിന്റെയും സ്ഥൂലകേശന്റെയും കണ്ണുകളിൽ ആനന്ദക്കണ്ണീർ ഒഴുകി. ഇത് മനുഷ്യർക്ക് ആയുസ്സ് ദാനം ചെയ്യാമെന്ന ശാസ്ത്രീയസത്യമല്ല; സ്നേഹത്തിന്റെയും ത്യാഗത്തിന്റെയും ആഴം വരയ്ക്കുന്ന ഒരു പൗരാണികഅത്ഭുതമാണ്.
+
+<tense> എന്നാൽ കഥ ഇവിടെ ശാന്തമായി അവസാനിക്കുന്നില്ല! മനുഷ്യന്റെ ഉള്ളിലെ മുറിവുകൾ എത്ര വിചിത്രമായാണ് പ്രവർത്തിക്കുക? പ്രിയപ്പെട്ട പ്രമദ്വരയെ ജീവനോടെ തിരിച്ചുകിട്ടിയിട്ടും, രുരുവിന്റെ ഉള്ളിൽ പടർന്ന ഭയത്തിന്റെയും ദുഃഖത്തിന്റെയും കനൽ തണുത്തില്ല. അത് അന്ധവും വിദ്വേഷപൂർണവുമായ കോപമായി പുകയുകയായിരുന്നു. <firm> ഒരു പാമ്പ് ചെയ്ത തെറ്റിനു മറുപടിയായി, ഇനിമുതൽ താൻ എവിടെ കണ്ടാലും എല്ലാ പാമ്പുകളെയും വടികൊണ്ടടിച്ചു കൊല്ലുമെന്ന ഭയങ്കരമായ ശപഥം അവൻ എടുത്തു! പഴയൊരു ഭയം ഇനി മറ്റനേകം ജീവികൾക്ക് ശിക്ഷയാകാൻ പോവുകയായിരുന്നു.
+
+### S08E05-C — ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും
+
+<storytelling> കോപംനിറഞ്ഞ കണ്ണുകളുമായി, കൈയിലൊരു വലിയ വടിയുമേന്തി രുരു കാട്ടുപാതകളിലൂടെ നടക്കാൻ തുടങ്ങി; ഇലയനങ്ങുന്ന ശബ്ദം കേട്ടാൽപോലും അവന്റെ വിരലുകൾ വടിയിൽ മുറുകി. അങ്ങനെയൊരു ദിവസം, വെയിൽവീണ ഒരു തണുത്ത പാറപ്പുറത്ത് പതുക്കെ ഇഴഞ്ഞുപോകുന്ന, തികച്ചും നിരുപദ്രവിയായ ഒരു ദുന്ദുഭം എന്ന പാമ്പിനെ അവൻ കണ്ടു. ഒരു ചിന്തയുമില്ലാതെ രുരു തന്റെ വടി ആകാശത്തിലേക്ക് ഉയർത്തി! <pause> <whispering> ആ നിമിഷത്തിൽ, തികച്ചും അപ്രതീക്ഷിതമായി, ആ പാമ്പ് തെളിഞ്ഞ മനുഷ്യസ്വരത്തിൽ ശാന്തമായി സംസാരിച്ചു: അരുത്, നിൽക്കൂ! ഞാൻ നിനക്കൊരു ദ്രോഹവും ചെയ്തിട്ടില്ല; ഒരാൾ ചെയ്ത തെറ്റിനു മറ്റെല്ലാ നിരപരാധികളെയും ശിക്ഷിക്കുന്നത് എങ്ങനെ നീതിയാകും? <storytelling> ആ വാക്കുകൾ കേട്ട് രുരു തരിച്ചുനിന്നുപോയി; ഉയർത്തിയ വടി വായുവിൽ വിറച്ചു.
+
+<warm> വാസ്തവത്തിൽ അത് വെറുമൊരു പാമ്പായിരുന്നില്ല; സഹസ്രപാദൻ എന്ന മുനിയായിരുന്നു! പണ്ടൊരിക്കൽ, കണ്ണടച്ച് ആഴത്തിലുള്ള ധ്യാനത്തിലിരുന്ന തന്റെ ഉറ്റകൂട്ടുകാരൻ ഖഗമനെ പുല്ലുകൊണ്ടുണ്ടാക്കിയ ഒരു വ്യാജപ്പാമ്പിനെ കാണിച്ച് തമാശയ്ക്കു പേടിപ്പിച്ചു എന്നൊരു ചെറിയ അബദ്ധം അദ്ദേഹം ചെയ്തു. ഞെട്ടിപ്പോയ ഖഗമൻ കോപത്തോടെ ശപിച്ചു: നീ വിഷമില്ലാത്ത ഒരു ദുന്ദുഭം പാമ്പായി മാറട്ടെ; പിന്നീട് പ്രമതിയുടെ മകനായ രുരുവിനെ കാണുമ്പോൾ നിന്റെ ശാപം തീരും! ആ വിചിത്രവും മധുരവുമായ സത്യം കേട്ട രുരുവിന്റെ കലി മുഴുവൻ ഒറ്റയടിക്ക് പൊടിഞ്ഞുവീണു; മുനി തന്റെ സ്വന്തം രൂപത്തിൽ അനുഗ്രഹിച്ചുകൊണ്ട് നടന്നുപോയി.
+
+<reflective> തന്റെ അന്ധമായ കോപത്തെക്കുറിച്ച് അവൻ ആഴത്തിൽ ലജ്ജിച്ചു. വടി താഴെവച്ച്, നിശ്ശബ്ദനായി, അഹിംസയുടെയും വിവേചനത്തിന്റെയും ഏറ്റവും വലിയ പാഠം അവൻ അവിടെനിന്ന് പഠിച്ചു; എല്ലാ ജീവികളും ഒരുപോലെയല്ല, ഓരോ പ്രവൃത്തിക്കും അതിന്റെ ഉത്തരവാദിയുണ്ട്. <softly> ഒരു വ്യക്തിയുടെ ദുഃഖം എങ്ങനെയാണ് ഒരു വർഗത്തെയാകെ കൊന്നൊടുക്കുന്ന മഹാദുരന്തമായി മാറുന്നത് എന്നതിന്റെ ഭയപ്പെടുത്തുന്ന വലിയ ഉദാഹരണത്തിലേക്കാണ് അടുത്ത കഥയിലെ ജനമേജയന്റെ രാജസഭ നമ്മെ കൊണ്ടുപോകുന്നത്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- രുരു — Ruru; test the name in the actual sentence, not in isolation.
-- പ്രമദ്വര — Pramadvara; test the name in the actual sentence, not in isolation.
-- ദുന്ദുഭൻ — Dundubha / Sahasrapada in selected telling; test the name in the actual sentence, not in isolation.
-- ദിവ്യദൂതൻ — Divine messenger, Ruru story; test the name in the actual sentence, not in isolation.
+- രുരു — Ruru; audition inside the sentence.
+- പ്രമദ്വര — Pramadvara; audition inside the sentence.
+- ദുന്ദുഭൻ — Dundubha / Sahasrapada in selected telling; audition inside the sentence.
+- ദിവ്യദൂതൻ — Divine messenger, Ruru story; audition inside the sentence.
+- Pramati & Ghritachi (പ്രമതി, ഘൃതാചി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Menaka, Vishvavasu & Sthulakesha (മേനക, വിശ്വാവസു, സ്ഥൂലകേശൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Sahasrapad & Khagama (സഹസ്രപാദൻ, ഖഗമൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S08E05-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E05-SH02 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E05-SH03 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S08E05-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E05-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E05-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S08E05-A | സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 69–94s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E05-B | പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 72–97s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E05-C | ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 76–102s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 91 (whitespace heuristic). Planning speech range: 39–52 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **498** (up from 91 in v0.1). Provisional speech range: **217–293s** (3.6–4.9 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

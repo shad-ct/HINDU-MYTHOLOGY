@@ -1,58 +1,71 @@
-# S06E05 — AI Studio audio copy sheet
+# S06E05 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-വ്യാസൻ പറഞ്ഞുകൊണ്ടിരിക്കണം; ഗണേശൻ എഴുതിക്കൊണ്ടിരിക്കണം. പക്ഷേ മനസ്സിലാക്കാതെ എഴുതരുതെന്ന മറുനിബന്ധനയും വന്നു. മഹാഭാരതത്തിന്റെ എഴുത്തിനെക്കുറിച്ചുള്ള പ്രസിദ്ധമായൊരു പിന്നീടുള്ള കഥയാണിത്.
+### S06E05-A — മഹാകാവ്യത്തിന് ഒരു എഴുത്തുകാരനെ തേടി
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വലിയ കാവ്യം രേഖപ്പെടുത്താൻ വ്യാസൻ എഴുത്തുകാരനെ തേടി. ഗണേശൻ സമ്മതിച്ചു, പറയുന്നതിൽ ഇടവേള വരരുതെന്ന വ്യവസ്ഥയോടെ എന്നാണ് ഈ പാരമ്പര്യം.
+<storytelling> മഞ്ഞുമൂടിയ ഹിമാലയത്തിന്റെ മടിത്തട്ടിൽ, ദേവദാരുമരങ്ങളുടെ സുഗന്ധവും ചാറ്റൽമഴയുടെ നേർത്ത ഈർപ്പവും നിറഞ്ഞ നിശ്ശബ്ദമായൊരു ഗുഹ. ഒരു ചെറിയ എണ്ണവിളക്കിന്റെ മങ്ങിയ പൊൻവെട്ടം ഉണങ്ങിയ പനയോലക്കെട്ടുകളിലും നദീതീരത്തുനിന്ന് പെറുക്കിയ മിനുസമുള്ള കല്ലുകളിലും മൃദുവായി വീണു. അവിടെ ശാന്തനായി ഇരുന്ന വേദവ്യാസന്റെ മനസ്സിൽ ധർമ്മത്തിന്റെയും ദുഃഖത്തിന്റെയും വീരത്തിന്റെയും അനന്തമായൊരു സമുദ്രം — മഹാഭാരതം — അലയടിച്ചുകൊണ്ടിരുന്നു. <thoughtful> നമ്മുടെ പഴയ വാമൊഴിപാരമ്പര്യത്തിൽ ഈ മഹത്തായ ഇതിഹാസം ഒരു തലമുറയിൽ നിന്ന് അടുത്തതിലേക്ക് ഒഴുകിയത് പല ശബ്ദങ്ങളിലൂടെയായിരുന്നു: വ്യാസൻ പകർന്നത് ശിഷ്യനായ വൈശമ്പായനൻ ജനമേജയന്റെ മഹാസത്രത്തിൽ പാടി; പിന്നീട് നൈമിഷാരണ്യത്തിൽ വെച്ച് സൗതി അത് മറ്റു മുനിമാരെ കേൾപ്പിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വ്യാസനും ഒരു നിബന്ധന വച്ചു. അർത്ഥം ഗ്രഹിച്ചശേഷം മാത്രം എഴുതണം. വേഗത്തിനൊപ്പം ബോധവും ആവശ്യമായി. കേൾക്കുന്നവനും പറയുന്നവനും ഒരുപോലെ ശ്രദ്ധിക്കേണ്ടിവന്നു.
+<curious> എന്നാൽ മഹാഭാരതത്തിലെ പിൽക്കാലപാരമ്പര്യത്തിൽ ഏറെ സ്നേഹത്തോടെ പറയപ്പെടുന്നൊരു മനോഹരമായ മാനുസ്ക്രിപ്റ്റ് കഥയുണ്ട്: തന്റെ മനസ്സിൽ തിളങ്ങുന്ന ആ മഹാകാവ്യം ഒരൊറ്റ വാക്കുപോലും നഷ്ടപ്പെടാതെ പനയോലയിൽ പകർത്താൻ വേഗവും ബുദ്ധിയും ഒത്തിണങ്ങിയൊരു എഴുത്തുകാരനെ തേടി വ്യാസൻ ഗണപതിയെ ക്ഷണിച്ചു. വിളക്കിന്റെ ചൂടുള്ള വെട്ടത്തിൽ പരസ്പരം ആദരവോടും പുഞ്ചിരിയോടും ഇരുന്ന ഇരുവരും തമ്മിൽ ബുദ്ധിപരമായ രണ്ടു നിബന്ധനകൾ കൈമാറി. <warm> ഗണപതി വിനയത്തോടും കൗതുകത്തോടും പറഞ്ഞു: ഞാൻ എഴുതാൻ തയ്യാറാണ് മഹർഷേ, പക്ഷേ താങ്കളുടെ ശബ്ദത്തിൽ ഒരു നിമിഷത്തിന്റെ പോലും ഇടവേള വരരുത്; നിർത്താതെ പറഞ്ഞുകൊണ്ടേയിരിക്കണം! വ്യാസനും അതേ മിഴിവോടെ ചിരിച്ചുകൊണ്ട് മറുനിബന്ധന വെച്ചു: സമ്മതം — എന്നാൽ ഞാൻ പറയുന്നതിന്റെ ആഴത്തിലുള്ള അർത്ഥം പൂർണമായും ഗ്രഹിച്ചശേഷം മാത്രമേ താങ്കളുടെ നാരായം ഒരൊറ്റ വരിപോലും എഴുതാവൂ! <reverent> ആ ചെറിയ ഗുഹയ്ക്കുള്ളിൽ അറിവിന്റെ രണ്ടു മഹാസാഗരങ്ങൾ അപ്പോൾ സ്നേഹത്തോടെ കൈകോർത്തു. <pause>
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-സങ്കീർണ്ണമായ ആശയങ്ങളിൽ ഗണേശൻ ആലോചിക്കുന്ന സമയത്ത് വ്യാസന് അടുത്ത ഭാഗം രൂപപ്പെടുത്താനായെന്ന് കഥ പറയുന്നു. എഴുത്ത് ഒരു ബുദ്ധിപരമായ സഹകരണമായി മാറി.
+### S06E05-B — കുരുക്കഴിഞ്ഞ കൂടശ്ലോകങ്ങളുടെ ബുദ്ധിയുദ്ധം
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ കഥ എല്ലാ മഹാഭാരതപാഠങ്ങളിലും ഒരേവിധമില്ല. പിന്നീടുള്ള ലേഖകപാരമ്പര്യമായി അതിനെ തിരിച്ചറിയണം. അതിന്റെ ആശയം ഇന്നും വ്യക്തം: രേഖപ്പെടുത്തുന്നതിന് മുമ്പ് മനസ്സിലാക്കുക.
+<storytelling> അങ്ങനെ ഗുഹയിലെ ആ ചെറിയ എണ്ണവിളക്കിനരികിൽ, ലോകകഥകളിലെ ഏറ്റവും ആനന്ദദായകമായൊരു ബുദ്ധിയുദ്ധം ആരംഭിച്ചു. രാത്രികൾ ഉദയങ്ങളായും സന്ധ്യകൾ നിലാവുള്ള രാത്രികളായും ഒഴുകി; ഹിമാലയൻ നദിപോലെ വ്യാസന്റെ ഗംഭീരമായ ശബ്ദം മുഴങ്ങിക്കൊണ്ടിരുന്നു, അതിനൊപ്പം നാരായത്തിന്റെ നേർത്ത താളം ഉണങ്ങിയ പനയോലകളെ ഉണർത്തി. പുറത്ത് മഞ്ഞും കാറ്റും വീശിയപ്പോഴും ഉള്ളിൽ വാക്കുകളുടെയും അർത്ഥങ്ങളുടെയും വിളക്ക് അണയാതെ പ്രകാശിച്ചു. <warm>
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഗണേശകഥകളിൽനിന്ന് ഇനി കാർത്തികേയനിലേക്ക്. പല മാതാക്കളുടെ കരുതലുമായി ബന്ധപ്പെട്ട അവന്റെ ജന്മകഥയാണ് അടുത്തത്.
+<curious> പക്ഷേ തുടർച്ചയായ കാവ്യരചനയ്ക്കിടയിൽ അടുത്ത വലിയ ഘട്ടങ്ങളും കഥാപാത്രങ്ങളുടെ വഴിത്തിരിവുകളും മനസ്സിൽ മെനഞ്ഞെടുക്കാൻ വ്യാസന് ചെറിയൊരു ശ്വാസവിരാമം ആവശ്യമായി വന്നപ്പോഴൊക്കെ, ആ പുഞ്ചിരിക്കുന്ന മുനി കൂടശ്ലോകങ്ങൾ എന്ന നിഗൂഢവും കുരുക്കുകൾ നിറഞ്ഞതുമായ പദ്യങ്ങൾ ചൊല്ലിത്തുടങ്ങി. ഒരൊറ്റ വരിയിൽ മൂന്നും നാലും ആഴമുള്ള അർത്ഥങ്ങളും രഹസ്യങ്ങളും ഒളിപ്പിച്ചുവെച്ച ആ വാക്കുകൾ കേൾക്കുമ്പോൾ ഗണപതിയുടെ ചലിക്കുന്ന കരം മെല്ലെ പനയോലയ്ക്കു മുകളിൽ നിൽക്കും. <thoughtful> കൺപോളകൾ പകുതിയടച്ച്, ആ വരിയിലെ ഓരോ കുരുക്കും ഉള്ളിൽത്തന്നെ അഴിച്ചെടുത്ത് പൂർണമായ വെളിച്ചം തെളിയുന്നതുവരെ ഗണപതി ആഴത്തിൽ ചിന്തിച്ചു. ആ സ്വർണ്ണനിശ്ശബ്ദതയുടെ ഇടവേളയിൽ വ്യാസൻ ശാന്തമായി ശ്വാസംവീട്ടി അടുത്ത നൂറുകണക്കിന് ശ്ലോകങ്ങൾ മനസ്സിൽ തീർത്തുകഴിയും!
 
+<reverent> അവിടെ ആരും ആരെയും തോൽപ്പിക്കാനോ ചതിക്കാനോ ശ്രമിച്ചില്ല; വേഗവും ആഴവും പരസ്പരം ആദരിച്ച ഹൃദ്യമായൊരു കൂട്ടുകെട്ടായിരുന്നു അത്. പിൽക്കാലത്തെ ചില അവതരണങ്ങളിൽ എഴുത്താണി ഒടിഞ്ഞപ്പോൾ കൊമ്പൊടിച്ച് എഴുതിയെന്ന മനോഹരമായ വർണ്ണന കേൾക്കാറുണ്ടെങ്കിലും, ഏകദന്തൻ എന്ന പേരിനു പിന്നിലെ വേറിട്ട പൗരാണികകഥ ഈ എപ്പിസോഡിന്റെ നാലാം ഭാഗത്ത് നമ്മൾ പ്രത്യേകം കേൾക്കും. <pause>
+
+### S06E05-C — ഓർമയും എഴുത്തും തുടങ്ങുന്ന പുണ്യമുഹൂർത്തം
+
+<softly> മഞ്ഞുവെളിച്ചം ഗുഹാമുഖത്തേക്ക് ഒഴുകിയെത്തിയപ്പോൾ, എഴുതിപ്പൂർത്തിയായ പനയോലക്കെട്ടുകൾ കുന്നുകൂടി ശാന്തമായി അവർക്കിടയിൽ നിരന്നുനിന്നു. അവയെല്ലാം നോക്കിനിന്ന ഇരുവരുടെയും കണ്ണുകളിൽ ഒരു ദീർഘയാത്ര പൂർത്തിയാക്കിയ സംതൃപ്തിയായിരുന്നു. സത്യത്തിൽ, മഹാഭാരതം ഒരു ഗുഹയിലെ ഒറ്റമേശയിൽനിന്ന് ഒരൊറ്റ രാത്രിയിൽ തീർത്ത കൃതിയല്ല; നൂറ്റാണ്ടുകളിലെ വാമൊഴി ഓർമയും ഗുരുശിഷ്യപാരായണങ്ങളും പല ദേശങ്ങളിലെ പാഠശാഖകളും ചേർന്നാണ് ആ മഹാസാഗരം ഇന്നോളം ജീവിച്ചത്. <reflective> അതുകൊണ്ടുതന്നെ ഗണപതി എഴുത്തുകാരനായ കഥ, എല്ലാ പുരാതനമാനുസ്ക്രിപ്റ്റുകളിലും കാണാത്തൊരു പിൽക്കാല അനുബന്ധമാണെന്ന് നമ്മൾ സ്നേഹത്തോടെ ഓർക്കുന്നു. എങ്കിലും ആ കഥ നമ്മുടെ ഹൃദയത്തിൽ മങ്ങാതെ തിളങ്ങുന്നത് അത് നൽകുന്ന വലിയൊരു സത്യം കൊണ്ടാണ്: അർത്ഥമറിയാതെയുള്ള വേഗം അറിവിന്റെ ആത്മാവിനെ ചോർത്തിക്കളയും.
+
+<warm> ഇന്ന് ഓരോ കുഞ്ഞും നിലവിളക്കിനരികിൽ അരിയിൽ ആദ്യത്തെ അക്ഷരം കുറിക്കുമ്പോഴും, ഓരോ പഠിതാവും പുതിയൊരു പുസ്തകം തുറക്കുമ്പോഴും, ഓരോ എഴുത്തുകാരനും തൂലിക കയ്യിലെടുക്കുമ്പോഴും ലോകം ആദ്യം ഗണപതിയെ സ്മരിക്കുന്നു — തിരക്കുള്ളൊരു പകർത്തെഴുത്തുകാരനെന്ന നിലയിലല്ല, വാക്കിന്റെ ആഴം കേട്ടറിയുന്ന ശാന്തനായൊരു ശ്രോതാവായി! <thoughtful> എന്നാൽ ഗണപതിയുടെ ഒരു കൊമ്പ് എങ്ങനെ ഒടിഞ്ഞു, ഏകദന്തൻ എന്ന ആ വീരനാമം എങ്ങനെ പിറന്നു? <pause> അതിനായി ഇനി നമ്മൾ മറ്റൊരു പർവതകവാടത്തിലേക്കും തികച്ചും വേറിട്ടൊരു പാരമ്പര്യത്തിലേക്കും കടക്കുകയാണ് — ബ്രഹ്മാണ്ഡപുരാണത്തിലെ ഉപോദ്ഘാതപാദത്തിൽ പറയുന്ന ആ ഗംഭീരമായ ഏകദന്തകഥയിലേക്ക്! <storytelling>
+
+### S06E05-D — പരശുരാമന്റെ കോടാലിയും ഏകദന്തന്റെ മഹിമയും
+
+<storytelling> വ്യാസന്റെ ശാന്തമായ ഗുഹയിൽ നിന്ന് തികച്ചും വേറിട്ട, മഞ്ഞുവീഴുന്ന കൈലാസകവാടത്തിലാണ് ബ്രഹ്മാണ്ഡപുരാണത്തിലെ ഈ ഗംഭീരകഥ നടക്കുന്നത്. ജയശ്രീയുമായി ശിവനെ വണങ്ങി കൃതജ്ഞത അർപ്പിക്കാൻ ഒരിക്കൽ അദ്ദേഹത്തിന്റെ തീക്ഷ്ണനായ ശിഷ്യനും വീരനുമായ പരശുരാമൻ കൈലാസത്തിലേക്ക് കയറിവന്നു. ആ നിശ്ശബ്ദമായ നേരത്ത് ശിവനും പാർവതിയും അകത്തളത്തിൽ വിശ്രമിക്കുകയായിരുന്നു. <firm> കവാടത്തിൽ കാവൽനിന്ന ഗണപതി ശാന്തമായും വിനയത്തോടും കൈയുയർത്തി പരശുരാമനെ തടഞ്ഞു: ക്ഷമിക്കണം, ഇപ്പോൾ അകത്തേക്ക് കടക്കാനാവില്ല; പിതാവ് വിശ്രമത്തിലാണ്.
+
+<tense> മഹാരാജാക്കന്മാരും സേനകളും വഴിമാറിനിന്നിരുന്ന പരശുരാമന് ആ തടസ്സം സഹിക്കാനായില്ല. ഗുരുവിനെ കാണാൻ എത്തിയ ശിഷ്യന്റെ അവകാശവും വാതിൽ കാത്ത പുത്രന്റെ കടമയും തമ്മിൽ ശക്തമായ വാക്കുതർക്കമായി; അത് നിമിഷങ്ങൾക്കുള്ളിൽ കൈലാസത്തെ വിറപ്പിക്കുന്ന പോരാട്ടത്തിലേക്ക് വളർന്നു. കോപത്താൽ കത്തിയെരിഞ്ഞ പരശുരാമൻ ഒടുവിൽ തന്റെ ഏറ്റവും വലിയ ആയുധം ഉയർത്തി എറിഞ്ഞു — ശിവൻതന്നെ അദ്ദേഹത്തിന് അനുഗ്രഹമായി നൽകിയ ആ തിളങ്ങുന്ന ദിവ്യകോടാലി! <pause> മിന്നൽപോലെ പാഞ്ഞുവരുന്ന ആ പരശുവിൽ ഗണപതി തന്റെ സ്വന്തം പിതാവിന്റെ അനുഗ്രഹവും ശക്തിയും ഒരു നിമിഷാർദ്ധം കൊണ്ട് തിരിച്ചറിഞ്ഞു. അച്ഛൻ നൽകിയ ദിവ്യായുധം ഒരിക്കലും പരാജയപ്പെടാനോ വ്യർത്ഥമാകാനോ പാടില്ലെന്നുറച്ച ആ പുത്രൻ, ഒട്ടും പിന്നോട്ടു മാറാതെ ശാന്തമായി തല താഴ്ത്തി ആ പ്രഹരം തന്റെ ഒരൊറ്റ കൊമ്പിൽ ഏറ്റുവാങ്ങി!
+
+<solemn> കൊമ്പൊടിഞ്ഞു മഞ്ഞിൽ പതിച്ച മുഴക്കത്തിൽ പരശുരാമന്റെ സർവ്വകോപവും നിമിഷനേരത്തിൽ നടുക്കവും കടുത്ത പശ്ചാത്താപവുമായി മാറി. ആയുധം നിലത്തിട്ട് അദ്ദേഹം മുട്ടുകുത്തി വീണു മാപ്പുചോദിച്ചു. ശബ്ദം കേട്ട് പുറത്തുവന്ന ശിവപാർവതിമാർ കണ്ടത്, വേദനയിലും അഹങ്കാരമോ വിദ്വേഷമോ ഇല്ലാതെ നിർഭയമായി നിൽക്കുന്ന തങ്ങളുടെ മകനെയാണ്. <reverent> അമ്മയുടെ കണ്ണുനീരിനിടയിൽ അഭിമാനം തെളിഞ്ഞു; ശിവൻ അവനെ വാത്സല്യത്തോടെ ചേർത്തുപിടിച്ചു. പരാജയത്തിന്റെ അടയാളമായല്ല, പിതാവിന്റെ ആയുധത്തോടും വാക്കിനോടുമുള്ള അചഞ്ചലമായ ബഹുമാനത്തിന്റെ മുദ്രയായി അന്നുമുതൽ ഗണപതി ഏകദന്തൻ എന്ന് ലോകം മുഴുവൻ വാഴ്ത്തപ്പെട്ടു. <warm>
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- വ്യാസൻ — Vyasa; test the name in the actual sentence, not in isolation.
-- ഗണേശൻ — Ganesha; test the name in the actual sentence, not in isolation.
+- വ്യാസൻ — Vyasa; audition inside the sentence.
+- ഗണേശൻ — Ganesha; audition inside the sentence.
+- Vaishampayana & Sauti (വൈശമ്പായനൻ, സൗതി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Parashurama (പരശുരാമൻ — Ekadanta broken-tusk story, Brahmanda Purana branch in Part D) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S06E05-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E05-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E05-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E05-SH04 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E05-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E05-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S06E05-A | മഹാകാവ്യത്തിന് ഒരു എഴുത്തുകാരനെ തേടി | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 67–91s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E05-B | കുരുക്കഴിഞ്ഞ കൂടശ്ലോകങ്ങളുടെ ബുദ്ധിയുദ്ധം | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 62–85s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E05-C | ഓർമയും എഴുത്തും തുടങ്ങുന്ന പുണ്യമുഹൂർത്തം | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 55–74s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E05-D | പരശുരാമന്റെ കോടാലിയും ഏകദന്തന്റെ മഹിമയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 77–104s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 86 (whitespace heuristic). Planning speech range: 37–50 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **599** (up from 86 in v0.1). Provisional speech range: **261–354s** (4.3–5.9 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

@@ -1,0 +1,44 @@
+{
+  "episode": "S01E01",
+  "image_generator": "built-in image_gen",
+  "music_generator": "Sound",
+  "narration": "Not generated; AI Studio handoff supplied",
+  "assets": [
+    {
+      "file": "assets/shot-01.png",
+      "bytes": 2598800,
+      "sha256": "fbc5711da3164586628e9750a91794ee14d0e27963076e067dec0034da171574",
+      "status": "demo draft; identity approval not inferred"
+    },
+    {
+      "file": "assets/shot-02.png",
+      "bytes": 2561765,
+      "sha256": "8558039bef6737ed0d32e4c2ee591c42734b844558d49735031859f9aabe3806",
+      "status": "demo draft; identity approval not inferred"
+    },
+    {
+      "file": "assets/shot-03.png",
+      "bytes": 2577033,
+      "sha256": "58e76be608d4345086d80dd6b77f88637752281ac4a6e3205b87577c8d573cd2",
+      "status": "demo draft; identity approval not inferred"
+    },
+    {
+      "file": "assets/shot-04.png",
+      "bytes": 2875485,
+      "sha256": "562004edd83169e1a21dcf4df2e5b28b6f321e8c58516031c7e36bebf2e6b3b0",
+      "status": "demo draft; identity approval not inferred"
+    },
+    {
+      "file": "assets/shot-05.png",
+      "bytes": 2541844,
+      "sha256": "f3aff8acf762563c19f5c4f4ee39b543d11638239f06fd8c9303d1fa04ea81ef",
+      "status": "demo draft; identity approval not inferred"
+    },
+    {
+      "file": "assets/shot-06.png",
+      "bytes": 2227552,
+      "sha256": "e923ec6afba892e0cf456d2e5a9930b93639f0af1253a9f61667b71857d08f18",
+      "status": "demo draft; identity approval not inferred"
+    }
+  ]
+}

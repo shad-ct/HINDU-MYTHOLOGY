@@ -1,60 +1,66 @@
-# S02E07 — AI Studio audio copy sheet
+# S02E07 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ശിവനെ നേരിട്ട അസുരന്റെ കഥ എല്ലായ്പ്പോഴും മരണത്തിൽ അവസാനിക്കണമെന്നില്ല. ശിവപുരാണത്തിലെ അന്ധകന്റെ കഥയിൽ പശ്ചാത്താപത്തിനും ഒരു സ്ഥാനമുണ്ട്.
+### S02E07-A — ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ലഭിച്ച ശക്തിയും വരങ്ങളും അന്ധകനെ അതിരില്ലാത്ത ആഗ്രഹങ്ങളിലേക്കു നയിച്ചു. മറ്റുള്ളവരുടെ സ്വാതന്ത്ര്യം മാനിക്കാതെ പാർവതിയെയും സ്വന്തമാക്കാമെന്ന് അവൻ കരുതി.
+<storytelling> അന്ധകനെക്കുറിച്ച് പുരാണങ്ങളിൽ പല വിവരണങ്ങളുണ്ടെങ്കിലും, ശിവപുരാണത്തിലെ ഈ കഥാശാഖ തുടങ്ങുന്നത് കൈലാസത്തിലെ ഒരു പ്രശാന്തമായ സായാഹ്നത്തിലാണ്. മഞ്ഞിൽ സൂര്യകിരണങ്ങൾ സ്വർണം വിരിക്കുന്ന ആ സമയത്ത്, ധ്യാനത്തിൽ ഇരുന്ന ശിവന്റെ പിന്നിലൂടെ മെല്ലെ നടന്നുവന്ന പാർവതി, സ്നേഹവും കുസൃതിയും കലർത്തി തന്റെ മൃദുവായ കൈപ്പത്തികൾകൊണ്ട് അദ്ദേഹത്തിന്റെ കണ്ണുകൾ പൊത്തിപ്പിടിച്ചു. <whispering> ഒരൊറ്റ നിമിഷം കൊണ്ട് സൂര്യനും ചന്ദ്രനും നക്ഷത്രങ്ങളും അണഞ്ഞുപോയി; പ്രപഞ്ചമാകെ ശ്വാസം മുട്ടിക്കുന്ന കടുത്ത ഇരുട്ടിൽ മുങ്ങിപ്പോയി. ആ അഗാധമായ അന്ധകാരത്തിൽനിന്ന് ഒരു വിചിത്രമായ ശിശു ഉടലെടുത്തു — അന്ധകൻ!
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-അതോടെ ശിവനുമായി യുദ്ധമായി. ആയുധബലംകൊണ്ട് എല്ലാം നേടാമെന്ന വിശ്വാസം അന്ധകനെ കൂടുതൽ വലിയ ഏറ്റുമുട്ടലിലേക്കാണ് കൊണ്ടുപോയത്.
+<softly> അക്കാലത്ത് സന്താനമില്ലാതെ ആഴത്തിൽ ദുഃഖിച്ചിരുന്ന അസുരരാജാവായ ഹിരണ്യാക്ഷൻ, കഠിനമായ തപസ്സുചെയ്ത് ശിവനോട് ഒരു മകനെ അപേക്ഷിച്ചപ്പോൾ, ഭഗവാൻ ഈ അന്ധനായ കുഞ്ഞിനെ അദ്ദേഹത്തിന്റെ കരങ്ങളിലേക്ക് നൽകി. രാജകൊട്ടാരത്തിലെ തണുത്ത കൽത്തൂണുകൾക്കിടയിൽ വളർന്ന അന്ധകന് വലിയ ബുദ്ധിശക്തിയും മനസ്സിൽ തീക്ഷ്ണമായ അഭിമാനവും ഉണ്ടായിരുന്നു; പക്ഷേ കൊട്ടാരത്തിലെ മറ്റു കുട്ടികളുടെയും മുതിർന്നവരുടെയും പരിഹാസവും അവഗണനയും അവന്റെ മനസ്സിനെ പലപ്പോഴും ആഴത്തിൽ മുറിവേൽപ്പിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പക്ഷേ ശിവന്റെ മുന്നിൽ ആ ബലം നിലനിന്നില്ല. പരാജയത്തിനിടയിൽ അന്ധകൻ തന്റെ തെറ്റിനെ തിരിച്ചറിയുന്ന വഴിയിലേക്കു തിരിഞ്ഞു എന്നാണ് ഈ പതിപ്പ് പറയുന്നത്.
+<reflective> ഇവിടെ വളരെ വ്യക്തമായി മനസ്സിലാക്കേണ്ട ഒരു സത്യമുണ്ട്: ജന്മത്തിലെ അന്ധതയായിരുന്നില്ല അവന്റെ പിൽക്കാലതെറ്റുകൾക്ക് കാരണം. തന്നെ ചെറുതായി കാണുന്ന ലോകത്തിനു മുന്നിൽ അമിതമായ ശക്തിയും അംഗീകാരവും പിടിച്ചെടുക്കണമെന്ന അടങ്ങാത്ത വാശിയായിരുന്നു ഉള്ളിൽ വളർന്നത്. <solemn> ഒടുവിൽ കൊട്ടാരം വിട്ട് ഘോരവനത്തിൽ പോയി കഠിനമായ തപസ്സിലൂടെ അവൻ ബ്രഹ്മാവിൽനിന്ന് കാഴ്ചശക്തിയും തോൽപ്പിക്കാനാവാത്ത വലിയ വരവും നേടിയെടുത്തു; ആ ശക്തി അവനെ അഹങ്കാരിയായ ഒരു അസുരരാജാവാക്കി ഉയർത്തി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവൻ ശിവനെ സ്തുതിച്ച് അഭയം തേടി. പശ്ചാത്താപം സ്വീകരിച്ച ശിവൻ അവന് ഗണങ്ങളിൽ സ്ഥാനം നൽകി. മാറ്റത്തിന് അവസരം ലഭിച്ചു; ചെയ്ത തെറ്റ് അതുകൊണ്ട് ശരിയായില്ല.
+### S02E07-B — അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ കഥയിൽ അവസാനം കീഴടങ്ങിയത് ശരീരം മാത്രമല്ല, അഹങ്കാരവുമാണ്. അടുത്തത്, ജലന്ധരന്റെ യുദ്ധത്തിനിടയിൽ വൃന്ദ നേരിട്ട വഞ്ചനയുടെ ദുഃഖം.
+<storytelling> സിംഹാസനത്തിലേറിയ അന്ധകൻ ദേവന്മാരെയും ദിക്കുകളെയും കീഴടക്കി വലിയ വിജയങ്ങൾ നേടി. കൊട്ടാരത്തിൽ രാത്രിയും പകലും വിജയപ്പെരുമ്പറകൾ മുഴങ്ങി; സ്തുതിപാഠകർ അവനെ പ്രശംസിച്ചുകൊണ്ട് ചുറ്റും നിന്നു. പക്ഷേ പുറത്തേക്കു കാഴ്ച ലഭിച്ചപ്പോഴേക്കും അവന്റെ മനസ്സിന്റെ ഉള്ളിലെ വെളിച്ചം പൂർണമായും അണഞ്ഞുപോയിരുന്നു! <solemn> ഒരിക്കൽ ദൂതന്മാരിൽനിന്ന് കൈലാസത്തിലുള്ള പാർവതിയുടെ അതുല്യമായ തേജസ്സിനെക്കുറിച്ച് കേട്ടപ്പോൾ, അന്ധകന്റെ ഉള്ളിൽ അനുചിതമായ ഒരു മോഹം ഉണർന്നു. <pause> ആ വലിയ വിരോധാഭാസം അവൻ ഒട്ടും അറിഞ്ഞില്ല: താൻ സ്വന്തമാക്കാൻ ആഗ്രഹിക്കുന്നത് തന്റെ ജന്മത്തിന് തന്നെ കാരണമായ ആ മാതൃശക്തിയെയാണ് എന്ന സത്യം അവനിൽനിന്ന് പൂർണമായും മറഞ്ഞുകിടക്കുകയായിരുന്നു.
 
+<firm> പാർവതി ആരുടെയും വിജയസമ്മാനമോ പിടിച്ചെടുക്കാവുന്ന വസ്തുവോ അല്ല. മറ്റൊരാളുടെ സ്വാതന്ത്ര്യത്തെ അംഗീകരിക്കാൻ വിസമ്മതിച്ച അന്ധകന്റെ തീരുമാനത്തിനെതിരെ, ശുക്രാചാര്യരുടെ സാന്നിധ്യത്തിലും ഉപദേശത്തിലും പോലും ഉയർന്ന മുന്നറിയിപ്പുകൾ നിഷ്ഫലമായി. അധികാരം കയ്യിലുണ്ടെങ്കിൽ എല്ലാം നേടാമെന്ന ആ ധിക്കാരം വലിയൊരു യുദ്ധത്തിന് തിരികൊളുത്തി.
+
+<tense> കൈലാസത്തിന്റെ താഴ്വരയിൽ ശിവന്റെ ഗണങ്ങളും അന്ധകന്റെ അസുരസേനയും നേർക്കുനേർ ഏറ്റുമുട്ടി. ആയുധങ്ങളുടെ കിലുക്കവും പൊടിപടലങ്ങളും ആകാശം നിറച്ചു; ദീർഘമായ ആ പോരാട്ടം കാലങ്ങളോളം നീണ്ടുനിന്നു. <solemn> ഈ ശിവപുരാണശാഖയിലെ ആ യുദ്ധത്തിന്റെ കാതൽ അദ്ഭുതങ്ങളല്ല, വലിയൊരു അജ്ഞതയുടെ തകർച്ചയാണ്: വരത്തെ അജയ്യതയായി തെറ്റിദ്ധരിച്ച ഒരു രാജാവ്, സ്വന്തം അന്ധതയ്ക്കും ധിക്കാരത്തിനും നേരെ തന്നെ നടന്നുനീങ്ങുകയായിരുന്നു. ഒടുവിൽ ശിവൻ തന്നെ ശാന്തനും ഉറച്ചവനുമായി ആ മകന്റെ വഴിമുടക്കാൻ മുന്നോട്ടുവന്നു.
+
+### S02E07-C — തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും
+
+<tense> പൊടിപടലങ്ങൾക്കിടയിൽ ശിവന്റെ ശാന്തമായ കരുത്തിന് മുന്നിൽ അന്ധകന്റെ സൈന്യവും ആയുധബലവും ഒടുവിൽ തകർന്നുവീണു. ആയുധം താഴെ വീണ ആ പരാജയനിമിഷത്തിൽ, കടുത്ത രക്തച്ചൊരിച്ചിൽ ദൃശ്യങ്ങളല്ല, അഹങ്കാരത്തിന്റെ ഒരു കോട്ടയുടെ തകർച്ചയാണ് ഇവിടെ പ്രധാനം. <pause> തളർന്നുകിടന്ന ആ നിമിഷത്തിൽ, അനേകകാലമായി അവന്റെ ബുദ്ധിയെ മൂടിയിരുന്ന ഇരുട്ടിന്റെ മൂടൽമഞ്ഞ് മെല്ലെ നീങ്ങിപ്പോയി. മുകളിൽ ശാന്തമായും നേർത്ത വേദനയോടെയും നോക്കുന്ന ശിവനെയും, അരികിൽ ഒരൽപ്പവും ഉലയാത്ത മഹത്വത്തോടെ നിൽക്കുന്ന പാർവതിയെയും കണ്ടപ്പോൾ അന്ധകന് തന്റെ തെറ്റിന്റെ ആഴം ബോധ്യപ്പെട്ടു. താൻ ആരെയാണ് നേരിട്ടതെന്നും, എന്തായിരുന്നു തന്റെ ധിക്കാരമെന്നും അവന്റെ മനസ്സ് തിളക്കത്തോടെ തിരിച്ചറിഞ്ഞു.
+
+<softly> കേവലം ജീവൻ രക്ഷിക്കാൻ പറഞ്ഞ വെറും വാചകങ്ങളായിരുന്നില്ല അവന്റെ പ്രാർത്ഥന. ഉള്ളിൽനിന്നുയർന്ന അഗാധമായ പശ്ചാത്താപത്തോടെ, ആ പഴയ തെറ്റായ മോഹം പൂർണമായും ഉപേക്ഷിച്ച് അവൻ ശിവപാർവതിമാരുടെ മുന്നിൽ സാഷ്ടാംഗം നമസ്കരിച്ചു; കണ്ണീരോടെ തന്റെ അറിവില്ലായ്മയ്ക്ക് മാപ്പിരന്നു. <warm> ആ യഥാർഥമായ മനസ്സുമാറ്റം കണ്ട് ശിവൻ അവനെ ക്ഷമിച്ച് തന്റെ വിശ്വസ്തരായ ഗണങ്ങളുടെ ഇടയിൽ സ്ഥാനം നൽകി.
+
+<solemn> എന്നാൽ ഇവിടെയൊരു വലിയ മൂല്യമുണ്ട്: പാർവതിയെ സ്വന്തമാക്കണമെന്ന ആഗ്രഹം അംഗീകരിച്ചിട്ടല്ല ആ ക്ഷമ ലഭിച്ചത്; ആ തെറ്റ് പൂർണമായും കൈവിട്ടതിനു ശേഷമാണ്. അതൊരു സമ്മാനമല്ല, മാറിയ ഒരു ഹൃദയത്തിന് ലഭിച്ച പുതിയ ജീവിതമായിരുന്നു. <reflective> അന്ധകൻ തോറ്റപ്പോൾ കീഴടങ്ങിയത് അവന്റെ ശരീരം മാത്രമല്ല, അഹങ്കാരവുമായിരുന്നു. ഇനി, രണ്ടാം സീസണിന്റെ അവസാനകഥയിലേക്ക് — ശിവന്റെ സ്വന്തം അഗ്നിയിൽനിന്ന് ജനിച്ച ജലന്ധരനും, യുദ്ധത്തിനിടയിൽ വിശ്വാസം തകർന്ന വൃന്ദയുടെ കണ്ണീരുമാണ് അവിടെ നമുക്ക് കേൾക്കാനുള്ളത്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- അന്ധകാസുരൻ — Andhakasura; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- പാർവതി — Parvati; test the name in the actual sentence, not in isolation.
-- അസുരഗണം — Asuras; test the name in the actual sentence, not in isolation.
+- അന്ധകാസുരൻ — Andhakasura; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- പാർവതി — Parvati; audition inside the sentence.
+- അസുരഗണം — Asuras; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S02E07-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E07-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E07-SH03 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S02E07-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E07-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E07-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S02E07-A | ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 62–84s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E07-B | അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 59–81s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E07-C | തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 66–89s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 89 (whitespace heuristic). Planning speech range: 39–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **430** (up from 89 in v0.1). Provisional speech range: **187–254s** (3.1–4.2 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

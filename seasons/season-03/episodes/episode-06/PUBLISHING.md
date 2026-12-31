@@ -1,23 +1,30 @@
-# S03E06 — Malayalam publishing and cover draft
+# S03E06 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 നരകാസുരന്റെ കോട്ട തുറന്നപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-നരകാസുരവധം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E06-A**: നരകാസുരവധം — ഭാഗം A: ദ്വാരകയുടെ ഉയർച്ചയും സത്യഭാമയുടെ വരവും
+- **S03E06-B**: നരകാസുരവധം — ഭാഗം B: ഗരുഡയാത്രയും മുരന്റെ പ്രതിരോധവും
+- **S03E06-C**: നരകാസുരവധം — ഭാഗം C: നരകന്റെ അന്ത്യവും ഭൂദേവിയുടെ അപേക്ഷയും
+- **S03E06-D**: നരകാസുരവധം — ഭാഗം D: മോചിതരായ സ്ത്രീകളും പാരിജാതത്തിന്റെ തുടക്കവും
 
 ## Copyable description
 
 ```text
-കോട്ടയുടെ ശക്തിയല്ല, അതിനുള്ളിൽ തടവിലായിരുന്നവരുടെ ജീവിതമാണ് ഈ കഥയുടെ കേന്ദ്രം. നരകാസുരന്റെ തടവറകളിലേക്ക് കൃഷ്ണൻ എത്തിയത് മോചനത്തിനായാണ്.
+നരകാസുരന്റെ കോട്ട തുറന്നപ്പോൾ — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-യുദ്ധത്തിനുശേഷം ഭൂദേവി എത്തി. കവർന്ന വസ്തുക്കൾ മടക്കിനൽകപ്പെട്ടു. കോട്ടയിലെ തടവുകാർക്ക് മോചനം ലഭിച്ചു. അവരുടെ മാന്യത നഷ്ടപ്പെട്ടിട്ടില്ല; അവസാനിച്ചത് തടവാണ്.
+കംസന്റെ വധത്തിൽ കോപിച്ച മഗധരാജാവായ ജരാസന്ധൻ പതിനേഴു തവണ വലിയ സൈന്യങ്ങളുമായി മഥുരയെ ആക്രമിച്ചു; പിന്നാലെ കാലയവനൻ എന്ന കരുത്തനായ ശത്രുവും മുന്നേറിയപ്പോൾ, തന്റെ പ്രജകൾക്ക് നിരന്തരമായ രക്തച്ചൊരിച്ചിൽ ഒഴിവാക്കാൻ കൃഷ്ണൻ വലിയൊരു തീരുമാനമെടുത്തു. പടിഞ്ഞാറൻ സമുദ്രത്തിനു നടുവിൽ, നീലത്തിരമാലകൾ കാവൽനിൽക്കുന്ന സുരക്ഷിതമായ ദ്വാരകാനഗരി അദ്ദേഹം പണികഴിപ്പിച്ചു. പവിഴഗോപുരങ്ങളും സ്വർണമണിമാളികകളും വിശാലമായ തെരുവുകളുമുള്ള ആ കടൽക്കോട്ടയ്ക്കുള്ളിലാണ് കൃഷ്ണന്റെ മുതിർന്ന രാജജീവിതവും പുതിയ ബന്ധങ്ങളും വളർന്നത്.
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+വിദർഭയിലെ ധീരയായ രുക്മിണിയുടെ ഹൃദയസ്പർശിയായ രഹസ്യക്കത്തും വിവാഹവും ദ്വാരകയിൽ സന്തോഷം നിറച്ചപ്പോൾ, സ്യമന്തകമണിയെ ചുറ്റിപ്പറ്റിയുണ്ടായ ആരോപണം കൃഷ്ണന്റെ യശസ്സിനെ കഠിനമായി പരീക്ഷിച്ചു. നഷ്ടപ്പെട്ട ആ തിളങ്ങുന്ന മണി തേടി കാട്ടിലെ ഇരുണ്ട ഗുഹയിലേക്കു പോയ കൃഷ്ണൻ നിഷ്കളങ്കത തെളിയിച്ച് ജാംബവതിയോടൊപ്പം മടങ്ങിയെത്തി. സ്വന്തം തെറ്റിദ്ധാരണയിൽ പശ്ചാത്തപിച്ച സത്രാജിത്ത്, തന്റെ ധീരയും അഭിമാനിയുമായ മകൾ സത്യഭാമയെ കൃഷ്ണനു വിവാഹം ചെയ്തുനൽകി. ആ സത്യഭാമയാണ് പിന്നീട് നീതിക്കുവേണ്ടിയുള്ള വലിയൊരു യുദ്ധയാത്രയിൽ കൃഷ്ണന്റെ തോളോടുതോൾ ചേർന്നുനിൽക്കുന്നത്.
+
+അതേകാലത്ത് കിഴക്കൻ ദിക്കിലെ പ്രാഗ്ജ്യോതിഷപുരത്തുനിന്ന് ലോകത്തെ നടുക്കുന്ന വാർത്തകൾ പടർന്നു. ഭൂദേവിയുടെ പുത്രനായ നരകാസുരൻ അഥവാ ഭൗമാസുരൻ അധികാരമദത്താൽ ഭൂമിയെയും സ്വർഗത്തെയും വിറപ്പിച്ചു. വരുണന്റെ ദിവ്യക്കുടയും, ദേവമാതാവായ അദിതിയുടെ തിളങ്ങുന്ന കുണ്ഡലങ്ങളും, ദേവലോകത്തിലെ അപൂർവനിധികളും അയാൾ കവർന്നെടുത്തു. എല്ലാറ്റിനുമുപരിയായി പതിനാറായിരത്തി ഒരുനൂറ് സ്ത്രീകളെ തട്ടിക്കൊണ്ടുപോയി തന്റെ കനത്ത കൽക്കോട്ടയ്ക്കുള്ളിൽ തടവിലാക്കി വച്ചിരിക്കുകയായിരുന്നു ആ അസുരരാജാവ്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-നരകാസുരവധം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+നരകാസുരവധം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **തടവറകൾ തുറന്ന ദിവസം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Krishna and Satyabhama on Garuda above fortress gates, freed women visible as distinct people below; gate opening is the focal consequence. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E06 (നരകാസുരവധം). Krishna and Satyabhama on Garuda above fortress gates, freed women visible as distinct people below; gate opening is the focal consequence. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-06/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-06/PUBLISHING.md).

@@ -9,9 +9,39 @@ __pycache__/
 .venv/
 venv/
 
-# OS and editor temporary files
+# OS, editor, and runtime temporary files
 .DS_Store
 Thumbs.db
 *.swp
 *.swo
 *~
+*.lock
+
+# Heavy generated media — stored in GitHub Releases (see planning/GITHUB_STORAGE.md)
+# Character reference PNGs in characters/ and planning/batch-reference-review/ stay tracked in Git.
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.dat
+demos/**/*.png
+demos/**/*.jpg
+demos/**/*.jpeg
+trailers/**/*.png
+trailers/**/*.jpg
+trailers/**/*.jpeg
+seasons/**/*.png
+seasons/**/*.jpg
+seasons/**/*.jpeg
+finish/*.jpg
+finish/*.jpeg
+finish/*.png

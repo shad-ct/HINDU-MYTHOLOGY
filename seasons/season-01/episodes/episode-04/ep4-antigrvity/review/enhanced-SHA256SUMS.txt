@@ -1,0 +1,4 @@
+e8f81ae040731a802c87e7e561edbb06c77b28ffc47432d278ed536591ab9369  exports/S01E04-enhanced-captioned.mp4
+da70d9c9cf29579065559c72ed12a3f8ef87436815a31996fadfe147710b527d  exports/S01E04-enhanced-clean.mp4
+5b6b9cbf9d8070734131cd57c8aced6c3dc663a8c1044e22b4e42bbc1de353a6  exports/S01E04-enhanced-cover.jpg
+6e46f0abbab00e0d85b1c5181746bfe72e684dc83dc4c245b064aef73a8710da  exports/S01E04-enhanced-picture-master.mp4

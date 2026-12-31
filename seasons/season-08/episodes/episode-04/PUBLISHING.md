@@ -1,23 +1,30 @@
-# S08E04 — Malayalam publishing and cover draft
+# S08E04 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 മാറിയ രൂപത്തിലും സുകന്യ തിരിച്ചറിഞ്ഞത്
 
-## Alternate title
+## Suggested multipart release titles
 
-സുകന്യയും ച്യവനനും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E04-A**: സുകന്യയും ച്യവനനും — ഭാഗം A: ചിതലുറുമ്പിൻപുറ്റും ശര്യാതിയുടെ സൈന്യവും
+- **S08E04-B**: സുകന്യയും ച്യവനനും — ഭാഗം B: സുകന്യയുടെ ഉത്തരവാദിത്തവും ആശ്രമജീവിതവും
+- **S08E04-C**: സുകന്യയും ച്യവനനും — ഭാഗം C: അശ്വിനികളുടെ പരീക്ഷയും തടാകത്തിലെ തിരിച്ചറിവും
+- **S08E04-D**: സുകന്യയും ച്യവനനും — ഭാഗം D: അശ്വിനികളുടെ സോമഭാഗവും ഇന്ദ്രന്റെ തടസ്സവും
 
 ## Copyable description
 
 ```text
-തടാകത്തിൽനിന്ന് പുറത്തുവന്നത് മൂന്നു യുവാക്കൾ. ഭർത്താവായ ച്യവനൻ ആരെന്ന് സുകന്യ തിരിച്ചറിയണം. രൂപം മാറിയാലും ബന്ധത്തിന്റെ ചോദ്യം ശേഷിച്ചു.
+മാറിയ രൂപത്തിലും സുകന്യ തിരിച്ചറിഞ്ഞത് — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ച്യവനൻ തിരിച്ചറിയപ്പെട്ടു. അശ്വിനികളുടെ സഹായവും അംഗീകരിക്കപ്പെട്ടു. യൗവനം തിരികെനൽകുന്ന ഈ സംഭവം പുരാണത്തിലെ അത്ഭുതമാണ്; യഥാർത്ഥ ചികിത്സയുടെ വാഗ്ദാനമല്ല.
+നിബിഡമായ പച്ചക്കാടിനുള്ളിൽ, കാറ്റിന്റെ ഇളക്കംപോലും നിശ്ചലമായ ഒരിടത്ത്, ഭൃഗുമഹർഷിയുടെ മകനായ ച്യവനൻ കൊടിയ തപസ്സിൽ മുഴുകിയിരിക്കുകയായിരുന്നു. വർഷങ്ങളും ഋതുക്കളും ആരും അറിയാതെ കടന്നുപോയി. അനങ്ങാതിരുന്ന ആ തപസ്വിയുടെ ശരീരത്തിനു ചുറ്റും മഴയിൽ ഒലിച്ചുവന്ന മണ്ണും ഉണങ്ങിയ ഇലകളും അടിഞ്ഞുകൂടി. കാലം ചെന്നപ്പോൾ പച്ചവള്ളികൾ പടർന്നുകയറിയ വലിയൊരു ചിതലുറുമ്പിൻപുറ്റുതന്നെ അദ്ദേഹത്തെ മുഴുവൻ മൂടിമറച്ചു! അങ്ങനെയൊരു തെളിഞ്ഞ പ്രഭാതത്തിലാണ്, മനുവിന്റെ മകനായ ശര്യാതിരാജാവ് തന്റെ വലിയ സൈന്യത്തോടും തമ്പുകളോടും കുതിരകളോടും, കണ്ണിനു കൃഷ്ണമണിയായ മകൾ സുകന്യയോടും കൂടി ആ വനപ്രദേശത്ത് വിശ്രമിക്കാനായി താവളമടിച്ചത്. പുല്ലാങ്കുഴലുകളും ചിരിയും മൃദുവായ കുതിരച്ചിലമ്പലും ആ വനത്തിന് പുതിയ ജീവൻ നൽകി.
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+രാജകീയമായ തിരക്കുകളിൽനിന്ന് മാറി, കാട്ടുപൂക്കളും ചിത്രശലഭങ്ങളും കണ്ടുകൊണ്ട് സുകന്യ വനപ്പാതകളിലൂടെ ഓടിനടന്നു. കളിക്കുന്നതിനിടെ, ഇലകൾക്കു പിന്നിലുള്ള ആ ഇരുണ്ട ചിതലുറുമ്പിൻപുറ്റ് അവളുടെ ശ്രദ്ധയിൽപ്പെട്ടു. അതിനുള്ളിലെ ചെറിയ വിടവിലൂടെ രണ്ട് തിളങ്ങുന്ന ബിന്ദുക്കൾ അവൾ കണ്ടു! കാട്ടിലെ മിന്നാമിനുങ്ങുകളാണെന്ന് ആ നിഷ്കളങ്കമനസ്സ് തെറ്റിദ്ധരിച്ചു; വെറുമൊരു കുട്ടിക്കളിപോലെ, കൈയിലുണ്ടായിരുന്ന ചെറിയൊരു ചുള്ളിക്കമ്പുകൊണ്ട് അവൾ അവിടെ മെല്ലെ കുത്തിനോക്കി.
+
+മുറിവിന്റെയോ വേദനയുടെയോ ഭീകരദൃശ്യങ്ങൾ നമുക്കിവിടെ ആവശ്യമില്ല. എന്നാൽ ആ അബദ്ധത്തിനു തൊട്ടുപിന്നാലെ, ശര്യാതിയുടെ താവളത്തെയാകെ വിചിത്രവും വേദനാജനകവുമായ ഒരു ശാരീരികക്ലേശം പിടികൂടി! ആനകളും കുതിരകളും മുതൽ സൈനികർ വരെയുള്ള എല്ലാവരും പെട്ടെന്ന് അവശരായി കുഴഞ്ഞുവീഴാൻ തുടങ്ങി; തമ്പുകൾക്കിടയിൽ ആശങ്കയും പരിഭ്രമവും പരന്നു. ആകെ തളർന്ന ശര്യാതിരാജാവ് മന്ത്രിമാരെയും പരിചാരകരെയും വിളിച്ചുകൂട്ടി കാരണം തിരക്കി; ആരെങ്കിലും കാട്ടിലെ ഏതെങ്കിലും മുനിയെ അപമാനിച്ചോ എന്ന് ചോദിച്ചു. എല്ലാവരും നിശ്ശബ്ദരായപ്പോൾ, ഭയന്നുവിറയ്ക്കുന്ന ശബ്ദത്തോടെ സുകന്യ മുന്നോട്ടുവന്ന് പുറ്റിൽ കണ്ട തിളങ്ങുന്ന കണ്ണുകളെക്കുറിച്ച് സത്യസന്ധമായി ഏറ്റുപറഞ്ഞു. അമ്പരന്ന രാജാവ് ഓടിയെത്തി, ചിതലുറുമ്പിൻപുറ്റിൽനിന്ന് ശാന്തമായ നിലാവുപോലെ പുറത്തുവരുന്ന ച്യവനന്റെ മുന്നിൽ മുട്ടുകുത്തി ക്ഷമയ്ക്കായി കേണപേക്ഷിച്ചു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-സുകന്യയും ച്യവനനും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+സുകന്യയും ച്യവനനും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **രൂപത്തിനപ്പുറം തിരിച്ചറിവ്**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Sukanya considers three figures near a forest pool, her confident gaze leads; no ageist horror contrast. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E04 (സുകന്യയും ച്യവനനും). Sukanya considers three figures near a forest pool, her confident gaze leads; no ageist horror contrast. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/PUBLISHING.md).

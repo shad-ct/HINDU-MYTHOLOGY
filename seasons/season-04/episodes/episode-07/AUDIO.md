@@ -1,60 +1,68 @@
-# S04E07 — AI Studio audio copy sheet
+# S04E07 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-രാമൻ ഹനുമാനെ ആദ്യം കണ്ടപ്പോൾ, മുന്നിൽ നിന്നത് സൈന്യവുമായി വന്ന യോദ്ധാവായിരുന്നില്ല. ശ്രദ്ധയോടെ സംസാരിക്കുന്ന ഒരു ദൂതനായിരുന്നു. ആ വാക്കുകളിൽ വിശ്വാസം തുടങ്ങി.
+### S04E07-A — ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഋഷ്യമൂകത്തിനരികിൽ രാമനും ലക്ഷ്മണനും എത്തിയപ്പോൾ സുഗ്രീവൻ ആശങ്കപ്പെട്ടു. വാലി അയച്ചവരാണോ അവർ? സത്യം അറിയാൻ ഹനുമാനെ അയച്ചു.
+<storytelling> ഋഷ്യമൂകപർവതത്തിന് ഒരു വലിയ രഹസ്യമുണ്ടായിരുന്നു. പണ്ട് ദുന്ദുഭിയെന്ന ഭീമൻ രാക്ഷസനെ വധിച്ചതിന്റെ അഹങ്കാരത്തിൽ വാലി എറിഞ്ഞ അവന്റെ വലിയ ശരീരം ഒരു യോജന അകലെ വീണു; അതിൽനിന്ന് തെറിച്ച ചോരത്തുള്ളികൾ ഈ മലമുകളിലെ മതംഗമുനിയുടെ ആശ്രമഭൂമിയെ അശുദ്ധമാക്കി. കോപിച്ച മുനി ശപിച്ചു: ഈ പർവതത്തിൽ കാലുകുത്തിയാൽ വാലിയുടെ തല പിളർന്നുപോകും. ആ ഒരൊറ്റ ശാപമാണ് പുറത്താക്കപ്പെട്ട സുഗ്രീവന് അവിടെ ഭയമില്ലാതൊരു അഭയം നൽകിയത്.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വേഷംമാറി സമീപിച്ച ഹനുമാൻ അവരുടെ യാത്രയെക്കുറിച്ച് ചോദിച്ചു. ഭാഷയിലെ വ്യക്തതയും വിനയവും രാമനെ ആകർഷിച്ചു. സംശയം സംഭാഷണത്തിലൂടെ മാറിത്തുടങ്ങി.
+<curious> പക്ഷേ വാലി മറ്റാരെയെങ്കിലും അയച്ചോ എന്ന ഭയത്തിലാണ് സുഗ്രീവൻ ഹനുമാനെ അയച്ചത്. സാധാരണ സന്യാസിയുടെ വേഷത്തിൽ, അല്പവും ധിക്കാരമില്ലാതെ സമീപിച്ച ഹനുമാൻ രാമന്റെ ശാന്തമായ ഭാവവും ലക്ഷ്മണന്റെ ജാഗ്രതയും ശ്രദ്ധിച്ചശേഷം കുശലമന്വേഷിച്ചു: മുനികളെപ്പോലെ മരവുരിയും, വീരന്മാരെപ്പോലെ ദിവ്യവില്ലുകളും; ആരാണ് നിങ്ങൾ? എന്തിനാണ് ഈ ദുർഘടകാട്ടിൽ അലയുന്നത്? <warm> ആ വാക്കുകൾ കേട്ടുനിന്ന രാമന്റെ മുഖത്ത് ആദ്യമായി ഒരൽപം പ്രകാശം പടർന്നു. രാമൻ ലക്ഷ്മണനോട് ശാന്തമായി പറഞ്ഞു: ഈ ദൂതന്റെ ഭാഷയിലെ ശുദ്ധിയും ശബ്ദത്തിന്റെ മധുരതയും തെളിഞ്ഞ യുക്തിയും നോക്കൂ; ഋഗ്-യജുർ-സാമവേദങ്ങളും വ്യാകരണവും ആഴത്തിൽ പഠിക്കാത്ത ആർക്കും ഒരു തെറ്റുമില്ലാതെ ഇത്ര ഭംഗിയായി സംസാരിക്കാൻ കഴിയില്ല!
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ലക്ഷ്മണൻ സീതയുടെ തിരച്ചിലും തങ്ങളുടെ അവസ്ഥയും വിശദീകരിച്ചു. ഹനുമാൻ സുഗ്രീവന്റെ ദുഃഖവും പറഞ്ഞു. സഹായം വേണ്ട രണ്ടു പക്ഷങ്ങൾക്ക് ഒരുമിക്കാനുള്ള വഴി തെളിഞ്ഞു.
+<storytelling> വിശ്വാസം മുളപൊട്ടിയപ്പോൾ ലക്ഷ്മണൻ തങ്ങളുടെ മുഴുവൻ കഥയും തുറന്നുപറഞ്ഞു — അയോധ്യയിലെ വനവാസവും, പഞ്ചവടിയിലെ ദുരന്തവും, സീതയുടെ അപഹരണവും, കബന്ധന്റെ വാക്കുകളും. തന്റെ രാജാവായ സുഗ്രീവനും ഇതേ ദുഃഖത്തിലാണെന്ന് അറിഞ്ഞ ഹനുമാൻ, സ്വന്തം വാനരരൂപം വെളിപ്പെടുത്തി ആദരത്തോടെ അവരെ സുഗ്രീവന്റെ സന്നിധിയിലേക്കു നയിച്ചു. <reflective> അത് ഒറ്റനോട്ടത്തിലുള്ള അന്ധവിശ്വാസമായിരുന്നില്ല — തികഞ്ഞ ബുദ്ധിശക്തിയും നയതന്ത്രവും പരസ്പരമുള്ള ആദരവും ചേർന്നൊരു അപൂർവസംഗമമായിരുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഹനുമാൻ അവരെ സുഗ്രീവനരികിലേക്ക് കൊണ്ടുപോയി. ആ കൂടിക്കാഴ്ച സഖ്യമായി വളർന്നു. പിന്നീട് ലങ്കയിലേക്കെത്തുന്ന ദൗത്യത്തിന്റെ ആദ്യ ബന്ധം അവിടെയായിരുന്നു.
+### S04E07-B — ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-വിശ്വാസം തുടങ്ങിയത് ഒരു നല്ല സംഭാഷണത്തിലൂടെയാണ്. പക്ഷേ ആ സഖ്യത്തിന്റെ അടുത്ത തീരുമാനം എളുപ്പമല്ല. അടുത്തത്, വാലിവധത്തിലെ കഠിനമായ ചോദ്യം.
+<warm> മലമുകളിലെ തെളിഞ്ഞ പാറപ്പുറത്ത് സുഗ്രീവനെ കണ്ടപ്പോൾ ഹനുമാൻ ഉണങ്ങിയ മരക്കഷണങ്ങൾ കടഞ്ഞ് അഗ്നികൂട്ടി. ആ ഹോമാഗ്നിയെ സാക്ഷിയാക്കി രാമനും സുഗ്രീവനും കൈകൾ കോർത്ത് ചുറ്റിനടന്നു — ഇനി നിന്റെ സന്തോഷം എന്റേതാണ്, നിന്റെ വേദനയും എന്റേതു തന്നെ! സീതയെ കണ്ടെത്താൻ സുഗ്രീവനും, നഷ്ടപ്പെട്ട രാജ്യവും അന്തസ്സും തിരിച്ചുപിടിക്കാൻ രാമനും പരസ്പരം വാക്കുനൽകി. മുറിവേറ്റ രണ്ടു ജീവിതങ്ങൾ ഒരൊറ്റ ലക്ഷ്യത്തിനായി ഒന്നിച്ച നിമിഷമായിരുന്നു അത്.
 
+<softly> വിശ്വാസത്തിന്റെ ആദ്യ അടയാളമെന്നോണം, സുഗ്രീവൻ ഗുഹയ്ക്കകത്തുനിന്ന് പട്ടുവസ്ത്രത്തിൽ പൊതിഞ്ഞൊരു കെട്ടെടുത്തു രാമനു നൽകി. പണ്ടൊരു ദിവസം ആകാശത്തിലൂടെ ഒരു രാക്ഷസൻ വലിച്ചുകൊണ്ടുപോയ സ്ത്രീ, ഞങ്ങൾ അഞ്ചുപേർ ഇവിടെ ഇരിക്കുന്നത് താഴെ കണ്ടപ്പോൾ കരഞ്ഞുകൊണ്ട് എറിഞ്ഞുതന്ന പൊതിയാണിതെന്നു സുഗ്രീവൻ പറഞ്ഞു. അതു തുറന്ന നിമിഷം രാമന്റെ ധൈര്യം മുഴുവൻ ഉടഞ്ഞുവീണു — പട്ടുവസ്ത്രം നെഞ്ചോടുചേർത്ത് അവൻ വിങ്ങിപ്പൊട്ടി, കണ്ണുനീർ മൂടിയ കണ്ണുകളോടെ കൈകൾ വിറച്ചു. അത് സീതയുടെ ആഭരണങ്ങളായിരുന്നു.
+
+<whispering> വിങ്ങുന്ന ശബ്ദത്തോടെ രാമൻ ചോദിച്ചു: ലക്ഷ്മണാ, ഇതവളുടെ ആഭരണങ്ങളല്ലേ? <reverent> ലക്ഷ്മണന്റെ മറുപടി രാമായണത്തിലെ ഏറ്റവും മനോഹരമായ നിമിഷങ്ങളിലൊന്നാണ് — ജ്യേഷ്ഠാ, എനിക്ക് അവളുടെ കൈവളകളോ കമ്മലുകളോ അറിയില്ല; പക്ഷേ ഈ കാൽച്ചിലമ്പുകൾ ഞാൻ വ്യക്തമായി തിരിച്ചറിയുന്നു. എന്നും രാവിലെ ഞാൻ അവളുടെ കാൽക്കൽ നമസ്കരിച്ചിരുന്നത് ഇവ കണ്ടാണല്ലോ! <softly> ആ വാക്കുകളിൽ തിളങ്ങിയത് അളവറ്റ ആദരവും സഹോദരസ്നേഹവുമായിരുന്നു. പാതാളത്തിൽ പോലും തിരഞ്ഞ് സീതയെ വീണ്ടെടുക്കുമെന്ന് സുഗ്രീവൻ വാക്കുനൽകി; തുടർന്നാണ് വാലിയുമായുള്ള തന്റെ പിളർന്ന സഹോദരബന്ധത്തിന്റെ കഥ അയാൾ തുറന്നുപറഞ്ഞത്.
+
+### S04E07-C — മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും
+
+<storytelling> കിഷ്കിന്ധയിൽ ഒരിക്കൽ അളവറ്റ സ്നേഹത്തോടെ കഴിഞ്ഞിരുന്ന രണ്ട് സഹോദരന്മാരായിരുന്നു വാലിയും സുഗ്രീവനും. ഒരു നിലാവുള്ള രാത്രിയിൽ പഴയ ശത്രുതയുടെ പകയുമായി മായാവി എന്ന അസുരൻ കിഷ്കിന്ധയുടെ കോട്ടവാതിൽക്കൽ വന്ന് വാലിയെ യുദ്ധത്തിനു വെല്ലുവിളിച്ചു. കോപത്തോടെ ചാടിവീണ വാലിയുടെ പിന്നാലെ വിശ്വസ്തനായ സുഗ്രീവനും ഓടി. പേടിച്ചോടിയ മായാവി പുല്ലുമൂടിയ വലിയൊരു ഗുഹയ്ക്കകത്തേക്കു പാഞ്ഞുകയറി. എന്നെ കാത്ത് ഇവിടെ പുറത്തുനിൽക്കൂ എന്ന് നിർദേശിച്ച് വാലി ആ ഇരുണ്ട ഗുഹയ്ക്കുള്ളിലേക്കിറങ്ങി.
+
+<tense> ഒരു വർഷം മുഴുവൻ കടന്നുപോയി — മഴയും വെയിലും മാറിമാറി വന്നു. ഗുഹയ്ക്കകത്തുനിന്ന് വാലിയുടെ ശബ്ദം കേട്ടില്ല; ഒടുവിൽ ഒരുനാൾ രാക്ഷസന്റെ ഉച്ചത്തിലുള്ള അലർച്ചയും നുരഞ്ഞൊഴുകുന്ന കടുത്ത ചോരയും ഗുഹാമുഖത്തുകൂടെ പുറത്തേക്കൊഴുകി. സഹോദരൻ കൊല്ലപ്പെട്ടെന്നു ഭയന്ന് സുഗ്രീവൻ നെഞ്ചത്തടിച്ചു കരഞ്ഞു. രക്തദാഹിയായ ആ അസുരൻ പുറത്തിറങ്ങി കിഷ്കിന്ധയെ നശിപ്പിക്കാതിരിക്കാൻ വലിയൊരു പാറകൊണ്ട് ഗുഹാമുഖം അടച്ചുകൊണ്ട് അയാൾ മടങ്ങി. നാടിനെ രക്ഷിക്കാൻ മന്ത്രിമാരുടെ നിർബന്ധത്താൽ ദുഃഖത്തോടെ രാജ്യഭാരവും ഏറ്റെടുത്തു.
+
+<solemn> എന്നാൽ മായാവിയെ വധിച്ച് ജീവനോടെ തിരിച്ചെത്തിയ വാലി കണ്ടത് അടച്ച ഗുഹയും സിംഹാസനത്തിലിരിക്കുന്ന സഹോദരനുമായിരുന്നു. കോപംകൊണ്ട് കത്തിജ്വലിച്ച വാലി, അതു മനഃപൂർവമായ വഞ്ചനയായി വായിച്ചു. സുഗ്രീവന്റെ കരച്ചിലും ക്ഷമാപണങ്ങളും കേട്ടില്ല; അവനെ രാജ്യത്തുനിന്ന് അടിച്ചോടിച്ചു, സുഗ്രീവന്റെ ഭാര്യ രുമയെയും സ്വന്തം അന്തഃപുരത്തിലേക്കു പിടിച്ചുവച്ചു. <thoughtful> ഗുഹയ്ക്കു പുറത്തുനിന്നവന്റെ സത്യമായ ഭയവും, അകത്തുനിന്ന് മടങ്ങിയവന്റെ കഠിനമായ തെറ്റിദ്ധാരണയും ചേർന്നാണ് ആ കുടുംബത്തെ പിളർത്തിയത്. എങ്കിലും സുഗ്രീവന്റെ ഭാര്യയെ അപഹരിച്ച് അയാളെ വേട്ടയാടിയ അനീതി, രാമന്റെ മനസ്സിൽ മാറ്റാനാവാത്ത തീരുമാനമായി ഉറച്ചു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഹനുമാൻ — Hanuman; test the name in the actual sentence, not in isolation.
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- ലക്ഷ്മണൻ — Lakshmana; test the name in the actual sentence, not in isolation.
-- സുഗ്രീവൻ — Sugriva; test the name in the actual sentence, not in isolation.
+- ഹനുമാൻ — Hanuman; audition inside the sentence.
+- രാമൻ — Rama; audition inside the sentence.
+- ലക്ഷ്മണൻ — Lakshmana; audition inside the sentence.
+- സുഗ്രീവൻ — Sugriva; audition inside the sentence.
+- Mayavi (മായാവി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Ruma (രുമ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E07-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E07-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E07-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E07-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E07-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E07-SH06 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E07-A | ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 66–89s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E07-B | ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 64–87s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E07-C | മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 65–88s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 90 (whitespace heuristic). Planning speech range: 39–52 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **451** (up from 90 in v0.1). Provisional speech range: **195–264s** (3.2–4.4 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

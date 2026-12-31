@@ -1,65 +1,25 @@
-# S08E03 — original episode image specifications
+# S08E03 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield.
 
-## S08E03-SH01 · proposed `S08E03-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/VISUALS.md).
 
-Narrative moment: Dadhichi in portrait, vajra suggested only as light, no bone imagery.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E03, shot S08E03-SH01. World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Exact moment: Dadhichi in portrait, vajra suggested only as light, no bone imagery. Identity/state anchors: Dadhichi: Elder sage, broad compassionate face, long silver-black beard, dark brown skin, rust cloth and simple prayer beads. Healthy living reference only; no exposed skeleton variant. Episode state: elder sage, composed, healthy body. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E03-SH02 · proposed `S08E03-SH02-v01.png`
-
-Narrative moment: Indra and distinct devas petition sage, no coercive encirclement.
+## S08E03-A — വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E03, shot S08E03-SH02. World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Exact moment: Indra and distinct devas petition sage, no coercive encirclement. Identity/state anchors: Indra: Mature celestial king; medium brown skin, rounded-square face, shaped dark beard, expressive proud eyes. Pale gold and storm-blue textiles, compact crown, separate vajra prop. Noble bearing can shift into anxiety and wounded pride. Brahmin-disguise design must keep the same underlying face and remove royal props. Episode state: deva king requesting help. Devas: Ensemble of celestial adults with varied brown complexions, individual faces, ivory, pale gold and storm-blue drapery. Roles and props assigned per scene. No cloned Indras and no automatic extra arms; named deities always use their own master records. Episode state: petitioners. Dadhichi: Elder sage, broad compassionate face, long silver-black beard, dark brown skin, rust cloth and simple prayer beads. Healthy living reference only; no exposed skeleton variant. Episode state: elder sage, composed, healthy body. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E03-A (ദധീചി — വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും). World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E03-SH03 · proposed `S08E03-SH03-v01.png`
-
-Narrative moment: Sage answers with open hands, petitioners listen, no death setup.
+## S08E03-B — കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E03, shot S08E03-SH03. World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Exact moment: Sage answers with open hands, petitioners listen, no death setup. Identity/state anchors: Dadhichi: Elder sage, broad compassionate face, long silver-black beard, dark brown skin, rust cloth and simple prayer beads. Healthy living reference only; no exposed skeleton variant. Episode state: elder sage, composed, healthy body. Indra: Mature celestial king; medium brown skin, rounded-square face, shaped dark beard, expressive proud eyes. Pale gold and storm-blue textiles, compact crown, separate vajra prop. Noble bearing can shift into anxiety and wounded pride. Brahmin-disguise design must keep the same underlying face and remove royal props. Episode state: deva king requesting help. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E03-B (ദധീചി — കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും). World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E03-SH04 · proposed `S08E03-SH04-v01.png`
-
-Narrative moment: Empty meditation mat, lamp dimming, separate symbolic vajra on cloth.
+## S08E03-C — വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S08E03, shot S08E03-SH04. World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Exact moment: Empty meditation mat, lamp dimming, separate symbolic vajra on cloth. Identity/state anchors: Dadhichi: Elder sage, broad compassionate face, long silver-black beard, dark brown skin, rust cloth and simple prayer beads. Healthy living reference only; no exposed skeleton variant. Episode state: elder sage, composed, healthy body. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S08E03-C (ദധീചി — വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും). World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E03-SH05 · proposed `S08E03-SH05-v01.png`
-
-Narrative moment: Indra holds vajra before distant Vritra silhouette, final impact omitted.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E03, shot S08E03-SH05. World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Exact moment: Indra holds vajra before distant Vritra silhouette, final impact omitted. Identity/state anchors: Indra: Mature celestial king; medium brown skin, rounded-square face, shaped dark beard, expressive proud eyes. Pale gold and storm-blue textiles, compact crown, separate vajra prop. Noble bearing can shift into anxiety and wounded pride. Brahmin-disguise design must keep the same underlying face and remove royal props. Episode state: deva king requesting help. Vritra: Vast mythic adversary with storm-associated silhouette; exact anthropomorphic/serpentine depiction must follow selected text. Not a duplicate of Vasuki, Shesha or Kaliya. Episode state: vast adversary silhouette; separate from all serpent deities. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S08E03-SH06 · proposed `S08E03-SH06-v01.png`
-
-Narrative moment: Vajra light softens into a forest pool reflection.
-
-```text
-Create one original portrait 9:16 cinematic still for S08E03, shot S08E03-SH06. World: Forest hermitage, petitioning devas and a symbolic workshop light, then a distant storm battlefield. Exact moment: Vajra light softens into a forest pool reflection. Identity/state anchors: Dadhichi: Elder sage, broad compassionate face, long silver-black beard, dark brown skin, rust cloth and simple prayer beads. Healthy living reference only; no exposed skeleton variant. Episode state: elder sage, composed, healthy body. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

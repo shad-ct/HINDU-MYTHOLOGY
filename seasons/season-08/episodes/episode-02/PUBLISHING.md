@@ -1,23 +1,29 @@
-# S08E02 — Malayalam publishing and cover draft
+# S08E02 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 അറിയില്ലെന്ന് സത്യമായി പറഞ്ഞ സത്യകാമൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-സത്യകാമ ജാബാലൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S08E02-A**: സത്യകാമ ജാബാലൻ — ഭാഗം A: ജാബാലയുടെ സത്യസന്ധമായ മറുപടി
+- **S08E02-B**: സത്യകാമ ജാബാലൻ — ഭാഗം B: നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും
+- **S08E02-C**: സത്യകാമ ജാബാലൻ — ഭാഗം C: ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക്
 
 ## Copyable description
 
 ```text
-നിന്റെ വംശം ഏതാണ് എന്ന ചോദ്യത്തിന്, അറിയില്ലെന്ന് സത്യകാമൻ പറഞ്ഞു. ആ സത്യസന്ധത തന്നെ അവന്റെ പഠനത്തിന് വാതിൽ തുറന്നു. ഛാന്ദോഗ്യോപനിഷത്തിലെ കഥയാണിത്.
+അറിയില്ലെന്ന് സത്യമായി പറഞ്ഞ സത്യകാമൻ — കഥാനേരം (ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-പിന്നീട് പ്രകൃതിയോടും ജീവിതത്തോടും ചേർന്ന ദീർഘപഠനത്തിലേക്ക് കഥ നീങ്ങുന്നു. ഇവിടെ പൂർത്തിയാകുന്നത് പഠിക്കാനുള്ള പ്രവേശനമാണ്: സ്വന്തം സത്യം മറയ്ക്കാതെ നേടിയ അവസരം.
+ഛാന്ദോഗ്യോപനിഷത്തിന്റെ നാലാം അധ്യായത്തിലാണ് ഹൃദയം തൊടുന്ന സത്യകാമ ജാബാലന്റെ കഥയുള്ളത്. ഇളംവെയിൽ പതിക്കുന്ന, ചെളിമണ്ണുകൊണ്ട് മെഴുകിയ ഒരു ലളിതമായ വീട്ടുമുറ്റം. അകലെ കാട്ടിനുള്ളിൽ വേദപഠനം നടക്കുന്ന ഗുരുകുലത്തിൽ ചേരണമെന്ന ആഗ്രഹം യുവനായ സത്യകാമന്റെ കണ്ണുകളിൽ തിളങ്ങുകയാണ്. യാത്ര തിരിക്കാൻ നേരം, അവൻ തന്റെ പ്രിയപ്പെട്ട അമ്മയായ ജാബാലയുടെ അടുത്തെത്തി വിനയപൂർവ്വം ചോദിച്ചു: അമ്മേ, ഞാൻ വേദം പഠിക്കാനായി ഗുരുവിന്റെ അടുത്തേക്കു പോവുകയാണ്; അദ്ദേഹം എന്റെ ഗോത്രം ഏതാണെന്ന് ചോദിച്ചാൽ ഞാൻ എന്താണ് മറുപടി പറയേണ്ടത്?
 
-കഥാനേരം — ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആ ചോദ്യം കേട്ട് ജാബാല തലകുനിച്ചില്ല; അവളുടെ മുഖത്ത് നാണക്കേടോ ഭയമോ കള്ളത്തരമോ ഒന്നും ഉണ്ടായിരുന്നില്ല. സ്വന്തം ജീവിതത്തെ യാതൊരു മറയുമില്ലാതെ ഉൾക്കൊണ്ട ഒരമ്മയുടെ ശാന്തമായ ആത്മവിശ്വാസത്തോടെ അവൾ മകന്റെ കണ്ണിലേക്കു നോക്കി പറഞ്ഞു: മകനേ, നിന്റെ അച്ഛന്റെ ഗോത്രം ഏതാണെന്ന് എനിക്കു കൃത്യമായി അറിയില്ല. യൗവനത്തിൽ പല വീടുകളിലും ജോലിയും സേവനവും ചെയ്തുകൊണ്ട് ജീവിച്ചകാലത്താണ് നീ പിറന്നത്. ആ തിരക്കുകൾക്കിടയിൽ വംശപ്പേര് ചോദിച്ചറിയാൻ എനിക്കായില്ല. എന്റെ പേര് ജാബാല എന്നാണ്; നിന്റെ പേര് സത്യകാമൻ. അതിനാൽ ഗുരു ചോദിക്കുമ്പോൾ നീ സത്യകാമ ജാബാലൻ എന്നുതന്നെ നേരേ പറയുക!
+
+അറിയാത്തതിനെ അറിയാമെന്ന് അഭിനയിക്കാനോ, ഭാവി സുരക്ഷിതമാക്കാൻ ഒരു വ്യാജവംശകഥ കെട്ടിച്ചമയ്ക്കാനോ ആ അമ്മ മകനോട് പറഞ്ഞില്ല. സ്വന്തം പേരും സത്യവും മാത്രമാണ് അവൾ മകനു നൽകിയ അമൂല്യമായ കൈമുതൽ. ആ വാക്കുകളും ഹൃദയത്തിൽ സൂക്ഷിച്ച്, സത്യകാമൻ പച്ചപിടിച്ച കാട്ടിനുള്ളിലെ ഹാരിദ്രുമത ഗൗതമന്റെ ആശ്രമത്തിലേക്കു നടന്നു. ഇവിടെയുള്ള ഈ ഗുരുവായ ഗൗതമൻ, രാമായണത്തിലെ അഹല്യയുടെ ഭർത്താവായ ഗൗതമമുനിയല്ല എന്ന കാര്യം നാം പ്രത്യേകം ഓർക്കണം. ആശ്രമമുറ്റത്തെ തണലിലിരുന്ന ആ ആചാര്യന്റെ മുന്നിൽ ചെന്നുനിന്ന്, തനിക്ക് പഠിക്കാൻ ആഗ്രഹമുണ്ടെന്ന് സത്യകാമൻ അറിയിച്ചു. ഗുരു പതിവുപോലെ ഗോത്രം ഏതാണെന്ന് ചോദിച്ചപ്പോൾ, മാറ്റിനിർത്തപ്പെടുമോ എന്ന ഭയത്തിനുമുന്നിലും പതറാതെ, അമ്മ തന്ന അതേ വാക്കുകൾ ഒരു അക്ഷരംപോലും കുറയ്ക്കാതെ സത്യകാമൻ നേരായി ഉച്ചരിച്ചു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-സത്യകാമ ജാബാലൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+സത്യകാമ ജാബാലൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **സത്യത്തിന്റെ പേരിൽ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Satyakama speaks plainly before his teacher while Jabala’s home is softly remembered behind, no shame pose. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S08E02 (സത്യകാമ ജാബാലൻ). Satyakama speaks plainly before his teacher while Jabala’s home is softly remembered behind, no shame pose. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-02/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-02/PUBLISHING.md).

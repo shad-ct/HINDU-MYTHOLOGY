@@ -1,60 +1,64 @@
-# S06E03 — AI Studio audio copy sheet
+# S06E03 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-കുബേരന്റെ വലിയ വിരുന്ന് ഗണേശന് മതിയായില്ലെന്നാണ് ഒരു ജനപ്രിയ കഥ. സമ്പത്ത് കാണിക്കാനൊരുക്കിയ മേശ, വിനയം പഠിപ്പിച്ച ഇടമായി മാറി.
+### S06E03-A — അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന്
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-തന്റെ സമൃദ്ധി കാണിക്കാൻ കുബേരൻ ശിവകുടുംബത്തെ ക്ഷണിച്ചു. അതിഥിയെ സന്തോഷിപ്പിക്കുന്നതിനെക്കാൾ, സ്വന്തം ആഡംബരം തെളിയിക്കുന്നതായിരുന്നു കഥയിലെ അവന്റെ മോഹം.
+<storytelling> മേഘപാളികൾക്കിടയിൽ പകൽവെളിച്ചത്തെ വെല്ലുവിളിക്കുംവിധം മിന്നിത്തിളങ്ങുന്ന സ്വർണ്ണനഗരമായിരുന്നു അളകാപുരി. രത്നങ്ങൾ പതിച്ച ഉയർന്ന തൂണുകളും സുഗന്ധപ്പുക ഉയരുന്ന മണിമണ്ഡപങ്ങളും നീണ്ടുകിടക്കുന്ന പട്ടുമേലാപ്പുകളും നിറഞ്ഞ ആ കൊട്ടാരത്തിൽ, സമ്പത്തിന്റെ അധിപനും ശിവന്റെ പഴയ സുഹൃത്തുമായ കുബേരൻ നിറഞ്ഞ അഭിമാനത്തോടെ ഉലാത്തി. തൂണുകളിൽ തട്ടിപ്രതിഫലിക്കുന്ന സ്വർണ്ണപ്രഭ കണ്ടപ്പോൾ അയാൾക്ക് തന്റെ ഐശ്വര്യം ലോകത്തെ മുഴുവൻ അറിയിക്കണമെന്ന് തോന്നി. <curious> തലമുറകളായി കൈമാറുന്ന ജനപ്രിയഭക്തിപാരമ്പര്യത്തിൽ, കുബേരന്റെ ഹൃദയത്തിൽ ഒരിക്കലൊരു മോഹമുദിച്ചു: മൂന്നു ലോകങ്ങളും കണ്ട് അമ്പരക്കുന്നത്ര വലിയൊരു വിരുന്ന് ഒരുക്കി തന്റെ അളവറ്റ സമ്പത്തും പ്രൗഢിയും കൈലാസവാസികൾക്കു മുന്നിൽ പ്രദർശിപ്പിക്കണം!
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഗണേശൻ വിരുന്നിനെത്തി. തയ്യാറാക്കിയ ഭക്ഷണം തീർന്നിട്ടും വിശപ്പ് മാറിയില്ല. കുബേരന്റെ ഉറപ്പ് ആശങ്കയായി. ധനം മാത്രം എല്ലാറ്റിനും പരിഹാരമല്ലെന്ന് അവൻ തിരിച്ചറിഞ്ഞു.
+<warm> മിന്നുന്ന പട്ടാടകളും രത്നകിരീടവും വിലയേറിയ ആഭരണങ്ങളും അണിഞ്ഞ് കുബേരൻ വലിയ ആഹ്ലാദത്തോടെ കൈലാസത്തിലേക്ക് ചെന്നു; ആദരപൂർവ്വം ശിവനെയും പാർവതിയെയും തന്റെ കൊട്ടാരത്തിലേക്ക് വിരുന്നിനു ക്ഷണിച്ചു. സുഹൃത്തിന്റെ സ്നേഹനിറഞ്ഞ വാക്കുകൾക്കിടയിൽ ഒളിഞ്ഞിരുന്ന നേരിയ അഹങ്കാരം ശിവന്റെ കരുണാർദ്രമായ കണ്ണുകൾ ഉടനെ തിരിച്ചറിഞ്ഞു. മൃദുവായ പുഞ്ചിരിയോടെ ശിവൻ മറുപടി പറഞ്ഞു: ഞങ്ങൾക്ക് ഇപ്പോൾ വരാൻ സാധിക്കില്ല പ്രിയസുഹൃത്തേ, പക്ഷേ ഞങ്ങളുടെ മകൻ ഗണപതിയെ അയയ്ക്കാം; അവനെ നന്നായി ഊട്ടി തൃപ്തിപ്പെടുത്തിയാൽ ഞങ്ങളും പൂർണമായി തൃപ്തരായി! <pause> പാർവതിയും ശാന്തമായ പുഞ്ചിരിയോടെ ആ നിർദേശത്തെ പിന്താങ്ങി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സഹായം തേടിയപ്പോൾ ആഡംബരത്തിന് പകരം വിനയമുള്ള സമർപ്പണത്തിലേക്ക് കഥ തിരിയുന്നു. അവസാനമായി നൽകിയ ലളിതമായ ആഹാരം ഭക്തിപൂർവമാണെന്നതാണ് ഈ പാരമ്പര്യത്തിന്റെ ഊന്നൽ.
+<storytelling> കുബേരൻ മനസ്സിൽ സന്തോഷത്തോടെ പൊട്ടിച്ചിരിച്ചു — അനന്തമായ സ്വർണ്ണക്കലവറകളും മികച്ച പാചകക്കാരുമുള്ള ഈ കൊട്ടാരത്തിന് ഒരു ചെറിയ ബാലന്റെ വിശപ്പു മാറ്റാൻ എത്ര നേരം വേണ്ടിവരും! <reverent> നിറഞ്ഞ ആത്മവിശ്വാസത്തോടും വാദ്യഘോഷങ്ങളുടെയും പൊൻവിളക്കുകളുടെയും സുഗന്ധദ്രവ്യങ്ങളുടെയും അകമ്പടിയോടും കൂടി കുബേരൻ ഗണപതിയെ അളകാപുരിയിലെ വിരുന്നുശാലയിലേക്ക് ആനയിച്ചിരുത്തി; അവിടെ കാത്തിരിക്കുന്നത് തന്റെ ജീവിതത്തിലെ ഏറ്റവും വലിയ പാഠമാണെന്ന് അന്നേരം ആ ധനാധിപൻ അറിഞ്ഞിരുന്നില്ല. <thoughtful>
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ഗണേശൻ തൃപ്തനായി എന്നാണ് കഥയുടെ അവസാനം. വിരുന്ന് രക്ഷപ്പെട്ടതിനെക്കാൾ, അതിഥിയെ ആദരിക്കുന്നതിന്റെ അർത്ഥം കുബേരന് മാറിയതാണ് പ്രധാനം.
+### S06E03-B — തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഇത് ജനപ്രിയ ഭക്തികഥയായി തന്നെയാണ് ഇവിടെ പറയുന്നത്. അടുത്തത്, ചന്ദ്രന്റെ പരിഹാസം എങ്ങനെ കഠിനമായൊരു ശാപത്തിലേക്കെത്തി എന്ന കഥ.
+<storytelling> സ്വർണ്ണത്തളികകൾ തിളങ്ങുന്ന വിശാലമായ വിരുന്നുമണ്ഡപത്തിൽ രാജകീയമായ പാചകക്കാർ വിഭവങ്ങളുടെ പെരുമഴതന്നെ പെയ്യിച്ചു. ആവിപറക്കുന്ന നെയ്ച്ചോറും സുഗന്ധമുള്ള കറികളും മധുരമുള്ള പായസങ്ങളും തേനിൽ കുഴച്ച പലഹാരങ്ങളും പഴുത്ത മാമ്പഴങ്ങളും കുലകുലയായി മേശകളിൽ നിരന്നുനിന്നു. ഗണപതി തെല്ലും തിരക്കില്ലാതെ, ശാന്തമായും ആനന്ദത്തോടെയും ഓരോ വിഭവവും ആസ്വദിച്ച് കഴിക്കാൻ തുടങ്ങി. <pause> ഒരു തളിക തീർന്നപ്പോൾ പത്ത് വന്നു; പത്ത് തീർന്നപ്പോൾ നൂറായി; ഉച്ചകഴിഞ്ഞ് സന്ധ്യയായിട്ടും അളകാപുരിയിലെ വലിയ അടുക്കളകളിൽ അഗ്നി അണഞ്ഞില്ല. പാചകക്കാർ വിയർത്തൊലിച്ച് അമ്പരപ്പോടെ വീണ്ടും വീണ്ടും ഭീമൻ ചെമ്പുകൾ തുറന്നു കൊണ്ടുവന്നുകൊണ്ടിരുന്നു.
 
+<tense> വൈകാതെ അളകാപുരി മുമ്പൊരിക്കലും കണ്ടിട്ടില്ലാത്ത ആ ദൃശ്യത്തിന് കുബേരൻ സാക്ഷിയായി: കൊട്ടാരത്തിലെ എല്ലാ കലവറകളും ധാന്യപ്പുരകളും ഫലത്തോട്ടങ്ങളും കലങ്കപ്പെട്ട നിലവറകളും പൂർണമായി കാലിയായി! തിളങ്ങിനിന്ന സ്വർണ്ണപ്പാത്രങ്ങൾ ഒഴിഞ്ഞുകിടന്നു, വിളമ്പുകാർ വിറയ്ക്കുന്ന കൈകളോടെ തളർന്നുനിന്നു. എന്നിട്ടും ഗണപതി തെല്ലും ക്ഷീണമില്ലാതെ ശാന്തമായ പുഞ്ചിരിയോടെ കുബേരനെ നോക്കി, ഇനിയും എന്തെങ്കിലും ഭക്ഷണം ബാക്കിയുണ്ടോ എന്ന് സൗമ്യമായി ചോദിച്ചു. <curious> കൺമുന്നിലെ സ്വർണ്ണപ്പാത്രങ്ങളും പീഠങ്ങളും കൊട്ടാരത്തിലെ അലങ്കാരങ്ങളും വരെ ആ അപാരമായ വിശപ്പിനുമുന്നിൽ അപ്രത്യക്ഷമാകുമോ എന്ന് ഭയന്ന് കുബേരൻ നടുങ്ങിവിറച്ചു!
+
+<solemn> നിമിഷങ്ങൾക്കുള്ളിൽ അയാളുടെ സകല അഹങ്കാരവും മഞ്ഞുരുകുന്നതുപോലെ അലിഞ്ഞില്ലാതായി. തന്റെ സ്വർണ്ണം കുറഞ്ഞുപോയതിന്റെ സങ്കടമായിരുന്നില്ല അയാളെ തകർത്തത്; മറിച്ച് വിശ്വസിച്ചു ക്ഷണിച്ചൊരു അതിഥിക്ക് നൽകിയ വാക്കുപാലിക്കാനാവാത്തതിന്റെ ആഴമേറിയ ഭയവും ലജ്ജയുമായിരുന്നു. ഒരൊറ്റ നിമിഷം പോലും അവിടെ നിൽക്കാനാവാതെ, ശ്വാസംമുട്ടി ഓടിക്കൊണ്ട് കുബേരൻ ഒഴിഞ്ഞ സ്വർണ്ണശാല വിട്ടു; ഇരുളുന്ന മലമ്പാതയിലൂടെ അയാൾ നേരെ കൈലാസത്തിലേക്ക് പാഞ്ഞു. <pause>
+
+### S06E03-C — ഒരു പിടി അവില് പകർന്ന തൃപ്തി
+
+<softly> കിതച്ചുകൊണ്ടും തലകുനിച്ചുകൊണ്ടും കൈലാസത്തിലെത്തിയ കുബേരൻ, വിലയേറിയ ആഭരണങ്ങളുടെ മിന്നൽ മുഴുവൻ മറന്ന് ശിവന്റെയും പാർവതിയുടെയും പാദങ്ങളിൽ വീണു. തന്റെ തോൽവിയും, സ്നേഹത്തേക്കാൾ വലുതായി സമ്പത്തിനെ കാണിച്ച അഹങ്കാരവും അയാൾ നിറഞ്ഞ കണ്ണുകളോടെ തുറന്നുസമ്മതിച്ചു. എന്നാൽ കോപമോ ശിക്ഷയോ പരിഹാസമോ അല്ല അയാളെ അവിടെ കാത്തുനിന്നത് — ശാന്തമായ വാത്സല്യവും കരുണയും നിറഞ്ഞ സാന്ത്വനമായിരുന്നു. <warm> സ്നേഹവും എളിമയും മാത്രം നിറഞ്ഞ ഒരു പിടി ലളിതമായ അവില് ചെറിയൊരു ഇലയിലാക്കി അവർ കുബേരന്റെ കൈകളിൽ വെച്ചുകൊണ്ട് മൃദുവായി മന്ത്രിച്ചു: പ്രദർശനത്തിനായി നിരത്തുന്ന സ്വർണ്ണവിരുന്നിനേക്കാൾ, അഹങ്കാരമില്ലാതെ നിറഞ്ഞ സ്നേഹത്തോടെ നൽകുന്നൊരു ചെറിയ അർപ്പണത്തിനാണ് അനന്തമായ പൂർണ്ണതയുള്ളത്; പോയി ഇത് അവന് വിനയത്തോടെ സമർപ്പിക്കൂ.
+
+<reverent> വിറയ്ക്കുന്ന കൈകളോടും പൂർണമായി അലിഞ്ഞ ഹൃദയത്തോടും കൂടി കുബേരൻ അളകാപുരിയിലേക്ക് മടങ്ങി. ആഡംബരത്തിന്റെ പൊയ്മുഖം അഴിഞ്ഞുപോയ ആ നിശ്ശബ്ദമായ ശാലയിൽ, അവൻ ഗണപതിയുടെ മുന്നിൽ തലകുനിച്ച് ആ ഒരൊറ്റ പിടി അവില് രണ്ടു കൈകളിലും താങ്ങി സമർപ്പിച്ചു. ഗണപതി സ്നേഹത്തോടെ അത് സ്വീകരിച്ചു കഴിച്ച ആ നിമിഷം — അവിശ്വസനീയമായ ശാന്തി ആ മണ്ഡപമാകെ പരന്നു! താൻ പൂർണമായി തൃപ്തനായെന്നും വിശപ്പു മുഴുവൻ തീർന്നുവെന്നും അവൻ നിറഞ്ഞ പുഞ്ചിരിയോടെ അറിയിച്ചു. <reflective> അന്ന് രാത്രി അളകാപുരിയിലെ സ്വർണ്ണവിളക്കുകൾക്ക് മുമ്പത്തേക്കാൾ മൃദുവും ശാന്തവുമായ പ്രകാശമായിരുന്നു. ജനപ്രിയഭക്തിപാരമ്പര്യത്തിലെ ഈ മനോഹരമായ കഥ ഓർമ്മിപ്പിക്കുന്നത് ഒന്നാണ്: യഥാർത്ഥ അതിഥിസേവനം ഭക്ഷണത്തിന്റെ അളവിലല്ല, കൊടുക്കുന്ന ഹൃദയത്തിന്റെ എളിമയിലും സ്നേഹത്തിലുമാണ് കുടികൊള്ളുന്നത്. ആ സ്നേഹവിരുന്നിനുശേഷം, നിലാവൊഴുകുന്ന കാട്ടുവഴിയിലൂടെയാണ് നമ്മുടെ അടുത്ത കഥ ഉണരുന്നത്. <pause>
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഗണേശൻ — Ganesha; test the name in the actual sentence, not in isolation.
-- കുബേരൻ — Kubera; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- പാർവതി — Parvati; test the name in the actual sentence, not in isolation.
+- ഗണേശൻ — Ganesha; audition inside the sentence.
+- കുബേരൻ — Kubera; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- പാർവതി — Parvati; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S06E03-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S06E03-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E03-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E03-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S06E03-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S06E03-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S06E03-A | അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന് | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 69–93s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E03-B | തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 65–89s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E03-C | ഒരു പിടി അവില് പകർന്ന തൃപ്തി | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 66–89s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **457** (up from 88 in v0.1). Provisional speech range: **200–271s** (3.3–4.5 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

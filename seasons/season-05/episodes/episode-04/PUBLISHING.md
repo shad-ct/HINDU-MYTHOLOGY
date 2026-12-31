@@ -1,23 +1,32 @@
-# S05E04 — Malayalam publishing and cover draft
+# S05E04 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ദേവി ആരുടെയും സ്വന്തമല്ല
 
-## Alternate title
+## Suggested multipart release titles
 
-ശുംഭനും നിശുംഭനും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E04-A**: ശുംഭനും നിശുംഭനും — ഭാഗം A: വിവാഹനിർദേശവും ദേവിയുടെ ഉറച്ച പ്രതിജ്ഞയും
+- **S05E04-B**: ശുംഭനും നിശുംഭനും — ഭാഗം B: നിശുംഭന്റെ അന്ത്യവും ഹൃദയത്തിൽനിന്നുയർന്ന യോദ്ധാവും
+- **S05E04-C**: ശുംഭനും നിശുംഭനും — ഭാഗം C: ഇവയെല്ലാം എന്റെ രൂപങ്ങൾ തന്നെ
+- **S05E04-D**: ശുംഭനും നിശുംഭനും — ഭാഗം D: നാരായണീസ്തുതിയും രണ്ടു വ്യത്യസ്ത വരങ്ങളും
 
 ## Copyable description
 
 ```text
-ദേവിയെ സ്വന്തം അധികാരത്തിനുള്ളിൽ കൊണ്ടുവരാമെന്ന് ശുംഭനും നിശുംഭനും കരുതി. പക്ഷേ അവളുടെ മറുപടി വ്യക്തമായിരുന്നു: അവളുടെ തീരുമാനം അവൾക്കുതന്നെ.
+ദേവി ആരുടെയും സ്വന്തമല്ല — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവസാന പോരാട്ടത്തിൽ ശുംഭനും വധിക്കപ്പെട്ടു. ദേവന്മാർക്ക് ആശ്വാസമായി. ആരുടെയും അധീനതയിലേക്ക് ചുരുക്കാനാവാത്ത ദേവിയുടെ സ്വാതന്ത്ര്യമാണ് ഈ കഥയുടെ കേന്ദ്രം.
+സ്വർഗ്ഗത്തിന്റെ മുഴുവൻ സമ്പത്തും രത്നങ്ങളും ദേവന്മാരുടെ സ്ഥാനങ്ങളും കൈയടക്കിയപ്പോൾ, ശുംഭനും നിശുംഭനും മറ്റൊരു അഹങ്കാരം കൂടി തോന്നി: ഭൂമിയിലും ആകാശത്തിലുമുള്ള എല്ലാ വിലയേറിയ വസ്തുക്കളും ഇനി തങ്ങൾക്കുള്ളതാണ്. ഹിമാലയത്തിൽ അപാരതേജസ്സോടെ വിളങ്ങുന്ന ഒരു സ്ത്രീയെക്കുറിച്ച് ചാരന്മാരായ ചണ്ഡമുണ്ഡന്മാർ അറിയിച്ചപ്പോൾ, ഒരു വിലപിടിപ്പുള്ള വസ്തുവിനെപ്പോലെ അവളെയും സ്വന്തമാക്കണമെന്ന് അവർ കരുതി. ദൂതനായ സുഗ്രീവൻ സ്വർഗ്ഗം വിട്ട് മലഞ്ചരിവിലെത്തി ശുംഭന്റെ ധിക്കാരം നിറഞ്ഞ വിവാഹനിർദേശം അറിയിച്ചു — മൂന്ന് ലോകങ്ങളുടെയും സമ്പത്ത് ഞങ്ങളുടെ കൈകളിലാണ്; നീ ഞങ്ങളിലൊരാളെ ഭർത്താവായി സ്വീകരിക്കുക!
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആ വാക്കുകൾ കേട്ടിട്ടും ദേവി തെല്ലും കോപിച്ചില്ല. മന്ദഹാസത്തോടെ, ഒരു പർവതംപോലെ ഉറച്ച്, ശാന്തമായ സ്വരത്തിൽ അവൾ മറുപടി നൽകി: നീ പറഞ്ഞതെല്ലാം ശരിയാണ്, ശുംഭൻ വലിയ രാജാവായിരിക്കാം. പക്ഷേ അറിവില്ലായ്മകൊണ്ട് ഞാൻ പണ്ടൊരു പ്രതിജ്ഞ ചെയ്തുപോയി — യുദ്ധത്തിൽ എന്നെ ജയിക്കുന്നവൻ, എന്റെ അഹങ്കാരം തകർക്കുന്നവൻ, എന്റെ കരുത്തിന് തുല്യനാകുന്നവൻ; അവനെ മാത്രമേ ഞാൻ വിവാഹം കഴിക്കൂ! സ്വന്തം ഭയംമൂലമോ ആരുടെയെങ്കിലും കല്പനമൂലമോ ഞാനാരെയും വരിക്കില്ല.
+
+ഈ സ്വതന്ത്രമായ മറുപടി ശുംഭന്റെ അഹങ്കാരത്തെ ആളിക്കത്തിച്ചു. ആദ്യം അയാൾ അയച്ച ധൂമ്രലോചനൻ ദേവിയെ മുടിയിൽപ്പിടിച്ച് കൊണ്ടുവരാൻ പാഞ്ഞടുത്തു; പക്ഷേ ദേവിയുടെ ഒരൊറ്റ ഹൂംകാരശബ്ദത്തിൽത്തന്നെ അവൻ ഒരുപിടി ചാമ്പലായി മാറി. പിന്നാലെ വലിയ പടയുമായി വന്ന ചണ്ഡമുണ്ഡന്മാർ വീണു; അതിനുശേഷം രക്തബീജനും നിലംപതിച്ചു. ഓരോ സേനാനായകന്റെയും പതനം തങ്ങളുടെ സിംഹാസനം ഇളക്കുന്നത് കണ്ടപ്പോൾ, ഒടുവിൽ ഒഴിഞ്ഞുമാറാൻ വഴിയില്ലാതെ സഹോദരന്മാർ രണ്ടുപേരും സ്വന്തം രഥങ്ങളിൽ പടയ്ക്കിറങ്ങി.
+
+ദേവിയെ ഒരാളുടെ സ്വന്തമാക്കി മാറ്റാൻ വന്ന ദൂതവാക്കുകൾ അപ്പോഴേക്കും വലിയൊരു ആത്മീയയുദ്ധത്തിന്റെ കവാടമായി മാറിക്കഴിഞ്ഞിരുന്നു — സ്വയംനിലനിൽക്കുന്ന സ്വാതന്ത്ര്യവും അധികാരത്തിന്റെ അഹങ്കാരവും തമ്മിലുള്ള അനിവാര്യമായ ഏറ്റുമുട്ടൽ. സ്ത്രീയെ തന്റെ കിരീടത്തിലെ വെറുമൊരു ആഭരണമായി കാണാൻ ശുംഭൻ ശ്രമിച്ചപ്പോൾ, താൻ ആരുടെയും ഉടമസ്ഥതയിലല്ലെന്ന് ദേവി ലോകം മുഴുവൻ കേൾക്കെ വ്യക്തമാക്കി. അസുരഭടന്മാരുടെ കലപിലയും കൊടിമരങ്ങളുടെ ചലനവും കണ്ട് മലമുകളിലെ ദേവന്മാർ ആകാംക്ഷയോടെ ആ യുദ്ധരംഗത്തേക്ക് കണ്ണുകൾ നട്ടുനിന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-ശുംഭനും നിശുംഭനും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ശുംഭനും നിശുംഭനും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **കീഴടങ്ങാത്ത ദേവി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Durga stands unbowed as two asura kings’ banners loom on opposite sides; space around her signifies autonomy. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E04 (ശുംഭനും നിശുംഭനും). Durga stands unbowed as two asura kings’ banners loom on opposite sides; space around her signifies autonomy. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-04/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-04/PUBLISHING.md).

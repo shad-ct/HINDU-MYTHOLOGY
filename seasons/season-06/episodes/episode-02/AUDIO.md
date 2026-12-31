@@ -1,62 +1,66 @@
-# S06E02 — AI Studio audio copy sheet
+# S06E02 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ലോകം ചുറ്റാൻ പറഞ്ഞപ്പോൾ ഗണേശൻ ദൂരയാത്രയ്ക്ക് പോയില്ല. മാതാപിതാക്കളെ ചുറ്റിവണങ്ങി. അവന്റെ മറുപടിയിൽ ലോകത്തിന് മറ്റൊരു അർത്ഥമുണ്ടായിരുന്നു.
+### S06E02-A — സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഗണേശനും കാർത്തികേയനും തമ്മിലുള്ള ലോകപ്രദക്ഷിണത്തിന്റെ കഥ പലവിധത്തിൽ പറയപ്പെടുന്നു. ഈ പതിപ്പിൽ ആദ്യം മടങ്ങിയെത്താനുള്ള മത്സരമാണ് മുന്നിലുള്ളത്.
+<storytelling> ഗണപതിയുടെയും കാർത്തികേയന്റെയും ബാല്യകാലസ്മരണകൾ നിറഞ്ഞ കൈലാസത്തിന്റെ വിശാലമായ തിരുമുറ്റത്ത് അന്ന് കുളിർക്കാറ്റ് വീശുകയായിരുന്നു. രണ്ടു സഹോദരന്മാരും ഒരുപോലെ ബുദ്ധിശാലികളും ധർമ്മനിഷ്ഠരും മാതാപിതാക്കളെ ഹൃദയം നിറയെ സ്നേഹിക്കുന്നവരുമായിരുന്നു; ഇവരിൽ ഒരാൾ പോലും മറ്റൊരാളെക്കാൾ കുറഞ്ഞവനായിരുന്നില്ല. ചെറിയ കൂട്ടുകാരനായ മൂഷികനെ അരികിൽ നിർത്തി ശാന്തമായ നിരീക്ഷണത്തോടെ ഇരിക്കുന്ന ഗണപതിയും, പച്ചയും നീലയും പൊന്നിനും തിളങ്ങുന്ന മയിലിന്റെ തൂവലുകൾ സ്നേഹത്തോടെ തലോടുന്ന ഊർജ്ജസ്വലനായ കാർത്തികേയനും ആ ദിവ്യഗൃഹത്തിന്റെ രണ്ടു കണ്ണുകളെപ്പോലെയായിരുന്നു. അന്യോന്യം ബഹുമാനത്തോടെയും സ്നേഹത്തോടെയും ചിരിച്ചുനിന്ന ആ സഹോദരന്മാരെ നോക്കുമ്പോൾ ശിവപാർവതിമാരുടെ മനസ്സ് എന്നും നിറഞ്ഞിരുന്നു. <warm>
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-കാർത്തികേയൻ മയിലിൽ കയറി യാത്ര തിരിച്ചു. പർവതങ്ങളും ദേശങ്ങളും പിന്നിട്ടു. ഗണേശൻ ചോദ്യത്തെ മറ്റൊരു കോണിൽനിന്ന് ആലോചിച്ചു.
+<curious> ഒരു പ്രസന്നമായ പ്രഭാതത്തിൽ ശിവപാർവതിമാർ മക്കൾക്കു മുന്നിൽ സ്നേഹപൂർവ്വമായൊരു വെല്ലുവിളി ഉയർത്തി: ഈ വിശാലമായ ലോകം മുഴുവൻ ചുറ്റിവന്ന് ആരാണോ ആദ്യം കൈലാസത്തിൽ മടങ്ങിയെത്തുന്നത്, അവർക്കായിരിക്കും ശ്രേഷ്ഠമായ അനുഗ്രഹവും സമ്മാനവും ലഭിക്കുക. കാർത്തികേയൻ ആ നിർദേശത്തെ തികഞ്ഞ ആത്മാർത്ഥതയോടും കർത്തവ്യബോധത്തോടും കൂടിയാണ് സ്വീകരിച്ചത്; ഒരു നിമിഷം പോലും പാഴാക്കാതെ അച്ഛന്റെയും അമ്മയുടെയും പാദങ്ങളിൽ ഭക്തിപൂർവം വണങ്ങി അദ്ദേഹം തന്റെ മയിലിന്റെ പുറത്തേറി. <tense> വിടർന്ന ചിറകുകളിൽ പുലരിവെയിൽ ഏറ്റുവാങ്ങി ആ മയിൽ ആർപ്പുവിളികളോടെ വാനിലേക്ക് കുതിച്ചുയർന്നു. മഞ്ഞുമൂടിയ ഹിമാലയശൃംഗങ്ങളും നീണ്ടുകിടക്കുന്ന വെള്ളിനദികളും പച്ചനിറമാർന്ന വൻകരകളും തിരയടിക്കുന്ന അനന്തസമുദ്രങ്ങളും താണ്ടി, അകലെനിന്ന് വീശുന്ന കാറ്റിനെപ്പോലും പിന്നിലാക്കി കാർത്തികേയൻ നിശ്ചയദാർഢ്യത്തോടെ യാത്ര തുടർന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-മാതാപിതാക്കളിൽ ലോകത്തിന്റെ പവിത്രത കാണുന്നതായി അവൻ വിശദീകരിച്ചു. അവരെ വണങ്ങി പ്രദക്ഷിണം പൂർത്തിയാക്കി. ദൂരം മാത്രമല്ല, അർത്ഥവും ഇവിടെ പ്രധാനമായി.
+<thoughtful> ആകാശത്ത് ചിറകടിശബ്ദം നേർത്തുനേർത്ത് മേഘങ്ങൾക്കിടയിൽ മറയുന്നത് നോക്കിനിന്ന ഗണപതി അൽപ്പനേരം തിരുമുറ്റത്ത് നിശ്ശബ്ദനായി നിന്നു. ആലസ്യമോ നിരാശയോ അല്ലായിരുന്നു അവന്റെ കണ്ണുകളിൽ; ഒരു വലിയ ചോദ്യത്തിന്റെ കാതൽ തേടുന്ന ശാന്തമായ ആലോചനയായിരുന്നു. <pause> ഏതാണ് ലോകം? ഏതാണ് ദൂരം? ചെറിയ മൂഷികൻ അവന്റെ പാദത്തിനരികെ തിളങ്ങുന്ന കണ്ണുകളോടെ കാത്തുനിൽക്കേ, കൈലാസത്തിലെ തണുത്ത മഞ്ഞുപുലരിയിൽ അവന്റെ ഉള്ളിൽ ആഴമേറിയൊരു സത്യം തെളിഞ്ഞു. <softly>
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവന്റെ വിവേകം അംഗീകരിക്കപ്പെട്ടു. കാർത്തികേയന്റെ യാത്രയും കഴിവും അതുകൊണ്ട് ചെറുതാകുന്നില്ല. സഹോദരങ്ങൾ ഒരേ ചോദ്യത്തെ വ്യത്യസ്തമായി നേരിട്ടു.
+### S06E02-B — മാതാപിതാക്കൾതന്നെയാണ് ലോകം
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഇവിടെ ഫലത്തിനായുള്ള തർക്കം പാലനികഥയുമായി കലർത്തുന്നില്ല. അത് പിന്നീട് കാണാം. അടുത്തത്, കുബേരന്റെ ആഡംബരവിരുന്നിൽ ഗണേശൻ എത്തിയപ്പോൾ.
+<storytelling> കാർത്തികേയൻ അകലെയുള്ള കടൽത്തീരങ്ങളും വിജനമായ മരുഭൂമികളും ഉന്നതമായ കൊടുമുടികളും കടന്ന് ആത്മാർത്ഥമായി പറന്നുകൊണ്ടിരുന്നപ്പോൾ, ഗണപതി തിരുമുറ്റത്തെ തണുത്ത കല്ലിൽനിന്ന് സൗമ്യമായ പുഞ്ചിരിയോടെ എഴുന്നേറ്റു. കൈലാസത്തിലെ പ്രകാശമാനമായ പീഠത്തിൽ ഒന്നിച്ചിരിക്കുന്ന ശിവന്റെയും പാർവതിയുടെയും മുന്നിൽ അവൻ വിനയപൂർവം നമസ്കരിച്ചു. എന്നിട്ട് രണ്ടു കൈകളും നെഞ്ചോട് ചേർത്തുകൂപ്പി, തികഞ്ഞ ശാന്തതയോടെയും താളത്തോടെയും അവൻ മാതാപിതാക്കളെ വലംവെക്കാൻ ആരംഭിച്ചു. <reverent> ഒരു വട്ടം, രണ്ടു വട്ടം, പിന്നെ മൂന്നാമത്തെ വട്ടവും — കൈലാസത്തിലെ ശിലാതലത്തിൽ പതിഞ്ഞ ഓരോ ചുവടിലും അഗാധമായ ഭക്തിയും അചഞ്ചലമായ വിനയവും നിറഞ്ഞുനിന്നു.
 
+<curious> മൂന്നു പ്രദക്ഷിണങ്ങൾ പൂർത്തിയാക്കി മുന്നിൽ തലകുനിച്ചുനിന്ന മകനെ നോക്കി ശിവനും പാർവതിയും സ്നേഹപൂർവ്വമായ കൗതുകത്തോടെ ചോദിച്ചു: കുഞ്ഞേ, നീ ദൂരയാത്രയ്ക്കൊന്നും പുറപ്പെട്ടില്ലേ? വിശാലമായ ലോകത്തിനു പകരം ഞങ്ങളെ മാത്രം മൂന്നു തവണ വലംവെച്ചതിന്റെ അർത്ഥമെന്താണ്? ഗണപതിയുടെ കണ്ണുകളിൽ അഹങ്കാരത്തിന്റെ ഒരു കണികപോലുമുണ്ടായിരുന്നില്ല; ശരത്കാലത്തെ തെളിഞ്ഞ ജലാശയം പോലുള്ള ശാന്തമായ വിവേകം മാത്രമായിരുന്നു തിളങ്ങിയത്. <softly> തുറന്ന കൈകളോടെ അവൻ മൃദുവായി മറുപടി പറഞ്ഞു: നിങ്ങളിൽ നിന്നാണല്ലോ ഈ ജീവിക്കുന്ന ലോകം മുഴുവൻ ജനിച്ചതും നിലനിൽക്കുന്നതും; എന്റെ തുടക്കവും ഒടുക്കവും ആധാരവും ഈ പ്രപഞ്ചത്തിന്റെ സ്രഷ്ടാക്കളായ നിങ്ങളാണ്. അങ്ങനെയുള്ള മാതാപിതാക്കളെ മൂന്നു തവണ വലംവെച്ചാൽ പിന്നെ ലോകം മുഴുവൻ ചുറ്റാതെ എങ്ങനെ കഴിയും?
+
+<warm> ആ വാക്കുകളുടെ നിഷ്കളങ്കതയും അഗാധതയും കേട്ട് ശിവപാർവതിമാരുടെ മനസ്സ് നിറഞ്ഞുകവിഞ്ഞു; നിറഞ്ഞ അഭിമാനത്തോടെ ഇരുവരും മകനെ മാറോട് ചേർത്ത് ആലിംഗനം ചെയ്തു. <pause> ഏറെ വൈകാതെ, നീണ്ട യാത്രയുടെ ക്ഷീണവും സത്യസന്ധമായ അധ്വാനത്തിന്റെ തിളക്കവുമായി കാർത്തികേയനും മയിലിൽ ആകാശത്തുനിന്ന് ഇറങ്ങിവന്നു. അനുജന്റെയും ജ്യേഷ്ഠന്റെയും വ്യത്യസ്തമായ ഉത്തരങ്ങളെ ഒരുപോലെ ആദരിച്ച മാതാപിതാക്കൾ ഇരുവരെയും തുല്യമായ വാത്സല്യത്തോടെ ചേർത്തുപിടിച്ചു. ഭൂമി മുഴുവൻ പറന്ന കഠിനാധ്വാനവും ഉള്ളിനുള്ളിൽ പ്രപഞ്ചം ദർശിച്ച വിവേകവും ആ കൈലാസകുടുംബത്തെ ഒരുപോലെ പ്രകാശമാനമാക്കി; ആരും അവിടെ ചെറുതായതേയില്ല. <reflective>
+
+### S06E02-C — രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി
+
+<reflective> ഈ ശാന്തമായ കൈലാസകഥ നമ്മുടെ മനസ്സിൽ അവശേഷിപ്പിക്കുന്നത് ഒരു ജയപരാജയത്തിന്റെ കയ്പ്പല്ല, മറിച്ച് ഒരേ സ്നേഹചോദ്യത്തിനുള്ള രണ്ടു ഹൃദയംഗമമായ ഉത്തരങ്ങളാണ്. ഒരുവൻ വിശാലമായ ഭൂമിയെ ചിറകുകളിൽ അളന്ന് ആത്മാർത്ഥത തെളിയിച്ചപ്പോൾ, മറ്റൊരുവൻ അടുത്തുള്ള സ്നേഹസാഗരത്തിൽത്തന്നെ പ്രപഞ്ചത്തിന്റെ മുഴുവൻ അർത്ഥവും കണ്ടെത്തി. കൗശലം കൊണ്ട് മറ്റൊരാളെ തോൽപ്പിച്ച കഥയല്ല ഇത്; വിവേകവും ഭക്തിയും ചേർന്ന ഒരു കുടുംബസംഭാഷണമാണ്. <thoughtful> എന്നാൽ ലോകപ്രദക്ഷിണത്തിന്റെ ഈ സന്ദർഭത്തെ തമിഴ് ഭക്തിപാരമ്പര്യത്തിലെ പ്രസിദ്ധമായ പാലനി ജ്ഞാനപ്പഴകഥയുമായി ഒന്നിച്ചുകലർത്താതെ കാണുന്നതാണ് ഭംഗി. പാലനിയിലെ കഥയ്ക്ക് തികച്ചും വേറിട്ടൊരു വികാരലോകമാണുള്ളത് — നാരദൻ കൊണ്ടുവന്ന പകുക്കാനാവാത്ത ഒരൊറ്റ ജ്ഞാനപ്പഴവും, തന്റെ പ്രയത്നം കാണാതെപോയെന്ന വേദനയോടെ ആടയാഭരണങ്ങൾ അഴിച്ചുവെച്ച് മുരുകൻ പാലനിമലയിൽ ഏകാന്തനായി നിലകൊള്ളുന്ന ത്യാഗവും. ഈ സീസണിന്റെ അവസാനത്തിൽ ആ മനോഹരമായ തമിഴ് കഥ നമ്മൾ പ്രത്യേകം കേൾക്കും.
+
+<storytelling> അതുപോലെതന്നെ, ഈ രണ്ടു സഹോദരന്മാരുടെയും വിവാഹബന്ധങ്ങൾ പറയുന്ന പാരമ്പര്യങ്ങളും വ്യത്യസ്തമായ പുഴകളെപ്പോലെ വേറിട്ടാണ് ഒഴുകുന്നത്. ചില ഉത്തരഭാരതീയ പുരാണശാഖകൾ ഗണപതിക്കൊപ്പം സിദ്ധിയെയും ബുദ്ധിയെയും ചേർത്തുപാടുമ്പോൾ, ദക്ഷിണഭാരതത്തിലെ തമിഴ് സ്രോതസ്സുകൾ മുരുകനെ വള്ളിയുമായും ദേവസേനയുമായും ചേർത്താണ് ആഘോഷിക്കുന്നത്. ഓരോ നാടിന്റെയും ഓരോ ഭാഷയുടെയും ഭക്തി ഈ ദിവ്യകുടുംബത്തിന് അവരവരുടെ പ്രാർത്ഥനകൊണ്ടുള്ള വ്യത്യസ്ത പൂമാലകൾ ചാർത്തുന്നു. <warm> ആ വൈവിധ്യത്തിന്റെ സൗന്ദര്യം ഹൃദയത്തിൽ കരുതിക്കൊണ്ട്, ഇനി നമുക്ക് മഞ്ഞുമലകൾക്കും മേഘങ്ങൾക്കും അപ്പുറം സൂര്യനെപ്പോലെ വെട്ടിത്തിളങ്ങുന്നൊരു സ്വർണ്ണനഗരത്തിലേക്ക് യാത്രയാകാം — സമ്പത്തിന്റെ അധിപനും ശിവന്റെ പ്രിയസുഹൃത്തുമായ കുബേരന്റെ വിസ്മയകരമായ അളകാപുരിയിലേക്ക്. <pause>
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഗണേശൻ — Ganesha; test the name in the actual sentence, not in isolation.
-- കാർത്തികേയൻ / മുരുകൻ — Kartikeya / Skanda / Murugan; test the name in the actual sentence, not in isolation.
-- പാർവതി — Parvati; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- മൂഷികൻ — Mushika; test the name in the actual sentence, not in isolation.
-- മുരുകന്റെ മയിൽ — Kartikeya's peacock; test the name in the actual sentence, not in isolation.
+- ഗണേശൻ — Ganesha; audition inside the sentence.
+- കാർത്തികേയൻ / മുരുകൻ — Kartikeya / Skanda / Murugan; audition inside the sentence.
+- പാർവതി — Parvati; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- മൂഷികൻ — Mushika; audition inside the sentence.
+- മുരുകന്റെ മയിൽ — Kartikeya's peacock; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S06E02-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S06E02-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E02-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E02-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E02-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E02-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S06E02-A | സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 74–100s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E02-B | മാതാപിതാക്കൾതന്നെയാണ് ലോകം | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 79–107s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E02-C | രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി | ചിന്താപരമായി, അല്പം സാവധാനത്തിൽ; ശ്രോതാവിന് ഓർക്കാനും ബന്ധിപ്പിക്കാനും സമയം നൽകുക. | 63–85s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 80 (whitespace heuristic). Planning speech range: 35–46 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **496** (up from 80 in v0.1). Provisional speech range: **216–292s** (3.6–4.9 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

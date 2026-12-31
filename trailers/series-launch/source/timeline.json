@@ -1,0 +1,188 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration": 45.0,
+  "shots": [
+    {
+      "image": "assets/opening-ekalavya.png",
+      "plate": "assets/intro-1.png",
+      "duration": 1,
+      "title": "ഒരു തീരുമാനം.",
+      "kind": "intro",
+      "index": 0,
+      "start": 0
+    },
+    {
+      "image": "assets/opening-ekalavya.png",
+      "plate": "assets/intro-2.png",
+      "duration": 1,
+      "title": "ഒരു ത്യാഗം.",
+      "kind": "intro",
+      "index": 1,
+      "start": 1
+    },
+    {
+      "image": "assets/opening-ekalavya.png",
+      "plate": "assets/intro-3.png",
+      "duration": 1,
+      "title": "ഒരു ചോദ്യം.",
+      "kind": "intro",
+      "index": 2,
+      "start": 2
+    },
+    {
+      "image": "assets/season-01.png",
+      "plate": "assets/title-01.png",
+      "duration": 4,
+      "title": "ത്യാഗം — മഹാഭാരതം",
+      "kind": "world",
+      "index": 3,
+      "start": 3
+    },
+    {
+      "image": "assets/season-02.png",
+      "plate": "assets/title-02.png",
+      "duration": 4,
+      "title": "ഭക്തി — ശിവകഥകൾ",
+      "kind": "world",
+      "index": 4,
+      "start": 7
+    },
+    {
+      "image": "assets/season-03.png",
+      "plate": "assets/title-03.png",
+      "duration": 4,
+      "title": "സ്നേഹം — കൃഷ്ണകഥകൾ",
+      "kind": "world",
+      "index": 5,
+      "start": 11
+    },
+    {
+      "image": "assets/season-04.png",
+      "plate": "assets/title-04.png",
+      "duration": 4,
+      "title": "ധർമ്മം — രാമായണം",
+      "kind": "world",
+      "index": 6,
+      "start": 15
+    },
+    {
+      "image": "assets/season-05.png",
+      "plate": "assets/title-05.png",
+      "duration": 4,
+      "title": "ശക്തി — ദേവീകഥകൾ",
+      "kind": "world",
+      "index": 7,
+      "start": 19
+    },
+    {
+      "image": "assets/season-06.png",
+      "plate": "assets/title-06.png",
+      "duration": 4,
+      "title": "ജ്ഞാനം — ഗണേശനും കാർത്തികേയനും",
+      "kind": "world",
+      "index": 8,
+      "start": 23
+    },
+    {
+      "image": "assets/season-07.png",
+      "plate": "assets/title-07.png",
+      "duration": 4,
+      "title": "സംരക്ഷണം — വിഷ്ണുകഥകൾ",
+      "kind": "world",
+      "index": 9,
+      "start": 27
+    },
+    {
+      "image": "assets/season-08.png",
+      "plate": "assets/title-08.png",
+      "duration": 4,
+      "title": "അന്വേഷണം — ഉപകഥകളും പാരമ്പര്യങ്ങളും",
+      "kind": "world",
+      "index": 10,
+      "start": 31
+    },
+    {
+      "image": "assets/season-01.png",
+      "plate": "assets/recap-a.png",
+      "duration": 0.625,
+      "title": "കാലം മാറും.",
+      "kind": "recap",
+      "index": 11,
+      "start": 35
+    },
+    {
+      "image": "assets/season-02.png",
+      "plate": "assets/recap-a.png",
+      "duration": 0.625,
+      "title": "കാലം മാറും.",
+      "kind": "recap",
+      "index": 12,
+      "start": 35.625
+    },
+    {
+      "image": "assets/season-03.png",
+      "plate": "assets/recap-a.png",
+      "duration": 0.625,
+      "title": "കാലം മാറും.",
+      "kind": "recap",
+      "index": 13,
+      "start": 36.25
+    },
+    {
+      "image": "assets/season-04.png",
+      "plate": "assets/recap-a.png",
+      "duration": 0.625,
+      "title": "കാലം മാറും.",
+      "kind": "recap",
+      "index": 14,
+      "start": 36.875
+    },
+    {
+      "image": "assets/season-05.png",
+      "plate": "assets/recap-b.png",
+      "duration": 0.625,
+      "title": "ചോദ്യങ്ങൾ ശേഷിക്കും.",
+      "kind": "recap",
+      "index": 15,
+      "start": 37.5
+    },
+    {
+      "image": "assets/season-06.png",
+      "plate": "assets/recap-b.png",
+      "duration": 0.625,
+      "title": "ചോദ്യങ്ങൾ ശേഷിക്കും.",
+      "kind": "recap",
+      "index": 16,
+      "start": 38.125
+    },
+    {
+      "image": "assets/season-07.png",
+      "plate": "assets/recap-b.png",
+      "duration": 0.625,
+      "title": "ചോദ്യങ്ങൾ ശേഷിക്കും.",
+      "kind": "recap",
+      "index": 17,
+      "start": 38.75
+    },
+    {
+      "image": "assets/season-08.png",
+      "plate": "assets/recap-b.png",
+      "duration": 0.625,
+      "title": "ചോദ്യങ്ങൾ ശേഷിക്കും.",
+      "kind": "recap",
+      "index": 18,
+      "start": 39.375
+    },
+    {
+      "image": "assets/end-card.jpg",
+      "plate": null,
+      "duration": 5,
+      "title": "കഥാനേരം — ഉടൻ വരുന്നു. കൂടെ ചേരൂ.",
+      "kind": "end",
+      "index": 19,
+      "start": 40.0
+    }
+  ]
+}

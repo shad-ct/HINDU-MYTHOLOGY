@@ -7,8 +7,8 @@
 | Reconcile source registry and aliases | Done | Prevent duplicate identities and homonym collisions |
 | Write individual draft design | Done | Character-specific silhouette, materials and behaviour |
 | Specify states, angles and emotions | Done as documentation | State plan is not a set of rendered assets |
-| Generate base review sheet | Pending | Save actual image and exact submitted prompt |
-| Inspect anatomy / continuity | Pending image | Check hands, feet, attributes, face and state |
+| Generate base review sheet | Generated draft | Actual image and prompt saved in previews |
+| Inspect anatomy / continuity | Structural check complete; detailed visual review tracked separately | See previews/GENERATION_LOG.md |
 | User review | Pending | No approval inferred from generation |
 | Complete missing views and expressions | Pending | Six-view and twelve-study specification exceeds the first contact sheet |
 | Render all required variants and props | Pending | Follow state list in DESIGN.md |
@@ -26,3 +26,18 @@
 ## Revision log
 
 No user-requested changes recorded yet.
+
+## Full-roster render entry — 2026-12-30T19:40:43+05:30
+
+Generated an actual individual preview using built-in imagegen; saved image, exact prompt, result metadata and checksum under previews. Reason: the user requested all 154 subjects, not only the first eight. Structural file checks passed; detailed visual review and approval remain pending.
+
+## Full-roster delivery verification — 2026-12-31T01:52:31+05:30
+
+- Actual base-sheet preview: `review-sheet-v1.png` in previews. Later revisions, if present, have their own logs and saved timestamps.
+- Generation started: 2026-12-30T19:36:33+05:30.
+- Saved to project: 2026-12-30T19:40:43+05:30.
+- Queue/generation/tool-delivery/save interval: 250.0 seconds; not human work duration.
+- Tools: built-in imagegen; local Python record/index helpers; Pillow and SHA-256 for file verification.
+- Reason: fulfil the explicit request for all 154 actual previews after the first eight were insufficient.
+- Verification: image decoding, non-uniform content, provenance and unique image bytes checked in the full delivery validation.
+- Remaining: detailed visual/continuity review, user approval, alternate states and scene-specific assets. See previews/GENERATION_LOG.md for observations.

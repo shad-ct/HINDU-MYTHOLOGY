@@ -1,58 +1,64 @@
-# S08E07 — AI Studio audio copy sheet
+# S08E07 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-ഒരു വലിയ കല്ല് കുന്നിൻമുകളിലെത്തിക്കാൻ പകൽ മുഴുവൻ ശ്രമിച്ചു. പിന്നെ അത് താഴേക്ക് ഉരുട്ടി ചിരിച്ചു. കേരളത്തിന്റെ നാടോടിക്കഥയിലെ നാറാണത്തുഭ്രാന്തനെക്കുറിച്ചാണ് പറയുന്നത്.
+### S08E07-A — പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ആവർത്തിച്ച ആ പ്രവൃത്തി കണ്ടവർക്ക് അർത്ഥം മനസ്സിലായില്ല. കഷ്ടപ്പെട്ടുണ്ടാക്കിയതിനെ എന്തിന് ഉപേക്ഷിക്കുന്നു? അവനെക്കുറിച്ചുള്ള സമൂഹത്തിന്റെ വിധി പേരിലുമുണ്ട്.
+<storytelling> സംസ്കൃതപുരാണങ്ങളുടെയും മഹാരാജാക്കന്മാരുടെ യാഗശാലകളുടെയും ലോകത്തുനിന്ന് ഇനി കേരളത്തിന്റെ അസ്തമയചുവപ്പുള്ള ചെമ്മൺപാതകളിലേക്കിറങ്ങാം! നനഞ്ഞ വാഴയിലകളുടെ മണവും, തെങ്ങിൻതോപ്പുകളിലൂടെ വീശുന്ന തണുത്ത സന്ധ്യാക്കാറ്റും, മൺവിളക്കിന്റെ ഇളംവെളിച്ചവും നിറഞ്ഞ നമ്മുടെ സ്വന്തം നാടോടിക്കഥയാണ് നാറാണത്തുഭ്രാന്തൻ! അദ്ദേഹത്തെ ഒറ്റയ്ക്കു നിൽക്കുന്ന, ചിരിയുണർത്തുന്ന ഒരു വിചിത്രമനുഷ്യനായി മാത്രം കണ്ടാൽ വലിയൊരു കേരളീയപാരമ്പര്യം നമ്മൾ നഷ്ടപ്പെടുത്തും. <warm> കേരളത്തിന്റെ പ്രിയപ്പെട്ട പറയിപെറ്റ പന്തിരുകുലത്തിലെ പന്ത്രണ്ടു സഹോദരന്മാരിൽ ഒരാളാണ് നാറാണത്ത്! വിക്രമാദിത്യരാജാവിന്റെ തിളങ്ങുന്ന സദസ്സിലെ പ്രശസ്തപണ്ഡിതനായ വരരുചിക്കും, അദ്ദേഹത്തിന്റെ അസാമാന്യമായ വിവേകമുള്ള, ധീരയായ പറയിയായ ഭാര്യയ്ക്കും നീണ്ട തീർത്ഥയാത്രയ്ക്കിടെ പിറന്ന പന്ത്രണ്ടു മക്കളാണ് ഇവർ.
 
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-പക്ഷേ കഥ കേൾക്കുന്നവർക്കും ചോദ്യം തിരികെ വരുന്നു. നേട്ടം കൈവശം വയ്ക്കുന്നതിലാണോ മാത്രം പരിശ്രമത്തിന്റെ അർത്ഥം? വീണ്ടും തുടങ്ങുന്നതിൽ എന്താണ് കാണുന്നത്?
+<softly> വഴിയിലെ ഓരോ ഗ്രാമത്തിലും ഒരു കുഞ്ഞു പിറക്കുമ്പോൾ, തങ്ങളുടെ യാത്ര തുടരുന്നതിനു മുമ്പായി വരരുചി ഒരു കൊച്ചു കടങ്കഥപോലെ ഭാര്യയോട് ചോദിക്കും: വായുണ്ടോ? ആ ചോദ്യത്തിന്റെ ആഴമേറിയ അർത്ഥം മനസ്സിലാക്കി, അവൾ ശാന്തമായ ആത്മവിശ്വാസത്തോടെ മറുപടി നൽകും: ഉണ്ട്; വായ് നൽകിയവൻ അതിനു ഭക്ഷണവും നൽകും! <pause> ആ വിശ്വാസത്തോടെ, ഓരോ കുഞ്ഞിനെയും യാത്രയിൽ കണ്ടുമുട്ടിയ വിവിധ ജാതികളിലും തൊഴിലുകളിലുമുള്ള കരുണയുള്ള കുടുംബങ്ങൾ സ്നേഹപൂർവ്വം ഏറ്റെടുത്തു വളർത്തി; ദാരിദ്ര്യമോ ഭയമോ ആ കുഞ്ഞുങ്ങളെ തളർത്തിയില്ല.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ചിലർ ഇതിൽ ജീവിതത്തിന്റെ ആവർത്തനം കാണുന്നു. ചിലർ സ്വന്തമാക്കിയതോടുള്ള പിടിവിടൽ കാണുന്നു. നാടോടിക്കഥയുടെ ശക്തി ഒരേയൊരു ഉത്തരത്തിൽ ഒതുങ്ങാതിരിക്കുന്നതുമാണ്.
+<storytelling> എന്നാൽ കാലം കടന്നുപോയിട്ടും ആരും പരസ്പരം മറന്നുപോയില്ല! മൂത്തവനായ മേഴത്തോൾ അഗ്നിഹോത്രിയുടെ ഇല്ലത്ത് വർഷംതോറും നടക്കുന്ന ശ്രാദ്ധസമ്മേളനത്തിൽ, പാക്കനാരും പെരുന്തച്ചനും അകവൂർ ചാത്തനും വായില്ലാക്കുന്നിലപ്പനും അടങ്ങുന്ന ആ പന്ത്രണ്ടുപേരും ഒരു വാഴയിലയ്ക്കരികിൽ സ്നേഹത്തോടെ ഒന്നിച്ചുചേർന്നു! <reflective> ആ അതുല്യമായ വൈവിധ്യമുള്ള കുടുംബത്തിലെ, നാറാണത്ത് തറവാട്ടിൽ വളർന്നവനായിരുന്നു നമ്മുടെ നാറാണത്തുഭ്രാന്തൻ—വ്യത്യസ്ത ജീവിതങ്ങളെല്ലാം ഒരേ ചോരയുടെയും മനുഷ്യത്വത്തിന്റെയും കണ്ണിയിൽ ചേരുന്നുവെന്ന് കേരളം പാടിപ്പറഞ്ഞ ഓർമ്മ.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഇത് പുരാണത്തിലെ യുദ്ധകഥയല്ല; കേരളത്തിന്റെ പ്രാദേശിക കഥാലോകമാണ്. പേരിനെ രോഗനിർണയമാക്കാതെ, പ്രവൃത്തിക്ക് പിന്നിലെ ചോദ്യത്തെ കേൾക്കാം. കല്ല് താഴെയെത്തി; ചോദ്യം നമ്മളോടൊപ്പം നിന്നു.
+### S08E07-B — രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ കുന്നിൽനിന്ന് ഇനി തമിഴ് ഭക്തിപാരമ്പര്യത്തിലെ ഒരു വേട്ടക്കാരനിലേക്ക്. കണ്ണപ്പന്റെ കഥയിൽ ആചാരത്തിനപ്പുറം സ്നേഹം എങ്ങനെ സംസാരിക്കുന്നു?
+<curious> പാലക്കാട്ടെ ചെമ്മണ്ണും ചെങ്കല്ലുപാറകളും നിറഞ്ഞ രായിരനെല്ലൂർ കുന്നിനെക്കുറിച്ചു പറയുമ്പോൾ മലയാളികളുടെ മനസ്സിൽ തെളിയുന്ന ആദ്യത്തെ ദൃശ്യം നാറാണത്താണ്! കൊടുംചൂട് കത്തുന്ന ഉച്ചവെയിലിൽ, ചെങ്കല്ലിന്റെ മിനുസവും പൊടിയും നിറഞ്ഞ കുത്തനെയുള്ള പാതയിലൂടെ, വലിയൊരു ഉരുളൻകല്ല് അദ്ദേഹം കൈകൾകൊണ്ട് ഇഞ്ചിഞ്ചായി തള്ളിക്കയറ്റും! നെറ്റിയിലൂടെ വിയർപ്പ് ചാലുകീറി ഒഴുകും, തോളുകൾ വിറയ്ക്കും, ശ്വാസം മുഴങ്ങും; ചുറ്റുമുള്ള പുൽത്തലപ്പുകൾ കാറ്റിൽ ആടുമ്പോഴും അദ്ദേഹം ഒരു നിമിഷംപോലും നിൽക്കില്ല. വെയിലിന്റെ കനൽ ശരീരത്തിൽ പതിഞ്ഞിട്ടും മുഖത്ത് പരാതിയില്ല.
 
+<pause> <tense> ചക്രവാളം ചെമ്പുനിറമായി ഉരുകുന്ന സന്ധ്യയ്ക്ക്, ഒടുവിൽ ആ ഭീമൻകല്ല് കുന്നിന്റെ നെറുകയിൽ എത്തും! അപ്പോൾ അദ്ദേഹം ഒരു നിമിഷം നിന്നു ദീർഘനിശ്വാസമെടുത്ത്, ആ കല്ല് ചരിവിലേക്കു തള്ളി താഴേക്ക് ഉരുട്ടിവിടും! കല്ല് കുലുങ്ങിക്കുലുങ്ങി പാറകളിലിടിച്ച്, ചെമ്മൺപൊടി പറത്തി, മുഴക്കത്തോടെ താഴേക്കു പാഞ്ഞിറങ്ങുന്ന ശബ്ദം കേൾക്കുമ്പോൾ—കുന്നിൻമുകളിൽ നിന്ന് അദ്ദേഹം ഹൃദയം തുറന്ന് പൊട്ടിച്ചിരിക്കും! <thoughtful> താഴെ വഴിയരികിൽ നിന്ന് ഈ നിത്യകാഴ്ച കണ്ട നാട്ടുകാർക്ക് അത് ഒട്ടും മനസ്സിലായില്ല. പകൽ മുഴുവൻ കഷ്ടപ്പെട്ട് നേടിയത് സ്വയം വലിച്ചെറിയുന്ന മനുഷ്യനെ നോക്കി ചിലർ സഹതാപത്തോടെ തലയാട്ടി; ചിലർ പരിഹസിച്ചു ചിരിച്ചു; മറ്റുചിലർ വിസ്മയത്തോടും സംശയത്തോടും കൂടി ആ കുന്നിൻചരിവിലേക്കു നോക്കിനിന്നു.
+
+<reverent> എന്നാൽ ഈ കഥയ്ക്ക് മറ്റൊരു പ്രാദേശികസ്വരവുമുണ്ട്: ഒരു പൂർണരാത്രിയിൽ ആ ഏകാന്തമായ കുന്നിൻമുകളിൽ കഴിഞ്ഞപ്പോൾ നാറാണത്തിന് ദിവ്യമായ ദേവീദർശനം ലഭിച്ചുവെന്നും പല ദേശക്കാർ സ്നേഹത്തോടെ പാടിപ്പറയുന്നു! <reflective> ആ അന്ധകാരത്തിലെ ദിവ്യവെളിച്ചത്തെക്കുറിച്ചുള്ള പ്രാദേശികവിശ്വാസങ്ങളെ നമ്മൾ ഏകീകൃതമായ ചരിത്രരേഖയല്ല, ഭക്തിപരമായ നാട്ടുപാരമ്പര്യമായി വേർതിരിച്ച് ആദരവോടെ കേൾക്കുകയാണ് ചെയ്യുന്നത്.
+
+### S08E07-C — ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും
+
+<reflective> അമ്പലങ്ങളോ രാജാസനങ്ങളോ ഇല്ലാത്ത ആ കുന്നിൻപുറത്തുനിന്ന് നാറാണത്തുഭ്രാന്തൻ ചിരിച്ച ചിരി ഇന്നും കേരളത്തിന്റെ കാറ്റിൽ മുഴങ്ങുന്നത് എന്തുകൊണ്ടാണ്? കാരണം യഥാർത്ഥ നാടോടിക്കഥ ഒരൊറ്റ ഔദ്യോഗികസന്ദേശത്തിൽ ഒതുങ്ങാൻ ഒരിക്കലും കൂട്ടാക്കുന്നില്ല. ഓരോ തലമുറയും ആ കല്ലിൽ സ്വന്തം ജീവിതത്തെയാണ് നോക്കിക്കാണുന്നത്! <thoughtful> വലിയ പ്രതീക്ഷയോടെ ഉയരങ്ങളിലേക്കു കഷ്ടപ്പെട്ടു കയറുകയും, പിന്നീട് ഒന്നും കൈയിൽ നിൽക്കാതെ താഴേക്കു വീഴുകയും ചെയ്യുന്ന ജീവിതത്തിന്റെ അനിത്യതയാണ് ചിലർ ഇതിൽ കാണുന്നത്. മറ്റുചിലർ, ഫലത്തോടുള്ള ആർത്തി കൈവിട്ട്, പ്രവൃത്തിയിൽ മാത്രം ആനന്ദം കണ്ടെത്തുന്ന നിർമ്മലമായ സ്വാതന്ത്ര്യമാണ് വായിക്കുന്നത്. <pause> സമൂഹം വരച്ചുവച്ച വിജയത്തിന്റെയും യുക്തിയുടെയും കടുത്ത അളവുകോലുകളെ നിശ്ശബ്ദമായി ചോദ്യം ചെയ്യുന്ന ഒരു സ്വതന്ത്രചിന്തകനെയും വേറെ ചിലർ ഈ ചിരിയിൽ കാണുന്നു.
+
+<firm> ഈ ഘട്ടത്തിൽ ഒരു പ്രധാനകാര്യം വളരെ വ്യക്തമായി ഓർമ്മിപ്പിക്കണം: നാറാണത്തുഭ്രാന്തൻ എന്ന പഴയ പാരമ്പര്യനാമത്തെ ഇന്നത്തെ മാനസികരോഗനിർണയമായി ഒരിക്കലും ചുരുക്കിക്കളയരുത്. മാനസികമായി പ്രയാസപ്പെടുന്നവരെ കളിയാക്കാനോ, ദിവസവും വെയിലത്തും മഴയത്തും കഠിനാധ്വാനം ചെയ്യുന്ന സാധാരണത്തൊഴിലാളികളെ പരിഹസിക്കാനോ ഈ കഥ ഒരിക്കലും ഉപയോഗിക്കരുത്; ആ ഉരുട്ടിക്കയറ്റലിനുള്ളിൽ മനുഷ്യാധ്വാനത്തിനോടുള്ള നിശ്ശബ്ദമായ കരുതലുണ്ട്. <warm> കല്ല് ഇപ്പോൾ കുന്നിന്റെ അടിവാരത്ത് ശാന്തമായി വിശ്രമിക്കുകയാണ്; പക്ഷേ ആ ചിരിക്കുള്ളിലെ ചോദ്യം നമ്മുടെ നെഞ്ചിൽത്തന്നെ തങ്ങുകയാണ്. <softly> ഇനി കേരളത്തിന്റെ ചെമ്മൺകുന്നുകൾ കടന്ന്, ചന്ദനഗന്ധം വീശുന്ന തമിഴ് കുന്നുകളിലേക്ക് എട്ട് സീസണുകളുടെ ഈ വലിയ യാത്രയുടെ അവസാനകഥയ്ക്കായി നമുക്ക് പോകാം.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- നാറാണത്തുഭ്രാന്തൻ — Naranath Bhranthan; test the name in the actual sentence, not in isolation.
-- കേരളത്തിലെ ഗ്രാമവാസികൾ — Kerala village observers; test the name in the actual sentence, not in isolation.
+- നാറാണത്തുഭ്രാന്തൻ — Naranath Bhranthan; audition inside the sentence.
+- കേരളത്തിലെ ഗ്രാമവാസികൾ — Kerala village observers; audition inside the sentence.
+- Vararuchi & Parayi wife (വരരുചിയും പത്നിയും) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Panthirukulam siblings: Agnihotri, Pakkanaar, Perumthachan, Akavoor Chathan, Vayillakunnilappan (പന്തിരുകുലം) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S08E07-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S08E07-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E07-SH03 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E07-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S08E07-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S08E07-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S08E07-A | പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 67–91s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E07-B | രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | 65–89s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E07-C | ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും | ചിന്താപരമായി, അല്പം സാവധാനത്തിൽ; ശ്രോതാവിന് ഓർക്കാനും ബന്ധിപ്പിക്കാനും സമയം നൽകുക. | 59–80s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 89 (whitespace heuristic). Planning speech range: 39–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **439** (up from 89 in v0.1). Provisional speech range: **191–260s** (3.2–4.3 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

@@ -1,23 +1,31 @@
-# S07E06 — Malayalam publishing and cover draft
+# S07E06 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഗജേന്ദ്രന്റെ സഹായവിളി
 
-## Alternate title
+## Suggested multipart release titles
 
-ഗജേന്ദ്രമോക്ഷം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E06-A**: ഗജേന്ദ്രമോക്ഷം — ഭാഗം A: ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ
+- **S07E06-B**: ഗജേന്ദ്രമോക്ഷം — ഭാഗം B: ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും
+- **S07E06-C**: ഗജേന്ദ്രമോക്ഷം — ഭാഗം C: ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും
 
 ## Copyable description
 
 ```text
-കരുത്തുള്ള ഗജേന്ദ്രന് പോലും ഒരുദിവസം സ്വന്തം ബലം മതിയായില്ല. തടാകത്തിലെ പിടിയിൽനിന്ന് രക്ഷപ്പെടാൻ കഴിഞ്ഞില്ല. ഒടുവിൽ ഉയർന്നത് സഹായത്തിനായുള്ള പ്രാർത്ഥന.
+ഗജേന്ദ്രന്റെ സഹായവിളി — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഗജേന്ദ്രൻ രക്ഷിക്കപ്പെട്ടു. ഈ കഥയുടെ ആഴത്തിൽ മോക്ഷവുമായി ബന്ധപ്പെട്ട മുൻജന്മവിവരണങ്ങളുമുണ്ട്. ഇവിടെ നാം കണ്ടത് നിസ്സഹായതയിൽനിന്ന് രക്ഷയിലേക്കുള്ള പ്രധാന നിമിഷമാണ്.
+പച്ചനിറമുള്ള മലനിരകളും തേനീച്ചകൾ മൂളുന്ന താമരത്തടാകങ്ങളും ചന്ദനക്കാടുകളും നിറഞ്ഞ ത്രികൂടപർവതത്തിന്റെ ശാന്തമായ താഴ്വര. ഇവിടെ നടക്കാനിരിക്കുന്ന ഒരു നീണ്ട ഏറ്റുമുട്ടലിനു പിന്നിൽ രണ്ട് മൃഗങ്ങളുടെ കേവലമായ വൈരമല്ല ഉള്ളത്; മറിച്ച്, പഴയ രണ്ടു ശാപങ്ങളുടെയും വേദനിപ്പിക്കുന്ന മുൻജന്മകഥകളുണ്ട്. ഭാഗവതത്തിന്റെ എട്ടാം സ്കന്ധപ്രകാരം, ഗജേന്ദ്രനെന്ന ആ വലിയ കൊമ്പനാന മുമ്പ് പാണ്ഡ്യദേശത്തിലെ പരമഭക്തനായ ഇന്ദ്രദ്യുമ്നമഹാരാജാവായിരുന്നു; രാജ്യം വിട്ട് വിഷ്ണുധ്യാനത്തിൽ മാത്രം ജീവിച്ച നിഷ്കളങ്കനായൊരു രാജർഷി.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഒരിക്കൽ നിശ്ശബ്ദധ്യാനത്തിൽ ആഴത്തിൽ ലയിച്ചിരുന്ന ഇന്ദ്രദ്യുമ്നരാജാവിന്റെ ആശ്രമത്തിലേക്ക് അഗസ്ത്യമുനി കടന്നുവന്നു. ധ്യാനത്തിൽ മുഴുകിയ രാജാവ് മുനിയെ എഴുന്നേറ്റു സ്വീകരിക്കാൻ മറന്നുപോയി; വിനയവും ആതിഥ്യവും വിട്ടുപോയ ആ നിമിഷത്തിൽ കോപിച്ച അഗസ്ത്യൻ അദ്ദേഹത്തെ അടുത്ത ജന്മത്തിൽ ആനയായി ജനിക്കട്ടെയെന്ന് ശപിച്ചു. വേദനയോടെയെങ്കിലും ആ ശാപത്തെ വിധിപോലെ അദ്ദേഹം സ്വീകരിച്ചു.
+
+അതേപോലെ തടാകത്തിനുള്ളിൽ ഒളിഞ്ഞുകിടന്ന ഭീമൻ മുതല മുമ്പ് ഹൂഹു എന്ന സുന്ദരനും ഉല്ലാസവാനുമായ ഗന്ധർവനായിരുന്നു. ഒരിക്കൽ നദിയിൽ സംഗീതം പാടി നീന്തിക്കളിക്കുന്നതിനിടെ, അഹങ്കാരവും കുസൃതിയും ചേർന്ന ആ നിമിഷത്തിൽ അവൻ വെറും തമാശയ്ക്കായി ധ്യാനത്തിലായിരുന്ന ദേവലമുനിയുടെ കാൽ പിടിച്ചുവലിച്ചു. ക്ഷമ നഷ്ടപ്പെട്ട മുനിയുടെ ഉഗ്രശാപം അവനെ ആ ജലാശയത്തിലെ ഘോരമുതലയാക്കി മാറ്റി; തേൻപോലെ മധുരമായി പാടിയിരുന്ന അവന്റെ ശബ്ദം വെള്ളത്തിനടിയിലെ നിശ്ശബ്ദമായ ഇരുളിൽ അകപ്പെട്ടുപോയി.
+
+എന്നിരുന്നാലും ഈ കഥ ഒരു ശാപത്തിന്റെ ദുരന്തമായി മാത്രം അവസാനിക്കുന്നില്ല. സ്വന്തം അശ്രദ്ധയാലും വിനയമില്ലായ്മയാലും ശാപമേറ്റ ഈ രണ്ടു വ്യത്യസ്ത ജീവനുകൾ — ഒരു രാജാവും ഒരു ഗന്ധർവനും — കാലങ്ങൾക്കുശേഷം ഒരേ താമരത്തടാകത്തിന്റെ ശാന്തമായ ഓളങ്ങളിൽ വീണ്ടും കണ്ടുമുട്ടാനും, ഒരുമിച്ചൊരു വലിയ മോചനത്തിലേക്ക് ഉയരാനുമുള്ള നിമിഷം പതിയെ അടുത്തുവരികയായിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-ഗജേന്ദ്രമോക്ഷം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഗജേന്ദ്രമോക്ഷം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ബലത്തിനപ്പുറം ഒരു വിളി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Gajendra raises a lotus above lake water as Vishnu approaches on Garuda, crocodile only a distant ripple. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E06 (ഗജേന്ദ്രമോക്ഷം). Gajendra raises a lotus above lake water as Vishnu approaches on Garuda, crocodile only a distant ripple. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-06/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-06/PUBLISHING.md).

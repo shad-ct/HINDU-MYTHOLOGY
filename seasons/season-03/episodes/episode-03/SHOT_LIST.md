@@ -1,18 +1,17 @@
-# S03E03 — six-scene shot board
+# S03E03 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 50s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~340s (5.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S03E03-SH01 | 0–9s | Close / 65mm equivalent | CH-079, CH-081, CH-082, CH-090 | Wide vertical shelter beneath raised Govardhana, Krishna supports from one fixed side. |
-| S03E03-SH02 | 9–17s | Wide / 28mm equivalent | CH-079, CH-081 | Krishna talks with Nanda beside ritual preparations and cattle, hill visible behind. |
-| S03E03-SH03 | 17–25s | Medium / 40mm equivalent | CH-007, CH-081, CH-082 | Indra above storm clouds; ground-level families struggle with rain at hill base. |
-| S03E03-SH04 | 25–33s | Medium close / 50mm equivalent | CH-079, CH-081, CH-082, CH-090 | Match opening geography; villagers lead cattle under shelter, Krishna’s support hand unchanged. |
-| S03E03-SH05 | 33–42s | Close reaction / 65mm equivalent | CH-079, CH-007, CH-081 | Rain thins, Krishna lowers hill only after families exit; Indra humbled in separate insert. |
-| S03E03-SH06 | 42–50s | Closing wide / 35mm equivalent | CH-079, CH-081 | Clear sky over villagers; dissolve to an approaching empty chariot road. |
+| S03E03-A | 0–91s (est.) | 178w | ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E03-B | 91–179s (est.) | 170w | സംവർത്തകമേഘങ്ങളും ഏഴുദിവസത്തെ അഭയവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E03-C | 179–258s (est.) | 154w | അഹങ്കാരം താഴ്ന്ന ഇന്ദ്രനും ഗോവിന്ദാഭിഷേകവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E03-D | 258–340s (est.) | 161w | വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-03/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-03/SHOT_LIST.md).

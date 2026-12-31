@@ -1,61 +1,58 @@
-# S02E08 — story, world and continuity
+# S02E08 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/STORY.md)
 
 Acknowledge the ethical cost of Vishnu’s deception of Vrinda while recounting Jalandhara’s defeat. Avoid treating a woman’s violated trust as a clever celebratory trick.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Shiva Purana, Rudra-samhita, Yuddha-khanda, chapters 23–24 inspected; origin chapters mapped but not fully checked.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Ocean-born king’s fortified court, a distant Shaiva battlefield and Vrinda’s private courtyard; the deception remains a non-explicit identity scene with a clear aftermath.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S02E08-A — അഗ്നിയിൽനിന്ന് ഉദിച്ച കടൽമകനും വൃന്ദയും
 
-### 1. S02E08-SH01
+ശിവപുരാണത്തിലെ ഈ ഗൗരവമേറിയ കഥയുടെ തുടക്കം പ്രപഞ്ചം വിറപ്പിച്ച ഒരു അഗ്നിസ്ഫുലിംഗത്തിലാണ്. ഒരിക്കൽ ശിവനിൽനിന്ന് ഉയർന്ന ഉഗ്രമായ കോപാഗ്നി, പ്രപഞ്ചത്തെ ദഹിപ്പിക്കാതിരിക്കാൻ ആഴമേറിയ സമുദ്രത്തിലേക്ക് വീണു. ഗംഗയുടെ ശുദ്ധമായ ഒഴുക്കും കടലിന്റെ ഉപ്പുതിരകളും ചേരുന്ന പുണ്യസംഗമത്തിൽവച്ച് ആ അഗ്നി തണുത്ത് തേജസ്സാർന്ന ഒരു ശിശുവായി മാറി! ആ കുഞ്ഞിന്റെ കരച്ചിൽ ദിക്കുകളാകെ മുഴങ്ങിയപ്പോൾ ബ്രഹ്മാവ് പ്രത്യക്ഷപ്പെട്ട് അവന് ജലന്ധരൻ എന്നു പേരിട്ടു. സമുദ്രദേവൻ അവനെ സ്വന്തം മകനെപ്പോലെ സ്നേഹിച്ചുവളർത്തി; പിന്നീട് അസുരലോകത്തിന്റെ ബുദ്ധിമാനായ ഗുരു ശുക്രാചാര്യരുടെ ശിക്ഷണത്തിൽ ജലന്ധരൻ അസാധാരണബലമുള്ള ഒരു അസുരരാജാവായി വളർന്നു.
 
-ജലന്ധരന്റെ തോൽവി ഒരു യുദ്ധത്തിന്റെ അവസാനം മാത്രമായിരുന്നില്ല. അതിനുപിന്നിൽ വൃന്ദയുടെ തകർന്ന വിശ്വാസവുമുണ്ടായിരുന്നു. ശിവപുരാണത്തിലെ ഈ കഥയ്ക്ക് വേദനയുള്ള ഒരു മറുവശമുണ്ട്.
+ആ പ്രതാപത്തിന്റെ നടുവിൽ ശാന്തവും തെളിഞ്ഞതുമായ ഒരു വെളിച്ചമായിരുന്നു അവന്റെ ഭാര്യ വൃന്ദ. കാലനേമി എന്ന അസുരന്റെ മകളായ വൃന്ദ, വിഷ്ണുഭക്തയും നിഷ്കളങ്കയും ഭർത്താവിനോട് അളവറ്റ വിശ്വാസവും സ്നേഹവുമുള്ളവളുമായിരുന്നു. അവളുടെ നിത്യപ്രാർത്ഥനകളും ഹൃദയത്തിലെ കളങ്കമില്ലാത്ത നിഷ്ഠയുമായിരുന്നു ജലന്ധരന്റെ കൊട്ടാരത്തിനകത്തെ ഏറ്റവും വലിയ ആത്മീയകരുത്ത്.
 
-Staging: Vrinda holds a steady anguished gaze in a quiet courtyard; battlefield remains distant.
+എന്നാൽ കൊട്ടാരത്തിലെ അധികാരചർച്ചകളിൽ പഴയൊരു മുറിവ് വീണ്ടും തുറന്നു: ക്ഷീരസമുദ്രം കടഞ്ഞെടുത്തപ്പോൾ ലക്ഷ്മീദേവിയെയും വിലയേറിയ രത്നങ്ങളെയും ദേവന്മാർ സ്വന്തമാക്കിയല്ലോ! സമുദ്രദേവന്റെ മകനായതിനാൽ തനിക്ക് ലക്ഷ്മിയോട് സഹോദരബന്ധമുണ്ടെന്നും, സമുദ്രത്തിന്റെ സ്വത്തുക്കളിൽ അസുരന്മാർക്കും അവകാശമുണ്ടെന്നും ജലന്ധരൻ വാദിച്ചു. ദൂതന്മാർ കയറിയിറങ്ങിയ ആ പഴയ അമൃതത്തർക്കത്തിന്റെ കനൽ, അധികം വൈകാതെ ഒരു വലിയ യുദ്ധമായി ആളിക്കത്തി.
 
-### 2. S02E08-SH02
+### S02E08-B — അമൃതത്തർക്കവും നീണ്ടുനിന്ന കൈലാസയുദ്ധവും
 
-സമുദ്രവുമായി ബന്ധപ്പെട്ട ജന്മകഥയുള്ള ജലന്ധരൻ അതിശക്തനായ അസുരരാജാവായി. ദേവന്മാരോട് യുദ്ധം ചെയ്തു. ഒടുവിൽ ശിവനുമായുള്ള ഏറ്റുമുട്ടലിലേക്കും അവന്റെ അധികാരമോഹം നീണ്ടു.
+അധികം വൈകാതെ ജലന്ധരന്റെ മഹാസൈന്യം ദേവലോകത്തേക്ക് ഇരച്ചുകയറി. കടലിന്റെ ഇരമ്പംപോലെ പാഞ്ഞെത്തിയ അസുരയോദ്ധാക്കൾക്ക് മുന്നിൽ ഇന്ദ്രനും ദേവന്മാരും ഓരോന്നായി തോറ്റുപിന്മാറി; സ്വർഗത്തിലെ മനോഹരമായ കൊട്ടാരങ്ങളും സിംഹാസനങ്ങളും അസുരരാജാവിന്റെ കാൽക്കൽ വീണു. പക്ഷേ ജലന്ധരന്റെ അഹങ്കാരം ഒരു വിജയത്തിലും അടങ്ങിയില്ല. ഒടുവിൽ അവൻ കൈലാസത്തിലേക്ക് തന്നെ ദൂതനെ അയച്ച് സാക്ഷാൽ ശിവനെ യുദ്ധത്തിന് വെല്ലുവിളിച്ചു; തന്നെപ്പോലും സൃഷ്ടിച്ച അതേ അഗ്നിയുടെ ഉറവിടത്തോടായിരുന്നു അവന്റെ ധിക്കാരിയായ പോരാട്ടം!
 
-Staging: Jalandhara before sea-facing fortress, then distant silhouette opposing Shiva.
+ആകാശവും ഭൂമിയും വിറച്ചുകൊണ്ട് ശിവന്റെ ഗണങ്ങളും ജലന്ധരന്റെ സേനയും ഏറ്റുമുട്ടി. ആയുധങ്ങളുടെ ശബ്ദവും പൊടിയും യുദ്ധക്കളത്തെ മുഴുവൻ മൂടി. ഒരു വശത്ത് ശുക്രാചാര്യർ തന്റെ പുനരുജ്ജീവനവിദ്യയിലൂടെ വീണുപോയ അസുരയോദ്ധാക്കളെ വീണ്ടും എഴുന്നേൽപ്പിച്ച് യുദ്ധം നീട്ടി; മറുവശത്ത്, യുദ്ധഭൂമിയിൽനിന്ന് അകലെ ശാന്തമായ കൊട്ടാരമുറ്റത്ത് വിളക്കുതെളിച്ച് പ്രാർത്ഥിച്ചിരുന്ന വൃന്ദയുടെ അചഞ്ചലമായ വിശ്വാസം ജലന്ധരന് അദൃശ്യമായ ഒരു കവചമായി നിന്നു.
 
-### 3. S02E08-SH03
+ദിവസങ്ങൾ ആഴ്ചകളായി; എത്ര ഉഗ്രമായ ആയുധം തൊടുത്തിട്ടും ജലന്ധരൻ വീഴുന്നില്ല! നീണ്ട പോരാട്ടത്തിന്റെ ക്ഷീണവും ഭീതിയും ദേവന്മാരെ വിഴുങ്ങിയപ്പോൾ, നേരിട്ടുള്ള യുദ്ധത്തിലൂടെ മാത്രം ഈ പോരാട്ടം അവസാനിക്കില്ലെന്ന ഗൗരവമേറിയ ചിന്ത വിഷ്ണുവിന്റെ മനസ്സിലുയർന്നു. എന്നാൽ ആ തീരുമാനത്തിന് നൽകേണ്ടിവന്ന ധാർമികവില അളവറ്റതായിരുന്നു.
 
-ഭാര്യയായ വൃന്ദയുടെ നിഷ്ഠയും ഭക്തിയും അവന്റെ സംരക്ഷണവുമായി കഥ ബന്ധിപ്പിക്കുന്നു. ആ സംരക്ഷണം തകർക്കാൻ വിഷ്ണു വഞ്ചനയുടെ വഴി സ്വീകരിച്ചു.
+### S02E08-C — വഞ്ചനയുടെ നിഴലും തകർന്ന വിശ്വാസവും
 
-Staging: Vrinda in prayer; Vishnu remains a separate figure in shadow, not yet the false husband.
+ഇവിടെവച്ച് കഥ, യുദ്ധപ്പെരുമ്പറകളിൽനിന്ന് വേറിട്ട്, നിശ്ശബ്ദമായ വൃന്ദയുടെ കൊട്ടാരമുറ്റത്തേക്ക് കടന്നു. പുറത്ത് അകലെയുള്ള മലനിരകളിൽ ആയുധങ്ങൾ മുഴങ്ങുകയും പൊടിപടലങ്ങൾ ഉയരുകയും ചെയ്യുമ്പോൾ, അകത്ത് ഒരു ചെറിയ എണ്ണവിളക്കിനരികിൽ വൃന്ദ തന്റെ ഭർത്താവിന്റെ സുരക്ഷയ്ക്കായി പ്രാർത്ഥിക്കുകയായിരുന്നു. ജലന്ധരന്റെ സംരക്ഷണകവചം തകർക്കാനായി വിഷ്ണു തിരഞ്ഞെടുത്ത വഴി യുദ്ധക്കളത്തിലായിരുന്നില്ല; അത് ഒരു പെണ്ണിന്റെ നിഷ്കളങ്കമായ വിശ്വാസത്തെ ലക്ഷ്യമിട്ട വഞ്ചനയായിരുന്നു. ജലന്ധരന്റെ അതേ മുഖവും ശബ്ദവും പുഞ്ചിരിയും ധരിച്ചുകൊണ്ട് വിഷ്ണു ആ ശാന്തമായ മുറ്റത്തേക്ക് കടന്നുചെന്നു.
 
-### 4. S02E08-SH04
+യുദ്ധത്തിലെ തന്ത്രമെന്ന പേരിൽ ആ രംഗത്തിന്റെ വേദന ആർക്കും കുറച്ചുകാണാനാവില്ല; അത് അഗാധമായ ഗൗരവത്തോടും സങ്കടത്തോടുംകൂടിത്തന്നെ കേൾക്കേണ്ട നിമിഷമാണ്. വൃന്ദ തന്റെ കൈകൾ നീട്ടി ആദരവോടും പ്രേമത്തോടുംകൂടി സ്വീകരിച്ചത് യുദ്ധത്തിൽനിന്ന് മടങ്ങിയെത്തിയ സ്വന്തം ഭർത്താവെന്ന വിശ്വാസത്തിലായിരുന്നു. മറ്റൊരു രൂപം ചതിയിലൂടെ ആ വിശ്വാസത്തിലേക്ക് കയറിയത് അവളുടെ സമ്മതത്തെയും ആത്മാഭിമാനത്തെയും മുറിച്ചുകളഞ്ഞ തികഞ്ഞ വിശ്വാസലംഘനമായിരുന്നു.
 
-ജലന്ധരന്റെ രൂപത്തിൽ വന്നത് സ്വന്തം ഭർത്താവല്ലെന്ന് വൃന്ദ തിരിച്ചറിഞ്ഞു. അവളുടെ വിശ്വാസം തകർക്കപ്പെട്ടിരുന്നു. വഞ്ചന മനസ്സിലായപ്പോൾ അവൾ വിഷ്ണുവിനെ ശപിച്ചു.
+എന്നാൽ അധികം വൈകാതെ ആ വ്യാജരൂപത്തിന്റെ തിരശ്ശീല പൊളിഞ്ഞുവീണു. വിളക്കിന്റെ മങ്ങിയ വെളിച്ചത്തിൽ മുന്നിൽ നിൽക്കുന്നത് തന്റെ പ്രിയപ്പെട്ട ഭർത്താവല്ല, താൻ ഹൃദയപൂർവം ആരാധിച്ചിരുന്ന വിഷ്ണുതന്നെയാണെന്ന് തിരിച്ചറിഞ്ഞ ആ നിമിഷം വൃന്ദയുടെ ശ്വാസം നിലച്ചുപോയി. ആ ഞെട്ടൽ വേദനയായി, പിന്നീട് ആത്മാഭിമാനമുള്ള ഒരു സ്ത്രീയുടെ അടക്കാനാവാത്ത കോപമായി ഉയർന്നു!
 
-Staging: False Jalandhara likeness is exposed through a clean cut to Vishnu; Vrinda steps back and confronts him.
+### S02E08-D — വൃന്ദയുടെ ശാപവും വിജയത്തിന്റെ മറുവശവും
 
-### 5. S02E08-SH05
+തകർന്ന ഹൃദയത്തോടും എന്നാൽ ഒട്ടും താഴാത്ത അന്തസ്സോടുംകൂടി വൃന്ദ വിഷ്ണുവിന് നേരെ വിരൽചൂണ്ടി ശപിച്ചു: ചതിയിലൂടെ എന്നെ എന്റെ ഭർത്താവിൽനിന്ന് അകറ്റിയ നിങ്ങൾക്കും ഒരുനാൾ മനുഷ്യനായി പിറക്കുമ്പോൾ, പ്രിയപ്പെട്ട ഭാര്യയുമായുള്ള കഠിനമായ വേർപാടിന്റെ വേദന അനുഭവിക്കേണ്ടിവരും; കാട്ടിൽ അലഞ്ഞ് മറ്റുള്ളവരുടെ സഹായം തേടേണ്ടിവരും! ഈ ശൈവകഥാശാഖയിലെ ആ ശാപം പിൽക്കാലത്തെ രാമസീതാവിയോഗവുമായി പല വ്യാഖ്യാതാക്കളും ചേർത്തുപറയാറുണ്ട്. മറ്റു ചില ഭക്തിപാരമ്പര്യങ്ങളിൽ തുളസിയുടെ ഉത്ഭവവുമായി ചേർന്ന് ശംഖചൂഡന്റെ കഥയും കേൾക്കാറുണ്ടെങ്കിലും, ഇവിടെ നാം കണ്ടത് വൃന്ദയുടെ സ്വന്തം വേദനയും ചരിത്രവും നിറഞ്ഞ ശിവപുരാണരൂപമാണ്.
 
-യുദ്ധഭൂമിയിൽ ശിവൻ ജലന്ധരനെ വധിച്ചു. ദേവന്മാർക്ക് ആശ്വാസമായ ആ അവസാനം, വൃന്ദയുടെ അനുഭവത്തെ ഇല്ലാതാക്കുന്നില്ല. ഒരേ സംഭവത്തിന് വ്യത്യസ്ത വേദനകളുണ്ട്.
+അകലെ യുദ്ധഭൂമിയിൽ, ആ അദൃശ്യകവചം പൊളിഞ്ഞ നിമിഷം ശിവൻ തീജ്വാല പോലുള്ള തന്റെ ദിവ്യചക്രം ഉയർത്തി വിട്ടു. അതോടെ ജലന്ധരന്റെ ആയുസ്സും അഹങ്കാരഭരണവും അവസാനിച്ചു. സ്വർഗത്തിൽ ദേവന്മാർ ആശ്വാസത്തിന്റെ ശംഖുകൾ മുഴക്കി; ആകാശം തെളിഞ്ഞ് കാർമേഘങ്ങൾ നീങ്ങി. പക്ഷേ അതേ നിമിഷത്തിൽ, കൊട്ടാരത്തിന്റെ ശൂന്യമായ മുറ്റത്ത് വൃന്ദയുടെ കണ്ണുനീരിന് ആരും സാക്ഷിയില്ലായിരുന്നു.
 
-Staging: Shiva’s wheel crosses frame; cut before fatal contact to an empty royal standard; Vrinda remains a separate aftermath shot.
+ഒരേ സംഭവത്തിന് രണ്ടു സത്യങ്ങളുണ്ടെന്ന ഓർമപ്പെടുത്തലോടെയാണ് ഈ രണ്ടാം സീസൺ അവസാനിക്കുന്നത്: ജയിച്ചവരുടെ ആശ്വാസത്തിനൊപ്പം വിശ്വാസം തകർന്നവളുടെ വേദനയും ഇവിടെ നിൽക്കുന്നു. ഭക്തിയും ശക്തിയും അഹങ്കാരവും ധാർമികവിലയും ചോദ്യംചെയ്ത ഈ ശിവകഥകൾക്ക് നന്ദി. അടുത്ത സീസണിൽ നമുക്ക് ഗോകുലത്തിലെ പുലർവെളിച്ചത്തിലേക്ക് നടക്കാം — പുഞ്ചിരിക്കുന്ന കുഞ്ഞുകൃഷ്ണനെ തേടി ഇരുട്ടിലൂടെ എത്തുന്ന പൂതനയുടെ കഥയോടൊപ്പം.
 
-### 6. S02E08-SH06
-
-ശക്തിയും ഭക്തിയും ഉത്തരവാദിത്തവും ചോദ്യം ചെയ്ത ശിവകഥകൾ ഇവിടെ അവസാനിക്കുന്നു. അടുത്ത സീസണിൽ ഗോകുലത്തിലേക്ക് പോകാം. കുഞ്ഞുകൃഷ്ണനെ തേടിയെത്തുന്ന പൂതനയോടൊപ്പം.
-
-Staging: Quiet ocean beside extinguished battlefield torch; dissolve to a small cradle in morning light.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 No explicit sexual staging. Name deception and loss of consent without euphemistic victory framing. Do not silently swap Vrinda and Tulasi stories; the plant-origin ending is outside this short. Exact boon mechanics pending.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 91 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-08/STORY.md)).
+- v0.3 deep storytelling draft: **4 named parts, 500 words** (5.49×), removing the earlier <1-min / <2-min ceiling.

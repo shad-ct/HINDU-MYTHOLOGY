@@ -1,23 +1,32 @@
-# S07E01 — Malayalam publishing and cover draft
+# S07E01 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ചെറിയ മീൻ നൽകിയ വലിയ മുന്നറിയിപ്പ്
 
-## Alternate title
+## Suggested multipart release titles
 
-മത്സ്യാവതാരം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E01-A**: മത്സ്യാവതാരം — ഭാഗം A: ഹയഗ്രീവനും പ്രളയത്തിന്റെ നിശ്ശബ്ദമുന്നറിയിപ്പും
+- **S07E01-B**: മത്സ്യാവതാരം — ഭാഗം B: കൈക്കുമ്പിളിൽനിന്ന് കടലിന്റെ അനന്തതയിലേക്ക്
+- **S07E01-C**: മത്സ്യാവതാരം — ഭാഗം C: ഏഴ് ദിനങ്ങളുടെ മുന്നറിയിപ്പും പടകും
+- **S07E01-D**: മത്സ്യാവതാരം — ഭാഗം D: കൊടുങ്കാറ്റിലെ ആത്മജ്ഞാനവും വേദങ്ങളുടെ മടക്കവും
 
 ## Copyable description
 
 ```text
-കൈയിലെ വെള്ളത്തിൽ വന്ന ഒരു ചെറുമീൻ സംരക്ഷണം ചോദിച്ചു. സത്യവ്രതൻ അതിനെ എടുത്തുവച്ചു. പക്ഷേ ഓരോ പാത്രത്തേക്കാളും വേഗത്തിൽ ആ മീൻ വളർന്നു.
+ചെറിയ മീൻ നൽകിയ വലിയ മുന്നറിയിപ്പ് — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-സത്യവ്രതനും കൂടെയുള്ളവരും സംരക്ഷിക്കപ്പെട്ടു. ചെറുജീവനോട് കാണിച്ച കരുതൽ, വലിയൊരു രക്ഷയാത്രയുടെ തുടക്കമായി. ഈ പ്രളയം പാരമ്പര്യത്തിലെ കഥയാണ്, ഇന്നത്തെ പ്രവചനമല്ല.
+വിഷ്ണുവിന്റെ ദശാവതാരയാത്ര തുടങ്ങുന്നത് ഇടിമുഴങ്ങുന്ന ഒരു യുദ്ധക്കളത്തിലല്ല; നിശ്ശബ്ദമായി ഇരുൾ പടരുന്ന ഒരു കൽപ്പാവസാനത്തിന്റെ സായാഹ്നത്തിലാണ്. സൃഷ്ടിയുടെ ദീർഘമായ പകൽ അവസാനിച്ച് ലോകമാകെ ക്ഷീണത്തിലാണ്ടപ്പോൾ, പിതാമഹനായ ബ്രഹ്മാവ് തന്റെ താമരയാസനത്തിൽ ആഴമുള്ള യോഗനിദ്രയിലേക്ക് വഴുതിവീണു. ചുറ്റുമുള്ള ആകാശവും കാറ്റും ഒരുപോലെ അടങ്ങിയ ആ രാത്രിയിൽ, അദ്ദേഹത്തിന്റെ ശാന്തമായ നിശ്വാസത്തിനൊപ്പം മുഖത്തുനിന്ന് ഉദിച്ചുയർന്ന വേദമന്ത്രങ്ങൾ പ്രപഞ്ചമാകെ സ്വർണപ്രകാശം ചിതറിച്ചു.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ ആ അമൂല്യമായ വെളിച്ചത്തെ കൊതിച്ചുകൊണ്ട് ഹയഗ്രീവൻ എന്ന അസുരൻ ഇരുളിൽനിന്ന് ഇറങ്ങിവന്നു. കാവൽക്കാരും സാക്ഷികളുമില്ലാത്ത ആ നിശ്ചലമായ നിമിഷത്തിൽ, അവൻ ജ്വലിക്കുന്ന ആ വേദങ്ങളെ മുഴുവൻ കവർന്നെടുത്ത് അഗാധമായ സമുദ്രത്തിന്റെ കനത്ത ഇരുട്ടിലേക്ക് ഊളിയിട്ടു മറഞ്ഞു. അറിവിന്റെ വിളക്ക് അണഞ്ഞതോടെ സത്യവും ധർമവും മങ്ങിത്തുടങ്ങി; ലോകത്തിന്റെ ഹൃദയംതന്നെ വേഗം കുറഞ്ഞ് നിൽക്കുന്നതുപോലെ ഭീതിയുണർത്തുന്ന ഒരു നിശ്ശബ്ദത നാലു ദിശകളിലും പടർന്നു.
+
+വരാനിരിക്കുന്ന മഹാപ്രളയത്തിന്റെ കറുത്ത തിരമാലകൾ ഏതുനിമിഷവും ഉയർന്നുപൊങ്ങുമെന്ന് വിഷ്ണു തന്റെ യോഗദൃഷ്ടിയിൽ കണ്ടറിഞ്ഞു. ജീവന്റെ വിത്തുകളും ഋഷിമാർ സൂക്ഷിച്ച ജ്ഞാനവും ഒരുപോലെ നശിച്ചുപോകാൻ അനുവദിക്കാനാവില്ല. അതിനാൽ ആകാശത്തോളം വളരുന്ന ശക്തനായ യോദ്ധാവിന്റെ വേഷത്തിനുപകരം, എളിയൊരു മത്സ്യത്തിന്റെ വിസ്മയരൂപത്തിൽ ലോകത്തേക്ക് ഇറങ്ങാൻ അദ്ദേഹം തീരുമാനിച്ചു. ഒരൊറ്റ ജീവനോടുള്ള കരുണയിൽനിന്ന് പ്രപഞ്ചത്തിന്റെ പുതിയ പ്രഭാതം വിരിയിക്കാനുള്ള ദിവ്യതീരുമാനമായിരുന്നു അത്.
+
+കഥയുടെ പ്രഭാതം വിടരുന്നത് ദ്രാവിഡദേശത്തുള്ള കൃതമാലാനദിയുടെ ശാന്തവും തെളിഞ്ഞതുമായ തീരത്താണ്. ഇളംമഞ്ഞവെയിൽ നദിയുടെ ഓളങ്ങളിൽ മിന്നിത്തിളങ്ങുന്ന ഒരു പുലർച്ചെ, ധർമിഷ്ഠനും ഭക്തനുമായ സത്യവ്രതരാജാവ് കാൽമുട്ടോളം വെള്ളത്തിൽ ഇറങ്ങിനിന്ന് പിതൃക്കൾക്ക് ജലതർപ്പണം നടത്തുകയായിരുന്നു. കിളികളുടെ മൃദുലമായ കൂജനവും തണുത്ത കാറ്റും നിറഞ്ഞ ആ നിമിഷത്തിലാണ് ലോകത്തിന്റെ ഗതി മാറ്റിയ സംഭവം തുടങ്ങിയത്. ശതപഥബ്രാഹ്മണത്തിലെ പഴയ മനുവിന്റെ പ്രളയകഥയിൽ ഹയഗ്രീവന്റെ ഉപകഥയില്ല; ഇന്ന് നാം കേൾക്കുന്നത് ഭാഗവതത്തിന്റെ എട്ടാം സ്കന്ധം പറയുന്ന സത്യവ്രതന്റെ കരുണാർദ്രമായ ഈ മനോഹര ആഖ്യാനമാണ്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-മത്സ്യാവതാരം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+മത്സ്യാവതാരം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ചെറിയ മീന്റെ രഹസ്യം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Satyavrata holds a tiny fish in a water vessel; enormous Matsya silhouette far beyond implies coming scale. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E01 (മത്സ്യാവതാരം). Satyavrata holds a tiny fish in a water vessel; enormous Matsya silhouette far beyond implies coming scale. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/PUBLISHING.md).

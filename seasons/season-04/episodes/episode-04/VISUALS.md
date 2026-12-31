@@ -1,65 +1,25 @@
-# S04E04 — original episode image specifications
+# S04E04 — visual direction specifications (v0.3 multipart)
 
-**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+**Planned only — no episode images generated.** Generate supporting stills only after the supplied AI Studio recording establishes each part’s exact duration and shot count. Use realistic cinematic South Asian mythic art direction, natural cloth/materials, restrained gold, and readable faces at phone size.
 
-Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+World anchor: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations.
 
-## S04E04-SH01 · proposed `S04E04-SH01-v01.png`
+Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/VISUALS.md).
 
-Narrative moment: Bharata holds two wooden sandals before the throne, wearing simple regent cloth.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E04, shot S04E04-SH01. World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Exact moment: Bharata holds two wooden sandals before the throne, wearing simple regent cloth. Identity/state anchors: Bharata: Adult prince; brown skin, square-oval face, thoughtful eyes, tied black hair and restrained beard. Court state cream and gold; austere waiting state faded ochre. Grief, loyalty and relieved joy. Rama's sandals are carefully tracked separate props, not his everyday footwear. Episode state: adult prince, royal grief to simple regent dress. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E04-SH02 · proposed `S04E04-SH02-v01.png`
-
-Narrative moment: Bharata faces a bereaved palace; Kaikeyi sits apart, not demonised.
+## S04E04-A — ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E04, shot S04E04-SH02. World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Exact moment: Bharata faces a bereaved palace; Kaikeyi sits apart, not demonised. Identity/state anchors: Bharata: Adult prince; brown skin, square-oval face, thoughtful eyes, tied black hair and restrained beard. Court state cream and gold; austere waiting state faded ochre. Grief, loyalty and relieved joy. Rama's sandals are carefully tracked separate props, not his everyday footwear. Episode state: adult prince, royal grief to simple regent dress. Kaikeyi: Mature royal woman; warm brown skin, strong chin, arched brows, black hair arranged formally. Peacock-teal and muted gold. Affection, fear, stubborn resolve and later distress; never a permanent snarling villain face. Episode state: optional remorseful court context. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E04-A (ഭരതന്റെ ത്യാഗം — ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E04-SH03 · proposed `S04E04-SH03-v01.png`
-
-Narrative moment: Forest meeting, Bharata and Rama at same eye height; Sita and Lakshmana nearby.
+## S04E04-B — മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E04, shot S04E04-SH03. World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Exact moment: Forest meeting, Bharata and Rama at same eye height; Sita and Lakshmana nearby. Identity/state anchors: Bharata: Adult prince; brown skin, square-oval face, thoughtful eyes, tied black hair and restrained beard. Court state cream and gold; austere waiting state faded ochre. Grief, loyalty and relieved joy. Rama's sandals are carefully tracked separate props, not his everyday footwear. Episode state: adult prince, royal grief to simple regent dress. Rama: Adult lean athletic prince; natural muted blue-brown skin, long oval face, composed dark eyes, long black hair. Forest state: tied matted knot, ochre wrap and bark-textured drapery, bow and quiver, no crown. Royal state: same face, cream and gold cloth and restrained crown. Resolve, tenderness and grief rather than permanent serenity. Episode state: adult forest exile. Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: forest dress, witness. Lakshmana: Young adult athletic brother; warm brown skin, narrow long face, alert eyes and tied black hair. Muted green and ochre exile garments, bow and quiver. Protective vigilance, urgency and sorrow. Shared family brow with Rama but independent face; crown removed in exile. Episode state: forest dress, initially wary. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E04-B (ഭരതന്റെ ത്യാഗം — മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E04-SH04 · proposed `S04E04-SH04-v01.png`
-
-Narrative moment: Rama speaks calmly, Bharata listens with tears held back.
+## S04E04-C — പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും (primary keyframe brief)
 
 ```text
-Create one original portrait 9:16 cinematic still for S04E04, shot S04E04-SH04. World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Exact moment: Rama speaks calmly, Bharata listens with tears held back. Identity/state anchors: Rama: Adult lean athletic prince; natural muted blue-brown skin, long oval face, composed dark eyes, long black hair. Forest state: tied matted knot, ochre wrap and bark-textured drapery, bow and quiver, no crown. Royal state: same face, cream and gold cloth and restrained crown. Resolve, tenderness and grief rather than permanent serenity. Episode state: adult forest exile. Bharata: Adult prince; brown skin, square-oval face, thoughtful eyes, tied black hair and restrained beard. Court state cream and gold; austere waiting state faded ochre. Grief, loyalty and relieved joy. Rama's sandals are carefully tracked separate props, not his everyday footwear. Episode state: adult prince, royal grief to simple regent dress. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+Create portrait 9:16 cinematic stills for S04E04-C (ഭരതന്റെ ത്യാഗം — പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: reverent. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E04-SH05 · proposed `S04E04-SH05-v01.png`
-
-Narrative moment: Sandals placed ceremonially; dissolve to Bharata hearing petitioners at Nandigrama in plain cloth.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E04, shot S04E04-SH05. World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Exact moment: Sandals placed ceremonially; dissolve to Bharata hearing petitioners at Nandigrama in plain cloth. Identity/state anchors: Bharata: Adult prince; brown skin, square-oval face, thoughtful eyes, tied black hair and restrained beard. Court state cream and gold; austere waiting state faded ochre. Grief, loyalty and relieved joy. Rama's sandals are carefully tracked separate props, not his everyday footwear. Episode state: adult prince, royal grief to simple regent dress. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
-
-## S04E04-SH06 · proposed `S04E04-SH06-v01.png`
-
-Narrative moment: Sandals in steady lamplight dissolve to forest canopy and a large wing silhouette.
-
-```text
-Create one original portrait 9:16 cinematic still for S04E04, shot S04E04-SH06. World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Exact moment: Sandals in steady lamplight dissolve to forest canopy and a large wing silhouette. Identity/state anchors: Bharata: Adult prince; brown skin, square-oval face, thoughtful eyes, tied black hair and restrained beard. Court state cream and gold; austere waiting state faded ochre. Grief, loyalty and relieved joy. Rama's sandals are carefully tracked separate props, not his everyday footwear. Episode state: adult prince, royal grief to simple regent dress. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
-```
-
-Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

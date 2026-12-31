@@ -1,18 +1,17 @@
-# S07E03 — six-scene shot board
+# S07E03 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 48s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~357s (6.0 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S07E03-SH01 | 0–8s | Close / 65mm equivalent | EXP-035, CH-098 | Varaha rises through cosmic water, Bhudevi securely supported above. |
-| S07E03-SH02 | 8–16s | Wide / 28mm equivalent | CH-074, CH-073 | Brahma looks toward unstable waters, Hiranyaksha stands in a mythic lower realm. |
-| S07E03-SH03 | 16–23s | Medium / 40mm equivalent | EXP-035, CH-098, CH-073 | Varaha faces Hiranyaksha while Bhudevi remains in a separate safe visual plane. |
-| S07E03-SH04 | 23–31s | Medium close / 50mm equivalent | EXP-035, CH-073 | Separate clash silhouettes, cut to dropped mace without graphic impact. |
-| S07E03-SH05 | 31–41s | Close reaction / 65mm equivalent | CH-098, EXP-035 | Bhudevi upright beside Varaha over calm water, no modern geological map. |
-| S07E03-SH06 | 41–48s | Closing wide / 35mm equivalent | EXP-035 | Cosmic water gives way to a palace pillar in dusk light. |
+| S07E03-A | 0–95s (est.) | 184w | വൈകുണ്ഠകവാടത്തിലെ ശാപവും മൂന്നു ജന്മങ്ങളും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E03-B | 95–184s (est.) | 172w | ഹിരണ്യാക്ഷന്റെ അഹങ്കാരവും മുങ്ങിയ ഭൂമിയും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E03-C | 184–270s (est.) | 167w | നാസികയിൽനിന്ന് പർവതത്തോളം വളർന്ന വരാഹം | Expand into 3–6 shots after AI Studio WAV is measured |
+| S07E03-D | 270–357s (est.) | 168w | ഭൂമിയുടെ രക്ഷയും സന്ധ്യയിലെ പോരാട്ടവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-03/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-03/SHOT_LIST.md).

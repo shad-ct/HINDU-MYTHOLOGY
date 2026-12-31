@@ -1,60 +1,68 @@
-# S08E03 — AI Studio audio copy sheet
+# S08E03 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-ഇന്ദ്രന്റെ വജ്രത്തിന് പിന്നിൽ ഒരു മഹർഷിയുടെ ത്യാഗകഥയുണ്ട്. ദധീചിയുടെ അസ്ഥികളിൽനിന്ന് ആയുധം രൂപപ്പെട്ടു എന്നാണ് പുരാണം പറയുന്നത്. വിജയത്തിനപ്പുറം ഒരു ജീവന്റെ വിലയുണ്ട്.
+### S08E03-A — വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വൃത്രനെ നേരിടാൻ ദേവന്മാർക്ക് സഹായം ആവശ്യമായി. അവർ ദധീചിയെ സമീപിച്ചു. ചോദിക്കാൻ പോലും കഠിനമായ ഒരു അഭ്യർത്ഥനയായിരുന്നു മുന്നിലുള്ളത്.
+<storytelling> ഉപനിഷത്തിലെ പുൽമേടുകളിൽനിന്ന് ഇനി നമ്മൾ പ്രവേശിക്കുന്നത് ഭാഗവതം ആറാം സ്കന്ധത്തിലെ ഇടിമിന്നലുകൾ മുഴങ്ങുന്ന മഹത്തായ ഒരു ത്യാഗകഥയിലേക്കാണ്: ദധീചിയും വൃത്രനും! ഈ കഥയുടെ വേരുകൾ തുടങ്ങുന്നത് ദേവശിൽപിയായ ത്വഷ്ടാവിന്റെ വീട്ടിലാണ്. അദ്ദേഹത്തിന്റെ മകനായ വിശ്വരൂപൻ മൂന്നു തലകളുള്ള, വേദജ്ഞാനത്തിൽ അതീവസമർത്ഥനായ ഒരു പണ്ഡിതനായിരുന്നു. ദേവഗുരുവായ ബൃഹസ്പതി പിണങ്ങിപ്പോയപ്പോൾ, ദേവന്മാർ വിശ്വരൂപനെയാണ് പുരോഹിതനായി ക്ഷണിച്ചത്. <curious> പക്ഷേ ഒരു വിചിത്രമായ ധർമ്മസങ്കടം വിശ്വരൂപന്റെ ഹൃദയത്തിലുണ്ടായിരുന്നു: പിതാവിലൂടെ ദേവലോകത്തോടു ബന്ധമുണ്ടായിരുന്നെങ്കിലും, അമ്മയിലൂടെ അസുരന്മാരും അദ്ദേഹത്തിന്റെ സ്വന്തക്കാരായിരുന്നു! അതുകൊണ്ട് യാഗം ചെയ്യുമ്പോൾ ദേവന്മാർക്കൊപ്പം രഹസ്യമായി അസുരന്മാർക്കും അദ്ദേഹം മംഗളം നേർന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-മറ്റുള്ളവരുടെ രക്ഷയെക്കുറിച്ച് ആലോചിച്ച് ദധീചി സമ്മതിച്ചു എന്നാണ് കഥ. തന്റെ തീരുമാനം സ്വമേധയാ എടുത്തതായി വിവരണം പറയുന്നു. നിർബന്ധിതമായ ത്യാഗമെന്നല്ല ഇവിടെ കേൾക്കേണ്ടത്.
+<tense> ഈ രഹസ്യപ്രാർത്ഥന അറിഞ്ഞ ദേവരാജാവായ ഇന്ദ്രന്റെ മനസ്സിൽ ഭയവും സംശയവും കനത്ത മേഘംപോലെ ഉരുണ്ടുകൂടി. ശത്രുക്കൾക്ക് ശക്തിപകരുന്ന ചതിയനായി വിശ്വരൂപനെ കരുതി, വിവേകം നഷ്ടപ്പെട്ട ഇന്ദ്രൻ തന്റെ മിന്നുന്ന വാളെടുത്ത് അദ്ദേഹത്തെ വധിച്ചു! <solemn> മകന്റെ വിയോഗവാർത്ത കേട്ട് ത്വഷ്ടാവിന്റെ ഹൃദയം പൊട്ടിത്തകർന്നു. ആ അഗാധമായ പിതൃദുഃഖം ഒടുവിൽ തീവ്രമായ ക്രോധമായി മാറി. ഇന്ദ്രനെ നശിപ്പിക്കാൻ ത്വഷ്ടാവ് ഭയങ്കരമായ ഒരു പ്രതികാരയാഗം ആരംഭിച്ചു; കണ്ണീരും കനലും ഒരുമിച്ച് യാഗക്കുണ്ഡത്തിൽ വീണു. <pause> ആ കത്തിപ്പടരുന്ന ഹോമാഗ്നിയിൽനിന്ന്, ആകാശം മുട്ടുന്ന പർവതത്തെപ്പോലെ ഭീമാകാരനായ വൃത്രാസുരൻ ഗർജിച്ചുകൊണ്ട് ഉയർന്നുവന്നു!
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-അദ്ദേഹം ജീവൻ വിട്ടു. നിശ്ശബ്ദമായ ആശ്രമത്തിൽ അദ്ദേഹത്തിന്റെ അഭാവം ശേഷിച്ചു; തുടർന്ന് രൂപപ്പെട്ട വജ്രത്തിൽ ആ ത്യാഗത്തിന്റെ ഓർമ്മയും.
+<storytelling> ഇരുണ്ട നിഴലുപോലെ പ്രകാശം മുഴുവൻ വിഴുങ്ങാനെത്തിയ വൃത്രന്റെ മുന്നിൽ ദേവന്മാരുടെ സർവ ആയുധങ്ങളും പൊടിഞ്ഞുവീണു; സ്വർഗത്തിന്റെ തൂണുകൾ കുലുങ്ങി. ഭയന്നുവിറച്ച ദേവന്മാർ മഹാവിഷ്ണുവിന്റെ അടുക്കലെത്തി അഭയം തേടി. അപ്പോൾ വിഷ്ണു ശാന്തമായ, എന്നാൽ എല്ലാവരുടെയും ഉള്ളിൽ ഭാരം നിറയ്ക്കുന്ന ഒരു വഴി നിർദേശിച്ചു: കഠിനമായ തപസ്സുകൊണ്ടും പവിത്രമായ നാരായണകവചത്തിന്റെ തേജസ്സുകൊണ്ടും ശരീരംതന്നെ അചഞ്ചലമായ ഒരു മുനിയുണ്ട്—ദധീചിമഹർഷി! ലോകത്തെ രക്ഷിക്കാൻ, ആ തപസ്വിയുടെ അസ്ഥികൾ ആയുധനിർമാണത്തിനായി നിങ്ങൾ അദ്ദേഹത്തോട് വിനയത്തോടെ അപേക്ഷിക്കണം. <reflective> ആ നിർദേശം കേട്ട് ദേവന്മാർ ഒരക്ഷരം മിണ്ടാനാവാതെ പരസ്പരം നോക്കി; അവരുടെ ഹൃദയം വല്ലാതെ ഭാരപ്പെട്ടു.
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-ഇന്ദ്രന് വൃത്രനെ നേരിടാനുള്ള ശക്തി ലഭിച്ചു. ദേവന്മാരുടെ പ്രതിസന്ധി മാറി. പക്ഷേ ആയുധത്തെ മാത്രം ആരാധിച്ച് അതിനുപിന്നിലെ ത്യാഗം മറക്കരുതെന്നാണ് ഈ കഥ ഓർമ്മിപ്പിക്കുന്നത്.
+### S08E03-B — കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഇത് അനുകരിക്കേണ്ട പ്രവൃത്തിയല്ല, പൗരാണിക ത്യാഗവിവരണമാണ്. അടുത്തത്, സുകന്യയും ച്യവനനും തമ്മിലുള്ള വാഗ്ദാനവും തിരിച്ചറിവും.
+<softly> വെയിലിന്റെ ഇളക്കം വീഴുന്ന, ശാന്തമായ ദധീചിയുടെ ആശ്രമത്തിലേക്ക് ഇന്ദ്രനും ദേവന്മാരും മെല്ലെ, തലകുനിച്ച് കടന്നുവന്നു. ഹോമപ്പുകയും ഇലച്ചാർത്തുകളുടെ തണുപ്പും പക്ഷികളുടെ ചെറിയ പാട്ടുകളും നിറഞ്ഞ ആ പരിസരത്ത് കടുത്ത ഒരു സങ്കോചം തളംകെട്ടിനിന്നു. ദേവന്മാരുടെ കാലൊച്ച കേട്ട് ആശ്രമത്തിലെ മരങ്ങളും നിശ്ശബ്ദമായി. <solemn> തങ്ങളുടെ സുരക്ഷയ്ക്കുവേണ്ടി, നിരുപദ്രവിയും ജീവനുള്ളവനുമായ ഒരു മഹർഷിയോട് സ്വന്തം ജീവൻ നൽകൂ എന്ന് എങ്ങനെ ആവശ്യപ്പെടും? ആ അഭ്യർത്ഥനയുടെ ഭാരവും ലജ്ജയും ഭാഗവതം പത്താം അധ്യായം ഒട്ടും മറച്ചുവയ്ക്കുന്നില്ല. ആശ്രമമുറ്റത്ത് എത്തിയ ദേവന്മാർ വിനയത്തോടെ ദധീചിയെ നമസ്കരിച്ച്, ഇടറുന്ന സ്വരത്തിൽ തങ്ങളുടെ സങ്കടവും വിഷ്ണുവിന്റെ നിർദേശവും ഉണർത്തിച്ചു.
 
+<pause> എന്നാൽ ദേവന്മാരുടെ പ്രതീക്ഷയ്ക്കു വിപരീതമായി, ദധീചിമഹർഷിയുടെ മുഖത്ത് അല്പംപോലും ഭയമോ നീരസമോ ഉണ്ടായില്ല. അദ്ദേഹം കരുണയോടെ പുഞ്ചിരിച്ചുകൊണ്ട് അവരെ സമാധാനിപ്പിച്ചു: ഈ നശ്വരമായ ശരീരം എന്നെങ്കിലുമൊരിക്കൽ ഉറപ്പായും മണ്ണിലേക്കോ പക്ഷിമൃഗാദികളിലേക്കോ മടങ്ങും. അത് മറ്റുള്ളവരുടെ ജീവൻ രക്ഷിക്കാനും ലോകത്തിന്റെ സമാധാനത്തിനും പ്രയോജനപ്പെടുന്നുണ്ടെങ്കിൽ, അതിനെക്കാൾ വലിയ സുകൃതവും അർത്ഥവും ഈ ശരീരത്തിന് വേറെ എന്തുണ്ട്? ഒരു മരമോ നദിയോ മറ്റുള്ളവർക്കായി സ്വയം ഒഴുകുന്നതുപോലെ, സ്വമേധയാ ഈ ശരീരം ഞാൻ ലോകത്തിനു സമർപ്പിക്കുന്നു! ഇന്ദ്രന്റെ മുന്നിൽ നിൽക്കവേ, തന്റെ ഉള്ളിലെ എല്ലാ പകയും ഭയവും അദ്ദേഹം ശാന്തമായി അലിയിച്ചുകളഞ്ഞു.
+
+<reverent> ഇവിടെ ആരുടെയും നിർബന്ധമോ ഭീഷണിയോ ഉണ്ടായിരുന്നില്ല; കരുണയും വിവേകവും നിറഞ്ഞ ഒരു മുനിയുടെ അപൂർവമായ പൗരാണികസമർപ്പണമായിരുന്നു അത്. ചോരയോ ഭീകരമായ അസ്ഥിശേഖരണത്തിന്റെ ഞെട്ടിപ്പിക്കുന്ന ദൃശ്യങ്ങളോ അല്ല ഈ കഥയുടെ ഹൃദയം. അല്പനേരം ധ്യാനത്തിൽ കണ്ണടച്ച്, തന്റെ പ്രാണനെ നിശ്ശബ്ദമായി പ്രപഞ്ചത്തിലേക്ക് ലയിപ്പിക്കുന്ന ശാന്തമായ ഒരു വിടവാങ്ങലാണത്. <softly> പുകയടങ്ങിയ യാഗക്കുണ്ഡവും, ഒഴിഞ്ഞ കുശപ്പായയും, മെല്ലെ മങ്ങുന്ന മൺവിളക്കും മാത്രം ആ ആശ്രമമുറ്റത്ത് അവശേഷിച്ചു; കാറ്റുമാത്രം അദ്ദേഹം പോയ വഴിയേ തലോടി. <thoughtful> അശ്വിനീദേവന്മാർക്ക് രഹസ്യമായ മധുവിദ്യ ഉപദേശിക്കാൻ കുതിരത്തല സ്വീകരിച്ച ദധീചിയുടെ മറ്റൊരു പഴയ വൈദികകഥയും പാരമ്പര്യത്തിലുണ്ട്; എന്നാൽ ഭാഗവതത്തിലെ ഈ ത്യാഗശാഖ അതിൽനിന്ന് വ്യത്യസ്തമാണെന്നതും ഓർക്കാം.
+
+### S08E03-C — വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും
+
+<storytelling> ദധീചിയുടെ ആ മഹത്തായ സമർപ്പണത്തിൽനിന്നാണ് ദേവശിൽപിയായ ത്വഷ്ടാവ്, പല വിവരണങ്ങളിലും വിശ്വകർമ്മാവായി അറിയപ്പെടുന്ന ശിൽപി, ഇന്ദ്രനുവേണ്ടി മിന്നൽപ്പിണറിന്റെ കരുത്തുള്ള വജ്രായുധം വാർത്തെടുത്തത്. അഗ്നിപോലെ തിളങ്ങുന്ന ആ ആയുധം കയ്യിലേന്തിയ ഇന്ദ്രനും ദേവസേനയും ഇടിമുഴക്കമുള്ള കാർമേഘങ്ങൾക്കിടയിൽ വൃത്രനെ നേരിടാൻ പുറപ്പെട്ടു. ആകാശവും കടലും കുലുങ്ങുന്ന മഹായുദ്ധം ആരംഭിച്ചു; മേഘങ്ങൾ പിളർന്ന് കാറ്റലറി! <reverent> പക്ഷേ ഇവിടെയാണ് ഭാഗവതം നമ്മെ അമ്പരപ്പിക്കുന്നത്: വൃത്രാസുരൻ വെറുമൊരു അന്ധമായ രാക്ഷസനായിരുന്നില്ല. യുദ്ധത്തിന്റെ ചൂടിലും ഉള്ളിൽ ഉറച്ച ആത്മീയശാന്തിയും ഭഗവാനോടുള്ള അഗാധമായ ഭക്തിയും സൂക്ഷിച്ചിരുന്ന ഒരു മഹാത്മാവായിരുന്നു വൃത്രൻ! കാത്തുനിൽക്കുന്ന മരണത്തെ നോക്കി പതറാതെ, ഒരു തികഞ്ഞ ഭക്തനെപ്പോലെ ഈശ്വരനെ സ്തുതിച്ചുകൊണ്ട്, ഭയലേശമില്ലാതെയാണ് അദ്ദേഹം ആ പോരാട്ടത്തെ വരവേറ്റത്.
+
+<pause> ഒടുവിൽ, ദധീചിയുടെ ത്യാഗത്തേജസ്സുള്ള വജ്രായുധം ആകാശത്തുനിന്ന് പാഞ്ഞിറങ്ങി; വൃത്രൻ ശാന്തതയോടെ, ഭഗവാന്റെ നാമം ഉച്ചരിച്ചുകൊണ്ട് വീണു. ദേവന്മാർ ആശ്വാസത്തോടെ ദീർഘനിശ്വാസമെടുത്ത് ആകാശത്തെ വീണ്ടെടുത്തു; പൂമഴ പൊഴിഞ്ഞു. <solemn> പക്ഷേ തിളങ്ങുന്ന ആ വിജയത്തിന് ഇന്ദ്രന്റെ മനസ്സിനെ തണുപ്പിക്കാൻ കഴിഞ്ഞില്ല. ആദ്യം വിശ്വരൂപനെ സംശയത്തിന്റെ പേരിൽ വധിച്ചതും, തുടർന്ന് ഭക്തനായ വൃത്രനെ നിഗ്രഹിച്ചതും—ആ രണ്ടു പ്രവൃത്തികളുടെയും കടുത്ത ധാർമികഭാരമായ ബ്രഹ്മഹത്യാദോഷം ഒരു കറുത്ത നിഴൽപോലെ ഇന്ദ്രനെ പിന്തുടരാൻ തുടങ്ങി. വിജയിച്ചിട്ടും, സിംഹാസനം വിട്ടോടി ഒരു തടാകത്തിലെ താമരത്തണ്ടിനുള്ളിൽ ഇന്ദ്രന് ഒളിച്ചിരിക്കേണ്ടിവന്നുവെന്നാണ് പുരാണം പറയുന്നത്!
+
+<reflective> അതുകൊണ്ടുതന്നെ, ദധീചിയുടെ കഥ കേവലം വിജയത്തിന്റെ ആർപ്പുവിളിയല്ല. നമ്മുടെ കയ്യിലുള്ള ഓരോ തിളങ്ങുന്ന ആയുധത്തിനും, നമ്മൾ ശ്വസിക്കുന്ന ഓരോ സുരക്ഷിതമായ പ്രഭാതത്തിനും പിന്നിൽ മറ്റൊരാളുടെ വലിയ ത്യാഗത്തിന്റെ മൗനമായ വിലയുണ്ടെന്ന കനത്ത ഓർമപ്പെടുത്തലാണിത്. <softly> ജീവിതത്തിൽ ആരെങ്കിലും അനുകരിക്കേണ്ട ആത്മത്യാഗപാഠമല്ലിത്; പുരാണത്തിലെ അപൂർവമായ ഒരു സമർപ്പണവിവരണമാണ്. ഇനി ഇടിമുഴക്കമുള്ള യുദ്ധക്കളത്തിൽനിന്ന്, ഒരു ചിതലുറുമ്പിൻപുറ്റിന്റെ നിശ്ശബ്ദതയിലേക്കു നമുക്ക് കടക്കാം.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ദധീചി — Dadhichi; test the name in the actual sentence, not in isolation.
-- ഇന്ദ്രൻ — Indra; test the name in the actual sentence, not in isolation.
-- ദേവഗണം — Devas; test the name in the actual sentence, not in isolation.
-- വൃത്രൻ — Vritra; test the name in the actual sentence, not in isolation.
+- ദധീചി — Dadhichi; audition inside the sentence.
+- ഇന്ദ്രൻ — Indra; audition inside the sentence.
+- ദേവഗണം — Devas; audition inside the sentence.
+- വൃത്രൻ — Vritra; audition inside the sentence.
+- Tvashta / Vishvakarma (ത്വഷ്ടാവ് / വിശ്വകർമ്മാവ്) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Vishvarupa (വിശ്വരൂപൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S08E03-SH01 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E03-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E03-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E03-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E03-SH05 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S08E03-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S08E03-A | വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 79–106s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E03-B | കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 83–113s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S08E03-C | വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 73–99s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 91 (whitespace heuristic). Planning speech range: 39–52 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **541** (up from 91 in v0.1). Provisional speech range: **235–318s** (3.9–5.3 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

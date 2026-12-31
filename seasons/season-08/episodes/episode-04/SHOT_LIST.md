@@ -1,18 +1,17 @@
-# S08E04 — six-scene shot board
+# S08E04 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~353s (5.9 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S08E04-SH01 | 0–8s | Close / 65mm equivalent | EXP-058, EXP-059, EXP-060 | Sukanya at lake faces three separate figures: rejuvenated Chyavana and two Ashvins. |
-| S08E04-SH02 | 8–18s | Wide / 28mm equivalent | EXP-058, EXP-059, EXP-061 | Anthill and abandoned small stick as symbolic memory; Sukanya concerned, no injury shown. |
-| S08E04-SH03 | 18–26s | Medium / 40mm equivalent | EXP-058, EXP-059, EXP-060 | Sukanya and elder Chyavana discuss visitors at hermitage; healer twins arrive. |
-| S08E04-SH04 | 26–34s | Medium close / 50mm equivalent | EXP-058, EXP-059, EXP-060 | Three similar-age men with distinct approved faces, Sukanya addresses them without panic. |
-| S08E04-SH05 | 34–42s | Close reaction / 65mm equivalent | EXP-058, EXP-059, EXP-060 | Sukanya and recognised Chyavana together, twins step back respectfully. |
-| S08E04-SH06 | 42–51s | Closing wide / 35mm equivalent | EXP-058 | Lake reflection becomes a forest path with a snake-shaped shadow. |
+| S08E04-A | 0–90s (est.) | 174w | ചിതലുറുമ്പിൻപുറ്റും ശര്യാതിയുടെ സൈന്യവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E04-B | 90–181s (est.) | 177w | സുകന്യയുടെ ഉത്തരവാദിത്തവും ആശ്രമജീവിതവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E04-C | 181–265s (est.) | 163w | അശ്വിനികളുടെ പരീക്ഷയും തടാകത്തിലെ തിരിച്ചറിവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S08E04-D | 265–353s (est.) | 170w | അശ്വിനികളുടെ സോമഭാഗവും ഇന്ദ്രന്റെ തടസ്സവും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/SHOT_LIST.md).

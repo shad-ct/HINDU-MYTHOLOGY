@@ -1,18 +1,16 @@
-# S06E03 — six-scene shot board
+# S06E03 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~238s (4.0 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S06E03-SH01 | 0–9s | Close / 65mm equivalent | EXP-025, EXP-020 | Kubera beside ornate tables, Ganesha calmly seated, no grotesque eating. |
-| S06E03-SH02 | 9–17s | Wide / 28mm equivalent | EXP-025, CH-055, CH-056 | Kubera proudly gestures at hall; Shiva and Parvati hear invitation in a separate modest setting. |
-| S06E03-SH03 | 17–26s | Medium / 40mm equivalent | EXP-020, EXP-025 | Empty platters accumulate through cuts, Ganesha’s expression stays natural; Kubera worries. |
-| S06E03-SH04 | 26–35s | Medium close / 50mm equivalent | EXP-025, EXP-020 | Kubera offers a modest bowl with both hands, ornate table blurred. |
-| S06E03-SH05 | 35–43s | Close reaction / 65mm equivalent | EXP-025, EXP-020 | Host and guest at eye level, small bowl between them. |
-| S06E03-SH06 | 43–51s | Closing wide / 35mm equivalent | EXP-020 | Quiet offering bowl reflects moonlight. |
+| S06E03-A | 0–82s (est.) | 158w | അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന് | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E03-B | 82–160s (est.) | 148w | തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S06E03-C | 160–238s (est.) | 151w | ഒരു പിടി അവില് പകർന്ന തൃപ്തി | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/SHOT_LIST.md).

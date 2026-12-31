@@ -1,61 +1,50 @@
-# S03E05 — story, world and continuity
+# S03E05 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/STORY.md)
 
 The messenger discovers the depth of the community’s devotion. Do not claim his message instantly cures the grief or import every later Radha-centred retelling.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Bhagavata Purana 10.46–47; chapter 47 opened; message and bee-song context require verse-level review.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Vrindavan after Krishna’s departure; familiar empty lanes and grove, one dusk conversation circle, morning departure. Krishna appears only in a separate Mathura message scene.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S03E05-A — സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും
 
-### 1. S03E05-SH01
+കംസന്റെ പതനത്തിനുശേഷം മാതാപിതാക്കളോടൊപ്പം കുറച്ചുകാലം തങ്ങിയ കൃഷ്ണനും ബലരാമനും, വേദങ്ങളും ധനുർവിദ്യയും സംഗീതവും ശാസ്ത്രങ്ങളും പഠിക്കാനായി സാന്ദീപനിമഹർഷിയുടെ ശാന്തമായ ആശ്രമത്തിലേക്കു പോയി. വിദ്യാഭ്യാസം പൂർത്തിയാക്കി മഥുരയിലെ തിരക്കിലേക്കു മടങ്ങിവന്നപ്പോഴും, താൻ വളർന്ന വൃന്ദാവനവും അവിടുത്തെ പ്രഭാതങ്ങളും കൃഷ്ണന്റെ മനസ്സിൽ ആഴമുള്ള ഒരു നൊമ്പരമായി അവശേഷിച്ചു. തന്റെ പാദസ്പർശം കാത്തിരിക്കുന്ന അച്ഛനമ്മമാരെയും വിരഹത്തിൽ ഉരുകുന്ന ഗോപികമാരെയും ഓർത്ത കൃഷ്ണൻ, ഒടുവിൽ തന്റെ ഏറ്റവും അടുത്ത സുഹൃത്തും ബുദ്ധിശാലിയായ മന്ത്രിയുമായ ഉദ്ധവനെ അടുത്തേക്കു വിളിച്ചു. കൃഷ്ണനെ മറക്കണമെന്ന് ഉപദേശിക്കാൻ പോയ ഒരു അപരിചിതനായിരുന്നില്ല ഉദ്ധവൻ; തന്നോട് രൂപത്തിലും സ്വഭാവത്തിലും ചേർന്നുനിൽക്കുന്ന വിശ്വസ്തനായ പ്രതിനിധിയെയാണ് കൃഷ്ണൻ ദൂതനാക്കിയത്.
 
-കൃഷ്ണന്റെ സന്ദേശം കൊണ്ടുവന്നാൽ വിരഹം തീരും എന്നു കരുതാമോ? വൃന്ദാവനത്തിലെത്തിയ ഉദ്ധവന് അവിടെ കാത്തിരുന്ന സ്നേഹത്തിന്റെ ആഴം തിരിച്ചറിയേണ്ടിവന്നു.
+ഒരു സന്ധ്യാനേരത്ത് പശുക്കൾ പൊടിപറത്തി മടങ്ങുന്ന വൃന്ദാവനത്തിലേക്ക് ഉദ്ധവന്റെ സ്വർണരഥം എത്തിയപ്പോൾ, അകലെനിന്ന് കണ്ട ഗ്രാമവാസികൾ കൃഷ്ണൻ തന്നെ തിരിച്ചുവന്നതാണോ എന്നു തെറ്റിദ്ധരിച്ച് ഓടിക്കൂടി. നന്ദന്റെ വീട്ടിലേക്കു കടന്നപ്പോൾ, എണ്ണവിളക്കുകൾ മൃദുവായി കത്തുന്ന ആ മുറ്റത്ത് നിശ്ശബ്ദതയുടെ ഭാരമായിരുന്നു. ഉദ്ധവനെ കണ്ടയുടൻ നന്ദനും യശോദയും തങ്ങളുടെ മകനെക്കുറിച്ചുള്ള ഓർമകളിലേക്കു മുങ്ങി — അവന്റെ ചെറിയ വെണ്ണപ്പാത്രങ്ങളും ഉരലും ചെറുചെരുപ്പുകളും കാലടിപ്പാടുകളും എല്ലാം വീണ്ടും അവർക്ക് മുന്നിൽ ഉണർന്നു.
 
-Staging: Uddhava pauses at an empty village lane with folded message cloth.
+മകൻ ഇനി എന്നാണ് മടങ്ങുക എന്ന യശോദയുടെ വിറയ്ക്കുന്ന ചോദ്യത്തിനു മുന്നിൽ ഉദ്ധവൻ ആദരവോടെ ഇരുന്നു. കൃഷ്ണൻ എല്ലായിടത്തുമുള്ള നിത്യചൈതന്യമാണെന്ന ഉദ്ധവന്റെ തത്ത്വചിന്താഭരിതമായ വാക്കുകൾ നന്ദനും യശോദയും കേട്ടിരുന്നെങ്കിലും, കരഞ്ഞുതീരുന്ന ഒരു അമ്മയുടെ നേരിട്ടുള്ള നഷ്ടബോധത്തെ അറിവിന്റെ വലിയ പ്രസംഗങ്ങൾക്ക് ഒറ്റനിമിഷത്തിൽ മായ്ച്ചുകളയാൻ കഴിഞ്ഞില്ല. ആ രാത്രി മുഴുവൻ അവിടുത്തെ പശുക്കളുടെ കരച്ചിലിലും തണുത്ത കാറ്റിലുമെല്ലാം കൃഷ്ണന്റെ ഓർമകൾ തങ്ങിനിൽക്കുന്നതു കണ്ട ഉദ്ധവൻ, താൻ കൊണ്ടുവന്ന സന്ദേശത്തേക്കാൾ വലിയൊരു സ്നേഹലോകത്തെയാണ് ആ ഗ്രാമത്തിൽ കണ്ടെത്താൻ പോകുന്നതെന്ന് മെല്ലെ തിരിച്ചറിഞ്ഞു.
 
-### 2. S03E05-SH02
+### S03E05-B — ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം
 
-കൃഷ്ണൻ മഥുരയിലായിരുന്നു. നന്ദനെയും യശോദയെയും ഗോപികമാരെയും ആശ്വസിപ്പിക്കാൻ സുഹൃത്തായ ഉദ്ധവനെ അയച്ചു. വാക്കുകളിലൂടെ സാന്നിധ്യം എത്തിക്കാനുള്ള ശ്രമം.
+പിറ്റേന്നു പുലർച്ചെ മഞ്ഞുകണങ്ങൾ പറ്റിനിൽക്കുന്ന തുളസിക്കാടുകൾക്കരികെ ഗോപികമാർ ഉദ്ധവന്റെ സ്വർണരഥം കണ്ടു പ്രതീക്ഷയോടെ ഓടിയെത്തി. ആഗ്രഹിച്ച കൃഷ്ണനല്ല, അദ്ദേഹത്തിന്റെ വാക്കുകൾ മാത്രം കൊണ്ടുവന്ന സുഹൃത്താണെന്നറിഞ്ഞപ്പോൾ അവരുടെ കണ്ണുകളിൽ സന്തോഷത്തിനൊപ്പം ആഴമേറിയ നിരാശയും ഒന്നിച്ചൊഴുകി. അതുവരെ ഉള്ളിലൊതുക്കിയിരുന്ന പരാതികളും സ്നേഹവും കണ്ണീരും പതിയെ വാക്കുകളായി പുറത്തേക്കു തുറന്നൊഴുകാൻ തുടങ്ങി.
 
-Staging: Separate Mathura scene: Krishna speaks to Uddhava; no royal Dwaraka crown yet.
+ആ വികാരനിർഭരമായ നിശ്ശബ്ദതയിലേക്ക്, പൂക്കളിൽനിന്ന് തേൻനുകർന്ന് ഒരു കറുത്ത വണ്ട് പറന്നെത്തി ഒരു ഗോപിയുടെ കാൽപ്പാടുകൾക്കു മുകളിൽ മൂളിപ്പാടി ചുറ്റിയടിച്ചു. മഥുരയിൽനിന്നു കൃഷ്ണൻ അയച്ച കൗശലക്കാരനായ ദൂതനെപ്പോലെ തോന്നിയ ആ വണ്ടിനെ നോക്കി, അവരിലൊരു ഗോപി തന്റെ ഹൃദയം മുഴുവൻ തുറന്നു പാടാൻ തുടങ്ങി — ഭാഗവതത്തിലെ അനശ്വരമായ ഭ്രമരഗീതം! സ്നേഹവും കുസൃതിയും മൂർച്ചയുള്ള പരിഭവവും സംശയവും മരിക്കാത്ത വിശ്വാസവും ഇടകലർന്ന ആ പാട്ട് കാറ്റിനെപ്പോലും നിശ്ചലമാക്കി: കറുത്ത വണ്ടേ, മഥുരയിലെ സുന്ദരികളുടെ സുഗന്ധപ്പൊടി പുരണ്ട ചിറകുകളുമായി എന്റെ കാൽക്കൽ വരല്ലേ; ഞങ്ങളുടെ പഴയ കൂട്ടുകാരന് ഈ കാട്ടിലെ പശുക്കളെയും പുല്ലുകളെയും ഓർമയുണ്ടോ? ഇനി ഞങ്ങൾ അയാളുടെ കഠിനമായ സ്നേഹത്തെ വിശ്വസിക്കില്ലെന്നു പറയൂ; എന്നിട്ടും ഒരു നിമിഷം പോലും ഞങ്ങൾക്കദ്ദേഹത്തെ മറക്കാനാവുന്നില്ലല്ലോ!
 
-### 3. S03E05-SH03
+ഓരോ തവണ കൃഷ്ണനെ കുറ്റപ്പെടുത്തുമ്പോഴും അവരുടെ കണ്ണുകളിൽ തിളങ്ങിയത് അവസാനിക്കാത്ത ആത്മാർത്ഥമായ സ്നേഹമായിരുന്നു. ആ വാക്കുകൾ ഒരു പേരിൽ ഒതുങ്ങുന്നതല്ല; വേർപാടിലും തളരാത്ത മുഴുവൻ വൃന്ദാവനത്തിന്റെയും പ്രാർത്ഥനയായിരുന്നു. വണ്ടിനോടു പിണങ്ങിയും ശകാരിച്ചും അവരന്ന് പാടിയത് ദൈവത്തോടുള്ള ഏറ്റവും സത്യസന്ധമായ സ്നേഹമായിരുന്നു. അതു കേട്ടിരുന്ന ഉദ്ധവന്റെ മനസ്സിൽ, അതുവരെ താൻ കൊണ്ടുനടന്ന പാണ്ഡിത്യത്തിന്റെയും ജ്ഞാനത്തിന്റെയും ഉറച്ച കോട്ടകൾ നിശ്ശബ്ദമായി പൊളിഞ്ഞുവീഴുകയായിരുന്നു.
 
-നന്ദനും യശോദയും ഓർത്തത് വീട്ടിലെ മകനെയാണ്. ഗോപികമാർക്ക് ഓരോ വഴിയും മരവും കൃഷ്ണന്റെ ഓർമ്മയായിരുന്നു. ഉദ്ധവൻ അവരുടെ ചോദ്യങ്ങൾ കേട്ടു.
+### S03E05-C — ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക്
 
-Staging: Uddhava listens first to parents, then a separate grove grouping of gopis.
+വൃന്ദാവനത്തിലെ ആ അവിസ്മരണീയമായ താമസം കഴിഞ്ഞു മടങ്ങാനൊരുങ്ങിയ ഉദ്ധവൻ അവിടെ എത്തിയപ്പോഴത്തെ അതേ മനുഷ്യനായിരുന്നില്ല. ഉയർന്ന വേദജ്ഞാനവും തത്ത്വചിന്തയുംകൊണ്ട് അവരെ ആശ്വസിപ്പിക്കാമെന്നു കരുതി വന്ന പണ്ഡിതൻ, ആ ലളിതഹൃദയരായ ഗ്രാമസ്ത്രീകളുടെ അഗാധമായ സ്നേഹത്തിനു മുന്നിൽ വിനയത്തോടെ തലകുനിച്ചുനിന്നു. ഇവരുടെ കാലടിപ്പൊടി പതിയുന്ന ഒരു ചെറിയ പുൽനാമ്പോ കാട്ടുവള്ളിയോ കുറ്റിച്ചെടിയോ ആയി ഈ വൃന്ദാവനത്തിൽ ജനിക്കാനായാൽ എത്ര വലിയ ഭാഗ്യമാണ് എന്നു പോലും അവൻ ഉള്ളിൽ പ്രാർത്ഥിച്ചു.
 
-### 4. S03E05-SH04
+കൃഷ്ണന്റെ സന്ദേശം ഉദ്ധവൻ അവർക്ക് തെളിമയോടെ എത്തിച്ചിരുന്നു: വേർപാട് ശരീരങ്ങൾക്കു മാത്രമാണ്, ആത്മാവിൽ ഞാൻ ഒരിക്കലും നിങ്ങളിൽനിന്ന് അകന്നിട്ടില്ല; എന്റെ സ്നേഹം നിങ്ങളോടൊപ്പം എന്നും ഇവിടെത്തന്നെയുണ്ട്. പക്ഷേ കഥ സത്യസന്ധമായി നിൽക്കുന്നു — ആ വാക്കുകൾ കേട്ടതുകൊണ്ട് മാത്രം അവരുടെ കണ്ണീർ പെട്ടെന്നൊന്നും വറ്റിയില്ല; വിരഹം പൂർണമായി മാഞ്ഞുമില്ല. നന്ദന്റെയും യശോദയുടെയും വിറയ്ക്കുന്ന അനുഗ്രഹവും, ഗോപികമാരുടെ സ്നേഹനിർഭരമായ ഓർമസമ്മാനങ്ങളും നെഞ്ചോടു ചേർത്തുപിടിച്ച് ഉദ്ധവൻ മഥുരയിലേക്കു യാത്രയായി.
 
-അവൻ കൃഷ്ണന്റെ സന്ദേശം അറിയിച്ചു. പക്ഷേ ദൂരത്തെക്കുറിച്ചുള്ള വിശദീകരണം മാത്രം, അവർ അനുഭവിക്കുന്ന വേർപാട് മായ്ച്ചില്ല. ഓർമ്മ ജീവിതത്തിന്റെ ഭാഗമായിത്തന്നെ തുടർന്നു.
+അങ്ങനെ മടങ്ങിയ ഉദ്ധവൻ കൊണ്ടുപോയത് ഒരു മറുപടിസന്ദേശം മാത്രമായിരുന്നില്ല; ഭക്തിയുടെ യഥാർത്ഥ ആഴം അനുഭവിച്ചറിഞ്ഞ പുതിയൊരു ഹൃദയമായിരുന്നു. വൃന്ദാവനം അടഞ്ഞൊരു അധ്യായമായിരുന്നില്ല; പിന്നീടുള്ള എല്ലാ ദൗത്യങ്ങൾക്കിടയിലും ആ ബന്ധം കൃഷ്ണന്റെ മനസ്സിൽ ജീവിച്ചിരുന്നു. എന്നാൽ ഈ ആർദ്രമായ അധ്യായം കഴിഞ്ഞാൽ കാലം വലിയൊരു ദൂരം മുന്നോട്ടു ചാടുകയാണ്. മഥുരയ്ക്കെതിരായ ആവർത്തിച്ച ആക്രമണങ്ങൾക്കും കടലിനു നടുവിലെ സ്വർണദ്വാരകയുടെ ഉയർച്ചയ്ക്കും പുതിയ രാജകുടുംബബന്ധങ്ങൾക്കും ശേഷമുള്ള മുതിർന്ന കൃഷ്ണനെയാണ് ഇനി നാം കാണുന്നത് — ആയിരക്കണക്കിനു സ്ത്രീകളെ തടവറയിലാക്കിയ പ്രാഗ്ജ്യോതിഷപുരത്തെ കൽക്കോട്ടയ്ക്കു മുന്നിൽ!
 
-Staging: Gopis listen with varied expressions; no instant group smile or spiritual enlightenment flash.
-
-### 5. S03E05-SH05
-
-അവരുടെ ഭക്തിയെ ഉദ്ധവൻ ആദരവോടെ കണ്ടു. പഠിപ്പിക്കാൻ വന്നവൻ, സ്നേഹത്തിന്റെ മറ്റൊരു ആഴം പഠിച്ചവനായി. സന്ദേശത്തിനപ്പുറം അവരുടെ അനുഭവവും അവൻ കേട്ടു.
-
-Staging: Uddhava lowers his head respectfully as one gopi speaks; others remain individuals.
-
-### 6. S03E05-SH06
-
-വിരഹം കഥയിൽ തുടരുന്നു; അതിനെ ചെറുതാക്കാതെ ഈ കൂടിക്കാഴ്ച അവസാനിക്കുന്നു. ഇനി കൃഷ്ണന്റെ ജീവിതത്തിലെ പിന്നീടുള്ളൊരു യുദ്ധം: നരകാസുരന്റെ തടവറകളിൽനിന്നുള്ള മോചനം.
-
-Staging: Grove remains occupied by waiting women as Uddhava leaves; dissolve to a closed distant fortress gate.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 Radha is not added by name to this Bhagavata-based script. No claim that devotional longing is a psychiatric diagnosis. Original Malayalam paraphrases are clearly adaptation, not sacred quotations.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 90 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 475 words** (5.28×), removing the earlier <1-min / <2-min ceiling.

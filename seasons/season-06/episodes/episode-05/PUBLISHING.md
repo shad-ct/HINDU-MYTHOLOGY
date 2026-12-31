@@ -1,23 +1,28 @@
-# S06E05 — Malayalam publishing and cover draft
+# S06E05 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 വ്യാസനും ഗണേശനും വച്ച രണ്ട് നിബന്ധനകൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-വ്യാസന്റെ എഴുത്തുകാരൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E05-A**: വ്യാസന്റെ എഴുത്തുകാരൻ — ഭാഗം A: മഹാകാവ്യത്തിന് ഒരു എഴുത്തുകാരനെ തേടി
+- **S06E05-B**: വ്യാസന്റെ എഴുത്തുകാരൻ — ഭാഗം B: കുരുക്കഴിഞ്ഞ കൂടശ്ലോകങ്ങളുടെ ബുദ്ധിയുദ്ധം
+- **S06E05-C**: വ്യാസന്റെ എഴുത്തുകാരൻ — ഭാഗം C: ഓർമയും എഴുത്തും തുടങ്ങുന്ന പുണ്യമുഹൂർത്തം
+- **S06E05-D**: വ്യാസന്റെ എഴുത്തുകാരൻ — ഭാഗം D: പരശുരാമന്റെ കോടാലിയും ഏകദന്തന്റെ മഹിമയും
 
 ## Copyable description
 
 ```text
-വ്യാസൻ പറഞ്ഞുകൊണ്ടിരിക്കണം; ഗണേശൻ എഴുതിക്കൊണ്ടിരിക്കണം. പക്ഷേ മനസ്സിലാക്കാതെ എഴുതരുതെന്ന മറുനിബന്ധനയും വന്നു. മഹാഭാരതത്തിന്റെ എഴുത്തിനെക്കുറിച്ചുള്ള പ്രസിദ്ധമായൊരു പിന്നീടുള്ള കഥയാണിത്.
+വ്യാസനും ഗണേശനും വച്ച രണ്ട് നിബന്ധനകൾ — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഈ കഥ എല്ലാ മഹാഭാരതപാഠങ്ങളിലും ഒരേവിധമില്ല. പിന്നീടുള്ള ലേഖകപാരമ്പര്യമായി അതിനെ തിരിച്ചറിയണം. അതിന്റെ ആശയം ഇന്നും വ്യക്തം: രേഖപ്പെടുത്തുന്നതിന് മുമ്പ് മനസ്സിലാക്കുക.
+മഞ്ഞുമൂടിയ ഹിമാലയത്തിന്റെ മടിത്തട്ടിൽ, ദേവദാരുമരങ്ങളുടെ സുഗന്ധവും ചാറ്റൽമഴയുടെ നേർത്ത ഈർപ്പവും നിറഞ്ഞ നിശ്ശബ്ദമായൊരു ഗുഹ. ഒരു ചെറിയ എണ്ണവിളക്കിന്റെ മങ്ങിയ പൊൻവെട്ടം ഉണങ്ങിയ പനയോലക്കെട്ടുകളിലും നദീതീരത്തുനിന്ന് പെറുക്കിയ മിനുസമുള്ള കല്ലുകളിലും മൃദുവായി വീണു. അവിടെ ശാന്തനായി ഇരുന്ന വേദവ്യാസന്റെ മനസ്സിൽ ധർമ്മത്തിന്റെയും ദുഃഖത്തിന്റെയും വീരത്തിന്റെയും അനന്തമായൊരു സമുദ്രം — മഹാഭാരതം — അലയടിച്ചുകൊണ്ടിരുന്നു. നമ്മുടെ പഴയ വാമൊഴിപാരമ്പര്യത്തിൽ ഈ മഹത്തായ ഇതിഹാസം ഒരു തലമുറയിൽ നിന്ന് അടുത്തതിലേക്ക് ഒഴുകിയത് പല ശബ്ദങ്ങളിലൂടെയായിരുന്നു: വ്യാസൻ പകർന്നത് ശിഷ്യനായ വൈശമ്പായനൻ ജനമേജയന്റെ മഹാസത്രത്തിൽ പാടി; പിന്നീട് നൈമിഷാരണ്യത്തിൽ വെച്ച് സൗതി അത് മറ്റു മുനിമാരെ കേൾപ്പിച്ചു.
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ മഹാഭാരതത്തിലെ പിൽക്കാലപാരമ്പര്യത്തിൽ ഏറെ സ്നേഹത്തോടെ പറയപ്പെടുന്നൊരു മനോഹരമായ മാനുസ്ക്രിപ്റ്റ് കഥയുണ്ട്: തന്റെ മനസ്സിൽ തിളങ്ങുന്ന ആ മഹാകാവ്യം ഒരൊറ്റ വാക്കുപോലും നഷ്ടപ്പെടാതെ പനയോലയിൽ പകർത്താൻ വേഗവും ബുദ്ധിയും ഒത്തിണങ്ങിയൊരു എഴുത്തുകാരനെ തേടി വ്യാസൻ ഗണപതിയെ ക്ഷണിച്ചു. വിളക്കിന്റെ ചൂടുള്ള വെട്ടത്തിൽ പരസ്പരം ആദരവോടും പുഞ്ചിരിയോടും ഇരുന്ന ഇരുവരും തമ്മിൽ ബുദ്ധിപരമായ രണ്ടു നിബന്ധനകൾ കൈമാറി. ഗണപതി വിനയത്തോടും കൗതുകത്തോടും പറഞ്ഞു: ഞാൻ എഴുതാൻ തയ്യാറാണ് മഹർഷേ, പക്ഷേ താങ്കളുടെ ശബ്ദത്തിൽ ഒരു നിമിഷത്തിന്റെ പോലും ഇടവേള വരരുത്; നിർത്താതെ പറഞ്ഞുകൊണ്ടേയിരിക്കണം! വ്യാസനും അതേ മിഴിവോടെ ചിരിച്ചുകൊണ്ട് മറുനിബന്ധന വെച്ചു: സമ്മതം — എന്നാൽ ഞാൻ പറയുന്നതിന്റെ ആഴത്തിലുള്ള അർത്ഥം പൂർണമായും ഗ്രഹിച്ചശേഷം മാത്രമേ താങ്കളുടെ നാരായം ഒരൊറ്റ വരിപോലും എഴുതാവൂ! ആ ചെറിയ ഗുഹയ്ക്കുള്ളിൽ അറിവിന്റെ രണ്ടു മഹാസാഗരങ്ങൾ അപ്പോൾ സ്നേഹത്തോടെ കൈകോർത്തു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +31,14 @@
 
 ## Pinned discussion prompt
 
-വ്യാസന്റെ എഴുത്തുകാരൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+വ്യാസന്റെ എഴുത്തുകാരൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **എഴുതും മുമ്പ് മനസ്സിലാക്കണം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Vyasa speaks thoughtfully as Ganesha pauses over palm leaves, both faces lit by one lamp; no fabricated readable Sanskrit. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E05 (വ്യാസന്റെ എഴുത്തുകാരൻ). Vyasa speaks thoughtfully as Ganesha pauses over palm leaves, both faces lit by one lamp; no fabricated readable Sanskrit. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-05/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-05/PUBLISHING.md).

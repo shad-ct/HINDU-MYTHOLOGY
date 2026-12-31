@@ -1,10 +1,10 @@
-# S07E05 — വാമനനും മഹാബലിയും
+# S07E05 — വാമനനും മഹാബലിയും (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
+**Status: v0.3 deep storytelling draft (4 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
-[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md)
+[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-05/README.md)
 
-[STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
+[PARTS](PARTS.md) · [STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
 
 ## Episode purpose
 
@@ -12,18 +12,29 @@ Use Bhagavata’s Bali/Vamana account while respecting Kerala’s loving Mahabal
 
 World: Bali’s ritual enclosure, small brahmachari visitor, cosmic Trivikrama scale and a dignified final promise.
 
-Proposed video title: **മൂന്ന് അടിയിൽ മഹാബലി നൽകിയ വാക്ക്**
+Proposed base title: **മൂന്ന് അടിയിൽ മഹാബലി നൽകിയ വാക്ക്** (multipart release titles in [PUBLISHING.md](PUBLISHING.md))
 
-Six authored scenes; 87 whitespace-separated Malayalam words; planning board 52 seconds at a provisional 120 words/minute plus pauses. This is not a measured audio runtime. The original 45–55 second aim is retained where practical; use up to 119 seconds when needed, or edit after listening.
+## v0.3 deep storytelling summary
 
-## Story and production status
+- Preserved episode ID: `S07E05` (linked to the original roadmap and character registry)
+- Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
+- Spoken Malayalam words: **624 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-05/README.md), 7.17×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **269–365s total** (4.5–6.1 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
-The complete voice-over is in SCRIPT.md; AI Studio copy blocks are in AUDIO.md and AUDIO_CLEAN.md. CAST.md distinguishes on-screen shot assignments from optional/context roles. No thumbnail, episode image, animation, narration or music is asserted to exist.
+## Parts overview
 
-## Immediate research issue
+| Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
+| --- | --- | --- | --- | --- |
+| S07E05-A | [പ്രഹ്ലാദന്റെ പൗത്രനും അദിതിയുടെ വ്രതവും](parts/part-a.md) | 167 | 72–97s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E05-B | [നർമദയിലെ യാഗശാലയും മൂന്നടി അപേക്ഷയും](parts/part-b.md) | 172 | 74–100s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E05-C | [ത്രിവിക്രമരൂപവും വിന്ധ്യാവലിയുടെ നിലപാടും](parts/part-c.md) | 157 | 68–93s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E05-D | [സുതലത്തിന്റെ സമ്മാനവും കേരളത്തിന്റെ ഓണമോർമ്മയും](parts/part-d.md) | 128 | 55–75s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+
+## Immediate research / tradition issue
 
 Do not depict Bali as morally worthless or all Kerala tradition as identical to Bhagavata. No exact geographic measurements from cosmic steps.
 
 ## Next action
 
-Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.

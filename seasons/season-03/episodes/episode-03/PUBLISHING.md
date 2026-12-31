@@ -1,23 +1,30 @@
-# S03E03 — Malayalam publishing and cover draft
+# S03E03 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഏഴുദിവസം ഒരു മലയുടെ തണലിൽ
 
-## Alternate title
+## Suggested multipart release titles
 
-ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E03-A**: ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — ഭാഗം A: ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും
+- **S03E03-B**: ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — ഭാഗം B: സംവർത്തകമേഘങ്ങളും ഏഴുദിവസത്തെ അഭയവും
+- **S03E03-C**: ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — ഭാഗം C: അഹങ്കാരം താഴ്ന്ന ഇന്ദ്രനും ഗോവിന്ദാഭിഷേകവും
+- **S03E03-D**: ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — ഭാഗം D: വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും
 
 ## Copyable description
 
 ```text
-മഴയിൽനിന്ന് രക്ഷപ്പെടാൻ ഒരു ഗ്രാമം മുഴുവൻ കയറിയത് മലയുടെ അടിയിലേക്ക്. കാരണം ആ മല കൃഷ്ണൻ ഉയർത്തിപ്പിടിച്ചിരുന്നു. ഏഴുദിവസം നീണ്ട അഭയം.
+ഏഴുദിവസം ഒരു മലയുടെ തണലിൽ — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഏഴുദിവസത്തിനുശേഷം ഇന്ദ്രൻ മഴ പിൻവലിച്ചു. കൃഷ്ണന്റെ ശക്തി അംഗീകരിച്ച് അഹങ്കാരം താഴ്ത്തി. ഗ്രാമം രക്ഷപ്പെട്ടു; മല വീണ്ടും സ്വന്തം സ്ഥാനത്തെത്തി.
+ശരത്കാലത്തെ തെളിഞ്ഞ പ്രഭാതത്തിൽ വൃന്ദാവനം മുഴുവൻ വലിയൊരു ഉത്സവത്തിരക്കിലായിരുന്നു. വീട്ടുമുറ്റങ്ങളിൽ നെയ്യ് ഉരുകുന്ന സുഗന്ധവും, കഴുകിത്തുടച്ച പിച്ചളപ്പാത്രങ്ങളുടെ തിളക്കവും, പൂമാലകൾ കോർക്കുന്ന സ്ത്രീകളുടെ പാട്ടും, കാളവണ്ടികളിൽ നിറയ്ക്കുന്ന പുത്തൻ ധാന്യങ്ങളും ചേർന്നൊരു സജീവമായ അന്തരീക്ഷം. വർഷംതോറും പൂർവികർ നടത്തിവന്ന ഇന്ദ്രയാഗത്തിനായി നന്ദനും ഗോപന്മാരും പകലും രാത്രിയും തിരക്കിട്ടു പണിയെടുക്കുകയായിരുന്നു. അച്ഛന്റെ അരികിലേക്കു നടന്നെത്തിയ കൊച്ചുകൃഷ്ണൻ ആദരവോടും ജിജ്ഞാസയോടും ചോദിച്ചു: അച്ഛാ, നമ്മുടെ ഗ്രാമം മുഴുവൻ ഇത്രയും അധ്വാനിച്ച് ഈ വലിയ യാഗം ആർക്കുവേണ്ടിയാണ് ഇത്ര ഭക്തിയോടെ ഒരുക്കുന്നത്?
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+നന്ദൻ വാത്സല്യപൂർവമായ പുഞ്ചിരിയോടെ പഴയ ആചാരം വിശദീകരിച്ചു: മകനേ, മഴയുടെ അധിപനായ ദേവേന്ദ്രനെ പ്രീതിപ്പെടുത്താനാണിത്. അദ്ദേഹത്തിന്റെ കനിവുകൊണ്ടാണ് കാർമേഘങ്ങൾ പെയ്യുന്നതും പുല്ലു വളരുന്നതും നമ്മുടെ പശുക്കൾക്ക് ആഹാരം ലഭിക്കുന്നതും. ആ വാക്കുകൾ ശാന്തമായി കേട്ടുകൊണ്ട് കൃഷ്ണൻ, നാടിന്റെ പാരമ്പര്യത്തെ തള്ളിക്കളയാതെ തന്നെ പുതിയൊരു ചോദ്യത്തിലേക്ക് എല്ലാവരെയും ക്ഷണിച്ചു. നമ്മുടെ ജീവിതത്തെ ഓരോ പ്രഭാതത്തിലും നേരിട്ടു താങ്ങുന്നത് ആരാണ്? നമ്മുടെ പശുക്കൾ, മേയുന്ന പച്ചപ്പുള്ള കാടുകൾ, തടാകങ്ങൾ, നമ്മുടെ കൈകളുടെ അധ്വാനം, പിന്നെ കാറ്റിൽനിന്നും വെയിലിൽനിന്നും ഈ ഗ്രാമത്തെ കാക്കുന്ന ഗോവർധനമല! ദൂരെയിരിക്കുന്ന സിംഹാസനത്തിലേക്ക് നോട്ടം തിരിക്കുന്നതിനു മുമ്പ്, നമ്മുടെ അന്നവും അഭയവുമായി നിൽക്കുന്ന ഈ പ്രകൃതിയെയും ജീവികളെയും തൊഴിലിനെയുമല്ലേ നാം ആദ്യം നന്ദിയോടെ ആദരിക്കേണ്ടത്?
+
+ഗ്രാമത്തിലെ മുതിർന്നവർ നിശ്ശബ്ദമായി പരസ്പരം നോക്കി ആലോചിച്ചു; അവരുടെ മുഖങ്ങളിൽ വർഷങ്ങളായുള്ള പതിവിനപ്പുറമുള്ളൊരു പുതിയ വെളിച്ചം വിരിഞ്ഞു. ഒടുവിൽ നന്ദന്റെ പുഞ്ചിരി സമ്മതമായി മാറി; ആ വർഷത്തെ ഉത്സവം ഗോവർധനപൂജയായി രൂപാന്തരപ്പെട്ടു. സ്വാദിഷ്ടമായ പായസവും ചോറും ഫലങ്ങളും തയ്യാറാക്കി ബ്രാഹ്മണർക്കും പാവപ്പെട്ടവർക്കും വഴിപോക്കർക്കും മാത്രമല്ല, പശുക്കൾക്കും കാട്ടുമൃഗങ്ങൾക്കും വരെ വയറുനിറയെ വിളമ്പി. പൂമാലകളണിഞ്ഞ ഗോപന്മാരും സ്ത്രീകളും കുട്ടികളും ഒരുമിച്ചിരുന്ന് സദ്യയുണ്ട്, പാട്ടുകളും നൃത്തവുമായി ഗോവർധനമലയെ ആദരവോടെ പ്രദക്ഷിണം വച്ചു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഒരു മലയുടെ അഭയം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Krishna supports the mountain above families and cattle as rain curtains the edge; faces readable and scale believable within mythic action. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E03 (ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ). Krishna supports the mountain above families and cattle as rain curtains the edge; faces readable and scale believable within mythic action. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-03/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-03/PUBLISHING.md).

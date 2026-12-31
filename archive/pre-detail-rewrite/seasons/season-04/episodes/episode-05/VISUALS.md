@@ -1,0 +1,65 @@
+# S04E05 — original episode image specifications
+
+**All images below are planned, not generated.** Character review sheets are identity references only. Use approved state-specific references when available; otherwise mark generation blocked rather than improvise a different face.
+
+Series look: realistic cinematic South Asian mythic world, natural textured cloth, restrained gold, readable skin and eyes, adult/general audience, portrait 9:16. No actor likeness or copied television/film costume.
+
+## S04E05-SH01 · proposed `S04E05-SH01-v01.png`
+
+Narrative moment: Jatayu intercepts Ravana’s vehicle above treetops; Sita visible and alert.
+
+```text
+Create one original portrait 9:16 cinematic still for S04E05, shot S04E05-SH01. World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Exact moment: Jatayu intercepts Ravana’s vehicle above treetops; Sita visible and alert. Identity/state anchors: Jatayu: Great aged vulture-like being; weathered brown feathers, pale neck plumage, hooked beak, intelligent dark eyes, powerful natural wings. No human torso in base form. Courage, strain and final tenderness expressed through posture; torn-wing injury belongs only to a restrained story state. Episode state: elder giant bird, intact wings then covered injury state. Ravana: Mature powerful king; brown skin, strong square jaw, long nose, deep expressive eyes, long black hair, shaped moustache and beard. Wine-red and black-gold royal cloth with restrained Lankan ornament. Scholar, ruler and warrior; grief and pride as real as anger. Single-face dialogue state and ten-headed mythic state explicitly separate, never accidental extra heads. Episode state: abductor king in aerial vehicle; iconography held consistent. Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult exile captive, defiant and calling for help. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+```
+
+Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
+
+## S04E05-SH02 · proposed `S04E05-SH02-v01.png`
+
+Narrative moment: Close on Sita calling out, then Jatayu at vehicle eye line.
+
+```text
+Create one original portrait 9:16 cinematic still for S04E05, shot S04E05-SH02. World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Exact moment: Close on Sita calling out, then Jatayu at vehicle eye line. Identity/state anchors: Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult exile captive, defiant and calling for help. Jatayu: Great aged vulture-like being; weathered brown feathers, pale neck plumage, hooked beak, intelligent dark eyes, powerful natural wings. No human torso in base form. Courage, strain and final tenderness expressed through posture; torn-wing injury belongs only to a restrained story state. Episode state: elder giant bird, intact wings then covered injury state. Ravana: Mature powerful king; brown skin, strong square jaw, long nose, deep expressive eyes, long black hair, shaped moustache and beard. Wine-red and black-gold royal cloth with restrained Lankan ornament. Scholar, ruler and warrior; grief and pride as real as anger. Single-face dialogue state and ten-headed mythic state explicitly separate, never accidental extra heads. Episode state: abductor king in aerial vehicle; iconography held consistent. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+```
+
+Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
+
+## S04E05-SH03 · proposed `S04E05-SH03-v01.png`
+
+Narrative moment: Wing and vehicle clash suggested by wide silhouettes and snapping branch cutaway.
+
+```text
+Create one original portrait 9:16 cinematic still for S04E05, shot S04E05-SH03. World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Exact moment: Wing and vehicle clash suggested by wide silhouettes and snapping branch cutaway. Identity/state anchors: Jatayu: Great aged vulture-like being; weathered brown feathers, pale neck plumage, hooked beak, intelligent dark eyes, powerful natural wings. No human torso in base form. Courage, strain and final tenderness expressed through posture; torn-wing injury belongs only to a restrained story state. Episode state: elder giant bird, intact wings then covered injury state. Ravana: Mature powerful king; brown skin, strong square jaw, long nose, deep expressive eyes, long black hair, shaped moustache and beard. Wine-red and black-gold royal cloth with restrained Lankan ornament. Scholar, ruler and warrior; grief and pride as real as anger. Single-face dialogue state and ten-headed mythic state explicitly separate, never accidental extra heads. Episode state: abductor king in aerial vehicle; iconography held consistent. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+```
+
+Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
+
+## S04E05-SH04 · proposed `S04E05-SH04-v01.png`
+
+Narrative moment: Jatayu rests behind fallen branches, injured wing covered; vehicle vanishes south.
+
+```text
+Create one original portrait 9:16 cinematic still for S04E05, shot S04E05-SH04. World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Exact moment: Jatayu rests behind fallen branches, injured wing covered; vehicle vanishes south. Identity/state anchors: Jatayu: Great aged vulture-like being; weathered brown feathers, pale neck plumage, hooked beak, intelligent dark eyes, powerful natural wings. No human torso in base form. Courage, strain and final tenderness expressed through posture; torn-wing injury belongs only to a restrained story state. Episode state: elder giant bird, intact wings then covered injury state. Ravana: Mature powerful king; brown skin, strong square jaw, long nose, deep expressive eyes, long black hair, shaped moustache and beard. Wine-red and black-gold royal cloth with restrained Lankan ornament. Scholar, ruler and warrior; grief and pride as real as anger. Single-face dialogue state and ten-headed mythic state explicitly separate, never accidental extra heads. Episode state: abductor king in aerial vehicle; iconography held consistent. Sita: Adult woman; warm deep brown skin, oval face, strong eyebrows, wide expressive dark eyes, long black hair. Forest/captive state: weathered ochre-ivory drapery, minimal jewellery, practical braid. Royal state: madder red and gold. Inner dignity, anger, love and grief; no helpless glamour or sexualised captivity. Episode state: adult exile captive, defiant and calling for help. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+```
+
+Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
+
+## S04E05-SH05 · proposed `S04E05-SH05-v01.png`
+
+Narrative moment: Rama kneels beside elder bird, Lakshmana supports a water vessel; no corpse close-up.
+
+```text
+Create one original portrait 9:16 cinematic still for S04E05, shot S04E05-SH05. World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Exact moment: Rama kneels beside elder bird, Lakshmana supports a water vessel; no corpse close-up. Identity/state anchors: Rama: Adult lean athletic prince; natural muted blue-brown skin, long oval face, composed dark eyes, long black hair. Forest state: tied matted knot, ochre wrap and bark-textured drapery, bow and quiver, no crown. Royal state: same face, cream and gold cloth and restrained crown. Resolve, tenderness and grief rather than permanent serenity. Episode state: forest exile, grief. Lakshmana: Young adult athletic brother; warm brown skin, narrow long face, alert eyes and tied black hair. Muted green and ochre exile garments, bow and quiver. Protective vigilance, urgency and sorrow. Shared family brow with Rama but independent face; crown removed in exile. Episode state: forest exile, witness. Jatayu: Great aged vulture-like being; weathered brown feathers, pale neck plumage, hooked beak, intelligent dark eyes, powerful natural wings. No human torso in base form. Courage, strain and final tenderness expressed through posture; torn-wing injury belongs only to a restrained story state. Episode state: elder giant bird, intact wings then covered injury state. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+```
+
+Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.
+
+## S04E05-SH06 · proposed `S04E05-SH06-v01.png`
+
+Narrative moment: Rama and Lakshmana continue along a forest trail; wing feather remains as a quiet closing detail.
+
+```text
+Create one original portrait 9:16 cinematic still for S04E05, shot S04E05-SH06. World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Exact moment: Rama and Lakshmana continue along a forest trail; wing feather remains as a quiet closing detail. Identity/state anchors: Rama: Adult lean athletic prince; natural muted blue-brown skin, long oval face, composed dark eyes, long black hair. Forest state: tied matted knot, ochre wrap and bark-textured drapery, bow and quiver, no crown. Royal state: same face, cream and gold cloth and restrained crown. Resolve, tenderness and grief rather than permanent serenity. Episode state: forest exile, grief. Lakshmana: Young adult athletic brother; warm brown skin, narrow long face, alert eyes and tied black hair. Muted green and ochre exile garments, bow and quiver. Protective vigilance, urgency and sorrow. Shared family brow with Rama but independent face; crown removed in exile. Episode state: forest exile, witness. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.
+```
+
+Check: identity, hands/feet or species anatomy, exact weapon count, age/state, modest clothing, props, background extras and scene safety. Do not approve from filename alone.

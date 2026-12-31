@@ -1,59 +1,65 @@
-# S02E02 — AI Studio audio copy sheet
+# S02E02 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-താൻ തൊടുന്നവന്റെ തല നശിക്കണമെന്ന വരം ചോദിച്ച അസുരൻ. വരം കിട്ടിയപ്പോൾ ആദ്യം പരീക്ഷിക്കാൻ നോക്കിയത് ശിവനിൽത്തന്നെ. അവനാണ് വൃകാസുരൻ.
+### S02E02-A — നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഭാഗവതത്തിലെ ഈ കഥയിൽ ശിവൻ അവന്റെ തപസ്സിൽ പ്രസന്നനായി വരം നൽകി. പക്ഷേ ലഭിച്ച ശക്തിക്ക് ഉത്തരവാദിത്തം നൽകാൻ വൃകാസുരൻ തയ്യാറായില്ല.
+<storytelling> ഭാഗവതത്തിലെ പത്താം സ്കന്ധത്തിലെ ഈ വിസ്മയകരമായ കഥയുടെ കേന്ദ്രം വൃകാസുരനാണ്. അവൻ ശകുനിയുടെ മകനായിരുന്നു; എന്നാൽ മഹാഭാരതത്തിലെ ചൂതാട്ടക്കളത്തിലെ കുപ്രസിദ്ധനായ ശകുനിയല്ല, വേറൊരു അസുരപിതാവിന്റെ പുത്രനായിരുന്നു അവൻ. അളവില്ലാത്ത അധികാരവും ആരുടെ മുന്നിലും തലകുനിക്കേണ്ടാത്ത ശക്തിയുമായിരുന്നു വൃകാസുരന്റെ മനസ്സിനെ എപ്പോഴും ഉലച്ചിരുന്ന അടക്കാനാവാത്ത മോഹം. <curious> ഒരിക്കൽ മഞ്ഞുവീഴുന്ന ഒരു മലമ്പാതയിലൂടെ അലഞ്ഞുനടക്കുന്നതിനിടെ അവൻ നാരദമുനിയെ കണ്ടുമുട്ടി. അടങ്ങാത്ത തിരക്കുള്ള മനസ്സോടെ അവൻ മുനിയോട് ചോദിച്ചു: മഹർഷേ, ബ്രഹ്മാവ്, വിഷ്ണു, ശിവൻ — ഈ മൂവരിൽ ആരെയാണ് ഏറ്റവും വേഗം പ്രസാദിപ്പിക്കാനാവുക? ആരാണ് നീണ്ട കാത്തിരിപ്പില്ലാതെ വരം നൽകുക?
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-അപകടം ഒഴിവാക്കാൻ ശിവൻ മാറി. പിന്നാലെയെത്തിയ വൃകാസുരനെ വഴിയിൽ ഒരു ബ്രഹ്മചാരി കണ്ടു. യുവാവിന്റെ വേഷത്തിൽ വന്നത് വിഷ്ണുവായിരുന്നു.
+<storytelling> നാരദൻ ശാന്തമായി മന്ദഹസിച്ചു. തന്റെ വീണയുടെ തന്ത്രികളിൽ മെല്ലെ തലോടിക്കൊണ്ട് അദ്ദേഹം പറഞ്ഞു: മറ്റുള്ളവരേക്കാൾ വേഗത്തിൽ ഭക്തന്റെ വേദനയിലും നിശ്ചയദാർഢ്യത്തിലും അലിഞ്ഞുചേരുന്നത് ശിവനാണ്; ആ മനസ്സ് കരുണയുടെ ഉറവിടമാണ്. <solemn> ആ വാക്കുകൾ കേട്ട നിമിഷം തന്നെ വൃകാസുരൻ കേദാരത്തിലെ തണുത്ത പാറക്കൂട്ടങ്ങളും മൂടൽമഞ്ഞും നിറഞ്ഞ ഏകാന്തസ്ഥലത്തേക്ക് യാത്രയായി. അവിടെ വിറയ്ക്കുന്ന കാറ്റും ആർത്തുപെയ്യുന്ന ഹിമവും സാക്ഷിയായി അവൻ അഗ്നികുണ്ഡം കൂട്ടി അതികഠിനമായ തപസ്സ് തുടങ്ങി. ദിവസങ്ങൾ കടന്നു; ഉള്ളിലെ അടക്കാനാവാത്ത വാശിയും അധികാരമോഹവും കാരണം അവന്റെ തപസ്സ് ക്രൂരമായ ആത്മപീഡനത്തിലേക്കും കടുത്ത ത്യാഗത്തിലേക്കും നീങ്ങി. <tense> ഏഴാം ദിവസം, യാതൊരു വിട്ടുവീഴ്ചയുമില്ലാതെ അവൻ സ്വന്തം ജീവനെത്തന്നെ അഗ്നിക്ക് അർപ്പിക്കാൻ ഒരുങ്ങിയ ആ നിർണായകനിമിഷത്തിൽ, കട്ടിയുള്ള മൂടൽമഞ്ഞിനെ കീറിമുറിച്ച് തിളക്കമാർന്ന ഒരു പ്രകാശം ഉയർന്നു. കരുണാർദ്രനായ ശിവൻ അവന്റെ മുന്നിൽ പ്രത്യക്ഷപ്പെട്ട് ആ കടുംകൈ തടഞ്ഞു.
 
-[കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.]
-കിട്ടിയ വരം സത്യമാണെന്ന് എങ്ങനെ അറിയാം? അതിന്റെ ശക്തി ഉറപ്പാക്കേണ്ടതില്ലേ? യുവാവിന്റെ ചോദ്യങ്ങൾ വൃകാസുരന്റെ മനസ്സിൽ സംശയം വിതച്ചു.
+<warm> ക്ഷീണിച്ചുതളർന്ന് നിലത്തുവീണ വൃകാസുരനെ നോക്കി ശിവൻ സൗമ്യമായി പറഞ്ഞു: നിന്റെ നിശ്ചയദാർഢ്യം ഞാൻ കണ്ടു; ഇനി എന്തു വരമാണ് നിനക്ക് വേണ്ടതെന്ന് ചോദിക്കൂ. <pause> ആ നിമിഷത്തിൽ വൃകാസുരന്റെ കണ്ണുകൾ തന്ത്രത്തോടുകൂടി തിളങ്ങി. വിചിത്രവും ഭയാനകവുമായ ഒരു വരമാണ് അവൻ ആവശ്യപ്പെട്ടത്: ഭഗവാനേ, ഞാൻ ആരുടെ തലയിലാണോ കൈവയ്ക്കുന്നത്, ആ നിമിഷം തന്നെ അയാൾ നശിച്ചുപോകണം! <solemn> നൽകിയ വാക്കിന് വിലകൽപ്പിക്കുന്ന ശിവൻ ഒരു മടിയും കൂടാതെ ആ വരം നൽകി. എന്നാൽ ആ അനുഗ്രഹത്തിന്റെ ചൂട് അണയുംമുമ്പുതന്നെ ഒരു വലിയ ദുരന്തം അവന്റെ ഉള്ളിൽ മുളപൊട്ടിക്കഴിഞ്ഞിരുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവൻ സ്വന്തം തലയിൽ കൈവച്ച് പരീക്ഷിച്ചു. അതോടെ അവന്റെ നാശമായി. മറ്റൊരാളെ നശിപ്പിക്കാൻ ആഗ്രഹിച്ച ശക്തി, അവനെത്തന്നെ അവസാനിപ്പിച്ചു.
+### S02E02-B — വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ പതിപ്പിൽ മോഹിനിയുടെ നൃത്തമില്ല; വിഷ്ണു എത്തുന്നത് ബ്രഹ്മചാരിയായാണ്. അടുത്തത്, ലോകത്തെ രക്ഷിക്കാൻ വിഷം ഏറ്റുവാങ്ങിയ നീലകണ്ഠന്റെ കഥ.
+<tense> വരം നേടിയ ഉടൻ വൃകാസുരൻ സ്വന്തം കൈപ്പത്തിയിലേക്ക് തുറിച്ചുനോക്കി. ചെറിയൊരു വിറയൽ അവന്റെ വിരലുകളിലൂടെ കടന്നുപോയി; ഉള്ളിൽ തിളയ്ക്കുന്ന അഹങ്കാരം ഒരു ഭീകരചിന്തയായി മാറി: ഈ വരം ശരിക്കും സത്യമാണോ എന്ന് പരീക്ഷിക്കാൻ മറ്റാരെ തേടിപ്പോകണം? തന്നോട് കരുണ കാണിച്ച് ഈ വരം നൽകിയ ശിവൻതന്നെ എന്റെ മുന്നിലുണ്ടല്ലോ! <pause> ഒരുകണക്കിന് അവിശ്വസനീയമായ ആ നിമിഷം — വൃകാസുരൻ അഹങ്കാരത്തോടെ ചിരിച്ചുകൊണ്ട് ഉയർത്തിയ കൈയുമായി സാക്ഷാൽ ശിവന്റെ നേരെ നടന്നടുത്തു.
 
+<solemn> ഇവിടെ ശിവൻ പിന്നോട്ടുമാറുന്നത് ദൗർബല്യം കൊണ്ടായിരുന്നില്ല; സ്വന്തം മനസ്സലിവോടെ നൽകിയ വാക്കിന്റെ ഭാരം അദ്ദേഹത്തിന്റെ മുന്നിൽ ഒരു ഗൗരവമേറിയ പ്രതിസന്ധിയായി നിൽക്കുകയായിരുന്നു. സ്വയം നൽകിയ വരത്തെ പൊടുന്നനെ അസത്യമാക്കാനോ പിൻവലിക്കാനോ അദ്ദേഹത്തിന് കഴിയില്ലല്ലോ. പാറക്കെട്ടുകളും താഴ്വരകളും നീലാകാശവും വിറച്ചുകൊണ്ട് ആ വിചിത്രമായ പിന്തുടരൽ തുടങ്ങി. <tense> മുന്നിൽ ലോകനാഥൻ; പിന്നാലെ അടക്കാനാവാത്ത ആർത്തിയുമായി സ്വന്തം ഭക്തൻ. മരക്കൊമ്പുകളിലെ പക്ഷികൾ ഭയന്നു പറന്നുയർന്നു; ദേവലോകങ്ങളാകെ ശ്വാസം അടക്കിപ്പിടിച്ച് ആകാശത്തേക്ക് നോക്കിനിന്നു. ആർക്കും ഉത്തരം കിട്ടാത്ത ഒരു ചോദ്യം മാത്രം ഉയർന്നു: ഈ ഓട്ടം എവിടെ ചെന്നവസാനിക്കും?
+
+<storytelling> മലയിറങ്ങി വെയിലേറ്റ ഒരു ശാന്തമായ കാട്ടുവഴിയിലൂടെ വൃകാസുരൻ കിതച്ചോടുമ്പോൾ, മുന്നിലെ വലിയ ആൽമരത്തണലിൽനിന്ന് ഒരു തേജസ്വിയായ യുവബ്രഹ്മചാരി സാവധാനം നടന്നു വന്നു. തോളിൽ ശുഭ്രമായ ഉത്തരീയം, കയ്യിൽ ലളിതമായ ദണ്ഡ്, മുഖത്ത് പ്രശാന്തവും തെളിഞ്ഞതുമായ ഒരു പുഞ്ചിരി — അത് വിഷ്ണുതന്നെയായിരുന്നു, ലോകത്തെ രക്ഷിക്കാൻ വേഷം മാറി എത്തിയ കരുണാമയൻ. <warm> നിഷ്കളങ്കനായ ഒരു വിദ്യാർഥിയെപ്പോലെ അദ്ദേഹം ആദരവോടെ കൈവീശി വൃകാസുരനെ വിളിച്ചു: ഹേ വഴിയാത്രക്കാരാ, വല്ലാതെ വിയർത്ത് ക്ഷീണിച്ചിട്ടുണ്ടല്ലോ! അല്പം തണലിലിരുന്ന് വിശ്രമിക്കൂ, തണുത്ത വെള്ളം കുടിക്കൂ. ഇത്ര വെപ്രാളത്തോടെ നിങ്ങൾ ആരെയാണ് പിന്തുടരുന്നത്? <pause> ഓടിത്തളർന്ന വൃകാസുരൻ അഹങ്കാരത്തോടെ നിന്നു; തന്റെ ദീർഘമായ തപസ്സിനെക്കുറിച്ചും ഭയങ്കരമായ വരത്തിന്റെ രഹസ്യത്തെക്കുറിച്ചും ഒരു വിചാരവുമില്ലാതെ ആ യുവാവിനോട് തുറന്നുപറഞ്ഞു.
+
+### S02E02-C — ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും
+
+<storytelling> വൃകാസുരന്റെ വീരവാദം മുഴുവൻ യുവബ്രഹ്മചാരി വളരെ ശ്രദ്ധയോടെ, ഒട്ടും തിരക്കില്ലാതെ തലകുലുക്കി കേട്ടിരുന്നു. പിന്നീട് കൗതുകത്തോടെ ചിരിച്ചുകൊണ്ട് അദ്ദേഹം വളരെ സൗമ്യമായ ഒരു ചോദ്യം എറിഞ്ഞു. <curious> എത്ര അവിശ്വസനീയമായി തോന്നുന്നു! ഒരു നിമിഷത്തെ കരുണകൊണ്ട് പറഞ്ഞ വാക്ക് എപ്പോഴും ഫലിക്കണമെന്നുണ്ടോ? ശിവൻ വേഗം വരം നൽകും, അതു ശരിയാണ്; പക്ഷേ ആ വരം ശരിക്കും പ്രവർത്തിക്കുന്നുണ്ടോ എന്ന് ഉറപ്പുവരുത്താതെ നിങ്ങൾ എന്തിനാണ് ഇങ്ങനെ കാടും മലയും അലഞ്ഞുതളരുന്നത്? <pause> ആ ചോദ്യത്തിൽ കടുത്ത വെല്ലുവിളിയൊന്നുമുണ്ടായിരുന്നില്ല; ഒരു സാധാരണ സഞ്ചാരിയുടെ യുക്തിപരമായ സംശയം പോലെയായിരുന്നു ആ മൃദുവായ സ്വരം. ശിവന്റെ വാക്കിനെ ചുറ്റിപ്പറ്റി ഉണർത്തിയ ആ സംശയം, വേഷം മാറി വന്ന വിഷ്ണുവിന്റെ തന്ത്രം മാത്രമായിരുന്നു.
+
+<tense> എങ്കിലും ആ ചെറിയ സംശയത്തരി വൃകാസുരന്റെ മനസ്സിൽ തീപ്പൊരിപോലെ വീണു. ആരുടെ മുന്നിലും തോൽക്കരുതെന്നും അജയ്യനാകണമെന്നും കൊതിച്ച അവന്റെ അഹങ്കാരം പൊടുന്നനെ വേവലാതിയായി മാറി. അവൻ സ്വന്തം കൈപ്പത്തിയിലേക്ക് വീണ്ടും വീണ്ടും തുറിച്ചുനോക്കി. യുവാവ് വീണ്ടും ശാന്തമായി ചോദിച്ചു: ഒരുപക്ഷേ ശക്തിയില്ലാത്ത വെറുമൊരു വാക്കാണ് കിട്ടിയതെങ്കിൽ, നിങ്ങൾ വെറുതെ പരിഹാസപാത്രമാകില്ലേ? സത്യമാണോ എന്ന് നിങ്ങൾക്ക് തന്നെ ഒന്ന് പരീക്ഷിച്ചറിയരുതോ? <pause> സംശയം വളർന്ന് ബോധത്തെ പൂർണമായും മറച്ചു. വൃകാസുരന്റെ വിറയ്ക്കുന്ന കൈ മെല്ലെ സ്വന്തം തലയ്ക്കു നേരെ ഉയർന്നു.
+
+<solemn> കൈ തലയെ തൊടുന്നതിനു തൊട്ടുമുമ്പേ, ആ കാട്ടുവഴിയിൽ ഒരു അസാധാരണ നിശ്ശബ്ദത പടർന്നു. ഉണങ്ങിയ ഇലകൾ കാറ്റിൽ പറന്നു, നേർത്ത സ്വർണപ്പൊടി ആളൊഴിഞ്ഞ പാതയിൽ മെല്ലെ താഴ്ന്നിറങ്ങി. ഒരു നിമിഷത്തെ അന്ധകാരം മാറിയപ്പോൾ ശിവനെ പിന്തുടർന്ന ആ ഭീഷണി എന്നെന്നേക്കുമായി ഇല്ലാതായിരുന്നു. <reflective> വഴിയോരത്ത് നിന്നിരുന്ന യുവബ്രഹ്മചാരി തന്റെ ശാന്തമായ ദൈവികരൂപത്തിലേക്ക് മടങ്ങി; ദൂരെ മലമടക്കുകളിൽ ശിവന്റെ മുഖത്ത് ആശ്വാസവും കൃതജ്ഞതയും തെളിഞ്ഞു. പലർക്കും ഈ കഥ കേൾക്കുമ്പോൾ ഭസ്മാസുരനും മോഹിനിയുടെ നൃത്തവും ഓർമവരാം; എന്നാൽ അത് വേറെയൊരു പ്രചാരമുള്ള കഥാരൂപമാണ്. ഭാഗവതം പത്താം സ്കന്ധത്തിലെ ഈ വൃകാസുരകഥയിൽ വിഷ്ണു എത്തുന്നത് ബ്രഹ്മചാരിയുടെ ശാന്തമായ വേഷത്തിലാണ് — നാരദനിൽ തുടങ്ങി, സ്വന്തം മനസ്സിൽ വീണ ഒരു സംശയത്തിൽ അവസാനിച്ച കഥ. ഇനി, ഒരാളെയല്ല ലോകം മുഴുവനെയും വിഴുങ്ങാനുയർന്ന ഹാലാഹലവിഷത്തിന്റെ കഥയിലേക്ക്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- വൃകാസുരൻ — Vrikasura; test the name in the actual sentence, not in isolation.
-- ശിവൻ — Shiva; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
+- വൃകാസുരൻ — Vrikasura; audition inside the sentence.
+- ശിവൻ — Shiva; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S02E02-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S02E02-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E02-SH03 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S02E02-SH04 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E02-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S02E02-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S02E02-A | നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 91–122s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E02-B | വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 80–109s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S02E02-C | ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 92–125s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 87 (whitespace heuristic). Planning speech range: 38–50 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **604** (up from 87 in v0.1). Provisional speech range: **263–356s** (4.4–5.9 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

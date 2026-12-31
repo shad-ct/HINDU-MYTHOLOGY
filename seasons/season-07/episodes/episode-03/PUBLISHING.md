@@ -1,23 +1,32 @@
-# S07E03 — Malayalam publishing and cover draft
+# S07E03 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ആഴത്തിൽനിന്ന് ഭൂമിയെ ഉയർത്തിയ വരാഹൻ
 
-## Alternate title
+## Suggested multipart release titles
 
-വരാഹാവതാരം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S07E03-A**: വരാഹാവതാരം — ഭാഗം A: വൈകുണ്ഠകവാടത്തിലെ ശാപവും മൂന്നു ജന്മങ്ങളും
+- **S07E03-B**: വരാഹാവതാരം — ഭാഗം B: ഹിരണ്യാക്ഷന്റെ അഹങ്കാരവും മുങ്ങിയ ഭൂമിയും
+- **S07E03-C**: വരാഹാവതാരം — ഭാഗം C: നാസികയിൽനിന്ന് പർവതത്തോളം വളർന്ന വരാഹം
+- **S07E03-D**: വരാഹാവതാരം — ഭാഗം D: ഭൂമിയുടെ രക്ഷയും സന്ധ്യയിലെ പോരാട്ടവും
 
 ## Copyable description
 
 ```text
-ഭൂമി ആഴങ്ങളിൽ മറഞ്ഞപ്പോൾ വിഷ്ണു സ്വീകരിച്ചത് വരാഹരൂപം. മഹത്തായ പന്നിയുടെ രൂപത്തിൽ ആഴത്തിലേക്കിറങ്ങി ഭൂമിയെ ഉയർത്തിയ കഥയാണ് ഇത്.
+ആഴത്തിൽനിന്ന് ഭൂമിയെ ഉയർത്തിയ വരാഹൻ — കഥാനേരം (വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഭൂമി വീണ്ടും നിലനിൽപ്പിലേക്ക് ഉയർത്തപ്പെട്ടു. ഈ രൂപത്തിൽ വിഷ്ണു രക്ഷകനായി സ്മരിക്കപ്പെടുന്നു. അതിനെ ഭൂമിയുടെ ശാസ്ത്രീയ ചരിത്രമായി അവതരിപ്പിക്കാതെ, പുരാണത്തിന്റെ ഭാഷയിൽ കേൾക്കാം.
+ആഴങ്ങളിൽ മുങ്ങിയ ഭൂമിയെ ഉയർത്തിയ വരാഹത്തിന്റെ കഥ തുടങ്ങുന്നത് കടലിന്റെ അടിത്തട്ടിലല്ല; തുളസിയുടെയും ചന്ദനത്തിന്റെയും സുഗന്ധം വീശുന്ന വൈകുണ്ഠത്തിലെ സ്വർണകവാടത്തിലാണ്. ഒരിക്കൽ സനത്കുമാരന്മാരെന്ന നാല് മഹാമുന്നിമാർ, അഞ്ചുവയസ്സുകാരെപ്പോലുള്ള ശാന്തവും നിഷ്കളങ്കവുമായ രൂപത്തിൽ സാക്ഷാൽ വിഷ്ണുവിനെ കാണാനായി എത്തി. അവരുടെ മുഖത്ത് ദിവ്യമായ ജ്ഞാനത്തിന്റെ നിലാവുണ്ടായിരുന്നെങ്കിലും, കാവൽക്കാരായ ജയനും വിജയനും ആ മഹത്വം തിരിച്ചറിഞ്ഞില്ല. അഹങ്കാരത്തോടെ ചെങ്കോൽ കുറുകെ വച്ച് അവർ മുനിമാരെ തടഞ്ഞുനിർത്തി; അനുവാദമില്ലാതെ ആർക്കും അകത്തുകടക്കാനാവില്ലെന്ന് കടുത്ത സ്വരത്തിൽ ആക്രോശിച്ചു.
 
-കഥാനേരം — വിഷ്ണു — രൂപങ്ങളും രക്ഷാകഥകളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പരമമായ കാരുണ്യത്തിന്റെ പടിവാതിൽക്കൽവച്ച് ഭക്തരെ തടഞ്ഞ ആ ധിക്കാരം മുനിമാരെ ആഴത്തിൽ ദുഃഖിപ്പിച്ചു. നിശ്ശബ്ദമായ ഒരു നിമിഷത്തിനുശേഷം അവർ ശപിച്ചു: അഹങ്കാരം കണ്ണുമറച്ച നിങ്ങൾ ഇരുവരും ഈ സ്വർഗലോകം വിട്ട് ഭൂമിയിലെ ഇരുളിൽ അസുരരായി ജനിക്കട്ടെ! കാവൽക്കാരുടെ കരച്ചിൽ കേട്ട് ഓടിയെത്തിയ ഭഗവാൻ മുനിമാരെ സാഷ്ടാംഗം നമിച്ചു ശാന്തരാക്കി; പിന്നെ വേദനയോടെ വിറയ്ക്കുന്ന ജയനെയും വിജയനെയും നോക്കി കരുണയോടെ രണ്ടു വഴികൾ മുന്നോട്ടുവച്ചു.
+
+എന്നെ വിട്ടുനിൽക്കേണ്ടിവന്ന നിങ്ങൾക്ക് ഏഴു ജന്മം എന്റെ ഭക്തരായി ജീവിച്ച് മടങ്ങാം; അല്ലെങ്കിൽ മൂന്നു ജന്മം മാത്രം എന്റെ കടുത്ത ശത്രുക്കളായി ജീവിച്ച് വേഗം തിരിച്ചെത്താം! വിഷ്ണുവിൽനിന്ന് ഏഴു ജന്മം അകന്നുനിൽക്കാൻ മനസ്സുവരാത്ത ആ കാവൽക്കാർ മൂന്നു ജന്മങ്ങളുടെ ശത്രുത്വമാണ് വേദനയോടെ തിരഞ്ഞെടുത്തത്. അങ്ങനെ ആദ്യജന്മത്തിൽ ഹിരണ്യാക്ഷനും ഹിരണ്യകശിപുവും, രണ്ടാം ജന്മത്തിൽ രാവണനും കുംഭകർണ്ണനും, ഒടുവിൽ ശിശുപാലനും ദന്തവക്രനുമായി അവർ ജനിച്ചുവെന്നാണ് ഭാഗവതം പറയുന്നത്.
+
+കഥ ഇനി ഭൂമിയിലെ ഒരു സായാഹ്നത്തിലേക്കാണ് നീങ്ങുന്നത്. സന്ധ്യയെന്ന ആപൽക്കരമായ സമയത്തെക്കുറിച്ച് കശ്യപമഹർഷി പത്നിയായ ദിതിയോട് മുന്നറിയിപ്പു നൽകിയിട്ടും, അവളുടെ ഉൽക്കടമായ ആഗ്രഹത്തിന് വഴങ്ങി ആ അസമയത്ത് ഇരട്ടകൾ ഗർഭത്തിലായി. ദീർഘമായ കാത്തിരിപ്പിനൊടുവിൽ പിറന്നുവീണ ഹിരണ്യാക്ഷനും ഹിരണ്യകശിപുവും ലോകം മുഴുവൻ പ്രകമ്പനം കൊള്ളിക്കുന്ന ശക്തിയുടെ പ്രതീകങ്ങളായി വളർന്നു. അഹങ്കാരം തുറന്ന ഒരു കവാടത്തിൽനിന്നാണ് ഈ വലിയ യുദ്ധചക്രം ആരംഭിക്കുന്നത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-വരാഹാവതാരം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+വരാഹാവതാരം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഭൂമിക്കായുള്ള രക്ഷ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Varaha raises Bhudevi safely above cosmic water, Hiranyaksha distant below; face and tusks readable. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S07E03 (വരാഹാവതാരം). Varaha raises Bhudevi safely above cosmic water, Hiranyaksha distant below; face and tusks readable. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-03/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-03/PUBLISHING.md).

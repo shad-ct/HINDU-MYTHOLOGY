@@ -1,6 +1,6 @@
-# Season 06 — full cast and episode states
+# Season 06 — full cast and v0.3 deep storytelling mentions
 
-| ID | Character | Episodes and states |
+| ID | Character | Episodes and states (base CH/EXP registry) |
 | --- | --- | --- |
 | CH-153 | [അഗ്നിദേവൻ / Agni Deva](../../characters/agni-deva/DESIGN.md) | [S06E06](episodes/episode-06/CAST.md): carrier role in selected variant |
 | EXP-026 | [ചന്ദ്രൻ / Chandra](../../characters/chandra/DESIGN.md) | [S06E04](episodes/episode-04/CAST.md): adult moon deity, proud to apologetic |
@@ -20,3 +20,10 @@
 | EXP-029 | [സൂരപദ്മൻ / Surapadman](../../characters/surapadman/DESIGN.md) | [S06E08](episodes/episode-08/CAST.md): adult asura then symbolic mango-tree form |
 | EXP-028 | [താരകാസുരൻ / Tarakasura](../../characters/tarakasura/DESIGN.md) | [S06E07](episodes/episode-07/CAST.md): adult asura commander, grounded silhouette |
 | EXP-027 | [വ്യാസൻ / Vyasa](../../characters/vyasa/DESIGN.md) | [S06E05](episodes/episode-05/CAST.md): elder sage/composer, matted hair, attentive expression |
+
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- [S06E05](episodes/episode-05/CAST.md): Vaishampayana & Sauti (വൈശമ്പായനൻ, സൗതി); Parashurama (പരശുരാമൻ — Ekadanta broken-tusk story, Brahmanda Purana branch in Part D)
+- [S06E06](episodes/episode-06/CAST.md): Krittikas (കൃത്തികമാർ); Agni & Ganga (അഗ്നി, ഗംഗ)
+- [S06E08](episodes/episode-08/CAST.md): Simhamukha (സിംഹമുഖൻ); Virabahu (വീരബാഹു); Maya & Kashyapa (മായ, കശ്യപൻ)
+- [S06E09](episodes/episode-09/CAST.md): Valli & Devasena (വള്ളി, ദേവസേന)

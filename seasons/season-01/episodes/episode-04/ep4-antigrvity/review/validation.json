@@ -1,0 +1,54 @@
+{
+  "episode": "S01E04",
+  "output_dir": "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-01/episodes/episode-04/ep4-antigrvity",
+  "exception_compliance": {
+    "effects_applied": [],
+    "music_applied": false,
+    "sfx_applied": false,
+    "transitions": "hard_cut_only",
+    "grading_applied": false,
+    "decorative_animation": false
+  },
+  "S01E04-captioned.mp4": {
+    "video_duration": 75.958333,
+    "frames": 1823,
+    "resolution": "1080x1920",
+    "fps": "24/1",
+    "size_bytes": 8576499,
+    "full_decode": "passed",
+    "audio_duration": 75.958,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000
+  },
+  "S01E04-clean.mp4": {
+    "video_duration": 75.958333,
+    "frames": 1823,
+    "resolution": "1080x1920",
+    "fps": "24/1",
+    "size_bytes": 7748935,
+    "full_decode": "passed",
+    "audio_duration": 75.958,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000
+  },
+  "S01E04-picture-master.mp4": {
+    "video_duration": 75.958333,
+    "frames": 1823,
+    "resolution": "1080x1920",
+    "fps": "24/1",
+    "size_bytes": 6178108,
+    "full_decode": "passed"
+  },
+  "narration": {
+    "original_seconds": 75.92,
+    "decoded_correlation": 0.999891,
+    "complete_recording_retained": true,
+    "source_sha256": "63868e1487bb04856a5ca720ef1a19e5e0059a0eebf3f8e9e7b7e1025be8ed07"
+  },
+  "captions": {
+    "cues": 29,
+    "ordered_nonoverlapping": true,
+    "text_check": "Verified verbatim against stripped AUDIO_TAGGED.txt during build (SH03 uses കൗരവവീരന്മാർ).",
+    "alignment": "Manual waveform silence-detection and chunk-listened phrase-level mapping against the supplied WAV; not certified word-level forced alignment."
+  }
+}

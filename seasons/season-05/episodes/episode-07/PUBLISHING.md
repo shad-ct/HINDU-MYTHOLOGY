@@ -1,23 +1,32 @@
-# S05E07 — Malayalam publishing and cover draft
+# S05E07 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ദക്ഷയാഗത്തിലെ അപമാനവും ദുരന്തവും
 
-## Alternate title
+## Suggested multipart release titles
 
-സതിയും ദക്ഷയാഗവും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E07-A**: സതിയും ദക്ഷയാഗവും — ഭാഗം A: ദക്ഷന്റെ പ്രൗഢിയും കൈലാസത്തിലെ ലാളിത്യവും
+- **S05E07-B**: സതിയും ദക്ഷയാഗവും — ഭാഗം B: ആകാശത്തിലൂടെ പോയ രഥങ്ങളും ശിവന്റെ മുന്നറിയിപ്പും
+- **S05E07-C**: സതിയും ദക്ഷയാഗവും — ഭാഗം C: ശൂന്യമായ ഇരിപ്പിടവും നിശ്ശബ്ദമായ വേർപാടും
+- **S05E07-D**: സതിയും ദക്ഷയാഗവും — ഭാഗം D: വീരഭദ്രന്റെ കോപവും ശക്തിപീഠങ്ങളുടെ ഓർമ്മയും
 
 ## Copyable description
 
 ```text
-ഒരു യാഗത്തിൽ ക്ഷണിക്കാത്ത അതിഥിയേക്കാൾ വലിയതായിരുന്നു അവിടെ നിഷേധിക്കപ്പെട്ട ആദരം. ദക്ഷന്റെ അപമാനം സതിയുടെ ജീവിതത്തെയും ശിവന്റെ ലോകത്തെയും തകർത്തു.
+ദക്ഷയാഗത്തിലെ അപമാനവും ദുരന്തവും — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ദക്ഷന്റെ അഭിമാനവും യാഗത്തിന്റെ ആഡംബരവും തകർന്നു. പിന്നീട് അനുരഞ്ജനവും പുനഃസ്ഥാപനവും കഥയിലെത്തുന്നു. പക്ഷേ സതിയെ നഷ്ടപ്പെട്ട ദുഃഖം അപ്രത്യക്ഷമായില്ല.
+ശിവപുരാണത്തിന്റെ ആഴമേറിയ, മനുഷ്യഹൃദയത്തോട് ചേർന്നുനിൽക്കുന്ന ലോകത്തേക്കാണ് നമ്മളിപ്പോൾ കടക്കുന്നത്. പ്രജാപതിയായ ദക്ഷന്റെ പ്രിയമകളായിരുന്നു സതി. സ്വർണ്ണത്തൂണുകളും ആചാരങ്ങളുടെ പ്രൗഢിയും വേദഘോഷങ്ങളും നിറഞ്ഞ മഹാസഭകളായിരുന്നു ദക്ഷന്റെ ലോകം; സർവ്വദേവന്മാരും തനിക്ക് തലകുനിക്കണമെന്ന് ആഗ്രഹിച്ച ആ സഭാമാനവും അഹങ്കാരവുമായിരുന്നു അദ്ദേഹത്തിന്റെ കവചം. എന്നാൽ സതി തിരഞ്ഞെടുത്തതോ? സാമൂഹികനിയമങ്ങൾക്കും പട്ടാഭിഷേകങ്ങൾക്കുമപ്പുറം, ചുടലപ്പറമ്പിലെ ഭസ്മവും ജടയും പുലിത്തോലും അണിഞ്ഞിരിക്കുന്ന കൈലാസനാഥനായ ശിവനെയായിരുന്നു!
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+സ്വന്തം മകൾ ആ നിരാഡംബരനായ സന്യാസിയെ പ്രണയിച്ചതും വിവാഹം കഴിച്ചതും ദക്ഷന് ഒരിക്കലും ഉൾക്കൊള്ളാനായില്ല. അവളുടെ നിഷ്കളങ്കമായ സ്നേഹത്തേക്കാൾ, അദ്ദേഹത്തിന് വലുതായി തോന്നിയത് സ്വന്തം സഭയിലെ സ്ഥാനവും അഹന്തയുമായിരുന്നു. ഒരിക്കൽ ഒരു യാഗസഭയിൽ, ആരാധനയോടെ എഴുന്നേൽക്കാതിരുന്ന ശിവനെ ദക്ഷൻ അപമാനിക്കുകയും ചെയ്തിരുന്നു; ആ പിണക്കം കുടുംബത്തിന്റെ സ്നേഹബന്ധത്തിനുള്ളിൽ ഒരു കഠിനമായ വിടവായി വളർന്നു.
+
+അങ്ങനെ ഒരു ദിവസം, ദക്ഷൻ സ്വർഗ്ഗത്തിലെ സർവ്വദേവന്മാരെയും ഋഷികളെയും രാജാക്കന്മാരെയും ക്ഷണിച്ച് ഒരു മഹായാഗം ഒരുക്കി. പക്ഷേ, ആ നീണ്ട ക്ഷണപ്പട്ടികയിൽ രണ്ടേ രണ്ട് പേരുകൾ മാത്രമുണ്ടായിരുന്നില്ല — മഹാദേവനായ ശിവനും സ്വന്തം മകൾ സതിയും. ആ ഒഴിവാക്കൽ വെറുമൊരു മറവിയായിരുന്നില്ല; സർവ്വലോകത്തിനു മുന്നിലും സ്വന്തം മകളുടെ പങ്കാളിയെ തരംതാഴ്ത്തി കാണിക്കാനുള്ള കഠിനവും വേദനാജനകവുമായ ഒരു തീരുമാനമായിരുന്നു. അഭിമാനം സ്നേഹത്തേക്കാൾ കഠിനമാകുമ്പോൾ വീടിന്റെ വാതിലുകൾ അടഞ്ഞുപോകുന്നതിന്റെ വേദനയായിരുന്നു അത്.
+
+എന്നാൽ ആ യാഗശാലയുടെ ആർഭാടത്തിന് അകലെ, മഞ്ഞുമൂടിയ കൈലാസത്തിൽ, ഭസ്മം പൂശിയ ശിവനോടൊപ്പം സതി അത്യന്തം സന്തോഷത്തോടെയാണ് ജീവിച്ചത്. ആഭരണങ്ങളുടെ കിലുക്കമല്ല, മരക്കൊമ്പുകളിൽ കാറ്റു വീശുന്ന സംഗീതവും ശിവന്റെ ശാന്തമായ സാന്നിധ്യവുമായിരുന്നു അവളുടെ സമ്പത്ത്. പക്ഷേ ഒരൊറ്റ നിമിഷംകൊണ്ട്, ഒരു പിതാവിന്റെ വാശി ആ നിഷ്കളങ്കമായ സന്തോഷത്തിന് മുകളിൽ കടുത്തൊരു കാർമേഘമായി ഉരുണ്ടുകൂടാൻ പോകുകയായിരുന്നു; അച്ഛൻ നടത്തിയ ആ വലിയ ഉത്സവത്തിൽ തനിക്ക് മാത്രം ഇടമില്ലെന്ന് അറിഞ്ഞാൽ ഏത് മകളുടെയും ഹൃദയം വേദനിക്കാതിരിക്കും? സ്വന്തം ചോരയുടെയും സ്നേഹത്തിന്റെയും ബന്ധത്തെക്കാൾ ദക്ഷൻ വലുതായി കണ്ടത് വെറുമൊരു ആസനവും ലോകത്തിന്റെ മുന്നിലുള്ള അഹന്തയുമായിരുന്നു; അതാണ് ആ കുടുംബത്തിന്റെ വിധി മാറ്റിമറിച്ചത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-സതിയും ദക്ഷയാഗവും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+സതിയും ദക്ഷയാഗവും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അപമാനം വിതച്ച ദുരന്തം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Sati stands upright before Daksha’s ritual hall, an empty honoured seat visible; storm gathers beyond, no burning body. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E07 (സതിയും ദക്ഷയാഗവും). Sati stands upright before Daksha’s ritual hall, an empty honoured seat visible; storm gathers beyond, no burning body. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-07/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-07/PUBLISHING.md).

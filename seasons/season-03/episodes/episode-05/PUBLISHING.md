@@ -1,23 +1,29 @@
-# S03E05 — Malayalam publishing and cover draft
+# S03E05 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഉദ്ധവന്റെ സന്ദേശം തീർക്കാത്ത വിരഹം
 
-## Alternate title
+## Suggested multipart release titles
 
-ഉദ്ധവനും ഗോപികമാരും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E05-A**: ഉദ്ധവനും ഗോപികമാരും — ഭാഗം A: സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും
+- **S03E05-B**: ഉദ്ധവനും ഗോപികമാരും — ഭാഗം B: ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം
+- **S03E05-C**: ഉദ്ധവനും ഗോപികമാരും — ഭാഗം C: ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക്
 
 ## Copyable description
 
 ```text
-കൃഷ്ണന്റെ സന്ദേശം കൊണ്ടുവന്നാൽ വിരഹം തീരും എന്നു കരുതാമോ? വൃന്ദാവനത്തിലെത്തിയ ഉദ്ധവന് അവിടെ കാത്തിരുന്ന സ്നേഹത്തിന്റെ ആഴം തിരിച്ചറിയേണ്ടിവന്നു.
+ഉദ്ധവന്റെ സന്ദേശം തീർക്കാത്ത വിരഹം — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവരുടെ ഭക്തിയെ ഉദ്ധവൻ ആദരവോടെ കണ്ടു. പഠിപ്പിക്കാൻ വന്നവൻ, സ്നേഹത്തിന്റെ മറ്റൊരു ആഴം പഠിച്ചവനായി. സന്ദേശത്തിനപ്പുറം അവരുടെ അനുഭവവും അവൻ കേട്ടു.
+കംസന്റെ പതനത്തിനുശേഷം മാതാപിതാക്കളോടൊപ്പം കുറച്ചുകാലം തങ്ങിയ കൃഷ്ണനും ബലരാമനും, വേദങ്ങളും ധനുർവിദ്യയും സംഗീതവും ശാസ്ത്രങ്ങളും പഠിക്കാനായി സാന്ദീപനിമഹർഷിയുടെ ശാന്തമായ ആശ്രമത്തിലേക്കു പോയി. വിദ്യാഭ്യാസം പൂർത്തിയാക്കി മഥുരയിലെ തിരക്കിലേക്കു മടങ്ങിവന്നപ്പോഴും, താൻ വളർന്ന വൃന്ദാവനവും അവിടുത്തെ പ്രഭാതങ്ങളും കൃഷ്ണന്റെ മനസ്സിൽ ആഴമുള്ള ഒരു നൊമ്പരമായി അവശേഷിച്ചു. തന്റെ പാദസ്പർശം കാത്തിരിക്കുന്ന അച്ഛനമ്മമാരെയും വിരഹത്തിൽ ഉരുകുന്ന ഗോപികമാരെയും ഓർത്ത കൃഷ്ണൻ, ഒടുവിൽ തന്റെ ഏറ്റവും അടുത്ത സുഹൃത്തും ബുദ്ധിശാലിയായ മന്ത്രിയുമായ ഉദ്ധവനെ അടുത്തേക്കു വിളിച്ചു. കൃഷ്ണനെ മറക്കണമെന്ന് ഉപദേശിക്കാൻ പോയ ഒരു അപരിചിതനായിരുന്നില്ല ഉദ്ധവൻ; തന്നോട് രൂപത്തിലും സ്വഭാവത്തിലും ചേർന്നുനിൽക്കുന്ന വിശ്വസ്തനായ പ്രതിനിധിയെയാണ് കൃഷ്ണൻ ദൂതനാക്കിയത്.
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഒരു സന്ധ്യാനേരത്ത് പശുക്കൾ പൊടിപറത്തി മടങ്ങുന്ന വൃന്ദാവനത്തിലേക്ക് ഉദ്ധവന്റെ സ്വർണരഥം എത്തിയപ്പോൾ, അകലെനിന്ന് കണ്ട ഗ്രാമവാസികൾ കൃഷ്ണൻ തന്നെ തിരിച്ചുവന്നതാണോ എന്നു തെറ്റിദ്ധരിച്ച് ഓടിക്കൂടി. നന്ദന്റെ വീട്ടിലേക്കു കടന്നപ്പോൾ, എണ്ണവിളക്കുകൾ മൃദുവായി കത്തുന്ന ആ മുറ്റത്ത് നിശ്ശബ്ദതയുടെ ഭാരമായിരുന്നു. ഉദ്ധവനെ കണ്ടയുടൻ നന്ദനും യശോദയും തങ്ങളുടെ മകനെക്കുറിച്ചുള്ള ഓർമകളിലേക്കു മുങ്ങി — അവന്റെ ചെറിയ വെണ്ണപ്പാത്രങ്ങളും ഉരലും ചെറുചെരുപ്പുകളും കാലടിപ്പാടുകളും എല്ലാം വീണ്ടും അവർക്ക് മുന്നിൽ ഉണർന്നു.
+
+മകൻ ഇനി എന്നാണ് മടങ്ങുക എന്ന യശോദയുടെ വിറയ്ക്കുന്ന ചോദ്യത്തിനു മുന്നിൽ ഉദ്ധവൻ ആദരവോടെ ഇരുന്നു. കൃഷ്ണൻ എല്ലായിടത്തുമുള്ള നിത്യചൈതന്യമാണെന്ന ഉദ്ധവന്റെ തത്ത്വചിന്താഭരിതമായ വാക്കുകൾ നന്ദനും യശോദയും കേട്ടിരുന്നെങ്കിലും, കരഞ്ഞുതീരുന്ന ഒരു അമ്മയുടെ നേരിട്ടുള്ള നഷ്ടബോധത്തെ അറിവിന്റെ വലിയ പ്രസംഗങ്ങൾക്ക് ഒറ്റനിമിഷത്തിൽ മായ്ച്ചുകളയാൻ കഴിഞ്ഞില്ല. ആ രാത്രി മുഴുവൻ അവിടുത്തെ പശുക്കളുടെ കരച്ചിലിലും തണുത്ത കാറ്റിലുമെല്ലാം കൃഷ്ണന്റെ ഓർമകൾ തങ്ങിനിൽക്കുന്നതു കണ്ട ഉദ്ധവൻ, താൻ കൊണ്ടുവന്ന സന്ദേശത്തേക്കാൾ വലിയൊരു സ്നേഹലോകത്തെയാണ് ആ ഗ്രാമത്തിൽ കണ്ടെത്താൻ പോകുന്നതെന്ന് മെല്ലെ തിരിച്ചറിഞ്ഞു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ഉദ്ധവനും ഗോപികമാരും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഉദ്ധവനും ഗോപികമാരും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **സന്ദേശം മതിയായില്ല**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Uddhava listens to the gopis in an empty grove, an unused swing blurred behind; Krishna is absent, not a ghost standing among them. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E05 (ഉദ്ധവനും ഗോപികമാരും). Uddhava listens to the gopis in an empty grove, an unused swing blurred behind; Krishna is absent, not a ghost standing among them. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-05/PUBLISHING.md).

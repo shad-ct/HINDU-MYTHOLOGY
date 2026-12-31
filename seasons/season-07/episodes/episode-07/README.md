@@ -1,10 +1,10 @@
-# S07E07 — മോഹിനിയും അമൃതവും
+# S07E07 — മോഹിനിയും അമൃതവും (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: editorial draft v0.1; source review, Malayalam performance review and all final media remain pending.**
+**Status: v0.3 deep storytelling draft (3 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
-[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md)
+[Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/README.md)
 
-[STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
+[PARTS](PARTS.md) · [STORY](STORY.md) · [SCRIPT](SCRIPT.md) · [AUDIO](AUDIO.md) · [AUDIO_CLEAN](AUDIO_CLEAN.md) · [CAST](CAST.md) · [SHOT_LIST](SHOT_LIST.md) · [VISUALS](VISUALS.md) · [ANIMATION](ANIMATION.md) · [CAPTIONS](CAPTIONS.md) · [PUBLISHING](PUBLISHING.md) · [SOURCES](SOURCES.md) · [BACKLOG](BACKLOG.md)
 
 ## Episode purpose
 
@@ -12,18 +12,28 @@ Distinguish Mohini at nectar distribution from the Vrikasura brahmachari story; 
 
 World: After churning, a nectar vessel and two seating lines on a mythic shore; Mohini as a composed organiser, not a borrowed film-dance figure.
 
-Proposed video title: **അമൃതത്തിന്റെ വിതരണം ആരുടെ കൈയിൽ?**
+Proposed base title: **അമൃതത്തിന്റെ വിതരണം ആരുടെ കൈയിൽ?** (multipart release titles in [PUBLISHING.md](PUBLISHING.md))
 
-Six authored scenes; 79 whitespace-separated Malayalam words; planning board 47 seconds at a provisional 120 words/minute plus pauses. This is not a measured audio runtime. The original 45–55 second aim is retained where practical; use up to 119 seconds when needed, or edit after listening.
+## v0.3 deep storytelling summary
 
-## Story and production status
+- Preserved episode ID: `S07E07` (linked to the original roadmap and character registry)
+- Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
+- Spoken Malayalam words: **401 words** (up from **79 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/README.md), 5.08×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **175–237s total** (2.9–4.0 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
-The complete voice-over is in SCRIPT.md; AI Studio copy blocks are in AUDIO.md and AUDIO_CLEAN.md. CAST.md distinguishes on-screen shot assignments from optional/context roles. No thumbnail, episode image, animation, narration or music is asserted to exist.
+## Parts overview
 
-## Immediate research issue
+| Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
+| --- | --- | --- | --- | --- |
+| S07E07-A | [ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും](parts/part-a.md) | 146 | 64–86s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E07-B | [രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും](parts/part-b.md) | 135 | 59–80s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E07-C | [യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും](parts/part-c.md) | 120 | 52–71s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+
+## Immediate research / tradition issue
 
 No sexualised camera or copied dance. No claim feminine beauty itself is deceitful; this is a specific divine strategy. No Rahu decapitation cameo.
 
 ## Next action
 
-Read SOURCES.md, review the Malayalam aloud and resolve the issue above. Then map approved character/state references to SHOT_LIST.md before any pilot render. Writing can proceed alongside character review; production approval cannot be inferred from this draft.
+Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.

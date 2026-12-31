@@ -1,23 +1,30 @@
-# S02E04 — Malayalam publishing and cover draft
+# S02E04 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഭൂമി താങ്ങാത്ത ഗംഗയെ ശിവൻ താങ്ങിയപ്പോൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-ഗംഗാവതരണം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S02E04-A**: ഗംഗാവതരണം — ഭാഗം A: സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും
+- **S02E04-B**: ഗംഗാവതരണം — ഭാഗം B: തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം
+- **S02E04-C**: ഗംഗാവതരണം — ഭാഗം C: സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ
+- **S02E04-D**: ഗംഗാവതരണം — ഭാഗം D: ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും
 
 ## Copyable description
 
 ```text
-സ്വർഗത്തിൽനിന്ന് ഗംഗ നേരെ പതിച്ചാൽ ഭൂമിക്ക് ആ ശക്തി താങ്ങാനാകില്ല. നദിയെ കൊണ്ടുവരുന്നതു മാത്രം പോരാ; ഒഴുക്കിനെ താങ്ങാനും ഒരാൾ വേണമായിരുന്നു.
+ഭൂമി താങ്ങാത്ത ഗംഗയെ ശിവൻ താങ്ങിയപ്പോൾ — കഥാനേരം (ശിവന്റെ അത്ഭുതകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഭഗീരഥൻ മുന്നിൽ നടന്നു; ഗംഗ പിന്തുടർന്നു. പൂർവികരുടെ മോചനത്തിലേക്ക് ആ യാത്ര എത്തി. ദീർഘമായ പരിശ്രമത്തിന് ഒടുവിൽ ഫലം ലഭിച്ചു.
+ഗംഗയെ ഭൂമിയിലേക്കെത്തിച്ച കഥ ഒരൊറ്റ രാജാവിന്റെ പെട്ടെന്നുണ്ടായ ആഗ്രഹമായിരുന്നില്ല; വിണ്ടുകീറിയ മണ്ണും പഴയ ശിലകളും തലമുറകളോളം കാത്തുനിന്ന ഒരു വലിയ കടത്തിന്റെ കഥയായിരുന്നു. വാല്മീകിരാമായണത്തിലെ ബാലകാണ്ഡമനുസരിച്ച്, അയോധ്യയുടെ പൂർവികനായ സഗരരാജാവ് മഹത്തായ ഒരു അശ്വമേധയാഗം നടത്തി. ലോകം മുഴുവൻ പ്രശംസിച്ച ആ യാഗത്തിന്റെ മുഴക്കം ദിക്കുകളെങ്ങും നിറഞ്ഞപ്പോൾ, രാജ്യമെങ്ങും അലഞ്ഞുനടന്നിരുന്ന വിശുദ്ധമായ യാഗക്കുതിര പൊടുന്നനെ അപ്രത്യക്ഷമായി. അമ്പരന്ന സഗരൻ തന്റെ അറുപതിനായിരം പുത്രന്മാരെയും ആ കുതിരയെ തേടി നാനാദിക്കിലേക്കും അയച്ചു. തോൽവി സമ്മതിക്കാതെ അവർ കാടും മലയും സമുദ്രതീരവും അരിച്ചുപെറുക്കി. ഒടുവിൽ ഭൂമിയുടെ മേൽത്തട്ടിൽ ഒരിടത്തും കാണാതായപ്പോൾ, ആ യുവരാജാക്കന്മാർ കോപത്തോടെയും തിരക്കോടെയും മണ്ണും പാറയും കുഴിച്ച് പാതാളത്തിന്റെ ആഴങ്ങളിലേക്ക് കടന്നു.
 
-കഥാനേരം — ശിവന്റെ അത്ഭുതകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പൊടിയും വിയർപ്പും മൂടിയ അവരുടെ കണ്ണുകൾ, ദീർഘമായ ഇരുട്ടിലൂടെ നടന്ന്, ഒടുവിൽ ആഴങ്ങളിലെ ശാന്തവും തണുത്തതുമായ ഒരു ആശ്രമഗുഹയിൽ എത്തി. അവിടെ വിളക്കിന്റെ മങ്ങിയ വെളിച്ചത്തിൽ, വർഷങ്ങൾ നീണ്ട ആഴമേറിയ ധ്യാനത്തിൽ ശാന്തനായി കണ്ണടച്ചിരിക്കുന്ന കപിലമഹർഷിയെ അവർ കണ്ടു. ഗുഹയ്ക്ക് അരികിലായി, ഒന്നുമറിയാത്തതുപോലെ ശാന്തമായി പുല്ലുതിന്നു നിൽക്കുന്നുണ്ടായിരുന്നു കാണാതായ ആ യാഗക്കുതിര!
+
+എന്നാൽ ഒന്ന് നിന്നു ചോദിക്കാനോ സത്യം തിരക്കാനോ ആ രാജകുമാരന്മാർക്ക് ക്ഷമയുണ്ടായിരുന്നില്ല. രാജാധികാരത്തിന്റെ അഹങ്കാരവും നീണ്ട തിരച്ചിലിന്റെ ക്ഷീണവും കോപവുമായി മാറിയപ്പോൾ, അവർ മഹർഷിയെ കുതിരയെ മോഷ്ടിച്ച കള്ളനെന്ന് വിളിച്ച് ആക്രോശിച്ചുകൊണ്ട് പാഞ്ഞടുത്തു. കപിലൻ ഒരു ചതിയനോ ക്രൂരനോ ആയിരുന്നില്ല; ആഴമേറിയ തപസ്സ് കടുത്ത അപമാനത്താൽ തകർക്കപ്പെട്ടപ്പോൾ ആ മഹർഷിയുടെ കണ്ണുകൾ പതുക്കെ തുറന്നു. ആ നിമിഷത്തിൽ ഉയർന്ന തപസ്സിന്റെ ഉഗ്രതേജസ്സ്, ക്രുദ്ധരായ സഗരപുത്രന്മാരെ മുഴുവൻ നിശ്ശബ്ദമായ ഒരു കൂട്ടം ചാരമാക്കി മാറ്റി. പാതാളഗുഹയിൽ വീണ്ടും ആഴമുള്ള മൗനം പടർന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-ഗംഗാവതരണം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഗംഗാവതരണം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ആ ഒഴുക്ക് ആരാണ് താങ്ങിയത്?**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Ganga descends into Shiva’s matted locks while Bhagiratha kneels far below; the released stream forms a readable diagonal. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S02E04 (ഗംഗാവതരണം). Ganga descends into Shiva’s matted locks while Bhagiratha kneels far below; the released stream forms a readable diagonal. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-04/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-04/PUBLISHING.md).

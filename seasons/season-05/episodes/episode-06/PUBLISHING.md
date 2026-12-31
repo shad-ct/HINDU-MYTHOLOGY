@@ -1,23 +1,31 @@
-# S05E06 — Malayalam publishing and cover draft
+# S05E06 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ചാമുണ്ഡ എന്ന പേരിന് പിന്നിലെ പോരാട്ടം
 
-## Alternate title
+## Suggested multipart release titles
 
-ചണ്ഡനും മുണ്ഡനും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E06-A**: ചണ്ഡനും മുണ്ഡനും — ഭാഗം A: സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും
+- **S05E06-B**: ചണ്ഡനും മുണ്ഡനും — ഭാഗം B: ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം
+- **S05E06-C**: ചണ്ഡനും മുണ്ഡനും — ഭാഗം C: യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക്
 
 ## Copyable description
 
 ```text
-ചാമുണ്ഡ എന്ന പേരിൽ രണ്ടു അസുരന്മാരുടെ ഓർമ്മയുണ്ട്: ചണ്ഡനും മുണ്ഡനും. അവരെ നേരിട്ട കാളിക്ക് ലഭിച്ച നാമമാണ് ദേവീമാഹാത്മ്യം ഇവിടെ വിവരിക്കുന്നത്.
+ചാമുണ്ഡ എന്ന പേരിന് പിന്നിലെ പോരാട്ടം — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ചണ്ഡനെയും മുണ്ഡനെയും വീഴ്ത്തിയതിനാൽ ചാമുണ്ഡ എന്ന പേര് ലഭിച്ചു. ചാമുണ്ഡ എന്നത് പുതിയൊരു ബന്ധമില്ലാത്ത ദേവിയല്ല; ഇവിടെ ഇതേ കാളീരൂപത്തിന് ലഭിച്ച വിശേഷണമാണ്.
+അതേ കാറ്റടിക്കുന്ന ഹിമാലയച്ചരിവിലാണ് ചണ്ഡമുണ്ഡന്മാരുടെ അവസാന അങ്കം അരങ്ങേറുന്നത്. കഴിഞ്ഞ നിമിഷത്തിൽ കണ്ട അതേ ഉഗ്രയായ കാളിയാണ് അപ്പോഴും മുന്നിൽ നിൽക്കുന്നത്; ഇവിടെ മറ്റൊരു പുതിയ അവതാരമോ രണ്ടാമത്തെ യുദ്ധമോ അല്ല. സ്വന്തം സൈന്യം തകർന്നടിഞ്ഞ് നാല് ദിക്കിലേക്കും ചിതറിയോടുന്നത് കണ്ടിട്ടും ചണ്ഡനും മുണ്ഡനും പിന്മാറാൻ തയ്യാറായില്ല. ദേവി സ്വമനസ്സാലെ കീഴടങ്ങാത്തതിനാൽ അവളെ ബലമായി പിടിച്ചുകൊണ്ടുപോകണമെന്ന ശുംഭന്റെ കല്പന നടപ്പാക്കാനായിരുന്നു അവരുടെ ഭ്രാന്തമായ വാശി.
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+നിമിഷനേരംകൊണ്ട് ചണ്ഡൻ തീപ്പൊരി ചിതറുന്ന അസ്ത്രങ്ങളുടെ ഒരു കൂരതന്നെ കാളിയുടെ നേരെ വർഷിച്ചു; മുണ്ഡൻ ആയിരക്കണക്കിന് ചക്രങ്ങളുമായി ഇരുവശത്തുനിന്നും വളഞ്ഞാക്രമിച്ചു. കാളിയുടെ മേനിയിലേക്ക് പാഞ്ഞുവന്ന ആയുധങ്ങളെല്ലാം, വലിയ പാറക്കല്ലിൽ അടിച്ചുതകരുന്ന കടൽത്തിരകളെപ്പോലെ നിഷ്ഫലമായി താഴെവീണു. ആ നിമിഷത്തിൽ, കടുത്ത കണ്ണുകളുമായി തൊട്ടരികെ നിന്ന അംബികയുടെ സിംഹവും കൊടുങ്കാറ്റിനെപ്പോലെ മുഴങ്ങുന്ന സിംഹനാദത്തോടെ യുദ്ധത്തിലേക്കിറങ്ങി, ശേഷിച്ച അസുരഭടന്മാരെ ചിതറിച്ചു.
+
+ആകാശവും മഞ്ഞുമലകളും കാളിയുടെ അട്ടഹാസത്തിലും സിംഹത്തിന്റെ ഗർജനത്തിലും ഒരേപോലെ പ്രകമ്പനം കൊണ്ടു. അകലെ മരക്കൊമ്പുകളിൽനിന്ന് മഞ്ഞ് പൊഴിഞ്ഞുവീണു; പാറയിടുക്കുകളിൽ കാറ്റ് നിന്നു. അഹങ്കാരത്തിനും ബലപ്രയോഗത്തിനും മുന്നിൽ ഒരിഞ്ച് പോലും കുലുങ്ങാത്ത ഒരൊറ്റ പ്രതിരോധനിരയായി അംബികയും കാളിയും സിംഹവും അവിടെ ചേർന്നുനിന്നു. ചണ്ഡന്റെ അസ്ത്രങ്ങളും മുണ്ഡന്റെ ചക്രങ്ങളും ഒടുങ്ങാൻ തുടങ്ങിയപ്പോൾ, ഇരുവരുടെയും മുഖത്ത് ആദ്യമായി തോൽവിയുടെ നിഴൽ വീഴാൻ തുടങ്ങി.
+
+സ്വന്തം യജമാനനായ ശുംഭനോട് എന്ത് ഉത്തരം പറയുമെന്ന ഭീതിയും, സ്വന്തം അഭിമാനത്തെ തോൽപ്പിക്കാൻ മടിക്കുന്ന വാശിയും അവരുടെ മനസ്സിനെ അപ്പോഴും കത്തിക്കുകയായിരുന്നു. വെറും ഒരു പടയാളിയെപ്പോലെയല്ല, അധീശത്വത്തിന്റെ മുഴുവൻ ഭാരവും ചുമന്ന രണ്ട് നായകന്മാരെയാണ് കാളി അവിടെ തടുത്തത്. തണുത്ത മഞ്ഞുകാറ്റ് വീണ്ടും ശക്തിപ്രാപിച്ചു; മലഞ്ചരിവിലെ പാറകൾക്കിടയിലൂടെ കാഹളങ്ങളുടെ അവസാനത്തെ വിറയൽ അകന്നുപോയി. ഇനിയുള്ള നിമിഷം അസ്ത്രങ്ങളുടേതല്ല, നേർക്കുനേരെയുള്ള അവസാന ഏറ്റുമുട്ടലിന്റേതായിരുന്നു; ആകാശത്തുനിന്ന് ദേവന്മാർ പോലും ആരവമില്ലാതെ താഴേക്ക് നോക്കിനിന്നു. പർവതത്തിലെ എല്ലാ കാഹളങ്ങളും പെരുമ്പറകളും ഒരേസമയം നിശ്ചലമായപ്പോൾ, ആയുധങ്ങളുടെ തിളക്കവും നിശ്വാസങ്ങളുടെ ശബ്ദവും മാത്രമാണ് ആ മഞ്ഞുമലയിൽ അവശേഷിച്ചത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-ചണ്ഡനും മുണ്ഡനും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ചണ്ഡനും മുണ്ഡനും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ചാമുണ്ഡ എന്ന പേര്**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kali lowers her weapon before Ambika as two fallen standards lie in foreground; caption names Chamunda, no severed heads. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E06 (ചണ്ഡനും മുണ്ഡനും). Kali lowers her weapon before Ambika as two fallen standards lie in foreground; caption names Chamunda, no severed heads. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-06/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-06/PUBLISHING.md).

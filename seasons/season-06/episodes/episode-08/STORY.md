@@ -1,61 +1,44 @@
-# S06E08 — story, world and continuity
+# S06E08 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-08/STORY.md)
 
 A Tamil Kanda Puranam retelling ends with transformation into vehicle and emblem; this is separate from the Taraka battle.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Tamil Kanda Puranam tradition; Murugan.org illustrated chapter 17 search lead for peacock/rooster outcome.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Tiruchendur-associated mythic seashore battlefield, shifting tree-form opponent and a calm final peacock/rooster emblem tableau.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S06E08-A — മായാപത്മന്മാരുടെ അസുരസാമ്രാജ്യവും തിരുച്ചെന്തൂരും
 
-### 1. S06E08-SH01
+തെക്കൻ കടൽത്തീരത്തെ സ്വർണ്ണമണലിൽ വെള്ളിത്തിരകൾ ആർത്തലയ്ക്കുന്ന തിരുച്ചെന്തൂർ. ഉപ്പുകാറ്റിൽ പ്രഭാതവെളിച്ചം നൃത്തം ചെയ്യുന്ന ആ പവിത്രതീരത്താണ് തമിഴ് കന്തപുരാണത്തിലെ മഹത്തായ മുരുകകഥ വിരിയുന്നത്. കടലിന്റെ ആരവങ്ങൾക്കിടയിൽ നിന്ന് ഉയരുന്ന ഈ ഇതിഹാസത്തിന് അതിന്റേതായ താളവും ഗാംഭീര്യവുമുണ്ട്. വടക്കൻ സംസ്കൃതകഥയിൽ നിന്ന് വേറിട്ടൊരു സഹോദരപാരമ്പര്യമാണ് ഇവിടെയുള്ളത്: മായയ്ക്കും കശ്യപമുനിക്കും പിറന്ന മൂന്ന് കരുത്തരായ അസുരസഹോദരന്മാർ — സൂരപദ്മനും സിംഹമുഖനും താരകനും! കൊടിയ തപസ്സിലൂടെ അളവറ്റ വരങ്ങൾ നേടിയ സൂരപദ്മൻ കടലിനു നടുവിൽ ഉയർന്നുനിന്ന തന്റെ മഹേന്ദ്രപുരിക്കോട്ടയിൽ നിന്ന് ആകാശവും ഭൂമിയും ഭയത്താൽ അടക്കിഭരിച്ചു.
 
-മുരുകന്റെ മയിലും കോഴിക്കൊടിയും ഒരു യുദ്ധകഥയുമായി ബന്ധിപ്പിക്കപ്പെടുന്നു. തമിഴ് കന്ദപുരാണപാരമ്പര്യത്തിലെ സൂരപദ്മന്റെ അവസാനമാണ് ആ കഥ.
+ദേവന്മാരുടെ സ്വാതന്ത്ര്യം കവർന്നെടുത്ത ആ ക്രൂരൻ, ഇന്ദ്രന്റെ സ്വന്തം പുത്രനായ ജയന്തനെപ്പോലും ഇരുണ്ട തടവറയിൽ ചങ്ങലയ്ക്കിട്ടു. കാറ്റും കടലും ആ കഷ്ടപ്പാടിൽ തേങ്ങി; രാത്രികളിൽ പോലും സ്വർഗ്ഗത്തിലെ നക്ഷത്രങ്ങൾ ഭയത്തോടെ വിറച്ചു. ദേവന്മാരുടെ ദീനപ്രാർത്ഥന കേട്ട് മുരുകൻ തന്റെ ദേവസേനയോടൊപ്പം തിരുച്ചെന്തൂരിന്റെ തിരയൊച്ചകൾക്കിടയിൽ പാളയം ഉറപ്പിച്ചു. എന്നിട്ടും ഒറ്റയടിക്ക് ആയുധമെടുക്കാനല്ല ആ കരുണാമയൻ ആദ്യം തീരുമാനിച്ചത്. യുദ്ധത്തിന്റെ തീയിൽ നിരപരാധികളായ ആയിരങ്ങൾ കരിഞ്ഞുപോകാതിരിക്കാൻ, സത്യസന്ധനും നിർഭയനുമായ തന്റെ പ്രധാന സേനാധിപൻ വീരബാഹുവിനെ സമാധാനത്തിന്റെ ദൂതനായി മഹേന്ദ്രപുരിയുടെ കറുത്ത കടൽകവാടങ്ങളിലേക്ക് അയച്ചു.
 
-Staging: Murugan beside peacock and rooster banner, no unapproved complex combat pose.
+### S06E08-B — വീരബാഹുവിന്റെ ദൂത്യവും മായായുദ്ധവും
 
-### 2. S06E08-SH02
+അലറുന്ന കടലിനു നടുവിലെ രത്നങ്ങൾ നിറഞ്ഞ മഹേന്ദ്രപുരിയുടെ സിംഹാസനമണ്ഡപത്തിലേക്ക് വീരബാഹു ഭയലേശമില്ലാതെ നടന്നുചെന്നു. മിന്നുന്ന വാളുകൾക്കും ഗർജ്ജിക്കുന്ന കാവൽക്കാർക്കും നടുവിൽ തലയുയർത്തിനിന്ന് അവൻ മുരുകന്റെ നീതിനിഷ്ഠമായ സന്ദേശം മുഴക്കത്തോടെ ഉണർത്തിച്ചു: തടവിലാക്കിയ ദേവന്മാരെയും കുമാരൻ ജയന്തനെയും ഉടൻ മോചിപ്പിക്കുക; ക്രൂരത ഉപേക്ഷിച്ച് സമാധാനത്തിലേക്ക് മടങ്ങുക, അല്ലെങ്കിൽ വലിയൊരു നാശത്തിൽ നിന്ന് നിങ്ങൾക്ക് രക്ഷപ്പെടാനാവില്ല. ആ നിർഭയമായ വാക്കുകൾ സിംഹാസനമണ്ഡപത്തിന്റെ തൂണുകളിൽ മുഴങ്ങി. എന്നാൽ അഹങ്കാരം തലയ്ക്കുപിടിച്ച സൂരപദ്മൻ ആ സൗമ്യമായ ഉപദേശം പരിഹാസച്ചിരിയോടെ തള്ളിക്കളഞ്ഞു; ഭീഷണികളോടെ ദൂതനെ പിന്തിരിപ്പിച്ചു.
 
-സൂരപദ്മന്റെ അധീനതയിൽ ദേവന്മാർ ദുരിതത്തിലായെന്ന് കഥ പറയുന്നു. മുരുകൻ അവനെ നേരിടാൻ പുറപ്പെട്ടു. കടൽത്തീരവുമായി ബന്ധപ്പെട്ട വലിയ യുദ്ധമായി അത് വളർന്നു.
+അങ്ങനെ തിരമാലകളും ആകാശവും കുലുങ്ങുന്ന ഭയങ്കരമായ കടൽയുദ്ധം ആരംഭിച്ചു. സിംഹമുഖനും മറ്റു കരുത്തരായ സേനാനായകരും തീവ്രമായി ചെറുത്തുനിന്നെങ്കിലും, ദിവസങ്ങളോളം നീണ്ട പോരാട്ടത്തിനൊടുവിൽ മുരുകന്റെ ദേവസേന അവരെ ധീരമായി മറികടന്നു. ഒടുവിൽ സൂരപദ്മൻ നേരിട്ടിറങ്ങിയപ്പോൾ യുദ്ധം സാധാരണ ദ്വന്ദ്വമല്ലാതായി; നിമിഷംതോറും രൂപംമാറുന്ന വിസ്മയകരമായൊരു മായായുദ്ധമായി അത് വളർന്നു! തിരമാലകളിൽ മറഞ്ഞും തീപ്പന്തമായി കുതിച്ചും കള്ളനിഴലുകൾ സൃഷ്ടിച്ചും സൂരപദ്മൻ രക്ഷപ്പെടാൻ ശ്രമിച്ചെങ്കിലും, അമ്മ നൽകിയ പ്രകാശമാനമായ വേലുമായി മുരുകൻ അചഞ്ചലമായ ഏകാഗ്രതയോടെ ഓരോ മായാവലയത്തെയും കീറിമുറിച്ചു മുന്നേറി. കടൽപ്പരപ്പിൽ പോലും ധർമ്മത്തിന്റെ പ്രഭ മായാതെ നിന്നു.
 
-Staging: Surapadman commands near a coastal fortress; Murugan approaches from shore.
+### S06E08-C — മാമരവും മയിലും പൂവൻകോഴിയും
 
-### 3. S06E08-SH03
+എല്ലാ രക്ഷാമാർഗങ്ങളും അടഞ്ഞപ്പോൾ സൂരപദ്മൻ ആർത്തിരമ്പുന്ന കടലാഴത്തിലേക്ക് ഊളിയിട്ടിറങ്ങി; അവിടെനിന്ന് ആകാശം മുട്ടെ വളർന്നുനിൽക്കുന്നൊരു ഭീമൻ മാമരമായി രൂപംമാറി വെല്ലുവിളി ഉയർത്തി. കറുത്ത ചില്ലകൾ ആകാശത്തെ മൂടിയപ്പോൾ കടൽത്തീരത്തെ സൈന്യങ്ങൾ അമ്പരന്നുപോയി. എന്നാൽ പതറാത്ത കണ്ണുകളോടെ തിരമാലകൾക്ക് മുകളിൽ നിന്ന മുരുകൻ, അമ്മയുടെ അനുഗ്രഹം നിറഞ്ഞ തന്റെ തിളങ്ങുന്ന വേൽ ആകാശത്തേക്ക് ഉയർത്തി. സൂര്യരശ്മിപോലെ പാഞ്ഞുചെന്ന ആ വേൽ ഭീമൻ മാമരത്തെ രണ്ടായി പിളർത്തി! പക്ഷേ അത് വിദ്വേഷം നിറഞ്ഞ ശൂന്യമായൊരു നാശമായിരുന്നില്ല — വിജയത്തിനുള്ളിലും കരുണയുടെ പൂക്കൾ വിരിയിക്കുന്നൊരു അദ്ഭുതരൂപാന്തരമായിരുന്നു.
 
-സൂരപദ്മൻ പല രൂപങ്ങളിൽ ചെറുത്തു. ബലം മാത്രമല്ല, മായയും ഉപയോഗിച്ചു. മുരുകന്റെ വേൽ ആ പ്രതിരോധങ്ങളെ മറികടന്നുവെന്നാണ് പാരമ്പര്യം.
+പിളർന്ന ആ വൃക്ഷത്തിന്റെ ഒരു പകുതിയിൽനിന്ന് തിളങ്ങുന്ന പച്ചത്തൂവലുകൾ വിരിച്ച്, വിസ്മയകരമായൊരു മയിൽ ഉയർന്നുവന്നു; ഭക്തിയോടെ തലകുനിച്ച ആ മയിലിനെ മുരുകൻ തന്റെ വാഹനമായി സ്വീകരിച്ചു. മറ്റേ പകുതി നിർഭയമായി കൂവുന്നൊരു പൂവൻകോഴിയായി മാറി, പ്രഭാതത്തെ വിളിച്ചുണർത്തുന്ന മുരുകന്റെ പതാകയിലെ നിത്യചിഹ്നമായി ഉയർന്നു! ശത്രുവിന്റെ അഹങ്കാരം പോലും ഭക്തിയും സേവനവുമായി പുനർജ്ജനിച്ച ആ സുദിനത്തിനുശേഷം, മോചിപ്പിക്കപ്പെട്ട സ്വർഗ്ഗത്തിൽ മണിമുഴക്കങ്ങളോടെ ദേവസേനയുമായുള്ള ആനന്ദപൂർണ്ണമായ വിവാഹവും ആഘോഷിക്കപ്പെട്ടു. എന്നാൽ ആ തിളങ്ങുന്ന വിജയകിരീടങ്ങളിൽ നിന്നെല്ലാം അകലെ, കുളിരുള്ള മലമുകളിലെ ലളിതമായൊരു നിൽപ്പിലേക്ക് നമ്മൾ ഇനി മെല്ലെ നടക്കുകയാണ് — പാലനിയുടെ ശാന്തതയിലേക്ക്.
 
-Staging: Separate Surapadman silhouette and tree-form keyframe, one vel held clearly.
-
-### 4. S06E08-SH04
-
-ഒടുവിൽ വൃക്ഷരൂപത്തിലായ സൂരപദ്മനെ വേൽ പിളർത്തിയതായി കഥ പറയുന്നു. പ്രതിരോധത്തിനായി സ്വീകരിച്ച ആ രൂപവും അവനെ രക്ഷിച്ചില്ല.
-
-Staging: Tree silhouette divides in symbolic light, no human cutting.
-
-### 5. S06E08-SH05
-
-അവസാനത്തിൽ മയിലും കോഴിയും മുരുകന്റെ വാഹനവും കൊടിയടയാളവുമായി മാറുന്നു. എതിരാളിയുടെ ശക്തി പുതിയൊരു ബന്ധത്തിലേക്ക് സ്വീകരിക്കപ്പെടുന്ന രൂപത്തിലാണ് ഈ പതിപ്പ് അവസാനിക്കുന്നത്.
-
-Staging: Peacock settles beside Murugan, rooster emblem on banner added as a clean design.
-
-### 6. S06E08-SH06
-
-പോരാട്ടം ഇവിടെ അവസാനിക്കുന്നു. അടുത്തത്, ജയത്തെക്കാൾ വ്യത്യസ്തമായ ഒരു തിരഞ്ഞെടുപ്പ്: ജ്ഞാനപ്പഴത്തിന്റെ കഥയ്ക്കുശേഷം പാലനിയിൽ നിന്ന മുരുകൻ.
-
-Staging: Murugan at a quiet hill silhouette, spear lowered.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 Do not claim Valmiki or Bhagavata as source. Tree splitting and animal transformation use symbolic cuts, not gruesome body division.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 84 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-08/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-08/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 351 words** (4.18×), removing the earlier <1-min / <2-min ceiling.

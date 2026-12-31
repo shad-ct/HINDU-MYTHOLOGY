@@ -1,23 +1,31 @@
-# S04E13 — Malayalam publishing and cover draft
+# S04E13 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ലങ്കയിലേക്കൊരു വഴി പണിത കൈകൾ
 
-## Alternate title
+## Suggested multipart release titles
 
-രാമസേതു: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E13-A**: രാമസേതു — ഭാഗം A: മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും
+- **S04E13-B**: രാമസേതു — ഭാഗം B: നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും
+- **S04E13-C**: രാമസേതു — ഭാഗം C: അങ്കദന്റെ അവസാന സമാധാനദൂത്
 
 ## Copyable description
 
 ```text
-സമുദ്രത്തിനപ്പുറം ലങ്ക. സൈന്യത്തിന് പോകാൻ വഴിയില്ല. ആ തടസ്സം മാറിയത് ഒരാളുടെ ചാട്ടത്തിലൂടെയല്ല, അനേകം കൈകൾ ചേർന്ന നിർമ്മാണത്തിലൂടെയാണ്.
+ലങ്കയിലേക്കൊരു വഴി പണിത കൈകൾ — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഒടുവിൽ കടക്കാനുള്ള വഴി തയ്യാറായി. രാമന്റെ സൈന്യം ലങ്കയിലേക്കു നീങ്ങി. അസാധ്യമായി തോന്നിയ ദൂരം, ക്രമീകരിച്ച കൂട്ടായ പ്രവർത്തനത്തിലൂടെ മറികടന്നു എന്നാണ് കഥ.
+തെക്കൻ കടൽത്തീരത്ത് കാറ്റുവീശുന്ന മണലിൽ ദർഭപ്പുല്ല് വിരിച്ച്, രാമൻ സമുദ്രത്തിലേക്ക് മുഖം തിരിച്ച് ശാന്തനായി ഇരുന്നു. കൈയിലുള്ള അസ്ത്രങ്ങളുടെ ബലംകൊണ്ടല്ല, മറിച്ച് വിനയത്തോടെയും ആദരവോടെയും സമുദ്രത്തോട് വഴി ചോദിക്കാനായിരുന്നു ആ വ്രതം. സൈന്യം മുഴുവൻ അവിടെത്തന്നെ ആദരവോടെ കാത്തിരുന്നു. ഒരു പകൽ കഴിഞ്ഞു, ഇരുട്ടു വീണു, വീണ്ടും സൂര്യനുദിച്ചു. അങ്ങനെ മൂന്നു നീണ്ട പകലുകളും രാത്രികളും കഴിഞ്ഞിട്ടും തിരമാലകൾ ആർദ്രതയില്ലാതെ, നിസ്സംഗമായി തീരത്ത് തല്ലിമറിയുക മാത്രമാണ് ചെയ്തത്. സീതയുടെ സമയപരിധി ഓരോ നിമിഷവും ചുരുങ്ങുന്നതോർത്തപ്പോൾ, രാമന്റെ ക്ഷമയുടെ അറ്റം പൊട്ടി.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എഴുന്നേറ്റുനിന്ന രാമന്റെ കണ്ണുകളിൽ അപൂർവമായ കോപം തിളങ്ങി. വില്ല് ഉയർത്തി ഞാൺ വലിച്ചപ്പോൾ, ആകാശം ഇരുളുകയും കടൽവെള്ളം ഭയത്തോടെ ഉലയുകയും ചെയ്തു. തിരമാലകൾക്കിടയിലെ പക്ഷികൾ അകന്നുപറന്നു; കനത്ത കാറ്റടങ്ങി; കടലിലെ ജീവികൾ പരിഭ്രാന്തിയോടെ അകത്തേക്ക് നീങ്ങി. ആകാശത്തോളം ഉയർന്ന ജലത്തിരകൾക്കു നടുവിൽനിന്ന് സമുദ്രദേവൻ വിനയത്തോടെ ഉയർന്നുവന്നു.
+
+കൈകൾ കൂപ്പി, ആദരവോടെ ശിരസ്സുകുനിച്ച് സമുദ്രദേവൻ ശാന്തമായി സംസാരിച്ചു: ആഴവും ചലനവും ഒഴുക്കും തന്റെ സ്വഭാവത്തിന്റെ അവിഭാജ്യഭാഗമാണെന്നും, വെറുമൊരു ആജ്ഞയാൽ കടലിന് പ്രകൃതിനിയമം മാറ്റാനാവില്ലെന്നും അവൻ അറിയിച്ചു. സമുദ്രം വറ്റിച്ചു മുന്നോട്ടുപോകുന്നത് ലോകക്രമത്തിന് തന്നെ വിരുദ്ധമാണ്. പക്ഷേ ആ വിനയപൂർണമായ വാക്കുകളിൽ പ്രതീക്ഷയുടെ വലിയൊരു വെളിച്ചമുണ്ടായിരുന്നു. വാനരസേനയ്ക്കിടയിൽ തന്നെ അതിനുള്ള അപൂർവകഴിവുള്ള ഒരു ശില്പി നിൽക്കുന്നുണ്ട്; ദേവശില്പിയായ വിശ്വകർമാവിന്റെ പുത്രനായ നളൻ. നളന്റെ നേതൃത്വത്തിൽ കടലിനു മുകളിലൂടെ ഉറപ്പുള്ള ഒരു പാത നിർമിക്കാനാകുമെന്ന ആ വാർത്ത രാമന്റെ കോപത്തെ തണുപ്പിച്ചു.
+
+പ്രകൃതിയുടെ നിയമങ്ങളെ തകർത്തുകൊണ്ടല്ല, മറിച്ച് അറിവും കൂട്ടായ്മയും കഠിനാധ്വാനവും ചേർത്ത് മറികടന്നുകൊണ്ടാണ് മുന്നോട്ടുള്ള യാത്ര തുറന്നത്. വില്ലു താഴെ വച്ച രാമന്റെ മുഖത്ത് വീണ്ടും ആ പഴയ ശാന്തമായ നിശ്ചയദാർഢ്യം തെളിഞ്ഞു; കടൽത്തീരത്ത് കാത്തുനിന്ന വാനരസേനയിൽ ആവേശത്തിന്റെ തിരമാലകൾ ഉയർന്നുപൊങ്ങി. പ്രഭാതവെളിച്ചത്തിൽ നളൻ കടലിന്റെ ആഴവും ഒഴുക്കും അളന്നുതുടങ്ങി.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +34,14 @@
 
 ## Pinned discussion prompt
 
-രാമസേതു എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+രാമസേതു എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഒരു വഴി, അനേകം കൈകൾ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Nala guides teams carrying timber and stones toward a growing causeway, Rama and ocean beyond; collective work in clear layers. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E13 (രാമസേതു). Nala guides teams carrying timber and stones toward a growing causeway, Rama and ocean beyond; collective work in clear layers. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-13/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-13/PUBLISHING.md).

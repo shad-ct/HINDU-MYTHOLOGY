@@ -1,62 +1,70 @@
-# S04E04 — AI Studio audio copy sheet
+# S04E04 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-രാജ്യം കിട്ടിയിട്ടും ഭരതൻ സന്തോഷിച്ചില്ല. രാമനുവേണ്ടി തയ്യാറായ സിംഹാസനത്തിൽ അവൻ വച്ചത് സ്വന്തം അവകാശമല്ല, സഹോദരന്റെ പാദുകകളായിരുന്നു.
+### S04E04-A — ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും
 
-[ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.]
-മടങ്ങിയെത്തിയപ്പോൾ രാമൻ വനത്തിലാണെന്നും ദശരഥൻ മരിച്ചെന്നും ഭരതൻ അറിഞ്ഞു. തന്റെ പേരിൽ ആവശ്യപ്പെട്ട വരങ്ങളെ അവൻ നിരസിച്ചു. ദുഃഖത്തിനൊപ്പം വലിയൊരു ഉത്തരവാദിത്തവും വന്നു.
+<storytelling> ദുഃസ്വപ്നങ്ങൾ കണ്ട് അസ്വസ്ഥനായ ഭരതൻ ദൂതന്മാരുടെ ക്ഷണം കിട്ടിയ ഉടനെ ശത്രുഘ്നനൊപ്പം കേകയം വിട്ടു. ഏഴുരാത്രി നീണ്ട അതിവേഗക്കുതിരയാത്രയ്ക്കൊടുവിൽ അവർ അയോധ്യയുടെ വാതിൽക്കലെത്തിയപ്പോൾ, നഗരം ഒരു ശ്മശാനംപോലെ നിശ്ശബ്ദമായിരുന്നു. സംഗീതമില്ല, കൊടിതോരണങ്ങളില്ല, ജനങ്ങളുടെ മുഖത്ത് പുഞ്ചിരിയില്ല. <tense> അമ്മ കൈകേയിയുടെ അറയിൽ എത്തിയപ്പോഴാണ് ഇടിമുഴക്കംപോലെ ആ സത്യം വീണത് — പിതാവ് മരിച്ചു; തനിക്കുവേണ്ടി അമ്മ രാമനെ പതിനാലുവർഷം കാട്ടിലേക്കയച്ചു! ആ വാർത്ത കേട്ട നിമിഷം ഭരതൻ കോപത്തിലും ലജ്ജയിലും പൊട്ടിത്തെറിച്ചു: ഈ ചതിയിലൂടെ കിട്ടിയ രാക്ഷസരാജ്യത്തിന്റെ ഭാരം എനിക്കു വേണ്ട, ജ്യേഷ്ഠൻ തന്നെയാണ് അയോധ്യയുടെ രാജാവ്!
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-രാമനെ തിരികെ കൊണ്ടുവരാൻ ഭരതൻ കാട്ടിലെത്തി. സഹോദരങ്ങൾ കണ്ടുമുട്ടി. അധികാരത്തിനായി മത്സരിക്കാനല്ല, അത് തിരികെ നൽകാനാണ് ഭരതൻ വന്നത്.
+<softly> ദുഃഖിതയായ കൗസല്യ ആദ്യം ഭരതനെയും സംശയിച്ചു; എന്നാൽ രാമനെ കാട്ടിലയച്ചതിൽ തനിക്കു പങ്കുണ്ടെങ്കിൽ മഹാപാപങ്ങൾ എന്നെ ബാധിക്കട്ടെയെന്ന് കരഞ്ഞുകൊണ്ട് ശപഥം ചെയ്ത ഭരതനെ ഒടുവിൽ മാതാവു നെഞ്ചോടുചേർത്തു. പിതാവിന്റെ അന്ത്യകർമ്മങ്ങൾ പൂർത്തിയാക്കിയശേഷം, സിംഹാസനം ഏറ്റെടുക്കാൻ മന്ത്രിമാർ നിർബന്ധിച്ചപ്പോഴും ഭരതൻ നിരസിച്ചു. രാമനെ തിരികെ കൊണ്ടുവരാൻ ശത്രുഘ്നനും രാജ്ഞിമാരും വസിഷ്ഠനും സൈന്യവും പൗരന്മാരുമടങ്ങുന്ന ഒരു മഹാസംഗവുമായി ഭരതൻ കാട്ടിലേക്കു പുറപ്പെട്ടു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പക്ഷേ പിതാവിന്റെ വാക്ക് പൂർത്തിയാക്കണമെന്ന് രാമൻ പറഞ്ഞു. വനവാസം അവസാനിക്കുന്നതുവരെ മടങ്ങില്ല. സ്നേഹമുള്ള അപേക്ഷയും ഉറച്ച തീരുമാനവും അവിടെ നേർക്കുനേർ നിന്നു.
+<tense> ഗംഗാതീരത്ത് പൊടിപടലമുയർത്തി വരുന്ന ഈ വലിയ സേനയെ കണ്ട ഗുഹന്റെ ആൾക്കാർ അമ്പുകുലച്ച് കുന്നിൻചരിവിൽ കാവൽ നിന്നു — രാമനെ വധിച്ച് ഭരണം ഉറപ്പിക്കാൻ ഭരതൻ വരികയാണോ? <warm> പക്ഷേ മരവുരിയും കണ്ണീരുമായി നടന്നെത്തിയ ഭരതന്റെ സത്യസന്ധത തിരിച്ചറിഞ്ഞപ്പോൾ, ഗുഹൻ മാപ്പുചോദിച്ച് അഞ്ഞൂറു തോണികളിൽ ആ സംഘത്തെ ഗംഗ കടത്തിവിട്ടു. ഭരദ്വാജന്റെ ആശ്രമവും പിന്നിട്ട് അവർ ചിത്രകൂടത്തിലെത്തി. അകലെ സൈന്യത്തിന്റെ ആരവം കേട്ട് കുന്നുകയറിയ ലക്ഷ്മണൻ കോപത്തോടെ വില്ലെടുത്തു; രാമനെ അപായപ്പെടുത്താൻ വരുന്നവരോട് പൊരുതാൻ അവനൊരുങ്ങി. എന്നാൽ രാമൻ ശാന്തമായി ചിരിച്ചു: സ്വന്തം ജീവൻ പോയാലും ഭരതൻ എന്നെ വഞ്ചിക്കില്ല ലക്ഷ്മണാ! സ്നേഹം പോലും സംശയത്തിന്റെ നിഴലിൽ പെട്ടുപോയ ആ രണ്ട് നിമിഷങ്ങളും വലിയൊരു സംഭാഷണത്തിന് വഴിതുറക്കുകയായിരുന്നു.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ഭരതൻ പാദുകകൾ സ്വീകരിച്ചു. രാമന്റെ പ്രതിനിധിയായി രാജ്യം നോക്കി; സ്വയം ആഡംബരജീവിതം തിരഞ്ഞെടുത്തില്ല. അധികാരം ഒരു കാവൽചുമതലയാക്കി മാറ്റി.
+### S04E04-B — മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അയോധ്യ കാത്തിരുന്നു; വനത്തിലെ യാത്ര തുടർന്നു. അവിടെ സീതയെ രക്ഷിക്കാൻ സ്വന്തം ജീവൻ പോലും പണയപ്പെടുത്തിയ ഒരു പക്ഷിയുണ്ടായിരുന്നു. അടുത്തത് ജടായു.
+<softly> മരവുരി ധരിച്ച് മുടി ചിതറി കരഞ്ഞുകൊണ്ട് മുന്നിൽ വീണ ഭരതനെ രാമൻ ഓടിച്ചെന്ന് വാരിപ്പുണർന്നു. സമാധാനത്തോടെ ഇരുന്ന സഹോദരൻ, അയോധ്യയിലെ ഭരണവും പ്രജകളുടെയും ഗുരുക്കന്മാരുടെയും മന്ത്രിമാരുടെയും ക്ഷേമവും സ്നേഹത്തോടെ അന്വേഷിച്ചു. ആ ചോദ്യങ്ങൾക്കിടയിലാണ്, ഇടറുന്ന തൊണ്ടയോടെ ഭരതൻ പിതാവിന്റെ മരണവാർത്ത അറിയിച്ചത്. <pause> ആ ഒരൊറ്റ നിമിഷം രാമന്റെ അതുവരെയുള്ള ധൈര്യമെല്ലാം ഉടഞ്ഞുവീണു. താൻ അരികിൽ ഇല്ലാത്തതുകൊണ്ടാണോ അച്ഛൻ ആ വേദനയിൽ മരിച്ചുപോയതെന്ന് പറഞ്ഞ് രാമൻ മണ്ണിൽ വീണു മോഹാലസ്യപ്പെട്ടു. സീതയും ലക്ഷ്മണനും ഭരതനും ചേർന്ന് മന്ദാകിനിയുടെ തണുത്ത ജലത്തിൽ ഇംഗുദീഫലം വച്ച് ദശരഥന് ജലതർപ്പണം നടത്തി.
 
+<storytelling> ദുഃഖത്തിന്റെ ആദ്യ തിരമാലയൊന്ന് ശാന്തമായപ്പോൾ, ആ മഹാസദസ്സിന്റെ മുന്നിൽ സഹോദരന്മാരുടെ ആഴമുള്ള സംവാദം നടന്നു. അമ്മ ചെയ്ത തെറ്റിന് ഞാൻ ശിരസ്സ് കുനിക്കുന്നു, അനീതിയുടെ ഈ രാജ്യം എനിക്കു വേണ്ട, അങ്ങ് ഉടൻ മടങ്ങിവന്ന് അയോധ്യ ഭരിക്കണം എന്ന് ഭരതൻ കൈകൂപ്പി അപേക്ഷിച്ചു. <firm> രാമൻ ശാന്തമായി എന്നാൽ ഉറച്ചു നിരാകരിച്ചു — അച്ഛൻ ജീവിച്ചിരുന്നാലും മരിച്ചാലും, അദ്ദേഹം നൽകിയ വാക്ക് ലംഘിക്കാൻ എനിക്കാവില്ല; പതിനാലുവർഷം പൂർത്തിയാകാതെ ഞാൻ അയോധ്യയിൽ കാലുകുത്തില്ല.
+
+<thoughtful> അപ്പോൾ രാജസദസ്സിലെ മുനിയായ ജാബാലി പ്രായോഗികമായൊരു ഭൗതികവാദം ഉന്നയിച്ചു: മരിച്ചവർ മടങ്ങിവരില്ല, ബന്ധങ്ങൾ ശരീരത്തോടു ചേർന്നതേയുള്ളൂ; ജീവിച്ചിരിക്കുന്നവരുടെ ക്ഷേമത്തിന് അങ്ങ് രാജ്യം സ്വീകരിക്കുക! അതിന് രാമൻ ആഴമുള്ള മറുപടി നൽകി — സത്യവും വാഗ്ദാനവും കളഞ്ഞുള്ള ഒരു രാജഭരണം വെറും ശൂന്യതയാണ്. തുടർന്ന് വസിഷ്ഠൻ ഇരുവരുടെയും വേദനയെയും മൂത്തപുത്രൻ തന്നെ രാജാവാകണമെന്ന ഇക്ഷ്വാകുവംശത്തിന്റെ പാരമ്പര്യത്തെയും മാനിച്ച് മധ്യസ്ഥത വഹിച്ചു. <reflective> ആ സംഭാഷണത്തിൽ ആരും ജയിക്കുകയോ തോൽക്കുകയോ ചെയ്തില്ല — ഒരാളുടെ സ്നേഹം നീതിക്കുവേണ്ടി അധികാരം വേണ്ടെന്ന് പറഞ്ഞു; മറ്റൊരാളുടെ ധർമ്മം സത്യത്തിനുവേണ്ടി അധികാരം വേണ്ടെന്ന് പറഞ്ഞു. ഒടുവിൽ പരസ്പരം കെട്ടിപ്പിടിച്ച് ആ സഹോദരന്മാർ നിശ്ശബ്ദരായി.
+
+### S04E04-C — പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും
+
+<reverent> രാമൻ തീരുമാനത്തിൽനിന്ന് മാറില്ലെന്ന് ഉറപ്പായപ്പോൾ ഭരതൻ ഒരൊറ്റ അഭ്യർത്ഥനയേ വച്ചുള്ളൂ — അങ്ങയുടെ സ്വർണംപതിച്ച പാദുകങ്ങളിൽ ഒന്നു കാലുവച്ചരുളുക. രാമൻ അതു നൽകിയപ്പോൾ, കണ്ണീരൊഴുകുന്ന പൗരന്മാരെ സാക്ഷിയാക്കി ഭരതൻ അവ ഭക്തിയോടെ ശിരസ്സിലേറ്റി കഠിനമായൊരു പ്രതിജ്ഞയെടുത്തു: ഈ പതിനാലുവർഷം അയോധ്യയുടെ രാജാവ് ഈ പാദുകങ്ങളായിരിക്കും; അതുവരെ ഞാൻ നഗരത്തിനുള്ളിൽ കയറാതെ, ജട കെട്ടി മരവുരി ധരിച്ച് കാട്ടുകനികൾ കഴിച്ച് നന്ദിഗ്രാമത്തിൽ ജീവിക്കും. <pause> പതിനാലുവർഷം കഴിഞ്ഞാൽ ഒരു ദിവസംപോലും അങ്ങ് വൈകിയാൽ, ഞാൻ അഗ്നിയിൽ പ്രവേശിക്കും!
+
+<storytelling> എന്നിരുന്നാലും ഭരതൻ പ്രജകളെ അനാഥരാക്കിയില്ല. അയോധ്യയ്ക്കു തൊട്ടടുത്ത നന്ദിഗ്രാമത്തിൽ, രാജകീയമായ വെള്ളക്കുട ആ പാദുകങ്ങൾക്കുമേൽ പിടിച്ചു; എല്ലാ ദിവസവും രാവിലെ മന്ത്രിമാരോടൊപ്പം ഓരോ രാജ്യകാര്യവും ആ പാദുകങ്ങൾക്കു മുന്നിൽ സമർപ്പിച്ചു, ശത്രുഘ്നന്റെ സഹായത്തോടെ നീതിനിർവഹണം ഒരു കുറവുമില്ലാതെ നിർവഹിച്ചു. <reflective> അയോധ്യയുടെ സിംഹാസനം ഒഴിഞ്ഞുകിടന്നു, പക്ഷേ ഭരണം ഉണർന്നു പ്രവർത്തിച്ചു.
+
+<warm> ഭരതനും സംഘവും മടങ്ങിയശേഷം, അയോധ്യയുടെ ഓർമ്മകൾ ഇനിയും ആ മലനിരകളെ അസ്വസ്ഥമാക്കുമോ എന്നോർത്ത് രാമനും സീതയും ലക്ഷ്മണനും ചിത്രകൂടം വിട്ട് കൂടുതൽ ഉൾക്കാട്ടിലേക്കു നീങ്ങി. ദണ്ഡകാരണ്യത്തിന്റെ കവാടത്തിൽ അവർ നരച്ച മുടിയുള്ള അത്രിമഹർഷിയുടെയും തപസ്വിനിയായ അനസൂയയുടെയും ശാന്തമായ ആശ്രമത്തിലെത്തി. വാർധക്യത്തിന്റെ ക്ഷമയും അമ്മയുടെ വാത്സല്യവും ചേർത്ത് അനസൂയ സീതയെ ചേർത്തുപിടിച്ചു; അവളുടെ വനവാസനിശ്ചയം കേട്ട് മനസ്സലിഞ്ഞ ആ തപസ്വിനി, ഒരിക്കലും മങ്ങാത്ത വസ്ത്രങ്ങളും സുഗന്ധമുള്ള പൂമാലയും അലങ്കാരങ്ങളും സ്നേഹത്തോടെ സമ്മാനിച്ചു, പ്രതിസന്ധികളിൽ ഉലയാത്ത ധൈര്യം ആശീർവദിച്ചു. <softly> അത്രമേൽ മധുരമായ ആ തണൽ കടന്നു മുന്നോട്ടുനടക്കുമ്പോൾ കാത്തിരുന്നത്, ഇന്നോളം അറിയാത്ത കൊടുംവനത്തിന്റെ പരീക്ഷണങ്ങളായിരുന്നു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഭരതൻ — Bharata; test the name in the actual sentence, not in isolation.
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- സീത — Sita; test the name in the actual sentence, not in isolation.
-- ലക്ഷ്മണൻ — Lakshmana; test the name in the actual sentence, not in isolation.
-- കൈകേയി — Kaikeyi; test the name in the actual sentence, not in isolation.
-- ശത്രുഘ്നൻ — Shatrughna; test the name in the actual sentence, not in isolation.
+- ഭരതൻ — Bharata; audition inside the sentence.
+- രാമൻ — Rama; audition inside the sentence.
+- സീത — Sita; audition inside the sentence.
+- ലക്ഷ്മണൻ — Lakshmana; audition inside the sentence.
+- കൈകേയി — Kaikeyi; audition inside the sentence.
+- ശത്രുഘ്നൻ — Shatrughna; audition inside the sentence.
+- Jabali (ജാബാലി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Atri & Anasuya (അത്രി, അനസൂയ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E04-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S04E04-SH02 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla. |
-| S04E04-SH03 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
-| S04E04-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E04-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E04-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E04-A | ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 77–104s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E04-B | മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 77–105s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E04-C | പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും | ആദരവോടെ, അത്ഭുതഭാവം മിതമായി കാത്ത്; അമിത നാടകീയത ഒഴിവാക്കുക. | 67–90s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 90 (whitespace heuristic). Planning speech range: 39–52 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **509** (up from 90 in v0.1). Provisional speech range: **221–299s** (3.7–5.0 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

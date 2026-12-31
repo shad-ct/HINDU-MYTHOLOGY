@@ -26,3 +26,7 @@
 ## Revision log
 
 No user-requested changes recorded yet.
+
+## Full-roster delivery verification — 2026-12-31T01:52:31+05:30
+
+Preserved the existing first-batch preview and exact prompt. Rechecked the actual image file during the 154-subject delivery validation. No new generation start time or user approval was invented. Original inspection notes remain in previews/GENERATION_LOG.md. Alternate states and any flagged visual corrections remain open.

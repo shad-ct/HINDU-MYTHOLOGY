@@ -1,23 +1,29 @@
-# S06E02 — Malayalam publishing and cover draft
+# S06E02 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഗണേശൻ കണ്ട ലോകം എവിടെയായിരുന്നു?
 
-## Alternate title
+## Suggested multipart release titles
 
-ലോകം ചുറ്റിയ ഗണേശൻ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E02-A**: ലോകം ചുറ്റിയ ഗണേശൻ — ഭാഗം A: സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും
+- **S06E02-B**: ലോകം ചുറ്റിയ ഗണേശൻ — ഭാഗം B: മാതാപിതാക്കൾതന്നെയാണ് ലോകം
+- **S06E02-C**: ലോകം ചുറ്റിയ ഗണേശൻ — ഭാഗം C: രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി
 
 ## Copyable description
 
 ```text
-ലോകം ചുറ്റാൻ പറഞ്ഞപ്പോൾ ഗണേശൻ ദൂരയാത്രയ്ക്ക് പോയില്ല. മാതാപിതാക്കളെ ചുറ്റിവണങ്ങി. അവന്റെ മറുപടിയിൽ ലോകത്തിന് മറ്റൊരു അർത്ഥമുണ്ടായിരുന്നു.
+ഗണേശൻ കണ്ട ലോകം എവിടെയായിരുന്നു? — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-അവന്റെ വിവേകം അംഗീകരിക്കപ്പെട്ടു. കാർത്തികേയന്റെ യാത്രയും കഴിവും അതുകൊണ്ട് ചെറുതാകുന്നില്ല. സഹോദരങ്ങൾ ഒരേ ചോദ്യത്തെ വ്യത്യസ്തമായി നേരിട്ടു.
+ഗണപതിയുടെയും കാർത്തികേയന്റെയും ബാല്യകാലസ്മരണകൾ നിറഞ്ഞ കൈലാസത്തിന്റെ വിശാലമായ തിരുമുറ്റത്ത് അന്ന് കുളിർക്കാറ്റ് വീശുകയായിരുന്നു. രണ്ടു സഹോദരന്മാരും ഒരുപോലെ ബുദ്ധിശാലികളും ധർമ്മനിഷ്ഠരും മാതാപിതാക്കളെ ഹൃദയം നിറയെ സ്നേഹിക്കുന്നവരുമായിരുന്നു; ഇവരിൽ ഒരാൾ പോലും മറ്റൊരാളെക്കാൾ കുറഞ്ഞവനായിരുന്നില്ല. ചെറിയ കൂട്ടുകാരനായ മൂഷികനെ അരികിൽ നിർത്തി ശാന്തമായ നിരീക്ഷണത്തോടെ ഇരിക്കുന്ന ഗണപതിയും, പച്ചയും നീലയും പൊന്നിനും തിളങ്ങുന്ന മയിലിന്റെ തൂവലുകൾ സ്നേഹത്തോടെ തലോടുന്ന ഊർജ്ജസ്വലനായ കാർത്തികേയനും ആ ദിവ്യഗൃഹത്തിന്റെ രണ്ടു കണ്ണുകളെപ്പോലെയായിരുന്നു. അന്യോന്യം ബഹുമാനത്തോടെയും സ്നേഹത്തോടെയും ചിരിച്ചുനിന്ന ആ സഹോദരന്മാരെ നോക്കുമ്പോൾ ശിവപാർവതിമാരുടെ മനസ്സ് എന്നും നിറഞ്ഞിരുന്നു.
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഒരു പ്രസന്നമായ പ്രഭാതത്തിൽ ശിവപാർവതിമാർ മക്കൾക്കു മുന്നിൽ സ്നേഹപൂർവ്വമായൊരു വെല്ലുവിളി ഉയർത്തി: ഈ വിശാലമായ ലോകം മുഴുവൻ ചുറ്റിവന്ന് ആരാണോ ആദ്യം കൈലാസത്തിൽ മടങ്ങിയെത്തുന്നത്, അവർക്കായിരിക്കും ശ്രേഷ്ഠമായ അനുഗ്രഹവും സമ്മാനവും ലഭിക്കുക. കാർത്തികേയൻ ആ നിർദേശത്തെ തികഞ്ഞ ആത്മാർത്ഥതയോടും കർത്തവ്യബോധത്തോടും കൂടിയാണ് സ്വീകരിച്ചത്; ഒരു നിമിഷം പോലും പാഴാക്കാതെ അച്ഛന്റെയും അമ്മയുടെയും പാദങ്ങളിൽ ഭക്തിപൂർവം വണങ്ങി അദ്ദേഹം തന്റെ മയിലിന്റെ പുറത്തേറി. വിടർന്ന ചിറകുകളിൽ പുലരിവെയിൽ ഏറ്റുവാങ്ങി ആ മയിൽ ആർപ്പുവിളികളോടെ വാനിലേക്ക് കുതിച്ചുയർന്നു. മഞ്ഞുമൂടിയ ഹിമാലയശൃംഗങ്ങളും നീണ്ടുകിടക്കുന്ന വെള്ളിനദികളും പച്ചനിറമാർന്ന വൻകരകളും തിരയടിക്കുന്ന അനന്തസമുദ്രങ്ങളും താണ്ടി, അകലെനിന്ന് വീശുന്ന കാറ്റിനെപ്പോലും പിന്നിലാക്കി കാർത്തികേയൻ നിശ്ചയദാർഢ്യത്തോടെ യാത്ര തുടർന്നു.
+
+ആകാശത്ത് ചിറകടിശബ്ദം നേർത്തുനേർത്ത് മേഘങ്ങൾക്കിടയിൽ മറയുന്നത് നോക്കിനിന്ന ഗണപതി അൽപ്പനേരം തിരുമുറ്റത്ത് നിശ്ശബ്ദനായി നിന്നു. ആലസ്യമോ നിരാശയോ അല്ലായിരുന്നു അവന്റെ കണ്ണുകളിൽ; ഒരു വലിയ ചോദ്യത്തിന്റെ കാതൽ തേടുന്ന ശാന്തമായ ആലോചനയായിരുന്നു. ഏതാണ് ലോകം? ഏതാണ് ദൂരം? ചെറിയ മൂഷികൻ അവന്റെ പാദത്തിനരികെ തിളങ്ങുന്ന കണ്ണുകളോടെ കാത്തുനിൽക്കേ, കൈലാസത്തിലെ തണുത്ത മഞ്ഞുപുലരിയിൽ അവന്റെ ഉള്ളിൽ ആഴമേറിയൊരു സത്യം തെളിഞ്ഞു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ലോകം ചുറ്റിയ ഗണേശൻ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ലോകം ചുറ്റിയ ഗണേശൻ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ലോകം ഇവിടെയുണ്ടോ?**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Ganesha circles seated Shiva and Parvati while Kartikeya’s peacock silhouette travels over distant mountains. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E02 (ലോകം ചുറ്റിയ ഗണേശൻ). Ganesha circles seated Shiva and Parvati while Kartikeya’s peacock silhouette travels over distant mountains. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-02/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-02/PUBLISHING.md).

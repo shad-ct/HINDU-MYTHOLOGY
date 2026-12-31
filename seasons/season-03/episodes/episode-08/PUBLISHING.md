@@ -1,23 +1,30 @@
-# S03E08 — Malayalam publishing and cover draft
+# S03E08 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 ഒരു അവൽപ്പൊതിക്ക് കൃഷ്ണൻ നൽകിയ സ്വീകരണം
 
-## Alternate title
+## Suggested multipart release titles
 
-കുചേലനും കൃഷ്ണനും: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E08-A**: കുചേലനും കൃഷ്ണനും — ഭാഗം A: സാന്ദീപനി ആശ്രമത്തിലെ മഴരാത്രി
+- **S03E08-B**: കുചേലനും കൃഷ്ണനും — ഭാഗം B: നാലു പിടി അവിൽ
+- **S03E08-C**: കുചേലനും കൃഷ്ണനും — ഭാഗം C: നഗ്നപാദനായി ഓടിയെത്തിയ കൃഷ്ണൻ
+- **S03E08-D**: കുചേലനും കൃഷ്ണനും — ഭാഗം D: വെറുംകൈയോടെ മടങ്ങിയ സമ്പത്ത്
 
 ## Copyable description
 
 ```text
-കൊട്ടാരത്തിലേക്ക് വന്നത് വലിയൊരു സമ്മാനവുമായിരുന്നില്ല. ചെറിയൊരു അവൽപ്പൊതി മാത്രം. പക്ഷേ സുഹൃത്ത് കുചേലനെ കണ്ടപ്പോൾ കൃഷ്ണൻ സ്നേഹത്തോടെ എഴുന്നേറ്റു.
+ഒരു അവൽപ്പൊതിക്ക് കൃഷ്ണൻ നൽകിയ സ്വീകരണം — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-വീട്ടിലെത്തിയപ്പോൾ അവന്റെ ജീവിതസാഹചര്യം മാറിയിരുന്നു. ചോദിക്കാതെ ലഭിച്ച അനുഗ്രഹമായാണ് ഭാഗവതം അത് വിവരിക്കുന്നത്. കുചേലന്റെ മനസ്സിൽ നിറഞ്ഞത് സുഹൃത്തിന്റെ സ്നേഹമായിരുന്നു.
+ദ്വാരകയിലെ സ്വർണഗോപുരങ്ങൾ ഉയരുന്നതിന് എത്രയോ മുമ്പാണ് സാന്ദീപനിമഹർഷിയുടെ ശാന്തവും പച്ചപ്പുള്ളതുമായ ആശ്രമം. കാട്ടുവള്ളികളും യാഗധൂമവും വേദമന്ത്രങ്ങളുടെ മൃദുലമായ ധ്വനിയും നിറഞ്ഞ ആ ഗുരുകുലത്തിലാണ് രാജകുടുംബാംഗമായ കൃഷ്ണനും, കേരളത്തിൽ കുചേലൻ എന്നു സ്നേഹത്തോടെ വിളിക്കുന്ന സുദാമനെന്ന ദരിദ്രബ്രാഹ്മണബാലനും ഒരേ പായയിൽ പഠിച്ചുവളർന്നത്. ധനമോ പദവിയോ വംശമഹത്വമോ അവരുടെ നിഷ്കളങ്കമായ സൗഹൃദത്തിന് ഒരിക്കലും അതിർവരമ്പ് വരച്ചില്ല.
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ഒരുദിവസം ഗുരുപത്നിയുടെ നിർദേശപ്രകാരം ഇരുവരും കാട്ടിലേക്ക് ഉണങ്ങിയ വിറകു ശേഖരിക്കാൻ പോയി. സന്ധ്യയായപ്പോഴേക്കും ആകാശം കറുത്തിരുണ്ടു; ഭയങ്കരമായ പേമാരിയും ചീറുന്ന കാറ്റും മിന്നലും ആ കാട്ടുപാതകളെ മുഴുവൻ വെള്ളത്തിൽ മുക്കിക്കളഞ്ഞു. ഇരുട്ടിൽ വഴിതെറ്റിപ്പോയ ആ രണ്ടു കുട്ടികളും വലിയൊരു ആൽമരത്തിന്റെ തണലിൽ തണുത്തുവിറച്ചു; ഭയം തോന്നിയപ്പോഴെല്ലാം പരസ്പരം കൈകോർത്തുപിടിച്ചാണ് അവർ ആ കഠിനമായ രാത്രി മുഴുവൻ കഴിച്ചുകൂട്ടിയത്. പിറ്റേന്നു പുലർച്ചെ അവരെ തിരക്കി ഓടിയെത്തിയ സാന്ദീപനി ഗുരു, ആ സ്നേഹവും കരുതലും കണ്ടു നിറഞ്ഞ കണ്ണുകളോടെ അനുഗ്രഹിച്ചു: ഈ സൗഹൃദവും അറിവും നിങ്ങളെ എന്നും പ്രകാശിപ്പിക്കട്ടെ.
+
+എന്നാൽ വർഷങ്ങൾ കടന്നപ്പോൾ ജീവിതം അവരെ രണ്ടു വിരുദ്ധലോകങ്ങളിലേക്കു കൊണ്ടുപോയി. കൃഷ്ണൻ ദ്വാരകയുടെ പ്രതാപമുള്ള മഹാരാജാവായി. കുചേലനോ, കീറിയെങ്കിലും വൃത്തിയുള്ള വസ്ത്രവും ഒഴിഞ്ഞ ധാന്യപ്പാത്രങ്ങളും വിശക്കുന്ന കുട്ടികളും നിറഞ്ഞ കടുത്ത ദാരിദ്ര്യത്തിലേക്ക് ഒതുങ്ങി. എന്നിട്ടും അടക്കവും അന്തസ്സുമുള്ള അദ്ദേഹത്തിന്റെ പ്രിയപത്നി ഒരു പരാതിയും കൂടാതെ ആ എളിയ കുടിലിൽ സ്നേഹത്തിന്റെ വിളക്കു കത്തിച്ചുനിന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-കുചേലനും കൃഷ്ണനും എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കുചേലനും കൃഷ്ണനും എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **അവൽപ്പൊതിയിലെ സ്നേഹം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Krishna warmly embraces Sudama at a palace doorway, small rice bundle held between them; Rukmini welcoming nearby. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E08 (കുചേലനും കൃഷ്ണനും). Krishna warmly embraces Sudama at a palace doorway, small rice bundle held between them; Rukmini welcoming nearby. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-08/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-08/PUBLISHING.md).

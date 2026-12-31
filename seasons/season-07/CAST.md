@@ -1,6 +1,6 @@
-# Season 07 — full cast and episode states
+# Season 07 — full cast and v0.3 deep storytelling mentions
 
-| ID | Character | Episodes and states |
+| ID | Character | Episodes and states (base CH/EXP registry) |
 | --- | --- | --- |
 | EXP-048 | [അംബരീഷൻ / Ambarisha](../../characters/ambarisha/DESIGN.md) | [S07E09](episodes/episode-09/CAST.md): adult devotee-king, simple observance dress |
 | CH-063 | [അസുരഗണം / Asuras](../../characters/asuras/DESIGN.md) | [S07E02](episodes/episode-02/CAST.md): distinct ensemble · [S07E07](episodes/episode-07/CAST.md): distinct rival ensemble |
@@ -32,3 +32,16 @@
 | EXP-035 | [വരാഹൻ / Varaha](../../characters/varaha/DESIGN.md) | [S07E03](episodes/episode-03/CAST.md): divine boar form, stable tusks and anatomy |
 | CH-064 | [വാസുകി / Vasuki](../../characters/vasuki/DESIGN.md) | [S07E02](episodes/episode-02/CAST.md): one serpent rope |
 | CH-061 | [വിഷ്ണു / Vishnu](../../characters/vishnu/DESIGN.md) | [S07E01](episodes/episode-01/CAST.md): identity reveal through Matsya, not a second passenger · [S07E02](episodes/episode-02/CAST.md): Kurma identity, no redundant human observer · [S07E05](episodes/episode-05/CAST.md): identity through Vamana, no separate bystander · [S07E06](episodes/episode-06/CAST.md): rescuer, Sudarshana implied · [S07E07](episodes/episode-07/CAST.md): Mohini identity, not simultaneous extra person · [S07E08](episodes/episode-08/CAST.md): divine encounter, calm blessing · [S07E09](episodes/episode-09/CAST.md): refers sage back toward reconciliation · [S07E10](episodes/episode-10/CAST.md): identity relation in narration, not simultaneous extra form |
+
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- [S07E01](episodes/episode-01/CAST.md): Hayagriva (ഹയഗ്രീവൻ); Vasuki (വാസുകി — boat rope context)
+- [S07E02](episodes/episode-02/CAST.md): Durvasa (ദുർവാസാവ്); Airavata (ഐരാവതം); Lakshmi, Dhanvantari & ocean treasures (ലക്ഷ്മി, ധന്വന്തരി, രത്നങ്ങൾ)
+- [S07E03](episodes/episode-03/CAST.md): Jaya & Vijaya (ജയവിജയന്മാർ); Sanatkumaras (സനത്കുമാരന്മാർ); Kashyapa & Diti (കശ്യപൻ, ദിതി); Varuna & Narada (വരുണൻ, നാരദൻ)
+- [S07E04](episodes/episode-04/CAST.md): Kayadhu (കയാധു); Shanda & Amarka (ശണ്ഡൻ, അമർക്കൻ); Narada (നാരദൻ — prenatal counsel); Holika (ഹോളിക — noted as distinct popular motif)
+- [S07E05](episodes/episode-05/CAST.md): Virochana (വിരോചനൻ); Prahlada (പ്രഹ്ലാദൻ); Aditi & Kashyapa (അദിതി, കശ്യപൻ); Vindhyavali (വിന്ധ്യാവലി)
+- [S07E06](episodes/episode-06/CAST.md): Indradyumna (ഇന്ദ്രദ്യുമ്നൻ); Agastya (അഗസ്ത്യൻ); Huhu (ഹൂഹു); Devala (ദേവലമുനി)
+- [S07E07](episodes/episode-07/CAST.md): Swarbhanu / Rahu–Ketu (സ്വർഭാനു / രാഹു–കേതു); Surya & Chandra (സൂര്യൻ, ചന്ദ്രൻ)
+- [S07E08](episodes/episode-08/CAST.md): Uttanapada (ഉത്താനപാദൻ); Suruchi (സുരുചി); Uttama (ഉത്തമൻ); Svayambhuva Manu (സ്വായംഭുവമനു); Kubera (കുബേരൻ)
+- [S07E09](episodes/episode-09/CAST.md): Kritya (കൃത്യ); Brahma & Shiva (ബ്രഹ്മാവ്, ശിവൻ — chase stations)
+- [S07E10](episodes/episode-10/CAST.md): Vishnuyasha (വിഷ്ണുയശസ്സ്); Devapi & Maru (ദേവാപി, മരു); Sumati, Parashurama, Padmavati, Devadatta (distinct later Kalki Purana layer)

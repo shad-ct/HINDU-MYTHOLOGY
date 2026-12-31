@@ -1,18 +1,17 @@
-# S02E05 — six-scene shot board
+# S02E05 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 55s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 4 named parts, ~296s (4.9 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S02E05-SH01 | 0–10s | Close / 65mm equivalent | CH-003, CH-055 | Arjuna faces Shiva in Kirata disguise in a mountain clearing. |
-| S02E05-SH02 | 10–19s | Wide / 28mm equivalent | CH-003, CH-055, CH-054 | Boar-shaped Muka charges across the clearing; two bow draws from opposite sides, impact omitted. |
-| S02E05-SH03 | 19–28s | Medium / 40mm equivalent | CH-003, CH-055 | Two arrows in earth beside obscured boar silhouette; Arjuna argues, hunter stays composed. |
-| S02E05-SH04 | 28–37s | Medium close / 50mm equivalent | CH-003, CH-055 | Arjuna exhausted on one knee; hunter unshaken, weapons lowered. |
-| S02E05-SH05 | 37–46s | Close reaction / 65mm equivalent | CH-003, CH-055 | Hunter disguise resolves via a cut to Shiva; Arjuna receives a symbolic weapon with both hands. |
-| S02E05-SH06 | 46–55s | Closing wide / 35mm equivalent | CH-003, CH-055 | Arjuna bows before Shiva; dissolve to the underside of a mountain ledge. |
+| S02E05-A | 0–72s (est.) | 141w | വനവാസത്തിലെ ആശങ്കയും ഇന്ദ്രകീലത്തിലെ തപസ്സും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E05-B | 72–152s (est.) | 155w | മൂകന്റെ ആക്രമണവും ഒരുപോലെ പതിച്ച രണ്ട് അമ്പുകളും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E05-C | 152–224s (est.) | 139w | വില്ലൊടിഞ്ഞ പോരാട്ടവും തകർന്ന അഹങ്കാരവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S02E05-D | 224–296s (est.) | 140w | കൈവന്ന പാശുപതവും നിയന്ത്രണത്തിന്റെ മുന്നറിയിപ്പും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-05/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-05/SHOT_LIST.md).

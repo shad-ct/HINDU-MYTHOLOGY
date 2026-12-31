@@ -1,61 +1,73 @@
-# S04E12 — AI Studio audio copy sheet
+# S04E12 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-രാവണന്റെ സഹോദരൻ രാമന്റെ പാളയത്തിലെത്തി. കൂട്ടാളികൾ സംശയിച്ചു: ശത്രുവിന്റെ ചാരനാണോ? പക്ഷേ വിഭീഷണൻ ചോദിച്ചത് അഭയമായിരുന്നു.
+### S04E12-A — രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-സീതയെ മടക്കിനൽകണമെന്ന് വിഭീഷണൻ രാവണനോട് ആവർത്തിച്ചു. ഉപദേശം അവഗണിക്കപ്പെട്ടു; അപമാനവും നേരിട്ടു. സ്വന്തം കുടുംബത്തോട് വിയോജിക്കേണ്ട നിമിഷം എത്തി.
+<tense> കത്തിയമർന്ന ഗോപുരങ്ങളുടെ പുകമണം അടങ്ങുന്നതിനുമുമ്പ്, രാവണന്റെ രാജസഭയിൽ യുദ്ധത്തിനായുള്ള ആലോചനകൾ മുറുകി. സഭയിൽ നിറഞ്ഞിരുന്ന പ്രഹസ്തനും മഹാപാർശ്വനും മറ്റു സേനാനായകരും സ്തുതിപാഠകരും രാജാവിന്റെ പഴയ വിജയങ്ങളും ദേവന്മാരെ തോൽപ്പിച്ച വീര്യവും വാഴ്ത്തിപ്പറഞ്ഞുകൊണ്ടിരുന്നു. അശോകവനത്തിലെ നാശവും ലങ്കാദഹനവും ഒരു നിസ്സാരവാനരന്റെ ഭാഗ്യമായി തള്ളിക്കളഞ്ഞും, രാമലക്ഷ്മണന്മാരെ പുച്ഛിച്ചും അവർ രാവണന്റെ അഹങ്കാരത്തിന് ചൂടുപകർന്നു. ആ പൊള്ളയായ ആർപ്പുവിളികൾക്കിടയിലൂടെ സത്യത്തിന്റെ കയ്പേറിയ വാക്കുകൾ പറയാൻ ധൈര്യപ്പെട്ടത് ഒരാൾ മാത്രമായിരുന്നു; രാവണന്റെ ഇളയസഹോദരൻ വിഭീഷണൻ.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-നാലു കൂട്ടാളികളുമായി അവൻ ലങ്ക വിട്ടു. രാമനെ സമീപിച്ചപ്പോൾ സുഗ്രീവനും മറ്റു നേതാക്കളും ജാഗ്രത ആവശ്യപ്പെട്ടു. യുദ്ധത്തിനുമുമ്പുള്ള സംശയം നിസ്സാരമായിരുന്നില്ല.
+<solemn> ലങ്കയിലെ ദുഃശ്ശകുനങ്ങളെ ഓർമിപ്പിച്ചുകൊണ്ട് വിഭീഷണൻ എഴുന്നേറ്റുനിന്നു. സീതയെ അപഹരിച്ചത് ധർമത്തിനെതിരായ വലിയ തെറ്റാണെന്നും, അവൾ ലങ്കയിൽ ഒരു തീക്കൊള്ളിയായി മാറിയിരിക്കുകയാണെന്നും അവൻ തുറന്നുപറഞ്ഞു. അവളെ ആദരവോടെ തിരികെ നൽകുന്നത് പരാജയമോ ഭീരുത്വമോ അല്ല, മറിച്ച് ലങ്കയെയും അതിലെ അനേകം കുടുംബങ്ങളെയും സഹോദരന്മാരെയും രക്ഷിക്കാനുള്ള വിവേകമാണെന്ന് അവൻ ശാന്തമായി അപേക്ഷിച്ചു. <pause> പക്ഷേ സഹോദരന്റെ ആ കരുതലുള്ള വാക്ക് രാവണന്റെ ചെവികളിൽ വിഷമായിട്ടാണ് പതിച്ചത്.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-രാമൻ അഭിപ്രായങ്ങൾ കേട്ടു. ഹനുമാനും തന്റെ വിലയിരുത്തൽ പറഞ്ഞു. ഒടുവിൽ അഭയം തേടിയെത്തിയവനെ സംരക്ഷിക്കുമെന്ന നിലപാട് രാമൻ സ്വീകരിച്ചു.
+<tense> സിംഹാസനത്തിൽനിന്ന് ചാടിയെഴുന്നേറ്റ രാവണൻ, നിറഞ്ഞ സഭയ്ക്കു മുന്നിൽവച്ച് വിഭീഷണനെ ക്രൂരമായി അധിക്ഷേപിച്ചു. ബന്ധുക്കളായാൽപ്പോലും തന്റെ വളർച്ചയിലും പ്രതാപത്തിലും അസൂയപ്പെടുന്ന ഭീരുവും ചതിയനുമാണ് വിഭീഷണനെന്ന് അവൻ ആക്രോശിച്ചു; തന്നെ ഉപദേശിക്കാൻ വന്നവൻ ഒരു നിമിഷം പോലും ഇവിടെ നിൽക്കാതെ കൊട്ടാരം വിട്ടുപോകണമെന്നും അലറി. ജ്യേഷ്ഠന്റെ ആ തീക്ഷ്ണമായ വാക്കുകൾ സഭയിലെ സ്തുതിപാഠകരുടെ കരഘോഷത്തിൽ മുഴങ്ങിക്കേട്ടു.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-വിഭീഷണൻ സ്വീകരിക്കപ്പെട്ടു. ലങ്കയുടെ ഭാവി ഭരണത്തെക്കുറിച്ചുള്ള വാഗ്ദാനവും ലഭിച്ചു. ബന്ധുത്വത്തിനപ്പുറം മനസ്സാക്ഷിക്കൊപ്പം നിൽക്കാനുള്ള തീരുമാനം അവന്റെ ജീവിതം മാറ്റി.
+<reflective> ഹൃദയം നുറുങ്ങിയെങ്കിലും തന്റെ മനസ്സാക്ഷിയെ വിൽക്കാൻ വിഭീഷണൻ തയ്യാറായില്ല. ഇനിയൊന്നും പറയാൻ ബാക്കിയില്ലെന്ന വേദനയോടെ, സഹോദരനോട് പകയോ ശത്രുതയോ വളർത്താതെ, ഇപ്പോഴെങ്കിലും ജ്യേഷ്ഠന് വിവേകം തെളിയട്ടെ എന്നു മാത്രം ആഗ്രഹിച്ചുകൊണ്ട് അവൻ കൊട്ടാരം വിട്ടിറങ്ങി. ജനിച്ചുവളർന്ന മണ്ണും, അമ്മയുടെ ഓർമകളും, കുടുംബബന്ധങ്ങളും പിന്നിലുപേക്ഷിക്കുകയെന്നത് എളുപ്പമുള്ള കാര്യമായിരുന്നില്ല. <softly> വിശ്വസ്തരായ നാലു സഹായികളോടൊപ്പം വിഭീഷണൻ ലങ്കയുടെ കോട്ടമതിലുകൾ കടന്ന് ആകാശമാർഗേണ തെക്കൻ കടലിനു മുകളിലൂടെ പറന്നു. ഒരു രാജ്യത്തിന്റെ കിരീടമോ സമ്പത്തോ ആയിരുന്നില്ല അവന്റെ കൈയിലുണ്ടായിരുന്നത്; അനീതിക്കൊപ്പം നിൽക്കാൻ കഴിയാത്ത ഒരു സഹോദരന്റെ പൊള്ളുന്ന സത്യസന്ധത മാത്രമായിരുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പുതിയ കൂട്ടാളി ലഭിച്ചു. പക്ഷേ ലങ്കയിലേക്ക് സൈന്യം എത്താൻ ഇടയിൽ സമുദ്രമുണ്ട്. അടുത്തത്, അനേകം കൈകൾ ചേർന്ന് പണിത രാമസേതു.
+### S04E12-B — തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും
 
+<tense> കടൽത്തീരത്ത് തിരമാലകൾ ആർത്തിരമ്പുന്ന നേരത്ത്, ആയുധങ്ങളില്ലാതെ ആകാശത്തു നിന്നിറങ്ങിയ വിഭീഷണനും നാലു കൂട്ടാളികളും പാളയത്തിന് പുറത്ത് നിന്നു. താൻ രാവണന്റെ സഹോദരനാണെന്നും, അധർമത്താൽ നിറഞ്ഞ ലങ്ക ഉപേക്ഷിച്ച് രാമനിൽ അഭയം തേടി വന്നതാണെന്നും വിഭീഷണൻ വ്യക്തമായി വിളിച്ചുപറഞ്ഞു. <pause> ആ വാർത്ത കേട്ടയുടൻ സുഗ്രീവൻ കടുത്ത ജാഗ്രതയോടെ മുന്നോട്ടുവന്നു. യുദ്ധം പടിവാതിൽക്കൽ നിൽക്കുമ്പോൾ, ശത്രുവിന്റെ സ്വന്തം സഹോദരനെ കണ്ണടച്ച് വിശ്വസിക്കരുതെന്നും, പാളയത്തിന്റെ രഹസ്യങ്ങൾ ചോർത്താൻ വന്ന ചാരനാകാൻ സാധ്യതയുണ്ടെന്നും സുഗ്രീവൻ വാദിച്ചു.
+
+<thoughtful> മറ്റു വാനരനേതാക്കളും അവരവരുടെ കാഴ്ചപ്പാടുകൾ തുറന്നുപറഞ്ഞു. ചിലർ വിഭീഷണനെ പരീക്ഷിച്ചുനോക്കണമെന്ന് നിർദേശിച്ചു; മറ്റുചിലർ തിടുക്കം കൂട്ടരുതെന്നും സേനയുടെ സുരക്ഷയ്ക്കാണ് പ്രഥമസ്ഥാനമെന്നും ഓർമിപ്പിച്ചു. ആ മുന്നറിയിപ്പുകളൊന്നും വെറും അസൂയയോ മണ്ടത്തരമോ ആയിരുന്നില്ല; വലിയ യുദ്ധത്തിനുമുമ്പ് ഒരു സഖ്യത്തിന്റെ നേതാക്കൾ പുലർത്തേണ്ട സ്വാഭാവികവും ഉത്തരവാദിത്തപൂർണവുമായ കരുതലായിരുന്നു അത്.
+
+<storytelling> തുടർന്ന് എല്ലാവരുടെയും നോട്ടം ശാന്തനായി കേട്ടുകൊണ്ടിരുന്ന ഹനുമാനിലേക്കു തിരിഞ്ഞു. വ്യക്തതയോടെ ഹനുമാൻ തന്റെ ലങ്കാഅനുഭവം ഓർമിപ്പിച്ചു. രാവണന്റെ സഭയിൽ ദൂതനായ തന്നെ കൊല്ലാൻ ആജ്ഞയുണ്ടായപ്പോൾ, ജീവൻ രക്ഷിക്കാൻ മുന്നോട്ടുവന്നത് ഈ വിഭീഷണനായിരുന്നു. മാത്രമല്ല, അവന്റെ മുഖഭാവത്തിലും ശബ്ദത്തിലും ചതിയുടെ നിഴലില്ല, മറിച്ച് സ്വന്തം സഹോദരന്റെ തെറ്റുകണ്ട് നീതിക്കായി വേദനിക്കുന്ന ഒരാളുടെ ആത്മാർത്ഥതയാണെന്ന് ഹനുമാൻ നിരീക്ഷിച്ചു.
+
+<reverent> എല്ലാവരെയും ക്ഷമയോടെ കേട്ടശേഷം, രാമൻ ആ ചർച്ചയ്ക്ക് കാലത്തെ അതിജീവിക്കുന്ന മഹത്തായ ഒരു ഉത്തരം നൽകി. സുഹൃത്തെന്നോ ശത്രുവെന്നോ വേർതിരിക്കാതെ, നിരാശനായി കൈകൂപ്പി ഞാൻ നിങ്ങളുടെ അഭയത്തിലാണ് എന്നു പറഞ്ഞു വരുന്ന ആരെയും കൈവിടാതിരിക്കുക എന്നതാണ് തന്റെ ഉറച്ച വ്രതമെന്ന് രാമൻ പ്രഖ്യാപിച്ചു. <warm> ഭയപ്പെട്ടു വരുന്ന ഒരു ജീവിയെ തിരസ്കരിക്കുന്നതിനെക്കാൾ കഠിനമായ അധർമം മറ്റൊന്നില്ലെന്നും, സാക്ഷാൽ രാവണൻ തന്നെ നേരിട്ട് അഭയം ചോദിച്ചാൽപ്പോലും താൻ അവനെ സംരക്ഷിക്കുമെന്നുമുള്ള ആ വാക്കുകൾ കടൽത്തീരത്തെ കാറ്റിനെ ഒരു നിമിഷം നിശ്ശബ്ദമാക്കി. സുഗ്രീവനും വാനരനേതാക്കളും ആ ആഴമുള്ള വാക്കുകൾ കേട്ട് നമിച്ചു; സുരക്ഷയുടെ കണക്കുകൂട്ടലുകളെക്കാൾ ഉയരത്തിലായിരുന്നു ധർമത്തിന്റെയും കരുണയുടെയും ആ നിലപാട്.
+
+### S04E12-C — ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും
+
+<warm> പാളയത്തിലേക്ക് ആദരവോടെ, ആയുധങ്ങൾ താഴ്ത്തി സ്വീകരിക്കപ്പെട്ട വിഭീഷണൻ, ഒരു രഹസ്യഇടപാടിന്റെയും സമ്മർദമില്ലാതെ രാമനുമുന്നിൽ തുറന്നു സംസാരിച്ചു. ലങ്കയുടെ കോട്ടകവാടങ്ങളെക്കുറിച്ചും, കുംഭകർണ്ണന്റെയും പ്രഹസ്തന്റെയും ഇന്ദ്രജിത്തിന്റെയും കരുത്തിനെക്കുറിച്ചും, യുദ്ധത്തിൽ ഒളിഞ്ഞിരിക്കുന്ന അപകടങ്ങളെക്കുറിച്ചും അവൻ സത്യസന്ധമായി പങ്കുവച്ചു. എങ്കിലും ഒരു രഹസ്യവിവരത്തിന് പകരം കിരീടം വാങ്ങിയ ചതിക്കച്ചവടമായിരുന്നില്ല ആ അഭയം; തന്റെ മനസ്സാക്ഷിയുടെ ഭാഗമായി അവൻ നൽകിയ പിന്തുണ മാത്രമായിരുന്നു അത്.
+
+<reverent> താൻ നൽകിയ വാഗ്ദാനത്തിൽ ഉറച്ചുനിന്നുകൊണ്ട്, രാമൻ ലക്ഷ്മണനോട് കടൽജലം കൊണ്ടുവരാൻ ആവശ്യപ്പെട്ടു. സാഗരതീരത്തുതന്നെ ആ നനഞ്ഞ മണ്ണിൽനിന്ന് ജലം അഭിഷേകം ചെയ്ത്, വിഭീഷണനെ ലങ്കയുടെ ഭാവിരാജാവായി രാമൻ ആദരവോടെ പ്രഖ്യാപിച്ചു. <pause> ആ സമയത്ത് ചുറ്റും നിന്ന വാനരസേന ഹർഷാരവം മുഴക്കിയെങ്കിലും, വിഭീഷണന്റെ മുഖത്ത് വിജയത്തിന്റെ ഉന്മാദമായിരുന്നില്ല, മറിച്ച് കനത്ത ഗൗരവമായിരുന്നു.
+
+<solemn> കാരണം, ആ പ്രതീകാത്മകമായ കിരീടം വിഭീഷണന്റെ ചുമലുകളിൽ ആഹ്ലാദത്തേക്കാൾ വലിയൊരു ദുഃഖത്തിന്റെ ഭാരമാണ് വച്ചത്. അതിനു ശേഷം നടക്കാൻ പോകുന്ന ഓരോ ഏറ്റുമുട്ടലും, വീഴുന്ന ഓരോ യോദ്ധാവും തന്റെ തന്നെ നാട്ടുകാരായിരിക്കും; തകർന്നുവീഴുന്ന ഓരോ വീടും താൻ ഒരിക്കൽ ഭരിക്കേണ്ട ജനങ്ങളുടേതായിരിക്കും. മുന്നിൽ അണിനിരക്കാൻ പോകുന്നത് തന്റെ സ്വന്തം രക്തമായ സഹോദരന്മാരും സഹോദരപുത്രന്മാരുമായിരിക്കും. ശരിയായ പക്ഷം തിരഞ്ഞെടുക്കുക എന്നത് പലപ്പോഴും മനസ്സിനെ രണ്ടായി കീറുന്ന അനുഭവമാണെന്ന് വിഭീഷണന്റെ നിശ്ശബ്ദമായ കണ്ണുകൾ പറഞ്ഞു.
+
+<reflective> പുതിയൊരു സഖ്യകക്ഷി ചേർന്നു; കടലിനപ്പുറത്തെ ശത്രുവിന്റെ തന്ത്രങ്ങളുടെ ചുരുളഴിഞ്ഞു. പക്ഷേ അപ്പോഴും ഏറ്റവും വലിയ തടസ്സം അവരുടെ മുന്നിൽതന്നെ നീണ്ടുകിടക്കുകയായിരുന്നു; ആർത്തിരമ്പുന്ന തിരമാലകൾ ചിതറിപ്പതിക്കുന്ന അപാരമായ സമുദ്രം. ഒരൊറ്റ ഹനുമാന് ആകാശംവഴി ചാടാൻ കഴിഞ്ഞെങ്കിലും, കോടാനുകോടി വാനരന്മാരുള്ള ഒരു മഹാസേന ഈ ആഴമുള്ള ജലരാശിയെ എങ്ങനെ കടക്കും? <thoughtful> അഭയത്തിന്റെ മനോഹരമായ വാക്കുകൾക്കപ്പുറം, ഇനി പ്രവൃത്തിയുടെയും ക്ഷമയുടെയും കഠിനമായ പരീക്ഷയാണ് മുന്നിലുള്ളത്; ഇരുണ്ടുതളർന്ന ആ സായാഹ്നത്തിൽ സൈന്യമാകെ കടൽത്തീരത്ത് വഴികാത്തിരുന്നു. ആ രാത്രിയിലെ തിരയൊച്ചയിൽ അവരുടെ ആകുലതകൾ മുങ്ങിപ്പോയി.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- വിഭീഷണൻ — Vibhishana; test the name in the actual sentence, not in isolation.
-- രാവണൻ — Ravana; test the name in the actual sentence, not in isolation.
-- രാമൻ — Rama; test the name in the actual sentence, not in isolation.
-- സുഗ്രീവൻ — Sugriva; test the name in the actual sentence, not in isolation.
-- ഹനുമാൻ — Hanuman; test the name in the actual sentence, not in isolation.
+- വിഭീഷണൻ — Vibhishana; audition inside the sentence.
+- രാവണൻ — Ravana; audition inside the sentence.
+- രാമൻ — Rama; audition inside the sentence.
+- സുഗ്രീവൻ — Sugriva; audition inside the sentence.
+- ഹനുമാൻ — Hanuman; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S04E12-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E12-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E12-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E12-SH04 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E12-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S04E12-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S04E12-A | രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 83–112s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E12-B | തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 82–112s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S04E12-C | ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 79–108s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 84 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **564** (up from 84 in v0.1). Provisional speech range: **244–332s** (4.1–5.5 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

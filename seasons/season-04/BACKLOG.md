@@ -1,26 +1,18 @@
-# Season 04 — work log and backlog
+# Season 04 — work log and backlog (v0.3 deep storytelling multipart)
 
-Written package checkpoint: 2026-12-31T01:39:08+05:30.
+Updated at 2026-12-31T18:58:43+05:30.
 
-| Task | State | Evidence / dependency |
-| --- | --- | --- |
-| Episode ordering | Preserved for S01–S05; proposed for S06–S08 | README.md |
-| Narrative flow and worlds | Written draft | STORY_BIBLE.md |
-| All 17 episode scripts | Written draft | Per-episode SCRIPT.md, not approved |
-| Malayalam audio text and expressions | Written draft | AUDIO_INDEX.md, per-episode AUDIO.md and AUDIO_CLEAN.md |
-| Cast and state mapping | Written draft | CAST.md and all-series appearances |
-| Image/motion/thumbnail directions | Written draft | Per-episode production files |
-| Exact source passage checks | Open | Every SOURCES.md; no finalisation |
-| Malayalam read-aloud and voice choice | Open | Native review, real AI Studio audition |
-| Required character states and images | Open | Background image process plus explicit added-state queue |
-| Final episodes and publication | Open | Pilot, measured audio, media QA and approval |
+## Version history
 
-## Why and how
+| Version | Episodes | Parts | Spoken words | Status | Archive |
+| --- | --- | --- | --- | --- | --- |
+| v0.1 | 17 | 17 (6-beat shorts) | 1505 | Superseded, preserved | [archive/pre-detail-rewrite](../../archive/pre-detail-rewrite/seasons/season-04/README.md) |
+| **v0.3** | **17** | **59 named parts** | **10207** (6.78× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season04.txt)) |
 
-The user explicitly requested complete writing while images continue, then expanded scope to all eight roadmap seasons. This supersedes the old writing hold. Authored scene data is rendered by Python 3 into linked Markdown, with no media calls. Git records the writing change separately from concurrent render changes.
+## Open gates
 
-## Next work and timing
-
-Resolve source questions in release order, perform Malayalam read-through, audition a voice, retime a pilot, inspect every used state, then build a release buffer. No elapsed writing hours or fixed production dates are claimed. Suggested release cadence is three/week only after readiness. Episode BACKLOG.md files list every dependent task and its rationale.
-
-Earlier logs, where present, remain in BACKLOG_PRE_WRITING.md as historical evidence rather than current status.
+- Exact source passage audit for every newly added subplot (`SOURCES.md`).
+- Native Malayalam read-aloud and pronunciation audition (`AUDIO_INDEX.md`).
+- Registry review for newly foregrounded v0.3 characters (`CAST.md`).
+- AI Studio recordings (audio-first) per part, then measured timed visuals, effects, CC0 SFX and captions.
+- Final review and release scheduling (no dates booked).

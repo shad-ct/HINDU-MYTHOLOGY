@@ -1,18 +1,16 @@
-# S04E02 — six-scene shot board
+# S04E02 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 51s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~279s (4.7 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S04E02-SH01 | 0–9s | Close / 65mm equivalent | CH-109 | Rama raises immense bow; fracture implied by cut and startled assembly, no flying shards. |
-| S04E02-SH02 | 9–18s | Wide / 28mm equivalent | CH-125, CH-110 | Janaka beside closed bow chest; Sita watches assembly from a dignified place. |
-| S04E02-SH03 | 18–25s | Medium / 40mm equivalent | CH-109, CH-111, CH-122 | Vishwamitra permits Rama’s approach; Lakshmana stands behind. |
-| S04E02-SH04 | 25–33s | Medium close / 50mm equivalent | CH-109, CH-125, CH-110 | Close hands on bow, then wide reaction to a break hidden by camera cut. |
-| S04E02-SH05 | 33–42s | Close reaction / 65mm equivalent | CH-110, CH-109, CH-125 | Sita and Rama meet respectfully with garlands; Janaka’s relieved reaction. |
-| S04E02-SH06 | 42–51s | Closing wide / 35mm equivalent | CH-109, CH-110 | Garlands on palace threshold dissolve to two unlit lamps in Ayodhya. |
+| S04E02-A | 0–95s (est.) | 184w | ഭൂമിപുത്രിയായ സീതയും ശിവധനുസ്സും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E02-B | 95–185s (est.) | 174w | വില്ല് ഒടിഞ്ഞ നിമിഷവും മിഥിലയിലെ ദൂതന്മാരും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S04E02-C | 185–279s (est.) | 185w | നാല് വിവാഹങ്ങളും പരശുരാമന്റെ വെല്ലുവിളിയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-02/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-02/SHOT_LIST.md).

@@ -1,61 +1,46 @@
-# S06E04 — story, world and continuity
+# S06E04 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/STORY.md)
 
 A devotional curse-and-remission tale examines humiliation; do not present festival sight restrictions as a scientific risk.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Ganesha–Chandra curse devotional cycle; Ganesh Chaturthi and Syamantaka associations need source selection.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Moonlit forest path and a later calm encounter beneath the same sky; fall is suggested, not a humiliating body gag.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S06E04-A — നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി
 
-### 1. S06E04-SH01
+ആ ആനന്ദകരമായ വിരുന്നിനുശേഷം മഞ്ഞുവിരിച്ച കാട്ടുവഴിയിലൂടെ ഗണപതി വീട്ടിലേക്ക് മടങ്ങുന്ന ശാന്തമായ രാത്രിയായിരുന്നു അത്. ആകാശത്ത് പാൽനിലാവ് പൊഴിക്കുന്ന പൂർണ്ണചന്ദ്രൻ, പുൽനാമ്പുകളിൽ വെള്ളിമുത്തുകൾ പോലെ തിളങ്ങുന്ന മഞ്ഞുതുള്ളികൾ, സമീപത്തുള്ള അരുവിയുടെ മൃദുവായ കളകളശബ്ദം, ഇടയ്ക്കിടെ ഇരുട്ടിൽ മിന്നുന്ന മിന്നാമിനുങ്ങുകൾ — ചുറ്റുപാടും ഒരു കവിതപോലെ നിശ്ചലവും മനോഹരവുമായിരുന്നു. മുന്നിൽ ചെറിയ ചുവടുകളോടെ തന്റെ പ്രിയപ്പെട്ട കൂട്ടുകാരനായ മൂഷികൻ വഴികാട്ടിയായി ഓടി.
 
-ഒരാളുടെ വീഴ്ച കണ്ടു ചിരിച്ച ചന്ദ്രൻ. അതിൽ വേദനിച്ച ഗണേശൻ. ജനപ്രിയ ഗണേശകഥകളിൽ ഈ പരിഹാസം ഒരു ശാപത്തിലേക്കാണ് നീങ്ങുന്നത്.
+പക്ഷേ പെട്ടെന്ന് പായൽ നിറഞ്ഞ കല്ലിനിടയിൽനിന്ന് മെലിഞ്ഞൊരു പാമ്പ് ശബ്ദമില്ലാതെ പാത കുറുകെ ഇഴഞ്ഞുനീങ്ങി. ആ അപ്രതീക്ഷിതകാഴ്ചയിൽ ഞെട്ടിവിറച്ച ചെറിയ മൂഷികൻ പെട്ടെന്ന് ഒരു വശത്തേക്ക് ചാടിമാറിയപ്പോൾ, ഗണപതി ചെറുതായൊന്ന് കാലിടറി പതുക്കെ നിലത്തുവീണു. ആ വീഴ്ചയിൽ പരിഹാസമോ വിരൂപതയോ ഒട്ടുമുണ്ടായിരുന്നില്ല; വേഗംതന്നെ ശാന്തമായി എഴുന്നേറ്റ ഗണപതി, പൊടിതട്ടിക്കൊണ്ട് പേടിച്ചുവിറച്ച തന്റെ ചെറിയ കൂട്ടുകാരനെ സ്നേഹത്തോടെ തലോടി ആശ്വസിപ്പിച്ചു.
 
-Staging: Ganesha regains balance beside mouse, Chandra distant in moonlight; no comic tumble.
+എന്നാൽ അപ്പോഴേക്കും മേഘക്കീറുകൾക്കിടയിലൂടെ തിളങ്ങുന്ന വെള്ളിരഥത്തിൽ സഞ്ചരിച്ചിരുന്ന ചന്ദ്രൻ താഴേക്ക് നോക്കി. തന്റെ തണുത്ത സൗന്ദര്യത്തിലും പ്രകാശത്തിലും അമിതമായി അഭിമാനിച്ചിരുന്ന ചന്ദ്രൻ, ആ വീഴ്ച കണ്ട് അടക്കാനാവാത്ത അഹങ്കാരത്തോടെ നിർദ്ദയമായി പൊട്ടിച്ചിരിച്ചു! നിലാവൊഴുകിയ വനത്തിന്റെ സമാധാനം കീറിമുറിച്ച ആ പരിഹാസച്ചിരി മരക്കൊമ്പുകളിൽ തട്ടി പ്രതിധ്വനിച്ചു; ഒരു ചെറിയ കാലിടർച്ചയെക്കാൾ ഏറെ ആഴത്തിൽ ആ ക്രൂരമായ ചിരി ഗണപതിയുടെ ഹൃദയത്തെ മുറിവേൽപ്പിച്ചു. കാട്ടരുവിയുടെ പാട്ടുപോലും ആ നിമിഷം നിശ്ചലമായതുപോലെ തോന്നി.
 
-### 2. S06E04-SH02
+### S06E04-B — ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും
 
-ചന്ദ്രൻ സ്വന്തം സൗന്ദര്യത്തിൽ അഭിമാനിച്ചിരുന്നുവെന്നാണ് കഥ. മറ്റൊരാളുടെ രൂപത്തെ പരിഹസിച്ചപ്പോൾ ആ അഭിമാനം അപമാനമായി മാറി. ഗണേശൻ പ്രതിഷേധിച്ചു.
+ഗണപതി ശാന്തമായി തലയുയർത്തി, മേഘങ്ങൾക്ക് മുകളിൽ ചിരിച്ചുനിൽക്കുന്ന ചന്ദ്രനെ ഉറച്ചതും ആഴമേറിയതുമായ കണ്ണുകളോടെ നോക്കി. മറ്റൊരാളുടെ രൂപത്തെയോ ഇടർച്ചയെയോ നോക്കി പരിഹസിക്കുന്ന ആ അഹങ്കാരം സൗന്ദര്യമല്ല, ഹൃദയത്തെ കല്ലാക്കുന്ന ക്രൂരതയാണെന്ന് അവന്റെ ഗംഭീരമായ വാക്കുകൾ ഓർമിപ്പിച്ചു. ഗണപതി ശാപം ഉച്ചരിച്ചു: നിന്റെ അഹങ്കാരത്തിനു കാരണമായ ഈ തിളക്കം ഇനി മങ്ങട്ടെ; ഗണേശചതുർത്ഥി നാളിൽ നിന്റെ മുഖം കാണുന്നവർക്കുപോലും അനാവശ്യ അപവാദവും കള്ളാരോപണവും നേരിടേണ്ടിവരട്ടെ! നിമിഷങ്ങൾക്കുള്ളിൽ ആകാശത്തുനിന്ന് വെള്ളിപ്രഭ പൂർണമായി മാഞ്ഞുപോയി; നദികളും കാട്ടുപാതകളും മലനിരകളും കനത്ത ഇരുട്ടിലാണ്ടു, പ്രപഞ്ചമാകെ വിഷാദത്തിന്റെ നിശ്ശബ്ദനിഴൽ വീണു.
 
-Staging: Chandra’s proud posture contrasts with Ganesha’s steady gaze.
+നിലാവ് അണഞ്ഞതോടെ അങ്കലാപ്പിലായ ദേവന്മാർ ഓടിയെത്തി ഗണപതിയോട് കരുണയ്ക്കായി വിനയപൂർവം അപേക്ഷിച്ചു. തെറ്റുപറ്റിയതറിഞ്ഞ് അഹങ്കാരം തകർന്ന ചന്ദ്രനും വെള്ളിരഥം വിട്ടിറങ്ങി, കിരീടം താഴ്ത്തി, നിറഞ്ഞ പശ്ചാത്താപത്തോടെ കൈകൂപ്പി മാപ്പുചോദിച്ചു; തന്റെ നിർദ്ദയമായ ചിരി ഉണ്ടാക്കിയ മുറിവിനെക്കുറിച്ച് അവൻ ഹൃദയം തുറന്ന് ഏറ്റുപറഞ്ഞു. ആത്മാർത്ഥമായ ആ മാപ്പപേക്ഷയിൽ ഗണപതിയുടെ മനസ്സ് മെല്ലെ അലിഞ്ഞു. ശാപം പൂർണമായി മായ്ച്ചില്ലെങ്കിലും അവൻ അതിന് ദയവുള്ളൊരു ഇളവു നൽകി: നീ എന്നെന്നും ഇരുളിൽ മറഞ്ഞുകിടക്കേണ്ടതില്ല; പക്ഷേ ഓരോ മാസവും വളരുകയും ക്ഷയിക്കുകയും ചെയ്തുകൊണ്ട് പ്രകാശവും ഇരുട്ടും ഒരുപോലെ അറിഞ്ഞ് വിനയം എന്നും ഓർമ്മിക്കട്ടെ. ചതുർത്ഥിയിലെ ചന്ദ്രദർശനവുമായി ബന്ധപ്പെട്ട ഈ ഭക്തിവിശ്വാസം, പരിഹാസം വിതയ്ക്കുന്ന മുറിവിനെക്കുറിച്ചുള്ളൊരു ജീവനുള്ള ഓർമയായി ജനഹൃദയങ്ങളിൽ ഇന്നും നിലനിൽക്കുന്നു.
 
-### 3. S06E04-SH03
+### S06E04-C — സ്യമന്തകമണിയുടെ നിഴൽ
 
-ഗണേശന്റെ ശാപത്തോടെ ചന്ദ്രന്റെ മഹിമയ്ക്ക് തടസ്സം വന്നതായി ഭക്തിപാരമ്പര്യം പറയുന്നു. ചെയ്ത പരിഹാസം നിസ്സാരമല്ലെന്ന് ചന്ദ്രൻ തിരിച്ചറിഞ്ഞു.
+ചതുർത്ഥി നാളിലെ ചന്ദ്രനെ കണ്ടാൽ അനാവശ്യ അപവാദം ഉണ്ടാകുമെന്ന ആ ഭക്തിപാരമ്പര്യം, നമ്മൾ മൂന്നാം സീസണിൽ കേട്ടൊരു പ്രസിദ്ധമായ കൃഷ്ണകഥയുമായും ചേർത്താണ് ഭക്തർ ഓർക്കുന്നത് — സ്യമന്തകമണിയുടെ വിസ്മയകരമായ കഥ! സൂര്യദേവൻ സ്നേഹത്തോടെ നൽകിയ, പകൽവെളിച്ചം പോലെ തിളങ്ങുന്ന ആ ദിവ്യരത്നം സത്രാജിത്തിൽ നിന്ന് വാങ്ങി അണിഞ്ഞുകൊണ്ട് സഹോദരനായ പ്രസേനൻ നായാട്ടിനായി കൊടുംവനത്തിലേക്ക് പോയി. ദിവസങ്ങൾ കഴിഞ്ഞിട്ടും പ്രസേനൻ മടങ്ങിവരാതിരുന്നപ്പോൾ ദ്വാരകയിലെ തെരുവുകളിലെങ്ങും വേദനാജനകമായൊരു കിംവദന്തി പടർന്നു: ആ അമൂല്യമണി മോഷ്ടിക്കാനായി കൃഷ്ണൻതന്നെയാണ് അയാളെ വകവരുത്തിയതെന്ന കള്ളാരോപണം! നിരപരാധിയായിരുന്നിട്ടും ആ സംശയം കൃഷ്ണന്റെ മനസ്സിനെ ആഴത്തിൽ നൊമ്പരപ്പെടുത്തി.
 
-Staging: Moonlight dims symbolically, Chandra lowers his head.
+തന്റെ സത്യസന്ധത തെളിയിക്കാൻ ശാന്തനായി പുറപ്പെട്ട കൃഷ്ണൻ കാട്ടുപാതയിലൂടെ പ്രസേനന്റെ കാൽപ്പാടുകൾ പിന്തുടർന്നു. കൊടുംവനത്തിനുള്ളിൽ ഒരു കരുത്തനായ സിംഹം പ്രസേനനെ കൊന്നുവെന്ന് അദ്ദേഹം കണ്ടെത്തി; തുടർന്ന് ആ സിംഹത്തിന്റെ അടയാളങ്ങൾ തേടി ഇരുണ്ടൊരു പർവതഗുഹയിലേക്ക് കടന്നു. അവിടെ ആ സിംഹത്തെ വീഴ്ത്തിയ കരുത്തനായ കരടിരാജാവ് ജാംബവാൻ, തന്റെ കൊച്ചുകുഞ്ഞിന് കളിപ്പാട്ടമായി ആ തിളങ്ങുന്ന മണി സൂക്ഷിച്ചുവെച്ചിരുന്നു! ഗുഹയ്ക്കുള്ളിൽ നടന്ന നീണ്ടതും ആദരണീയവുമായ ഏറ്റുമുട്ടലിനൊടുവിൽ കൃഷ്ണന്റെ യഥാർത്ഥ മഹത്വം തിരിച്ചറിഞ്ഞ ജാംബവാൻ, നിറഞ്ഞ ഭക്തിയോടെ ആ രത്നം തിരികെ ഏൽപ്പിച്ചു; അങ്ങനെ സത്രാജിത്തിനും ദ്വാരകവാസികൾക്കും മുന്നിൽ കൃഷ്ണന്റെ പേരിൽ വീണ കള്ളാരോപണത്തിന്റെ കരിനിഴൽ പൂർണമായി മാഞ്ഞു. ഒരു ചെറിയ പരിഹാസത്തിനും കള്ളവാക്കിനും എത്ര വലിയ ഇരുട്ടുണ്ടാക്കാനാകുമെന്നും, സത്യവും വിനയവും എങ്ങനെ ആകാശത്തിനു വീണ്ടും തെളിഞ്ഞ നിലാവേകുമെന്നും ചന്ദ്രന്റെയും സ്യമന്തകത്തിന്റെയും ഈ ബന്ധം നമ്മെ ശാന്തമായി ഓർമ്മിപ്പിക്കുന്നു. ഇനി ഒരു വിളക്കിനരികെ പനയോലയും നാരായവും കാത്തിരിക്കുന്ന ശാന്തമായൊരു ഗുഹയിലേക്കാണ് നമ്മൾ കടക്കുന്നത്.
 
-### 4. S06E04-SH04
-
-അവൻ ക്ഷമ ചോദിച്ചു. ഗണേശൻ ശാപത്തിന്റെ കാഠിന്യം ലഘൂകരിച്ചു എന്നാണ് തുടർകഥ. തെറ്റ് അംഗീകരിക്കുന്നതിനും തിരുത്തലിനും ഇടം ലഭിച്ചു.
-
-Staging: Chandra apologises with open hands; Ganesha listens calmly.
-
-### 5. S06E04-SH05
-
-ഈ വിശ്വാസവുമായി ചില ആചാരങ്ങൾ ബന്ധിപ്പിക്കപ്പെടുന്നു. അവയെ ശാസ്ത്രീയ അപകടമായി കാണിക്കാതെ, പാരമ്പര്യത്തിന്റെ ഭാഗമായി മാത്രം മനസ്സിലാക്കാം. കേന്ദ്രത്തിൽ മറ്റുള്ളവരുടെ മാന്യതയാണ്.
-
-Staging: Peaceful moonlit path, Ganesha and mouse safe; no ominous curse graphics.
-
-### 6. S06E04-SH06
-
-പരിഹാസത്തിൽനിന്ന് ഉത്തരവാദിത്തത്തിലേക്കുള്ള കഥ അവസാനിക്കുന്നു. അടുത്തത്, വ്യാസന്റെ വാക്കുകൾ എഴുത്താകുമ്പോൾ ഗണേശൻ മുന്നോട്ടുവച്ച നിബന്ധന.
-
-Staging: Moonlight falls on blank palm leaves and a stylus.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 No claim that seeing the moon causes real misfortune. No body shaming or mockery of a fall. Exact curse timing left out.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 83 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 428 words** (5.16×), removing the earlier <1-min / <2-min ceiling.

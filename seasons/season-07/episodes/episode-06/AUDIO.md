@@ -1,60 +1,74 @@
-# S07E06 — AI Studio audio copy sheet
+# S07E06 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-കരുത്തുള്ള ഗജേന്ദ്രന് പോലും ഒരുദിവസം സ്വന്തം ബലം മതിയായില്ല. തടാകത്തിലെ പിടിയിൽനിന്ന് രക്ഷപ്പെടാൻ കഴിഞ്ഞില്ല. ഒടുവിൽ ഉയർന്നത് സഹായത്തിനായുള്ള പ്രാർത്ഥന.
+### S07E06-A — ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വെള്ളത്തിലിറങ്ങിയ ആനയെ മുതല പിടിച്ചു. നീണ്ട ചെറുത്തുനിൽപ്പിൽ ഗജേന്ദ്രൻ ക്ഷീണിച്ചു. കരയിലുള്ളവർക്കും അവനെ വിടുവിക്കാൻ കഴിഞ്ഞില്ല.
+<storytelling> പച്ചനിറമുള്ള മലനിരകളും തേനീച്ചകൾ മൂളുന്ന താമരത്തടാകങ്ങളും ചന്ദനക്കാടുകളും നിറഞ്ഞ ത്രികൂടപർവതത്തിന്റെ ശാന്തമായ താഴ്വര. ഇവിടെ നടക്കാനിരിക്കുന്ന ഒരു നീണ്ട ഏറ്റുമുട്ടലിനു പിന്നിൽ രണ്ട് മൃഗങ്ങളുടെ കേവലമായ വൈരമല്ല ഉള്ളത്; മറിച്ച്, പഴയ രണ്ടു ശാപങ്ങളുടെയും വേദനിപ്പിക്കുന്ന മുൻജന്മകഥകളുണ്ട്. <reflective> ഭാഗവതത്തിന്റെ എട്ടാം സ്കന്ധപ്രകാരം, ഗജേന്ദ്രനെന്ന ആ വലിയ കൊമ്പനാന മുമ്പ് പാണ്ഡ്യദേശത്തിലെ പരമഭക്തനായ ഇന്ദ്രദ്യുമ്നമഹാരാജാവായിരുന്നു; രാജ്യം വിട്ട് വിഷ്ണുധ്യാനത്തിൽ മാത്രം ജീവിച്ച നിഷ്കളങ്കനായൊരു രാജർഷി.
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-തന്റെ പരിധി തിരിച്ചറിഞ്ഞപ്പോൾ അവൻ ദിവ്യസഹായം തേടി. ഒരു താമര ഉയർത്തിയുള്ള പ്രാർത്ഥനയായി ഭക്തിപാരമ്പര്യം ആ നിമിഷം ഓർമ്മിക്കുന്നു.
+<solemn> ഒരിക്കൽ നിശ്ശബ്ദധ്യാനത്തിൽ ആഴത്തിൽ ലയിച്ചിരുന്ന ഇന്ദ്രദ്യുമ്നരാജാവിന്റെ ആശ്രമത്തിലേക്ക് അഗസ്ത്യമുനി കടന്നുവന്നു. ധ്യാനത്തിൽ മുഴുകിയ രാജാവ് മുനിയെ എഴുന്നേറ്റു സ്വീകരിക്കാൻ മറന്നുപോയി; വിനയവും ആതിഥ്യവും വിട്ടുപോയ ആ നിമിഷത്തിൽ കോപിച്ച അഗസ്ത്യൻ അദ്ദേഹത്തെ അടുത്ത ജന്മത്തിൽ ആനയായി ജനിക്കട്ടെയെന്ന് ശപിച്ചു. <softly> വേദനയോടെയെങ്കിലും ആ ശാപത്തെ വിധിപോലെ അദ്ദേഹം സ്വീകരിച്ചു.
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-വിഷ്ണു ഗരുഡനിൽ എത്തി. ഗജേന്ദ്രനെ പിടിയിൽനിന്ന് മോചിപ്പിച്ചു. ഭക്തന്റെ വിളി കേട്ട രക്ഷകനെന്ന രൂപത്തിലാണ് ഭാഗവതം ഈ വരവ് വിവരിക്കുന്നത്.
+<curious> അതേപോലെ തടാകത്തിനുള്ളിൽ ഒളിഞ്ഞുകിടന്ന ഭീമൻ മുതല മുമ്പ് ഹൂഹു എന്ന സുന്ദരനും ഉല്ലാസവാനുമായ ഗന്ധർവനായിരുന്നു. ഒരിക്കൽ നദിയിൽ സംഗീതം പാടി നീന്തിക്കളിക്കുന്നതിനിടെ, അഹങ്കാരവും കുസൃതിയും ചേർന്ന ആ നിമിഷത്തിൽ അവൻ വെറും തമാശയ്ക്കായി ധ്യാനത്തിലായിരുന്ന ദേവലമുനിയുടെ കാൽ പിടിച്ചുവലിച്ചു. <tense> ക്ഷമ നഷ്ടപ്പെട്ട മുനിയുടെ ഉഗ്രശാപം അവനെ ആ ജലാശയത്തിലെ ഘോരമുതലയാക്കി മാറ്റി; തേൻപോലെ മധുരമായി പാടിയിരുന്ന അവന്റെ ശബ്ദം വെള്ളത്തിനടിയിലെ നിശ്ശബ്ദമായ ഇരുളിൽ അകപ്പെട്ടുപോയി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഗജേന്ദ്രൻ രക്ഷിക്കപ്പെട്ടു. ഈ കഥയുടെ ആഴത്തിൽ മോക്ഷവുമായി ബന്ധപ്പെട്ട മുൻജന്മവിവരണങ്ങളുമുണ്ട്. ഇവിടെ നാം കണ്ടത് നിസ്സഹായതയിൽനിന്ന് രക്ഷയിലേക്കുള്ള പ്രധാന നിമിഷമാണ്.
+<warm> എന്നിരുന്നാലും ഈ കഥ ഒരു ശാപത്തിന്റെ ദുരന്തമായി മാത്രം അവസാനിക്കുന്നില്ല. <softly> സ്വന്തം അശ്രദ്ധയാലും വിനയമില്ലായ്മയാലും ശാപമേറ്റ ഈ രണ്ടു വ്യത്യസ്ത ജീവനുകൾ — ഒരു രാജാവും ഒരു ഗന്ധർവനും — കാലങ്ങൾക്കുശേഷം ഒരേ താമരത്തടാകത്തിന്റെ ശാന്തമായ ഓളങ്ങളിൽ വീണ്ടും കണ്ടുമുട്ടാനും, ഒരുമിച്ചൊരു വലിയ മോചനത്തിലേക്ക് ഉയരാനുമുള്ള നിമിഷം പതിയെ അടുത്തുവരികയായിരുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ശക്തിയുടെ പരിധി അംഗീകരിച്ചതും ഒരു ധൈര്യമായിരുന്നു. അടുത്തത്, അമൃതം കൈവശമുണ്ടായിട്ടും അസുരന്മാർ നഷ്ടപ്പെടുത്തിയ അവസരം: മോഹിനിയുടെ വരവ്.
+### S07E06-B — ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും
 
+<storytelling> ഉച്ചവെയിൽ സ്വർണപ്പൊടിയായി വീഴുന്ന ത്രികൂടത്തടാകത്തിലേക്ക് ഗജേന്ദ്രൻ തന്റെ ആനക്കൂട്ടത്തോടൊപ്പം വലിയ പ്രൗഢിയോടെ ഇറങ്ങി. സ്വന്തം കരുത്തിലുള്ള അളവറ്റ ആത്മവിശ്വാസത്തോടെ അവൻ താമരപ്പൂക്കൾക്കിടയിലൂടെ വെള്ളം തട്ടിത്തെറിപ്പിച്ച് ആനക്കുട്ടികളെയും പിടിയാനകളെയും കുളിപ്പിച്ചു രസിച്ചു. <tense> എന്നാൽ പെട്ടെന്നായിരുന്നു ആ ശാന്തമായ വെള്ളം ഭീകരമായി ഇളകിമറിഞ്ഞത്; ആഴങ്ങളിൽ പതിയിരുന്ന മുതല ഗജേന്ദ്രന്റെ കാലിൽ കഠിനമായി പിടിമുറുക്കി.
+
+<solemn> നിശ്ശബ്ദമായ ആ തടാകം ആയിരം വർഷം നീണ്ടുനിന്ന ഒരു പുരാണപ്പോരാട്ടത്തിന് സാക്ഷിയായി! മുകളിൽ സൂര്യനും ചന്ദ്രനും എത്രയോ തവണ ഉദിക്കുകയും അസ്തമിക്കുകയും ചെയ്തു; കരയിൽനിന്ന് കരഞ്ഞുവിളിച്ച് കൂട്ടത്തിലെ ആനകൾ അവനെ വലിച്ചുകയറ്റാൻ ശ്രമിച്ചെങ്കിലും ആർക്കും കഴിഞ്ഞില്ല; കാലം കടന്നുപോയപ്പോൾ നിസ്സഹായരായി അവരെല്ലാം കണ്ണീരോടെ പിൻവാങ്ങി. തളർന്നുകിടന്ന ആ നിമിഷത്തിൽ ഗജേന്ദ്രന്റെ രാജകീയബലവും കൂട്ടുകാരുടെ പിന്തുണയും സ്വന്തം കഴിവിനെക്കുറിച്ചുള്ള അഹങ്കാരവുമെല്ലാം വെള്ളത്തിലെ കുമിളപോലെ പൊട്ടിത്തകർന്നു.
+
+<pause> ശ്വാസം മുട്ടിയ ആ ശൂന്യതയിൽ, പെട്ടെന്നൊരു വിളക്കുപോലെ അവന്റെ ഉള്ളിൽ മുൻജന്മത്തിലെ ഭക്തിഗീതങ്ങളും ജ്ഞാനവും ഉണർന്നെഴുന്നേറ്റു. മരണഭീതി മറന്ന് അവൻ തുമ്പിക്കൈകൊണ്ട് തണുത്ത വെള്ളത്തിൽ വിടർന്നുനിന്ന ഒരു താമരപ്പൂവ് പറിച്ചെടുത്ത് ആകാശത്തേക്കുയർത്തി; <whispering> പേരോ രൂപമോ ചൊല്ലാതെ, സർവവ്യാപിയായ ആ പരമസ്രോതസ്സിനെ — ഓ പ്രപഞ്ചത്തിന്റെ ആദിമൂലമേ, എന്നെ രക്ഷിക്കണേ — എന്ന് ഹൃദയത്തിന്റെ ആഴങ്ങളിൽനിന്ന് വിളിച്ചു!
+
+<reflective> ബ്രഹ്മാവും ശിവനും സഹായിക്കാൻ മടിച്ചുവെന്ന് പല ജനപ്രിയഭക്തികഥകളിലും നാം കേൾക്കാറുണ്ടെങ്കിലും, ഭാഗവതം എട്ടാം സ്കന്ധത്തിൽ ഗജേന്ദ്രൻ ഒരു ദേവന്റെയും പേരുകാണാതെ നിരാകാരനായ ആ പരമാത്മാവിനെയാണ് നേരിട്ട് അഭയം പ്രാപിക്കുന്നത് എന്ന വ്യത്യാസം ഏറെ ഹൃദയസ്പർശിയാണ്. ആ നിഷ്കളങ്കമായ വിളിയാണ് പ്രപഞ്ചത്തെത്തന്നെ ചലിപ്പിച്ചത്.
+
+### S07E06-C — ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും
+
+<reverent> ആത്മാഭിമാനം തകർന്ന് വിശ്വാസം മാത്രം ബാക്കിയായ ഒരു ജീവന്റെ ആ നിസ്വാർത്ഥവിളി വൈകുണ്ഠത്തിന്റെ നിശ്ശബ്ദതയെ ഭേദിച്ചു. ചക്രവാളങ്ങൾ കടന്ന ആ കരച്ചിൽ കേട്ട് വിഷ്ണു ഒരു നിമിഷംപോലും വൈകാതെ എഴുന്നേറ്റു; സ്വർണച്ചിറകുകൾ വീശി മേഘങ്ങളെ പിളർന്നു കുതിക്കുന്ന ഗരുഡന്റെ പുറത്തേറി ഭഗവാൻ ത്രികൂടത്തടാകത്തിലേക്ക് പാഞ്ഞെത്തി. <warm> ആകാശത്തിൽ ഇടിമുഴക്കത്തിനൊപ്പമല്ല, കരുണയുടെയും അഭയത്തിന്റെയും മൃദുലമായ തേജസ്സോടെയാണ് ആ വരവുണ്ടായത്.
+
+<softly> തടാകക്കരയിൽ രക്തച്ചൊരിച്ചിലിന്റെ ഭീകരദൃശ്യങ്ങളല്ല, അഗാധമായ മോചനത്തിന്റെ മധുരനിമിഷമാണ് പിറന്നത്. ചുറ്റും കരഞ്ഞുകൊണ്ട് നിന്ന ആനക്കൂട്ടംപോലും വിസ്മയിച്ചുനിന്നു. സുദർശനചക്രത്തിന്റെ ശുദ്ധമായ ഇടപെടലോടെ മുതലയുടെ കനത്ത പിടിത്തം ഒരു ദുഃസ്വപ്നംപോലെ അലിഞ്ഞു. അദ്ഭുതകരമെന്നോണം ആദ്യം ശാപത്തിൽനിന്ന് മുക്തനായത് ഹൂഹു എന്ന ഗന്ധർവനാണ്! കനത്ത ആ രൂപം പൊഴിച്ച് വീണ്ടും ദിവ്യസംഗീതം പൊഴിക്കുന്ന സുന്ദരഗന്ധർവനായി അവൻ വിഷ്ണുവിനെ കണ്ണീരോടെ നമിച്ച് ആകാശത്തിലേക്ക് മടങ്ങി.
+
+<reverent> പിന്നാലെ വിഷ്ണുവിന്റെ വാത്സല്യപൂർണമായ കരസ്പർശത്തോടെ ഗജേന്ദ്രനും — അതായത് ഇന്ദ്രദ്യുമ്നരാജാവും — മായാലോകത്തിന്റെ സകല കെട്ടുകളും കടന്ന് പരമമായ മോക്ഷത്തിലേക്കുയർന്നു; ചുറ്റുമുള്ള താമരപ്പൂക്കൾപോലും ആ സായൂജ്യത്തിന് സാക്ഷികളായി വിടർന്നു. <reflective> സ്വന്തം ബലം അവസാനിച്ചിടത്ത് വിനയം ഒരു താമരയായി വിരിയുമ്പോൾ, ദൈവകരുണ രക്ഷിക്കുന്നത് സഹായം ചോദിച്ച ഭക്തനെ മാത്രമല്ല; അവനെ മുറുകെ പിടിച്ച ഇരുളിനെക്കൂടിയാണ്. <warm> ഇനി, പാലാഴിമഥനത്തിന്റെ തീരത്തേക്ക് വീണ്ടും മടങ്ങാം; ധന്വന്തരിയുടെ അമൃതകലശവും മോഹിനിയുടെ അദ്ഭുതവും നമ്മെ കാത്തിരിക്കുന്നു.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഗജേന്ദ്രൻ — Gajendra; test the name in the actual sentence, not in isolation.
-- ഗജേന്ദ്രകഥയിലെ മുതല — Crocodile in Gajendra story; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
-- ഗരുഡൻ — Garuda; test the name in the actual sentence, not in isolation.
+- ഗജേന്ദ്രൻ — Gajendra; audition inside the sentence.
+- ഗജേന്ദ്രകഥയിലെ മുതല — Crocodile in Gajendra story; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
+- ഗരുഡൻ — Garuda; audition inside the sentence.
+- Indradyumna (ഇന്ദ്രദ്യുമ്നൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Agastya (അഗസ്ത്യൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Huhu (ഹൂഹു) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Devala (ദേവലമുനി) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S07E06-SH01 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E06-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E06-SH03 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E06-SH04 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E06-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E06-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S07E06-A | ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 69–94s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E06-B | ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 66–89s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E06-C | ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും | ആദരവോടെ, അത്ഭുതഭാവം മിതമായി കാത്ത്; അമിത നാടകീയത ഒഴിവാക്കുക. | 57–77s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 84 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **443** (up from 84 in v0.1). Provisional speech range: **192–260s** (3.2–4.3 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

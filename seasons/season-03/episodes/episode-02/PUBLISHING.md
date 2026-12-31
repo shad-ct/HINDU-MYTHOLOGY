@@ -1,23 +1,32 @@
-# S03E02 — Malayalam publishing and cover draft
+# S03E02 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 കാളിയനെ കൊന്നില്ല; യമുനയെ രക്ഷിച്ചു
 
-## Alternate title
+## Suggested multipart release titles
 
-കാലിയമർദ്ദനം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S03E02-A**: കാലിയമർദ്ദനം — ഭാഗം A: യമുനയിലെ കയവും കാളിയന്റെ പഴയ ഭയവും
+- **S03E02-B**: കാലിയമർദ്ദനം — ഭാഗം B: കദംബച്ചോട്ടിൽനിന്ന് ആഴങ്ങളിലേക്ക്
+- **S03E02-C**: കാലിയമർദ്ദനം — ഭാഗം C: ഫണങ്ങളിലെ നൃത്തവും നാഗപത്നികളുടെ അപേക്ഷയും
+- **S03E02-D**: കാലിയമർദ്ദനം — ഭാഗം D: കൊല്ലാതെ അവസാനിച്ച പോരാട്ടം
 
 ## Copyable description
 
 ```text
-വിഷം നിറഞ്ഞ യമുനയിലേക്ക് കൃഷ്ണൻ ചാടി. അവിടെ കാത്തിരുന്നത് അനേകം പത്തികളുള്ള കാളിയൻ. പക്ഷേ ഈ പോരാട്ടത്തിന്റെ അവസാനം സർപ്പത്തിന്റെ മരണമല്ലായിരുന്നു.
+കാളിയനെ കൊന്നില്ല; യമുനയെ രക്ഷിച്ചു — കഥാനേരം (കൃഷ്ണകഥകൾ). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-കൃഷ്ണൻ കാളിയനെ ജീവിക്കാൻ അനുവദിച്ചു. യമുന വിട്ടുപോകാൻ ആവശ്യപ്പെട്ടു. കാളിയൻ അനുസരിച്ചു. നദിയും അതിനെ ആശ്രയിച്ച ജീവിതങ്ങളും ഭീഷണിയിൽനിന്ന് മോചിതമായി.
+വൃന്ദാവനത്തിലെ പ്രഭാതങ്ങൾക്ക് തണുത്ത ഇളംകാറ്റിന്റെയും കാട്ടുമല്ലികപ്പൂക്കളുടെയും പശുക്കളുടെ കഴുത്തിലെ മണിയൊലികളുടെയും മനോഹരമായ താളമായിരുന്നു. ഉച്ചവെയിലിൽ പൂമ്പാറ്റകളെപ്പോലെ ഓടിക്കളിക്കുന്ന ഗോപാലബാലന്മാർക്ക് യമുന വെറുമൊരു നദിയല്ല, അവരുടെ ജീവിതത്തിന്റെ ഭാഗമായ പ്രിയപ്പെട്ട കളിക്കൂട്ടുകാരിയായിരുന്നു. പക്ഷേ ആ നീണ്ട നദീതീരത്ത് ഒരൊറ്റ ആഴക്കയം മാത്രം ആരും അടുക്കാൻ ധൈര്യപ്പെടാതെ ഭയംനിറഞ്ഞു നിന്നു. തീരത്തെ പച്ചപ്പുല്ലുകളും വള്ളികളും കരിഞ്ഞുവാടി കിടന്നു; കറുത്ത ചുഴികളിൽനിന്ന് ഉയർന്ന കനത്ത വിഷപ്പുക മണത്ത് അതിനുമുകളിലൂടെ പറക്കുന്ന പക്ഷികൾപോലും തളർന്നുവീഴാറുണ്ടായിരുന്നു.
 
-കഥാനേരം — കൃഷ്ണകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+എന്നാൽ കാളിയൻ എന്ന ആ ഭീമൻ സർപ്പം ഈ കയം വാസസ്ഥലമായി തിരഞ്ഞെടുത്തതിനു പിന്നിൽ വെറും ക്രൂരതയല്ല, പഴയൊരു മരണഭയത്തിന്റെ നീണ്ട കഥയുണ്ടായിരുന്നു. സർപ്പകുലവും പക്ഷിരാജാവായ ഗരുഡനും തമ്മിൽ വർഷങ്ങളായുണ്ടായ വൈരത്തിനിടയിൽ, ശക്തിയിൽ അഹങ്കരിച്ച കാളിയൻ ഗരുഡനു നൽകേണ്ട കപ്പം നിർത്തിവയ്ക്കുകയും ഏറ്റുമുട്ടുകയും ചെയ്തു. കോപിച്ച ഗരുഡന്റെ കൊടിയ ആക്രമണത്തിൽനിന്ന് ജീവനും കുടുംബവും രക്ഷിച്ചോടിയ കാളിയന് അന്ന് ഒളിക്കാൻ കിട്ടിയ ഏക അഭയസ്ഥലമായിരുന്നു യമുനയിലെ ഈ ആഴക്കയം.
+
+പണ്ടൊരിക്കൽ തന്റെ തടാകത്തിലെ മത്സ്യരാജാവിനെ പിടിച്ചു തിന്ന ഗരുഡനെ സൗഭരിമുനി കഠിനമായി ശപിച്ചിരുന്നു — ഈ പുഴക്കയത്തിലേക്ക് വീണ്ടും വന്നാൽ ജീവൻ നഷ്ടമാകുമെന്ന്. ആ ശാപത്തിന്റെ മറവിലാണ് കാളിയൻ ഇവിടെ സുരക്ഷിതനായി ഒളിച്ചിരുന്നത്; പക്ഷേ ഒരു അഭയാർത്ഥിയുടെ രക്ഷാസ്ഥലം വൃന്ദാവനത്തിലെ പാവപ്പെട്ട ജീവികൾക്കും കളിക്കുന്ന കുട്ടികൾക്കും കൊടിയ മരണക്കെണിയായി മാറി. ചൂടുകൂടിയ ഒരു വേനലുച്ചയ്ക്ക് ദാഹിച്ചു തളർന്ന പശുക്കളും ചില ഗോപാലബാലന്മാരും അറിയാതെ ആ ഇരുണ്ട വെള്ളം കുടിച്ചതോടെ തീരത്തു ബോധംകെട്ടു വീണു.
+
+കൂട്ടുകാരുടെ ഭയന്നുവിറച്ച നിലവിളി കേട്ട് ഓടിയെത്തിയ കൃഷ്ണൻ കരുണയോടെ നോക്കിയ മാത്രയിൽത്തന്നെ അവരുടെയെല്ലാം ജീവനും ശ്വാസവും മടങ്ങിവന്നു. പക്ഷേ അന്നു മാത്രം രക്ഷിച്ചിട്ട് കണ്ണുതുടച്ചു നടന്നാൽ നാളെ വീണ്ടും മറ്റൊരു കുഞ്ഞും മറ്റൊരു പശുക്കിടാവും ഇതേ വിഷത്തിൽ പൊലിയും. സ്വന്തം വീരം കാണിക്കാനല്ല, ഗ്രാമത്തിന്റെ മുഴുവൻ ജീവിതത്തെയും എന്നേക്കുമായി കാക്കാനാണ് കൃഷ്ണൻ ആ കറുത്ത ജലത്തിലേക്ക് നോക്കി ഉറച്ച തീരുമാനമെടുത്തത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +35,14 @@
 
 ## Pinned discussion prompt
 
-കാലിയമർദ്ദനം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കാലിയമർദ്ദനം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വിഷജലത്തിലെ കൃഷ്ണൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Boy Krishna balanced on one of Kaliya’s raised hoods above blue-grey water; peers on a distant bank give scale. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S03E02 (കാലിയമർദ്ദനം). Boy Krishna balanced on one of Kaliya’s raised hoods above blue-grey water; peers on a distant bank give scale. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-02/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-02/PUBLISHING.md).

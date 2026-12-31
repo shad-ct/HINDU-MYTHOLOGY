@@ -1,60 +1,71 @@
-# S03E08 — AI Studio audio copy sheet
+# S03E08 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-കൊട്ടാരത്തിലേക്ക് വന്നത് വലിയൊരു സമ്മാനവുമായിരുന്നില്ല. ചെറിയൊരു അവൽപ്പൊതി മാത്രം. പക്ഷേ സുഹൃത്ത് കുചേലനെ കണ്ടപ്പോൾ കൃഷ്ണൻ സ്നേഹത്തോടെ എഴുന്നേറ്റു.
+### S03E08-A — സാന്ദീപനി ആശ്രമത്തിലെ മഴരാത്രി
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ദാരിദ്ര്യത്തിലായ കുചേലനോട് കൃഷ്ണനെ കാണാൻ ഭാര്യ ആവശ്യപ്പെട്ടു. പഴയ സുഹൃത്തിനെ വെറുംകൈയോടെ കാണാതിരിക്കാൻ കുറച്ച് അവൽ പൊതിഞ്ഞുകൊടുത്തു.
+<storytelling> ദ്വാരകയിലെ സ്വർണഗോപുരങ്ങൾ ഉയരുന്നതിന് എത്രയോ മുമ്പാണ് സാന്ദീപനിമഹർഷിയുടെ ശാന്തവും പച്ചപ്പുള്ളതുമായ ആശ്രമം. കാട്ടുവള്ളികളും യാഗധൂമവും വേദമന്ത്രങ്ങളുടെ മൃദുലമായ ധ്വനിയും നിറഞ്ഞ ആ ഗുരുകുലത്തിലാണ് രാജകുടുംബാംഗമായ കൃഷ്ണനും, കേരളത്തിൽ കുചേലൻ എന്നു സ്നേഹത്തോടെ വിളിക്കുന്ന സുദാമനെന്ന ദരിദ്രബ്രാഹ്മണബാലനും ഒരേ പായയിൽ പഠിച്ചുവളർന്നത്. ധനമോ പദവിയോ വംശമഹത്വമോ അവരുടെ നിഷ്കളങ്കമായ സൗഹൃദത്തിന് ഒരിക്കലും അതിർവരമ്പ് വരച്ചില്ല.
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ദ്വാരകയിൽ കൃഷ്ണൻ അവനെ ചേർത്തുപിടിച്ചു. പാദങ്ങൾ കഴുകി ആദരിച്ചു. രുക്മിണിയും അവിടെ ഉണ്ടായിരുന്നു. ദരിദ്രനായ സന്ദർശകനെയല്ല, സ്വന്തം സുഹൃത്തിനെയാണ് സ്വീകരിച്ചത്.
+<warm> ഒരുദിവസം ഗുരുപത്നിയുടെ നിർദേശപ്രകാരം ഇരുവരും കാട്ടിലേക്ക് ഉണങ്ങിയ വിറകു ശേഖരിക്കാൻ പോയി. സന്ധ്യയായപ്പോഴേക്കും ആകാശം കറുത്തിരുണ്ടു; ഭയങ്കരമായ പേമാരിയും ചീറുന്ന കാറ്റും മിന്നലും ആ കാട്ടുപാതകളെ മുഴുവൻ വെള്ളത്തിൽ മുക്കിക്കളഞ്ഞു. <softly> ഇരുട്ടിൽ വഴിതെറ്റിപ്പോയ ആ രണ്ടു കുട്ടികളും വലിയൊരു ആൽമരത്തിന്റെ തണലിൽ തണുത്തുവിറച്ചു; ഭയം തോന്നിയപ്പോഴെല്ലാം പരസ്പരം കൈകോർത്തുപിടിച്ചാണ് അവർ ആ കഠിനമായ രാത്രി മുഴുവൻ കഴിച്ചുകൂട്ടിയത്. പിറ്റേന്നു പുലർച്ചെ അവരെ തിരക്കി ഓടിയെത്തിയ സാന്ദീപനി ഗുരു, ആ സ്നേഹവും കരുതലും കണ്ടു നിറഞ്ഞ കണ്ണുകളോടെ അനുഗ്രഹിച്ചു: ഈ സൗഹൃദവും അറിവും നിങ്ങളെ എന്നും പ്രകാശിപ്പിക്കട്ടെ.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ലജ്ജിച്ചുവച്ച അവൽപ്പൊതി കൃഷ്ണൻ സന്തോഷത്തോടെ വാങ്ങി. ചെറിയ സമ്മാനത്തിൽ അവൻ കണ്ടത് സ്നേഹമാണ്. പക്ഷേ കുചേലൻ സമ്പത്ത് ചോദിക്കാൻ മറന്നുപോയതുപോലെ മടങ്ങി.
+<reflective> എന്നാൽ വർഷങ്ങൾ കടന്നപ്പോൾ ജീവിതം അവരെ രണ്ടു വിരുദ്ധലോകങ്ങളിലേക്കു കൊണ്ടുപോയി. കൃഷ്ണൻ ദ്വാരകയുടെ പ്രതാപമുള്ള മഹാരാജാവായി. കുചേലനോ, കീറിയെങ്കിലും വൃത്തിയുള്ള വസ്ത്രവും ഒഴിഞ്ഞ ധാന്യപ്പാത്രങ്ങളും വിശക്കുന്ന കുട്ടികളും നിറഞ്ഞ കടുത്ത ദാരിദ്ര്യത്തിലേക്ക് ഒതുങ്ങി. <softly> എന്നിട്ടും അടക്കവും അന്തസ്സുമുള്ള അദ്ദേഹത്തിന്റെ പ്രിയപത്നി ഒരു പരാതിയും കൂടാതെ ആ എളിയ കുടിലിൽ സ്നേഹത്തിന്റെ വിളക്കു കത്തിച്ചുനിന്നു.
 
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-വീട്ടിലെത്തിയപ്പോൾ അവന്റെ ജീവിതസാഹചര്യം മാറിയിരുന്നു. ചോദിക്കാതെ ലഭിച്ച അനുഗ്രഹമായാണ് ഭാഗവതം അത് വിവരിക്കുന്നത്. കുചേലന്റെ മനസ്സിൽ നിറഞ്ഞത് സുഹൃത്തിന്റെ സ്നേഹമായിരുന്നു.
+### S03E08-B — നാലു പിടി അവിൽ
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-യുദ്ധങ്ങളും അത്ഭുതങ്ങളും പിന്നിട്ട് ഈ സീസൺ സൗഹൃദത്തിൽ അവസാനിക്കുന്നു. അടുത്തത് രാമായണം. കൊട്ടാരത്തിൽനിന്ന് വനത്തിലേക്കും തിരികെ അയോധ്യയിലേക്കുമുള്ള തീരുമാനങ്ങളുടെ യാത്ര.
+<softly> ഒരു രാത്രി കുട്ടികൾ വിശന്നു കരഞ്ഞുറങ്ങുന്നതു കണ്ട വേദനയിൽ, ഭാര്യ ഭർത്താവിന്റെ അരികിലിരുന്നു പതുക്കെ പറഞ്ഞു: അങ്ങയുടെ ഏറ്റവും പ്രിയപ്പെട്ട സുഹൃത്താണല്ലോ ദ്വാരകയിലെ കൃഷ്ണൻ; പണമോ സഹായമോ ചോദിച്ചില്ലെങ്കിലും, ഒരിക്കലൊന്ന് പോയി കണ്ടുവന്നുകൂടെ? <thoughtful> കുചേലൻ ആ യാത്രയ്ക്ക് സമ്മതിച്ചത് സമ്പത്തു നേടാനുള്ള എളുപ്പവഴിയായിട്ടായിരുന്നില്ല. വർഷങ്ങളായി മനസ്സിൽ സൂക്ഷിച്ച പഴയ കൂട്ടുകാരന്റെ പുഞ്ചിരിക്കുന്ന മുഖം ഒരിക്കൽക്കൂടി കാണാമല്ലോ എന്ന ആർദ്രമായ ആഗ്രഹം മാത്രമായിരുന്നു അദ്ദേഹത്തിന്റെ ഉള്ളിൽ.
 
+<warm> എന്നിട്ടും ഉറ്റസുഹൃത്തിനെ വെറുംകൈയോടെ കാണാൻ പോകാൻ ആ മനസ്സ് സമ്മതിച്ചില്ല. സ്വന്തം വീട്ടിൽ ഒരു തരി ധാന്യം പോലും ബാക്കിയില്ലാതിരുന്നിട്ടും, അയൽവീടുകളിൽനിന്ന് അഭ്യർത്ഥിച്ചു വാങ്ങിയ നാലു പിടി അവിൽ ഭാര്യ ഒരു കീറിയ പഴയ തുണിത്തലപ്പിൽ ഭദ്രമായി പൊതിഞ്ഞുകെട്ടി കുചേലനു നൽകി. <storytelling> കനത്ത വെയിലിൽ പൊടിനിറഞ്ഞ നീണ്ട പാതയിലൂടെ മെലിഞ്ഞ ആ മനുഷ്യൻ നടന്നപ്പോൾ, ഉള്ളിൽ മധുരമായ ആവേശവും ചെറിയൊരു സങ്കോചവും ഒന്നിച്ചിരമ്പി. ഓരോ കാൽവയ്പ്പിലും അദ്ദേഹത്തിന്റെ മനസ്സിൽ ഒരേയൊരു ചോദ്യം മാത്രം മുഴങ്ങി: <curious> പൊൻകിരീടവും മന്ത്രിമാരും സൈന്യങ്ങളും നിറഞ്ഞ ആ മഹാകൊട്ടാരത്തിനുള്ളിൽ, പഴയ മഴരാത്രിയിൽ തന്റെ കൈപിടിച്ചിരുന്ന സുഹൃത്തിനെ കൃഷ്ണൻ ഇന്നും ഓർമിക്കുന്നുണ്ടാകുമോ? ആ ഒറ്റ പ്രതീക്ഷയുമായാണ് കുചേലൻ കടൽക്കോട്ടയായ ദ്വാരകയുടെ പടിവാതിൽക്കൽ എത്തിയത്.
+
+### S03E08-C — നഗ്നപാദനായി ഓടിയെത്തിയ കൃഷ്ണൻ
+
+<warm> ദ്വാരകയിലെ പവിഴവും സ്വർണവും തിളങ്ങുന്ന വലിയ കവാടങ്ങൾ കടന്നപ്പോൾ കാവൽക്കാരും കൊട്ടാരവാസികളും വിസ്മയത്തോടെ ഈ എളിയ അതിഥിയെ നോക്കി. പക്ഷേ അകലെനിന്നുതന്നെ പഴയ കൂട്ടുകാരന്റെ മെലിഞ്ഞ രൂപം തിരിച്ചറിഞ്ഞ കൃഷ്ണൻ ഒന്നും ആലോചിച്ചില്ല. <reverent> രാജസിംഹാസനത്തിൽനിന്ന് ചാടിയെഴുന്നേറ്റ്, മെതിയടികൾപോലും ധരിക്കാതെ നഗ്നപാദനായി ഓടിയെത്തി കൃഷ്ണൻ കുചേലനെ വാരിപ്പുണർന്നു! കണ്ണുകൾ നിറഞ്ഞൊഴുകിയ ആ ആലിംഗനത്തിൽ രാജപദവിയുടെയും ദാരിദ്ര്യത്തിന്റെയും എല്ലാ ദൂരങ്ങളും നിമിഷനേരത്തിൽ മാഞ്ഞുപോയി.
+
+<warm> സ്വന്തം രാജമഞ്ചത്തിൽ കുചേലനെ ആദരവോടെ ഇരുത്തി, ചൂടുവെള്ളംകൊണ്ട് കൃഷ്ണൻ സുഹൃത്തിന്റെ പൊടിപുരണ്ട പാദങ്ങൾ സ്വന്തം കൈകൊണ്ട് കഴുകി. അരികിൽ നിന്ന രുക്മിണിദേവി വിനയത്തിന്റെ പുഞ്ചിരിയോടെ വിശറിയെടുത്ത് പതുക്കെ വീശിക്കൊടുത്തു. ഇരുവരും പഴയ ഗുരുകുലത്തിലെ വിറകുവണ്ടിയും ആ തണുത്ത മഴരാത്രിയും ചിരിച്ചോർത്തു. <softly> കയ്യിലിരുന്ന ചെറിയ അവൽപ്പൊതി കൊടുക്കാൻ ലജ്ജിച്ചു തുണിക്കടിയിൽ ഒളിപ്പിച്ച കുചേലനെ സ്നേഹത്തോടെ നോക്കി കൃഷ്ണൻ അതു പിടിച്ചുവാങ്ങി അഴിച്ചു. അമൃതം കഴിക്കുന്നതുപോലെ ആദ്യത്തെ പിടി അവിൽ വായിലിട്ടപ്പോൾ ഭഗവാന്റെ മുഖം അത്യന്തം ആനന്ദംകൊണ്ട് തിളങ്ങി; <warm> രണ്ടാമത്തെ പിടിയിലേക്ക് കൈനീട്ടിയപ്പോൾ രുക്മിണി പതുക്കെ ആ കൈത്തണ്ടയിൽ പിടിച്ചു തടഞ്ഞു: ഒരു പിടി തന്നെ ഈ പ്രപഞ്ചങ്ങളെല്ലാം നിറയ്ക്കാൻ ധാരാളമാണ്.
+
+### S03E08-D — വെറുംകൈയോടെ മടങ്ങിയ സമ്പത്ത്
+
+<softly> പിറ്റേന്നു പ്രഭാതത്തിൽ നിറഞ്ഞ ഹൃദയത്തോടെ കുചേലൻ യാത്രതിരിച്ചു — കയ്യിൽ ഒരൊറ്റ സ്വർണനാണയമോ വിലയേറിയ സമ്മാനമോ ഉണ്ടായിരുന്നില്ല; സ്വന്തം കുടുംബത്തിന്റെ വിശപ്പിനെക്കുറിച്ച് ഒരക്ഷരം പോലും അദ്ദേഹം കൃഷ്ണനോടു ചോദിച്ചുമില്ല. <thoughtful> എന്നിട്ടും മടക്കയാത്രയിലുടനീളം അദ്ദേഹത്തിന്റെ മനസ്സ് നിറഞ്ഞിരുന്നത് നിരാശയല്ല, ഒരു തരിപോലും വെറുപ്പോ അകലമോ കാണിക്കാതെ തന്നെ നെഞ്ചോടു ചേർത്ത സുഹൃത്തിന്റെ അതിരറ്റ കരുണയും ആദരവുമായിരുന്നു.
+
+<warm> വൈകുന്നേരം ഗ്രാമത്തിലെ പഴയ ഇടവഴിയിലെത്തിയപ്പോൾ കുചേലൻ അമ്പരന്നു നിന്നുപോയി. ചോർന്നൊലിക്കുന്ന ഓലപ്പുര മാറി, അവിടെ പൂന്തോട്ടങ്ങളും മണിവിളക്കുകളും നിറഞ്ഞൊരു സുന്ദരഭവനം ഉയർന്നിരുന്നു. ഐശ്വര്യത്തിന്റെ വെളിച്ചത്തിൽ നിറകണ്ണുകളോടെ ഭാര്യ ഇറങ്ങിവന്നപ്പോൾ, ചോദിക്കാതെ ലഭിച്ച ആ അനുഗ്രഹം ഭാഗവതത്തിലെ ഏറ്റവും മനോഹരമായ വിസ്മയമായി മാറി. <reflective> പക്ഷേ ഭക്തനായാൽ പണം കിട്ടുന്നൊരു കച്ചവടഇടപാടല്ല ഈ കഥ; കിട്ടിയ സമ്പത്തിനു നടുവിലും വിരക്തിയും സ്നേഹവും മുറുകെപ്പിടിച്ച് സുഹൃത്തിന്റെ ആലിംഗനത്തെ സ്വർണത്തെക്കാൾ വലുതായി കണ്ട കുചേലന്റെ ഹൃദയമാണ് ഇതിന്റെ യഥാർത്ഥ നിധി.
+
+<storytelling> യുദ്ധങ്ങളും അത്ഭുതങ്ങളും പിന്നിട്ട ഈ സീസൺ ഇവിടെ സൗഹൃദത്തിന്റെ ആർദ്രമായ പുഞ്ചിരിയിൽ അവസാനിക്കുന്നു. കുരുക്ഷേത്രയുദ്ധവും യാദവകുലത്തിന്റെ അന്ത്യവും പിന്നീട് അവയുടെ സ്വന്തം അധ്യായങ്ങളിൽ പറയും; ഇനിയുള്ള അടുത്ത യാത്ര സിംഹാസനം ഉപേക്ഷിച്ച് കാട്ടുവഴിയിലേക്കു നടക്കുന്ന അയോധ്യയിലെ ഒരു രാജകുമാരന്റെ കഥയിലേക്കാണ് — രാമായണത്തിലേക്ക്!
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part D`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- കുചേലൻ / സുദാമാവ് — Sudama; test the name in the actual sentence, not in isolation.
-- കുചേലന്റെ ഭാര്യ — Sudama's wife; test the name in the actual sentence, not in isolation.
-- കൃഷ്ണൻ — Krishna; test the name in the actual sentence, not in isolation.
-- രുക്മിണി — Rukmini; test the name in the actual sentence, not in isolation.
+- കുചേലൻ / സുദാമാവ് — Sudama; audition inside the sentence.
+- കുചേലന്റെ ഭാര്യ — Sudama's wife; audition inside the sentence.
+- കൃഷ്ണൻ — Krishna; audition inside the sentence.
+- രുക്മിണി — Rukmini; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S03E08-SH01 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S03E08-SH02 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E08-SH03 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S03E08-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E08-SH05 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S03E08-SH06 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S03E08-A | സാന്ദീപനി ആശ്രമത്തിലെ മഴരാത്രി | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 59–80s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E08-B | നാലു പിടി അവിൽ | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 52–71s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E08-C | നഗ്നപാദനായി ഓടിയെത്തിയ കൃഷ്ണൻ | ഊഷ്മളവും ശാന്തവുമായ ശബ്ദത്തിൽ; ആശ്വാസവും കരുതലും വ്യക്തമായി അനുഭവിപ്പിക്കുക. | 49–67s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S03E08-D | വെറുംകൈയോടെ മടങ്ങിയ സമ്പത്ത് | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 53–72s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 88 (whitespace heuristic). Planning speech range: 38–51 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **494** (up from 88 in v0.1). Provisional speech range: **213–290s** (3.5–4.8 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

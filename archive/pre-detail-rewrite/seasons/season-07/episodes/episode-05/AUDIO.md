@@ -1,0 +1,54 @@
+# S07E05 — AI Studio audio copy sheet
+
+**Written audio plan only. No audio generated or auditioned.** Section 2 is the primary copy-ready Malayalam script with inline English <expression> tags. Tags are performance instructions, not spoken words. [Plain tagged copy](AUDIO_TAGGED.txt) · [Project format standard](../../../../planning/AUDIO_EXPRESSION_STANDARD.md). AUDIO_CLEAN.md is the untagged companion; tag handling depends on the selected voice tool.
+
+## 1. Copy into the voice direction/instruction field
+
+```text
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+```
+
+## 2. Complete Malayalam narration with expression cues
+
+```text
+<curious> മൂന്ന് അടി ഭൂമി മാത്രം ചോദിച്ച അതിഥി. <pause> മഹാബലി സമ്മതിച്ചു. <pause> പക്ഷേ ആ മൂന്ന് അടിയുടെ അളവ് രാജാവ് കരുതിയ ലോകത്തെക്കാൾ വലുതായിരുന്നു.
+
+<thoughtful> വാമനരൂപത്തിൽ വിഷ്ണു ബലിയുടെ യാഗശാലയിലെത്തി. <pause> ശുക്രാചാര്യൻ മുന്നറിയിപ്പ് നൽകി. <pause> എങ്കിലും നൽകിയ വാക്ക് പാലിക്കാനാണ് ബലി തീരുമാനിച്ചത്.
+
+<reverent> വാമനൻ ത്രിവിക്രമനായി വളർന്നു. <pause> രണ്ടു അടികളാൽ ലോകങ്ങളെ അളന്നുവെന്നാണ് പൗരാണിക വിവരണം. <pause> മൂന്നാമത്തെ അടിക്ക് സ്ഥലം എവിടെയെന്ന ചോദ്യം ശേഷിച്ചു.
+
+<thoughtful> ബലി സ്വന്തം തല സമർപ്പിച്ചു. <pause> അധികാരം നഷ്ടപ്പെട്ടിട്ടും വാക്കിന്റെ ഉത്തരവാദിത്തം വിട്ടില്ല. <pause> ഈ നിമിഷത്തിലെ അവന്റെ മഹത്വവും കഥ അംഗീകരിക്കുന്നു.
+
+<thoughtful> അവന് സുതലത്തിലെ സ്ഥാനം ലഭിച്ചു; വിഷ്ണുവിന്റെ സംരക്ഷണവുമായി കഥ തുടർന്നു. <pause> മഹാബലിയെ സ്നേഹത്തോടെ ഓർക്കുന്ന കേരളപാരമ്പര്യത്തിന് സ്വന്തം ഭാവവും ഉണ്ട്.
+
+<thoughtful> ദാനവും അധികാരവും വാക്കും പറഞ്ഞ കഥ അവസാനിക്കുന്നു. <pause> അടുത്തത്, ശക്തി നഷ്ടപ്പെട്ട ഗജേന്ദ്രന്റെ ഒരു സഹായവിളി.
+
+```
+
+## 3. Clean copy and segment workflow
+
+[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+
+## Pronunciation audition list
+
+- വാമനൻ / ത്രിവിക്രമൻ — Vamana / Trivikrama; test the name in the actual sentence, not in isolation.
+- മഹാബലി — Bali / Mahabali; test the name in the actual sentence, not in isolation.
+- ശുക്രാചാര്യർ — Shukracharya; test the name in the actual sentence, not in isolation.
+- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
+
+## Scene sound and delivery plan
+
+| Shot | Narration delivery | Planned ambience/effects |
+| --- | --- | --- |
+| S07E05-SH01 | കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| S07E05-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S07E05-SH03 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S07E05-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+| S07E05-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S07E05-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
+
+## Mix and validation
+
+Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+
+Word count: 87 (whitespace heuristic). Planning speech range: 38–50 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.

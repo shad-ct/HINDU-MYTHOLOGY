@@ -1,23 +1,30 @@
-# S04E03 — Malayalam publishing and cover draft
+# S04E03 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 രണ്ട് വരങ്ങൾ അയോധ്യയെ മാറ്റിയ രാത്രി
 
-## Alternate title
+## Suggested multipart release titles
 
-കൈകേയിയുടെ രണ്ട് വരങ്ങൾ: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S04E03-A**: കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ഭാഗം A: ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം
+- **S04E03-B**: കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ഭാഗം B: തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും
+- **S04E03-C**: കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ഭാഗം C: ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും
+- **S04E03-D**: കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ഭാഗം D: ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും
 
 ## Copyable description
 
 ```text
-നാളെ രാജാവാകേണ്ട രാമൻ, പിറ്റേന്ന് വനത്തിലേക്കു പോകേണ്ടിവന്നു. അയോധ്യയുടെ ആഘോഷം മാറ്റിമറിച്ചത് കൈകേയി ചോദിച്ച രണ്ട് വരങ്ങളായിരുന്നു.
+രണ്ട് വരങ്ങൾ അയോധ്യയെ മാറ്റിയ രാത്രി — കഥാനേരം (രാമായണം — കഥകളും തീരുമാനങ്ങളും). വിശദമായ 4 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-സീതയും ലക്ഷ്മണനും ഒപ്പം പോകാൻ തീരുമാനിച്ചു. അയോധ്യയിൽനിന്ന് മൂന്നുപേർ പുറപ്പെട്ടു. ഒരു കുടുംബത്തിന്റെ തീരുമാനം മുഴുവൻ രാജ്യത്തിന്റെയും ജീവിതം മാറ്റി.
+വർഷങ്ങൾ കഴിഞ്ഞുപോയി. ഭരതനും ശത്രുഘ്നനും അമ്മാവനായ യുധാജിത്തിനൊപ്പം കേകയദേശത്ത് വിരുന്നിനായി പോയിരുന്ന കാലമായിരുന്നു അത്. കണ്ണാടിയിൽ ചെവിക്കരികിൽ നരച്ച മുടി കണ്ട ദശരഥന് ഇനി വിശ്രമിക്കാമെന്നു തോന്നി. മന്ത്രിമാരെയും ജനപ്രതിനിധികളെയും വിളിച്ചുകൂട്ടിയപ്പോൾ, എല്ലാവരുടെയും ഏകമനസ്സിലുള്ള ആഗ്രഹം രാമനായിരുന്നു — എപ്പോഴും പ്രജകളുടെ സുഖമന്വേഷിക്കുന്നവൻ, കോപമില്ലാതെ ക്ഷമിക്കുന്നവൻ. നാളെ പ്രഭാതത്തിൽ തന്നെ രാമനെ യുവരാജാവായി അഭിഷേകം ചെയ്യാൻ രാജാവ് സന്തോഷത്തോടെ നിശ്ചയിച്ചു. അയോധ്യ മുഴുവൻ കൊടിതോരണങ്ങളും തൂക്കുവിളക്കുകളും പൂമാലകളുംകൊണ്ട് ഒരു രാത്രികൊണ്ട് ഉത്സവമായി മാറി; അന്നു രാത്രി ഉപവസിച്ചു പ്രാർത്ഥിക്കാൻ ദശരഥൻ രാമനോടും സീതയോടും സ്നേഹത്തോടെ ഉപദേശിച്ചു.
 
-കഥാനേരം — രാമായണം — കഥകളും തീരുമാനങ്ങളും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+പട്ടണത്തിലെ ആഘോഷാരവം കണ്ട് ഉമ്മറത്തേക്ക് കയറി കാര്യം തിരക്കിയത് കൈകേയിയുടെ വിശ്വസ്തയായ പരിചാരിക മന്ഥരയായിരുന്നു. അവൾ ഓടിച്ചെന്ന് വാർത്ത പറഞ്ഞപ്പോൾ, കൈകേയി അളവറ്റ സന്തോഷത്തോടെയാണ് പ്രതികരിച്ചത്. എനിക്ക് രാമനും ഭരതനും ഒന്നുപോലെയാണ് എന്ന് പറഞ്ഞ്, അവൾ സ്വന്തം കൈയിലെ രത്നമാല മന്ഥരയ്ക്കു സമ്മാനമായി നൽകി! പക്ഷേ മന്ഥര ആ മാല ദൂരേക്ക് വലിച്ചെറിഞ്ഞു. അവളുടെ ശരീരഘടനയോ വൈകല്യമോ അല്ല, രാജകൊട്ടാരത്തിന്റെ രാഷ്ട്രീയഭയമാണ് അപ്പോൾ സംസാരിച്ചത് — മണ്ടത്തരമാണ് രാജ്ഞീ! കൗസല്യയുടെ മകൻ സിംഹാസനത്തിലിരുന്നാൽ കൗസല്യയ്ക്കാവും അധികാരം; നിങ്ങളുടെയും ഭരതന്റെയും സ്ഥാനം വെറും സേവകരുടേതാകും. ഭരതനെ നാട്ടിൽ നിന്ന് അകറ്റിനിർത്താൻ രാമൻ മടിക്കില്ലെന്ന് അവൾ വീണ്ടുംവീണ്ടും ഓർമ്മിപ്പിച്ചു.
+
+ആ രാഷ്ട്രീയക്കണക്കുകൂട്ടൽ പതിയെ കൈകേയിയുടെ സ്നേഹത്തെ സംശയവും ഭയവുമാക്കി മാറ്റി. പണ്ട് ദേവാസുരയുദ്ധത്തിൽ ശംബരനെന്ന അസുരനോടു ദശരഥൻ പൊരുതിയപ്പോൾ, തേരുരുൾ തകർന്നു വീഴാതിരിക്കാൻ താങ്ങിനിർത്തി ഭർത്താവിന്റെ മുറിവേറ്റ ജീവൻ രക്ഷിച്ച രാത്രി അവളോർത്തു. അന്ന് രാജാവ് നൽകിയ രണ്ട് വരങ്ങൾ ഇപ്പോഴും തേടാതെ കിടപ്പുണ്ട്. ആഭരണങ്ങളെല്ലാം അഴിച്ചെറിഞ്ഞ് കോപഗൃഹത്തിൽ നിലത്തുകിടന്ന കൈകേയി, ഒടുവിൽ ദശരഥന്റെ മുന്നിൽ ആ രണ്ട് കഠിനാവശ്യങ്ങളും വച്ചു: ഭരതനെ ഉടൻ രാജാവാക്കണം; രാമൻ പതിനാലുവർഷം കാട്ടിലേക്കു പോകണം. ആ ഗൂഢാലോചനയിൽ ഭരതൻ ഒട്ടും പങ്കാളിയായിരുന്നില്ല — അയാളറിയാതെ, അയാളുടെ പേരിൽ എഴുതിയൊരു ദുരന്തമായിരുന്നു അത്.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +33,14 @@
 
 ## Pinned discussion prompt
 
-കൈകേയിയുടെ രണ്ട് വരങ്ങൾ എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കൈകേയിയുടെ രണ്ട് വരങ്ങൾ എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **രണ്ട് വരങ്ങൾ; ഒരു വനവാസം**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kaikeyi faces a grieving Dasharatha as distant coronation garlands hang unused; two open fingers implied by composition, not a villain pose. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S04E03 (കൈകേയിയുടെ രണ്ട് വരങ്ങൾ). Kaikeyi faces a grieving Dasharatha as distant coronation garlands hang unused; two open fingers implied by composition, not a villain pose. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-03/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-03/PUBLISHING.md).

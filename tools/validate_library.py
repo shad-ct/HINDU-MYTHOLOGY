@@ -1,6 +1,7 @@
 from pathlib import Path
 from urllib.parse import unquote
 import json,re,hashlib,datetime,struct,sys
+from PIL import Image
 
 root=Path(__file__).resolve().parents[1]
 reg=json.loads((root/'characters/registry.json').read_text())
@@ -57,12 +58,25 @@ for d in rendered:
             errors.append('Invalid PNG header: '+rel)
             continue
         width,height=struct.unpack('>II',raw[16:24])
+        if min(width,height)<512:
+            errors.append('Preview is only thumbnail-sized: '+rel)
+        try:
+            with Image.open(p) as im:
+                im.verify()
+            with Image.open(p) as im:
+                im.load()
+                ranges=im.convert('RGB').getextrema()
+                if not any(hi-lo>4 for lo,hi in ranges):
+                    errors.append('Blank/uniform image detected: '+rel)
+        except Exception as exc:
+            errors.append('Image decoding failed: '+rel+' — '+str(exc))
         prompt=p.with_suffix('.prompt.txt')
         log=p.parent/'GENERATION_LOG.md'
         if not prompt.is_file() or not log.is_file(): errors.append('Missing generation provenance: '+rel)
         assets.append({'character_id':d['id'],'image':rel,'width':width,'height':height,'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'prompt':str(prompt.relative_to(root)),'inspection_log':str(log.relative_to(root)),'tool':'built-in imagegen','status':'generated draft; user approval pending'})
 (root/'characters/ASSETS.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2)+'\n')
 checks.append(f'{len(assets)} real PNG headers, dimensions, exact prompt files and inspection logs checked; asset checksums recorded.')
+checks.append(f'{len(assets)} image files fully decoded and checked for readable pixel data and non-uniform content.')
 checks.append(f'{len(rendered)} subjects have real review-sheet files; {len(chars)-len(rendered)} remain explicitly unrendered.')
 if '--require-full' in sys.argv and len(rendered)!=154:
     errors.append(f'Full roster requested: expected 154 rendered subjects, found {len(rendered)}')

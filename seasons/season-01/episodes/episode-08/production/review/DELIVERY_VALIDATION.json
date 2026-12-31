@@ -1,0 +1,13 @@
+{
+  "episode": "S01E08",
+  "video": "production/exports/S01E08-silent-picture-preview.mp4",
+  "checks": [
+    "1080x1920, 24 fps, H.264-compatible 4:2:0 portrait video",
+    "Full video/audio decode completed without errors",
+    "6 ordered image assets exist and decode",
+    "Episode handoff documents and local file links verified",
+    "Recording MD contains full canonical Malayalam narration"
+  ],
+  "duration_seconds": 60.0,
+  "audio_status": "intentionally silent provisional picture preview"
+}

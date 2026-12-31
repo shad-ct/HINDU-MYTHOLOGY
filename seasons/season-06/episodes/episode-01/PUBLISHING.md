@@ -1,23 +1,29 @@
-# S06E01 — Malayalam publishing and cover draft
+# S06E01 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 വാതിൽ കാത്ത ബാലൻ ഗണേശനായ കഥ
 
-## Alternate title
+## Suggested multipart release titles
 
-ഗണേശന്റെ ജനനം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S06E01-A**: ഗണേശന്റെ ജനനം — ഭാഗം A: പാർവതി തീർത്ത കാവൽക്കാരൻ
+- **S06E01-B**: ഗണേശന്റെ ജനനം — ഭാഗം B: വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും
+- **S06E01-C**: ഗണേശന്റെ ജനനം — ഭാഗം C: ആനത്തലയും പ്രഥമപൂജ്യസ്ഥാനവും
 
 ## Copyable description
 
 ```text
-സ്വന്തം അമ്മയുടെ നിർദേശം പാലിച്ച് വാതിൽ കാത്ത ബാലൻ. ആരെയും കടത്തിവിട്ടില്ല. പക്ഷേ വന്നത് ശിവനായിരുന്നു. ഈ സംഘർഷത്തിൽനിന്നാണ് ഗണേശന്റെ ജന്മകഥ വളരുന്നത്.
+വാതിൽ കാത്ത ബാലൻ ഗണേശനായ കഥ — കഥാനേരം (ഗണേശനും കാർത്തികേയനും). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ഗണങ്ങളുടെ അധിപനായി ഗണേശൻ സ്വീകരിക്കപ്പെട്ടു. ആദരത്തോടെ ആദ്യം സ്മരിക്കപ്പെടുന്ന ദേവനായും ഭക്തർ കാണുന്നു. തകർന്ന കുടുംബവലയത്തിൽ പുനഃസ്ഥാപനം നടന്നു.
+ഹിമവാനിലെ മഞ്ഞുമൂടിയ കൊടുമുടികൾക്ക് മുകളിൽ പ്രഭാതരശ്മികൾ പൊന്നിൻചായം വീശുന്ന നേരമായിരുന്നു അത്. തണുത്ത മലങ്കാറ്റിൽ ചന്ദനത്തിന്റെയും ധൂപത്തിന്റെയും നേർത്ത ഗന്ധം കൈലാസത്തിന്റെ കൽമണ്ഡപങ്ങളിലൂടെ ഒഴുകിപ്പരന്നു. ശിവപുരാണത്തിൽ വിവരിക്കുന്ന ആ ഹൃദയസ്പർശിയായ കുടുംബകഥ തുടങ്ങുന്നത് പാർവതിയുടെ ഉള്ളിൽ ഉണർന്ന ഒരു നിഷ്കളങ്കമായ ആഗ്രഹത്തിൽ നിന്നാണ്. നന്ദിയും ശിവന്റെ മറ്റു വിശ്വസ്തഗണങ്ങളും ചുറ്റും കാവൽനിന്നിരുന്നെങ്കിലും, അവരുടെയെല്ലാം ആദ്യവിശ്വസ്തതയും അനുസരണവും എന്നും ശിവനോടായിരുന്നു. ഒരു ശ്വാസമകലെ നിന്നാലും തന്റെ മനസ്സറിഞ്ഞ് പ്രവർത്തിക്കുന്ന, തന്റേതുമാത്രമായ ഒരു കാവൽക്കാരനെയും പ്രിയപുത്രനെയും പാർവതിയുടെ ഹൃദയം ആഴത്തിൽ കൊതിച്ചു.
 
-കഥാനേരം — ഗണേശനും കാർത്തികേയനും. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആ നിശ്ശബ്ദമായ പ്രഭാതത്തിൽ പാർവതി തന്റെ ഉള്ളംകൈയിൽ മഞ്ഞളും ചന്ദനവും സുഗന്ധമാർന്ന മണ്ണും ചേർത്ത് സാവധാനം കുഴച്ചെടുത്തു. ഒരു അമ്മയുടെ വാത്സല്യവും കരുതലും ഓരോ വിരൽത്തുമ്പിലൂടെയും പകർന്ന് അവൾ മിഴിവുറ്റൊരു ബാലനെ രൂപപ്പെടുത്തി. തേജസ്സാർന്ന മുഖവും നിർഭയമായ കണ്ണുകളും നിഷ്കളങ്കമായ പുഞ്ചിരിയുമുള്ള ആ രൂപത്തിലേക്ക് പാർവതി ജീവന്റെ ചൂടും പ്രകാശവും ഊതിനിറച്ചു. പതുക്കെ കണ്ണുതുറന്ന കുട്ടി ആദ്യമായി കണ്ടത് കരുണയും സ്നേഹവും തുളുമ്പുന്ന തന്റെ അമ്മയുടെ മുഖമായിരുന്നു. അമ്മേ എന്ന ആ ആദ്യവിളിയിൽ കൈലാസത്തിലെ മഞ്ഞുതുള്ളികൾ പോലും പൊൻതിളക്കം നേടിയതുപോലെ തോന്നി; ആ നിമിഷം മുതൽ അവന്റെ കൊച്ചുലോകം മുഴുവൻ ആ അമ്മയുടെ ശബ്ദത്തിലും വാക്കിലും ഒതുങ്ങിനിന്നു.
+
+ഭംഗിയുള്ള പട്ടുവസ്ത്രങ്ങളും തിളങ്ങുന്ന ആഭരണങ്ങളും കൈയിൽ ചെറിയൊരു ചൂരൽദണ്ഡും അവനു നൽകി പാർവതി കുളിമുറിയുടെ വാതിൽക്കൽ കൊണ്ടുനിർത്തി. ആർദ്രതയോടെയും ഉറപ്പോടെയും അവൾ ആജ്ഞാപിച്ചു: കുഞ്ഞേ, ഞാൻ കുളികഴിഞ്ഞു പുറത്തുവരുന്നതുവരെ ആരെയും — എത്ര വലിയവരായാലും, എത്ര പ്രശസ്തരായാലും — അകത്തേക്കു കടത്താൻ അനുവദിക്കരുത്. അമ്മയുടെ സ്നേഹം നിറഞ്ഞ ആ നോട്ടത്തിൽ ബാലന്റെ കണ്ണുകൾ അഭിമാനത്തോടെ തിളങ്ങി. അമ്മ ഏൽപ്പിച്ച ആ കർത്തവ്യം സ്വന്തം പ്രാണനെക്കാൾ വലുതായി അവൻ ഹൃദയത്തിൽ ഏറ്റെടുത്തു. മഞ്ഞുതുള്ളികൾ ഇറ്റുവീഴുന്ന ആ തണുത്ത കൽവാതിൽക്കൽ, ചെറിയ ദണ്ഡു മുറുകെപ്പിടിച്ച്, പതറാത്ത കണ്ണുകളോടെ അവൻ ഏകാഗ്രമായി നിലകൊണ്ടു. കൈലാസത്തിന്റെ ആ ശാന്തമായ പ്രഭാതം ഒരു വലിയ കുടുംബപരീക്ഷണത്തിനായി കാത്തുനിൽക്കുകയാണെന്ന് അപ്പോൾ ആരും ഊഹിച്ചതുപോലുമില്ല.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +32,14 @@
 
 ## Pinned discussion prompt
 
-ഗണേശന്റെ ജനനം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+ഗണേശന്റെ ജനനം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **വാതിൽ കാത്തവൻ**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Elephant-headed child Ganesha between Parvati and Shiva beside the guarded doorway; restored trust rather than injury. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S06E01 (ഗണേശന്റെ ജനനം). Elephant-headed child Ganesha between Parvati and Shiva beside the guarded doorway; restored trust rather than injury. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-01/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-01/PUBLISHING.md).

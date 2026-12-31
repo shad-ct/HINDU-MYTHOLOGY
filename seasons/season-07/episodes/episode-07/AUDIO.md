@@ -1,61 +1,69 @@
-# S07E07 — AI Studio audio copy sheet
+# S07E07 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അമൃതം ലഭിച്ചിട്ടും അത് കൈവശം നിലനിൽക്കുമോ? സമുദ്രമഥനത്തിനുശേഷം ദേവന്മാരും അസുരന്മാരും അതിനായി തർക്കിച്ചു. അപ്പോഴാണ് മോഹിനി പ്രത്യക്ഷപ്പെട്ടത്.
+### S07E07-A — ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ധന്വന്തരിയോടൊപ്പം ഉയർന്നുവന്ന അമൃതം അസുരന്മാർ സ്വന്തമാക്കി. പക്ഷേ പങ്കിടുന്നതിനെക്കുറിച്ച് അവർക്കിടയിൽ തന്നെ ഐക്യമില്ലായിരുന്നു. വിജയം പുതിയൊരു തർക്കമായി.
+<storytelling> പാലാഴിമഥനത്തിന്റെ അലകടലിൽനിന്ന് സ്വർണത്തിളക്കമുള്ള അമൃതകലശവുമായി ധന്വന്തരി ഉയർന്നുവന്ന ആ നിമിഷം ഓർക്കുക. ക്ഷീണിച്ച ദേവന്മാരും ആർത്തിയുള്ള അസുരന്മാരും ശ്വാസമടക്കി നിന്ന ആ സായാഹ്നത്തിൽ, പെട്ടെന്ന് അസുരന്മാർ ആ കലശം തട്ടിപ്പറിച്ച് കടൽത്തീരത്തേക്ക് ഓടിമറഞ്ഞു. <tense> എന്നാൽ വിജയത്തിന്റെ ആഘോഷം നിമിഷങ്ങൾക്കകം ഭീകരമായൊരു തർക്കമായി പൊട്ടിത്തെറിച്ചു: ആര് ആദ്യം കുടിക്കണം? എനിക്കാണ് കൂടുതൽ വേണ്ടത്! എന്നിങ്ങനെ പരസ്പരം സംശയിച്ചും തള്ളിയിട്ടും അവർ വഴക്കിടാൻ തുടങ്ങി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വിഷ്ണുവിന്റെ മോഹിനീരൂപം വിതരണം ഏറ്റെടുക്കാമെന്ന് പറഞ്ഞു. അസുരന്മാർ സമ്മതിച്ചു. ഇവിടെ ആകർഷണത്തോടൊപ്പം തീരുമാനത്തിലെ ജാഗ്രതക്കുറവും കഥ മുന്നിൽവയ്ക്കുന്നു.
+<softly> ആ ആർത്തിയുടെയും കോലാഹലത്തിന്റെയും നടുവിലേക്കാണ് ശാന്തമായ ചുവടുകളോടെ വിഷ്ണുവിന്റെ മോഹിനീരൂപം കടന്നുവന്നത്. തിളങ്ങുന്ന വസ്ത്രാലങ്കാരങ്ങളോ ചലച്ചിത്രനൃത്തമോ അല്ല ഇവിടെ കഥയുടെ ജീവൻ; കോലാഹലങ്ങളെ ഒറ്റ നോട്ടത്താൽ നിശ്ശബ്ദമാക്കിയ ഗൗരവവും പ്രൗഢിയും സമചിത്തതയുമാണ് മോഹിനിയുടെ യഥാർത്ഥസൗന്ദര്യം. <pause> ആ സ്വരത്തിലെ ശാന്തതയിൽ വഴക്കിട്ടിരുന്ന അസുരന്മാർ ഒരു നിമിഷം സ്തബ്ധരായി നിന്നുപോയി; കലശം മുറുകെ പിടിച്ചിരുന്ന അവരുടെ കൈകൾ മെല്ലെ അയഞ്ഞു.
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-രണ്ടു പക്ഷങ്ങളെയും വേർതിരിച്ചിരുത്തി. തുടർന്ന് അമൃതം ദേവന്മാർക്കാണ് നൽകിയതെന്ന് ഭാഗവതം പറയുന്നു. കൈമാറിയ അധികാരം അസുരന്മാർക്ക് തിരികെ പിടിക്കാനായില്ല.
+<thoughtful> ഇവിടെ നാം ഒരു പ്രധാന വേർതിരിവ് മനസ്സിൽ തെളിമയോടെ വയ്ക്കണം. രണ്ടാം സീസണിൽ വൃകാസുരന്റെ അഹങ്കാരത്തെ നേരിട്ട വിഷ്ണു ഒരു യുവബ്രഹ്മചാരിയായാണ് വന്നതെന്ന് നാം പ്രത്യേകം കണ്ടതാണ്; ഇവിടെ അമൃതത്തിനായി കലഹിക്കുന്ന സഭയിലേക്ക് എത്തുന്ന മോഹിനി അതിൽനിന്ന് തികച്ചും വേറിട്ട മറ്റൊരു അവതാരഭാവമാണ്. <reflective> സ്ത്രീസൗന്ദര്യം ചതിയുടെ രൂപമാണെന്ന ചുരുങ്ങിയ സന്ദേശമല്ല ഈ കഥ നൽകുന്നത്; മറിച്ച്, അമിതമായ അത്യാർത്തിയും പരസ്പരവിശ്വാസമില്ലായ്മയും മനുഷ്യന്റെ സ്വന്തം വിവേകത്തെത്തന്നെ എങ്ങനെ ഇരുളിലാക്കുന്നു എന്നതിന്റെ സൂക്ഷ്മമായൊരു പാഠമാണ്. <curious> അങ്ങനെ ആ അമൂല്യകലശം ഇനി ആരുടെ കൈകളിലേക്കാണ് പോകുന്നത് എന്ന് നമുക്ക് നോക്കാം.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അമൃതവിതരണത്തിന്റെ ഈ ഭാഗം ദേവന്മാർക്ക് അനുകൂലമായി അവസാനിച്ചു. വൃകാസുരന്റെ കഥയിലെ യുവബ്രഹ്മചാരി ഇതല്ല; രണ്ടു സംഭവങ്ങളും വ്യത്യസ്ത അവതരണങ്ങളാണ്.
+### S07E07-B — രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും
 
-[സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.]
-ഇനി അമൃതത്തിനായുള്ള മത്സരത്തിൽനിന്ന് ഒരു ബാലന്റെ മനസ്സിലേക്ക്. അപമാനത്തിന്റെ വേദനയുമായി കാട്ടിലേക്കുപോയ ധ്രുവന്റെ കഥ അടുത്തത്.
+<storytelling> ഞാനീ അമൃതം ആർക്കും പക്ഷഭേദമില്ലാതെ പങ്കിട്ടുനൽകാം എന്ന മോഹിനിയുടെ ശാന്തമായ വാക്കുകളിൽ അസുരന്മാർ മയങ്ങിപ്പോയി; ഒരു ചിന്തയോ ജാഗ്രതയോ ഇല്ലാതെ അവർ ആ അമൂല്യകലശം അവളുടെ കൈകളിൽ ഏൽപ്പിച്ചു. <curious> മോഹിനി ശാന്തമായി ദേവന്മാരെയും അസുരന്മാരെയും കടൽത്തീരത്ത് വേറിട്ട രണ്ട് നിരകളായി ഇരുത്തി. ചിട്ടയും അച്ചടക്കവും നിറഞ്ഞ ആ ക്രമീകരണത്തിനൊടുവിൽ, മന്ദസ്മിതത്തോടെ അവൾ ആദ്യം ദേവന്മാരുടെ നിരയിലേക്ക് തിരിഞ്ഞ് സ്വർണക്കലശം ചരിക്കാൻ തുടങ്ങി.
 
+<tense> എന്നാൽ അസുരന്മാരുടെ ഇടയിൽനിന്ന് സ്വർഭാനുവെന്ന കൗശലക്കാരൻ ആർക്കും സംശയം തോന്നാതെ ദേവവേഷം ധരിച്ച്, ദേവന്മാരുടെ നിരയിൽ സൂര്യനും ചന്ദ്രനും നടുവിൽ നിശ്ശബ്ദമായി ചെന്നിരുന്നു. ആരും അറിയാതെ താനും അനശ്വരനാകുമെന്ന് കരുതി അവൻ ആ സ്വർണപ്പാത്രത്തിലേക്ക് കൈനീട്ടി. സ്വർണത്തുള്ളികൾ ഒഴുകുന്ന അമൃതം അവന്റെ ചുണ്ടുകളിൽ തൊട്ടതും, തൊട്ടടുത്തിരുന്ന സൂര്യചന്ദ്രന്മാർ ഞെട്ടലോടെ വിഷ്ണുവിന് ആംഗ്യം കാണിച്ചു! <pause> ഒരൊറ്റ നിമിഷത്തിൽ സമുദ്രതീരത്തെ കാറ്റും തിരമാലകളും നിശ്ചലമായി.
+
+<solemn> അടുത്ത നിമിഷം സുദർശനത്തിന്റെ തേജസ്സുള്ള ഇടപെടലുണ്ടായി; ഭീകരമായ ശിരച്ഛേദത്തിന്റെ ക്രൂരദൃശ്യങ്ങൾക്കപ്പുറം, അമൃതം നുകർന്ന ആ ചൈതന്യം രാഹുവും കേതുവും എന്ന രണ്ട് ഗ്രഹണപ്രതീകങ്ങളായി പിരിഞ്ഞു എന്നാണ് പുരാണം പാടുന്നത്. <reflective> അന്നുമുതൽ സൂര്യചന്ദ്രന്മാരെ ഇടയ്ക്കിടെ നിഴലിലാക്കുന്ന ആ വൈരത്തിന്റെ കഥ ആധുനികജ്യോതിശാസ്ത്രത്തിലെ ഗ്രഹണകാരണമായി കാണേണ്ടതില്ല; മറിച്ച് പ്രകൃതിയിലെ നിഗൂഢതകൾക്ക് പുരാണം നൽകിയ കാവ്യാത്മകഭാവനയുടെ മനോഹരമായ അടയാളമായാണ് അത് ആസ്വദിക്കേണ്ടത്. <softly> കടൽത്തീരത്ത് ഇരുട്ടു വീഴുമ്പോൾ മറ്റൊരു കൊടുങ്കാറ്റ് ഉണരുകയായിരുന്നു.
+
+### S07E07-C — യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും
+
+<tense> അവസാനതുള്ളി അമൃതവും ദേവന്മാരിലേക്ക് ഒഴുകിക്കഴിഞ്ഞപ്പോൾ, മോഹിനി തന്റെ യഥാർഥ വിഷ്ണുരൂപം വെളിപ്പെടുത്തി ആകാശത്തേക്ക് അപ്രത്യക്ഷനായി. തങ്ങൾ സ്വന്തം അത്യാർത്തിയാൽ തോൽപ്പിക്കപ്പെട്ടത് തിരിച്ചറിഞ്ഞ അസുരന്മാർ, കടുത്ത ക്രോധത്തോടെ ആർത്തുവിളിച്ച് ആയുധങ്ങളുമെടുത്ത് വീണ്ടും കടൽത്തീരത്തേക്ക് പാഞ്ഞുവന്നു. <firm> എന്നാൽ അമൃതത്തിന്റെ ഉന്മേഷവും പുതിയ ഐക്യവും ധൈര്യവും നേടിയ ദേവന്മാർ ഇന്ദ്രന്റെ നേതൃത്വത്തിൽ ശക്തമായി തിരിച്ചടിക്കുകയും നഷ്ടപ്പെട്ട സ്വർഗലോകം വീണ്ടെടുക്കുകയും ചെയ്തു; ശാപത്താൽ മങ്ങിയ വിളക്കുകൾ അങ്ങനെ വീണ്ടും സ്വർഗത്തിൽ തെളിഞ്ഞു.
+
+<reflective> ഇവിടെ നാം ആദരവോടെയും തെളിമയോടെയും ശ്രദ്ധിക്കേണ്ട ഒരു പ്രധാന പാരമ്പര്യഅതിർത്തി കൂടിയുണ്ട്. അമൃതവിതരണത്തിന്റെയും രാഹുകേതുവിന്റെയും ഈ പാലാഴിക്കഥ ഭാഗവതത്തിൽ ഈ ഘട്ടത്തോടെ പൂർണമായി അവസാനിക്കുന്നു. <thoughtful> പിന്നീട് മറ്റൊരു സന്ദർഭത്തിൽ ശിവൻ മോഹിനീരൂപം കാണാൻ ആഗ്രഹിക്കുന്നതും, അതിൽനിന്ന് ദക്ഷിണേന്ത്യയിലെയും കേരളത്തിലെയും ഭക്തിപാരമ്പര്യങ്ങളിൽ ഏറെ പ്രിയപ്പെട്ട ശാസ്താവിന്റെയും അയ്യപ്പന്റെയും ജന്മചക്രം ഉണരുന്നതും തികച്ചും വേറിട്ടൊരു പിൽക്കാല അധ്യായമാണ്.
+
+<warm> ഈ രണ്ട് ഘട്ടങ്ങളെയും ഒരൊറ്റ സംഭവമായി കുഴയ്ക്കാതെ വെവ്വേറെ കേൾക്കുമ്പോഴാണ് ഓരോ കഥയുടെയും ആത്മീയസൗന്ദര്യവും ആഖ്യാനവ്യക്തതയും തെളിഞ്ഞുനിൽക്കുന്നത്. <softly> ഇനി, അമൃതത്തിനായുള്ള ആ കൊടുങ്കാറ്റിൽനിന്നും ദേവാസുരയുദ്ധത്തിന്റെ ആരവങ്ങളിൽനിന്നും അകന്നുമാറി, ഒരു രാജകൊട്ടാരത്തിൽ അപമാനിക്കപ്പെട്ട് കാട്ടിലേക്ക് നടന്ന അഞ്ചുവയസ്സുകാരന്റെ നിശ്ചയദാർഢ്യത്തിലേക്ക് — ധ്രുവന്റെ ശാന്തമായ കാട്ടുപാതയിലേക്ക് — നമുക്ക് നടക്കാം.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- മോഹിനി — Mohini; test the name in the actual sentence, not in isolation.
-- ദേവഗണം — Devas; test the name in the actual sentence, not in isolation.
-- അസുരഗണം — Asuras; test the name in the actual sentence, not in isolation.
-- ധന്വന്തരി — Dhanvantari; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
+- മോഹിനി — Mohini; audition inside the sentence.
+- ദേവഗണം — Devas; audition inside the sentence.
+- അസുരഗണം — Asuras; audition inside the sentence.
+- ധന്വന്തരി — Dhanvantari; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
+- Swarbhanu / Rahu–Ketu (സ്വർഭാനു / രാഹു–കേതു) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
+- Surya & Chandra (സൂര്യൻ, ചന്ദ്രൻ) — newly foregrounded in v0.3 narration; audition pronunciation before recording.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S07E07-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E07-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E07-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E07-SH04 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S07E07-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S07E07-SH06 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Soft wind through leaves, sparse distant birds; a short near-silence at the decision. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S07E07-A | ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 64–86s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E07-B | രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 59–80s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S07E07-C | യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | 52–71s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 79 (whitespace heuristic). Planning speech range: 34–46 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **401** (up from 79 in v0.1). Provisional speech range: **175–237s** (2.9–4.0 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

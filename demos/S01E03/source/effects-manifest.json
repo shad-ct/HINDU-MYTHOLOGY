@@ -1,0 +1,100 @@
+{
+  "profile": "battlefield",
+  "episode": "S01E03",
+  "duration": 61.833333333333336,
+  "scope": "Episode 3 and future episodes; previous releases unchanged",
+  "narration_processing": "Original timing and words retained; added ambience is ducked beneath narration; master peak limiter only",
+  "audio_effects_source": "audio/effects/music-61.8s-89e5a9534e38.wav",
+  "visual_effects": [
+    "varied camera pushes, pulls and lateral drift",
+    "independently animated dust particles and feathered light/haze",
+    "restrained warm grading, cooler desaturated aftermath",
+    "quarter-second dissolves and soft vignette"
+  ],
+  "scenes": [
+    {
+      "scene": "S01E03-SH01",
+      "camera": {
+        "zoom_start": 1.015,
+        "zoom_end": 1.0799999999999998,
+        "horizontal_drift": [
+          0.49,
+          0.51
+        ]
+      },
+      "grade": "eq=contrast=1.035:brightness=-0.004:saturation=0.94:gamma=1.01,colorbalance=rs=0.012:bs=-0.008:rh=0.018:bh=-0.012",
+      "transition_seconds": 0.25
+    },
+    {
+      "scene": "S01E03-SH02",
+      "camera": {
+        "zoom_start": 1.1,
+        "zoom_end": 1.0250000000000001,
+        "horizontal_drift": [
+          0.51,
+          0.48
+        ]
+      },
+      "grade": "eq=contrast=1.035:brightness=-0.004:saturation=0.94:gamma=1.01,colorbalance=rs=0.012:bs=-0.008:rh=0.018:bh=-0.012",
+      "transition_seconds": 0.25
+    },
+    {
+      "scene": "S01E03-SH03",
+      "camera": {
+        "zoom_start": 1.025,
+        "zoom_end": 1.0999999999999999,
+        "horizontal_drift": [
+          0.48,
+          0.53
+        ]
+      },
+      "grade": "eq=contrast=1.035:brightness=-0.004:saturation=0.94:gamma=1.01,colorbalance=rs=0.012:bs=-0.008:rh=0.018:bh=-0.012",
+      "transition_seconds": 0.25
+    },
+    {
+      "scene": "S01E03-SH04",
+      "camera": {
+        "zoom_start": 1.015,
+        "zoom_end": 1.0799999999999998,
+        "horizontal_drift": [
+          0.51,
+          0.56
+        ]
+      },
+      "grade": "eq=contrast=1.035:brightness=-0.004:saturation=0.94:gamma=1.01,colorbalance=rs=0.012:bs=-0.008:rh=0.018:bh=-0.012",
+      "transition_seconds": 0.25
+    },
+    {
+      "scene": "S01E03-SH05",
+      "camera": {
+        "zoom_start": 1.02,
+        "zoom_end": 1.085,
+        "horizontal_drift": [
+          0.47,
+          0.5
+        ]
+      },
+      "grade": "eq=contrast=1.035:brightness=-0.004:saturation=0.94:gamma=1.01,colorbalance=rs=0.012:bs=-0.008:rh=0.018:bh=-0.012",
+      "transition_seconds": 0.25
+    },
+    {
+      "scene": "S01E03-SH06",
+      "camera": {
+        "zoom_start": 1.085,
+        "zoom_end": 1.015,
+        "horizontal_drift": [
+          0.5,
+          0.48
+        ]
+      },
+      "grade": "eq=contrast=1.025:brightness=-0.005:saturation=0.88:gamma=1.01,colorbalance=rs=0.005:bs=0.012:rh=0.012",
+      "transition_seconds": 0
+    }
+  ],
+  "sfx_mix": {
+    "ambience_target_lufs": -31,
+    "ducking_ratio": 5,
+    "limiter_ceiling_dbfs": -1.51
+  },
+  "implementation": "tools/build_episode_effects.py"
+}

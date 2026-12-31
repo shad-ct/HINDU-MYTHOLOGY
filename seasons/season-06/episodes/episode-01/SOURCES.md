@@ -1,6 +1,6 @@
-# S06E01 — source decisions and unresolved claims
+# S06E01 — source decisions and unresolved claims (v0.3 deep storytelling)
 
-**Draft adaptation, not a verified edition or a historical claim.** No translation text has been copied into the original Malayalam narration.
+**Draft adaptation — exact edition/verse verification remains open.** Expanded v0.2 adds explicit tradition labels in narration so viewers can distinguish separate textual and regional accounts.
 
 ## Narrative basis
 
@@ -12,21 +12,17 @@ Shiva Purana, Kumarakhanda Ganesha birth cycle; exact chapter/version pending.
 | --- | --- |
 | [Shaiva textual reference index](https://www.wisdomlib.org/hinduism/book/shiva-purana-english) | candidate only; selected tradition/text must be resolved |
 
-This episode selection is newly proposed under the user’s instruction to develop Seasons 5–8. It is not an already approved original episode list.
+Episode selection follows the expanded Seasons 5–8 roadmap proposal.
 
-## Specific issue to resolve
+## Specific tradition/continuity issue to resolve
 
 Human and elephant head states require separate references. Do not stage graphic violence against a child. Elephants are not disposable comic props.
 
-## Claim and version checklist
+## Expanded v0.3 subplot check checklist
 
-- Locate the actual passage in a named edition, not just a contents page or search snippet.
-- Verify relationships, boon/weapon conditions, form changes and event order used in the six scenes.
-- Record any intentionally excluded subplot and distinguish popular/regional additions.
-- Check paraphrased dialogue against meaning; do not label it a direct quote.
-- Have a fluent Malayalam reviewer read aloud for idiom, name pronunciation and respectful tone.
-- Resolve iconography only to the level needed for each on-screen state.
+- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–C.
+- Confirm each spoken tradition qualifier matches the chosen primary edition before locking audio.
+- Review all newly foregrounded characters in [CAST.md](CAST.md) before visual generation.
+- Complete native Malayalam read-aloud check.
 
-## Lock record
-
-Edition/version chosen: provisional above. Exact verses checked: see actual checking level, otherwise pending. Reviewer/date: pending. Approved script version: none. Researcher must update this record before production lock.
+Preserved v0.1 sources record: [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-01/SOURCES.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-01/SOURCES.md).

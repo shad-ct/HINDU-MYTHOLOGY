@@ -1,54 +1,54 @@
-# S08E04 — episode casting and state manifest
+# S08E04 — episode casting and state manifest (v0.3)
 
-Shot assignment is authoritative for this draft. A contextual/optional cast entry is not automatically a required on-screen asset. Existing previews are proposals and may not match the required age/costume. No approvals inferred.
+Preserves existing registered CH/EXP identities from v0.1 without modifying the background render queue. v0.2 expanded narration foregrounds additional backstory figures listed below; review and assign permanent character IDs before visual generation.
 
-| ID | Character | Episode state | Assigned shots / role |
+| ID | Character | Episode state (from v0.1 baseline) | Notes |
 | --- | --- | --- | --- |
-| EXP-058 | [സുകന്യ / Sukanya](../../../../characters/sukanya/DESIGN.md) | adult princess, capable and observant | S08E04-SH01, S08E04-SH02, S08E04-SH03, S08E04-SH04, S08E04-SH05, S08E04-SH06 |
-| EXP-059 | [ച്യവനൻ / Chyavana](../../../../characters/chyavana/DESIGN.md) | elder sage then rejuvenated adult, same identity markers | S08E04-SH01, S08E04-SH02, S08E04-SH03, S08E04-SH04, S08E04-SH05 |
-| EXP-060 | [അശ്വിനീദേവന്മാർ / Ashvins](../../../../characters/ashvins/DESIGN.md) | two distinct adult divine healer twins | S08E04-SH01, S08E04-SH03, S08E04-SH04, S08E04-SH05 |
-| EXP-061 | [ശര്യാതി / Sharyati](../../../../characters/sharyati/DESIGN.md) | father king, contextual role | S08E04-SH02 |
+| EXP-058 | [സുകന്യ / Sukanya](../../../../characters/sukanya/DESIGN.md) | adult princess, capable and observant | Existing CH/EXP design record |
+| EXP-059 | [ച്യവനൻ / Chyavana](../../../../characters/chyavana/DESIGN.md) | elder sage then rejuvenated adult, same identity markers | Existing CH/EXP design record |
+| EXP-060 | [അശ്വിനീദേവന്മാർ / Ashvins](../../../../characters/ashvins/DESIGN.md) | two distinct adult divine healer twins | Existing CH/EXP design record |
+| EXP-061 | [ശര്യാതി / Sharyati](../../../../characters/sharyati/DESIGN.md) | father king, contextual role | Existing CH/EXP design record |
 
-## Character-specific reference needs
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- Mada (മദൻ — noted separately as Mahabharata Vana Parva variant) — determine on-screen vs narration-only mention after audio lock; do not reuse an unrelated face.
+
+## Character-specific reference anchors
 
 ### EXP-058 — സുകന്യ
 
 Adult princess with alert almond eyes, warm brown skin, practical long braid and saffron-green drape. Agency and observation lead poses; no child-marriage styling.
 
-Required episode state: adult princess, capable and observant.
+Required state: adult princess, capable and observant.
 
-[Design](../../../../characters/sukanya/DESIGN.md) · [Angles](../../../../characters/sukanya/TURNAROUND.md) · [Expressions](../../../../characters/sukanya/EXPRESSIONS.md) · [Reference prompts](../../../../characters/sukanya/PROMPTS.md)
+[Design](../../../../characters/sukanya/DESIGN.md) · [Angles](../../../../characters/sukanya/TURNAROUND.md) · [Expressions](../../../../characters/sukanya/EXPRESSIONS.md) · [Prompts](../../../../characters/sukanya/PROMPTS.md)
 
 ### EXP-059 — ച്യവനൻ
 
 Elder sage with long grey beard and lined oval face; rejuvenated adult state preserves eye shape and brow. Both references dignified; age never encoded as monstrosity.
 
-Required episode state: elder sage then rejuvenated adult, same identity markers.
+Required state: elder sage then rejuvenated adult, same identity markers.
 
-[Design](../../../../characters/chyavana/DESIGN.md) · [Angles](../../../../characters/chyavana/TURNAROUND.md) · [Expressions](../../../../characters/chyavana/EXPRESSIONS.md) · [Reference prompts](../../../../characters/chyavana/PROMPTS.md)
+[Design](../../../../characters/chyavana/DESIGN.md) · [Angles](../../../../characters/chyavana/TURNAROUND.md) · [Expressions](../../../../characters/chyavana/EXPRESSIONS.md) · [Prompts](../../../../characters/chyavana/PROMPTS.md)
 
 ### EXP-060 — അശ്വിനീദേവന്മാർ
 
 Two adult divine healer twins with related but distinct faces, one longer jaw and one rounder brow, coordinated pale gold cloth. Separate IDs within group reference; no duplicate pasted face.
 
-Required episode state: two distinct adult divine healer twins.
+Required state: two distinct adult divine healer twins.
 
-[Design](../../../../characters/ashvins/DESIGN.md) · [Angles](../../../../characters/ashvins/TURNAROUND.md) · [Expressions](../../../../characters/ashvins/EXPRESSIONS.md) · [Reference prompts](../../../../characters/ashvins/PROMPTS.md)
+[Design](../../../../characters/ashvins/DESIGN.md) · [Angles](../../../../characters/ashvins/TURNAROUND.md) · [Expressions](../../../../characters/ashvins/EXPRESSIONS.md) · [Prompts](../../../../characters/ashvins/PROMPTS.md)
 
 ### EXP-061 — ശര്യാതി
 
 Adult king and Sukanya's father, strong grey-streaked beard, modest bronze crown, russet-and-ivory royal cloth. Concerned negotiator, no celebratory coercion pose.
 
-Required episode state: father king, contextual role.
+Required state: father king, contextual role.
 
-[Design](../../../../characters/sharyati/DESIGN.md) · [Angles](../../../../characters/sharyati/TURNAROUND.md) · [Expressions](../../../../characters/sharyati/EXPRESSIONS.md) · [Reference prompts](../../../../characters/sharyati/PROMPTS.md)
+[Design](../../../../characters/sharyati/DESIGN.md) · [Angles](../../../../characters/sharyati/TURNAROUND.md) · [Expressions](../../../../characters/sharyati/EXPRESSIONS.md) · [Prompts](../../../../characters/sharyati/PROMPTS.md)
 
 ## Lock checklist
 
-- Match the same ID, face and scale across shots and seasons.
-- Resolve every adult/child, disguise, armour, wound, transformation or divine-form state before animation.
-- Treat ensemble members as distinct people; group registry entries are not permission to clone one face.
-- Add a new design record before featuring an unlisted named character in a revised shot.
-- Check off-screen mentions against source notes; no unnecessary render required.
-
 No eye-poking reenactment or medical rejuvenation claim. Marriage circumstances ethically difficult; narrator must not prescribe obedience. Ashvins are twins, not duplicated Chyavana faces.
+
+Archived v0.1 cast assignment: [../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/CAST.md](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/CAST.md).

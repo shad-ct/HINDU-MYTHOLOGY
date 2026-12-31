@@ -1,61 +1,46 @@
-# S06E07 — story, world and continuity
+# S06E07 — expanded story, world and continuity (v0.3)
+
+[Episode README](README.md) · [Parts](PARTS.md) · [Archived v0.1 short story](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/STORY.md)
 
 Kartikeya accepts responsibility for confronting a boon-protected adversary; no exact infant age as fact.
 
-## Selected narrative basis
+## Selected narrative basis and tradition discipline
 
 Shiva Purana Kumara cycle / Skanda traditions; weapon, age and role details require version selection.
+
+Deep v0.3 dramatizes backstories, side characters, causal links and explicit tradition distinctions directly in narration so a first-time viewer does not need prior familiarity to follow the story. Conflicting regional or later-text variants are signalled aloud rather than silently merged.
 
 ## World and geography
 
 Deva encampment and open mythic battlefield; vel/spear silhouette consistent, no modern military kit.
 
-Camera language: portrait 9:16, eye-level human/deity encounters, restrained warm materials and readable faces. Vast mythic scale gets a separate establishing view before close emotion. Sets are proposed creative reconstructions, not archaeological evidence.
+## Complete multipart narrative
 
-## Complete six-beat treatment
+### S06E07-A — താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും
 
-### 1. S06E07-SH01
+കാർത്തികേയൻ ജനിക്കുന്നതിനും യുഗങ്ങൾക്കു മുമ്പ്, താരകാസുരൻ ഭൂമിയും ആകാശവും വിറപ്പിക്കുന്ന കഠിനതപസ്സിലൂടെയാണ് തന്റെ അജയ്യത നേടിയത്. കൊടിയ വേനലിലെ കടുത്ത ചൂടിലും തണുപ്പിലും നിശ്ശബ്ദതയിലും വർഷങ്ങളോളം നിന്നു ധ്യാനിച്ച താരകൻ, ഒടുവിൽ സ്രഷ്ടാവായ ബ്രഹ്മാവിനെ പ്രീതിപ്പെടുത്തി. കുശാഗ്രമായ അഹങ്കാരത്തോടെ അവൻ ചോദിച്ച വരം ഇതായിരുന്നു: സർവ്വവും ത്യജിച്ച് മഞ്ഞുനിറഞ്ഞ കൊടുമുടികളിൽ ധ്യാനമഗ്നനായ ശിവന് പിറക്കുന്ന ഒരു പുത്രനല്ലാതെ, മറ്റാർക്കും തന്നെ വധിക്കാൻ ഇടവരരുത്!
 
-താരകാസുരനെ തടയാൻ കഴിയാതെ ദേവന്മാർ പ്രതിസന്ധിയിലായിരുന്നു. ആ ദൗത്യം ഏറ്റെടുത്തത് കാർത്തികേയൻ. യുവസേനാനായകന്റെ ശക്തിയേക്കാൾ പ്രധാനമായത് അവൻ ഏറ്റെടുത്ത ചുമതലയായിരുന്നു.
+മരണത്തെ എന്നെന്നേക്കുമായി തോൽപ്പിച്ചുവെന്ന ഗർവ്വോടെ താരകൻ തന്റെ അസുരസേനയുമായി സ്വർഗ്ഗത്തിന്റെ പൊന്നിൻകവാടങ്ങൾ തകർത്ത് അകത്തുകയറി. യാഗാഗ്നികൾ കെടുത്തി, ഇന്ദ്രനെയും ദേവന്മാരെയും സിംഹാസനങ്ങളിൽ നിന്ന് ആട്ടിയോടിച്ച് മൂന്നു ലോകങ്ങളും അവൻ അടക്കിഭരിച്ചു. ആകാശവീഥികൾ നിശ്ശബ്ദമായി; അപമാനിതരായ ദേവന്മാർ തങ്ങളുടെ പ്രൗഢിയെല്ലാം ഉപേക്ഷിച്ച് കാടുകളിലും മേഘക്കീറുകളിലും ഒളിച്ചുകഴിയേണ്ടിവന്നു. പ്രാർത്ഥനകൾ പോലും ഭയംകൊണ്ട് ശബ്ദം താഴ്ത്തി.
 
-Staging: Kartikeya meets a worried deva council, shown as a young adult commander.
+പക്ഷേ അഹങ്കാരികൾ ഒരിക്കലും കാണാത്തൊരു വഴിത്തിരിവ് വിധി അവിടെ ഒരുക്കിവെച്ചിരുന്നു: താരകന്റെ ആ വരംതന്നെയാണ് അവന്റെ പതനത്തിലേക്കുള്ള കൽപ്പടവുകൾ പണിതത്. പാർവതിയുടെ കഠിനതപസ്സും ശിവന്റെ ഉണർവും അഗ്നിയിലൂടെയും ഗംഗയിലൂടെയും ശരവണപ്പൊയ്കയിലേക്ക് ഒഴുകിയ ദിവ്യതേജസ്സും ചേർന്ന്, ഒരിക്കലും സംഭവിക്കില്ലെന്ന് അവൻ പുച്ഛിച്ചുചിരിച്ച കാര്യം ഇപ്പോൾ യുവസേനാനായകനായി മുന്നിൽ എത്തിനിൽക്കുകയാണ്. കാത്തിരുന്ന പ്രഭാതത്തിന്റെ തിരശ്ശീല ഇനി മെല്ലെ ഉയരുകയായി.
 
-### 2. S06E07-SH02
+### S06E07-B — സേനകളേറ്റുമുട്ടിയ മഹാസമരം
 
-വരത്തിന്റെ സംരക്ഷണത്തിൽ താരകൻ അധികാരം വളർത്തിയെന്നാണ് ശൈവകഥകൾ പറയുന്നത്. സാധാരണ ബലപ്രയോഗം അവനെ തടയുന്നില്ല. പുതിയ നേതൃത്വമാണ് വേണ്ടിവന്നത്.
+പൊടിപടലങ്ങൾ ആകാശം മറച്ച വിശാലമായ യുദ്ധഭൂമിയിൽ ശംഖുകളും പെരുമ്പറകളും മുഴങ്ങി. കാർത്തികേയൻ മുന്നിൽ നിന്ന് ഉണർന്നുയർന്ന ദേവസേനയെ നയിച്ചു; ഇന്ദ്രനും മറ്റു ദേവന്മാരും നഷ്ടപ്പെട്ട ധൈര്യം വീണ്ടെടുത്ത് യുവനായകന്റെ ചുറ്റും ഉറച്ചുമുന്നേറി. ഒരൊറ്റ നിമിഷത്തിലെ മിന്നലാട്ടത്താൽ അലസമായി ജയിച്ച ലഘുവായൊരു കഥയായിരുന്നില്ല ഈ മഹാസമരം. താരകാസുരന്റെ പക്ഷത്ത് പരിചയസമ്പന്നരായ അനേകം സേനാനായകരും ഭീമൻ രഥങ്ങളും മാരകായുധങ്ങളുമായി ഉറച്ചുനിൽക്കുന്നൊരു പ്രബലമായ അസുരപ്പടയുണ്ടായിരുന്നു; അവരുടെ ആരവം ചക്രവാളത്തെപ്പോലും വിറപ്പിച്ചു.
 
-Staging: Taraka before an imposing standard, armies distant rather than dehumanised.
+പകലും രാത്രിയും വേർതിരിച്ചറിയാനാവാത്തവിധം ഘോരമായ ഏറ്റുമുട്ടൽ ദിവസങ്ങളോളം നീണ്ടുനിന്നു. ആകാശത്ത് ശരമഴ പെയ്തു; രഥചക്രങ്ങളുടെ ഇടിമുഴക്കം ഭൂമിയെ കിടിലംകൊള്ളിച്ചു. താരകൻ അവിശ്വസനീയമായ ശൂരതയോടെയും യുദ്ധതന്ത്രത്തോടെയും പൊരുതി ദേവസേനയെ പലതവണ ഉലച്ചുകളഞ്ഞു; അയാളുടെ കനത്ത ആക്രമണത്തിൽ തളർന്ന ദേവന്മാരുടെ കണ്ണുകളിൽ വീണ്ടും ഭയം നിഴലിച്ചു. ആ പ്രതിസന്ധിഘട്ടങ്ങളിലെല്ലാം കാർത്തികേയൻ പതറാതെ മുന്നോട്ടു ചെന്നു ഇന്ദ്രനെ താങ്ങിനിർത്തി, പടയാളികൾക്ക് പുതിയ ജീവനും ധൈര്യവും പകർന്നു. ഓരോ അടിയും ഓരോ ചെറുത്തുനിൽപ്പും നിറഞ്ഞ ആ ഭയങ്കരപോർക്കളത്തിൽ, പ്രായമല്ല ഉത്തരവാദിത്തമാണ് യഥാർത്ഥ സേനാനായകനെ വാർത്തെടുക്കുന്നതെന്ന് ആ യുവദേവൻ ലോകത്തിന് മുന്നിൽ തെളിയിച്ചു.
 
-### 3. S06E07-SH03
+### S06E07-C — വേലിന്റെ പ്രകാശവും പുതിയ പ്രഭാതവും
 
-ദേവസൈന്യത്തിന്റെ മുന്നിൽ കാർത്തികേയൻ നിന്നു. സൈന്യത്തെ നയിക്കാനും യുദ്ധത്തിന്റെ ഭാരം ഏറ്റെടുക്കാനും തയ്യാറായി. ഒറ്റവീരന്റെ പ്രകടനമായി മാത്രം ഇതിനെ കാണേണ്ടതില്ല.
+കൊടുങ്കാറ്റുപോലെ പെയ്തുതീർന്ന സേനായുദ്ധങ്ങൾക്കൊടുവിൽ, പൊടിപടലങ്ങൾക്കിടയിലൂടെ കാർത്തികേയനും താരകാസുരനും നേർക്കുനേർ നിന്നു. മേഘങ്ങൾ കറുത്തുനിന്ന ആ നിർണായകനിമിഷത്തിൽ, യുവസേനാനായകന്റെ വലതുകരത്തിൽ പ്രപഞ്ചത്തെ പ്രകാശിപ്പിക്കുന്ന ദിവ്യായുധം ഉയർന്നു — അമ്മ പാർവതിയുടെ അപാരമായ സ്നേഹവും ശക്തിയും നിറച്ച ആ തിളങ്ങുന്ന വേൽ, സംസ്കൃതശാഖകളിൽ വാഴ്ത്തപ്പെടുന്ന ആ ദിവ്യശക്തി! ഇരുവശത്തുമുള്ള തളർന്ന സൈന്യങ്ങൾ ശ്വാസം അടക്കിപ്പിടിച്ചു; കാറ്റുപോലും നിശ്ചലമായി, ഭൂമിയും ആകാശവും ആ നിമിഷത്തിനായി കാത്തുനിന്നു.
 
-Staging: Commander addresses distinct devas, one stable spear, organised ranks.
+കാർത്തികേയൻ മനസ്സ് ഏകാഗ്രമാക്കി ആ തിളങ്ങുന്ന ശക്തിവേൽ അന്തരീക്ഷത്തിലേക്ക് അയച്ചു. ഭീകരമായ ചോരപ്പുഴകളോ വികൃതകാഴ്ചകളോ അല്ല അവിടെ തെളിഞ്ഞത് — മറിച്ച് കറുത്ത മേഘങ്ങളെ കീറിമുറിക്കുന്നൊരു മിന്നൽപ്രഭയായിരുന്നു! ആ പ്രകാശധാരയിൽ താരകന്റെ അഹങ്കാരവും നീണ്ട അടിച്ചമർത്തലും തകർന്നുനിരന്നു; അവന്റെ കറുത്ത പതാക നിശ്ശബ്ദമായി ഭൂമിയിലേക്ക് താണുവീണു. ആകാശം വീണ്ടും തെളിഞ്ഞു, കണ്ണീരണഞ്ഞ ദേവന്മാർ ആശ്വാസത്തോടെ യുവനായകനെ വാഴ്ത്തിപ്പാടി. താരകന്റെ പതനത്തോടെ സ്വർഗ്ഗത്തിന് സമാധാനം തിരികെ ലഭിക്കുമ്പോഴും നമ്മുടെ യാത്ര ഇവിടെ തീരുന്നില്ല; കടൽത്തിരകൾ ആർത്തലയ്ക്കുന്ന തമിഴ് കന്തപുരാണത്തിന്റെ മഹത്തായ ലോകത്തേക്ക് — തിരുച്ചെന്തൂരും സൂരപദ്മനും കാത്തിരിക്കുന്ന വേറിട്ടൊരു കഥാചക്രത്തിലേക്ക് — നമ്മൾ ഇനി പ്രവേശിക്കുകയാണ്.
 
-### 4. S06E07-SH04
-
-താരകനുമായി ഏറ്റുമുട്ടൽ നടന്നു. വൻശക്തിയുള്ള എതിരാളിയെ നേരിട്ട് കാർത്തികേയൻ ചെറുത്തു. വരത്തിന്റെ അഭിമാനം വിജയമുറപ്പാക്കിയില്ല.
-
-Staging: Two opposing warriors in separate attack poses; contact implied by dust cutaway.
-
-### 5. S06E07-SH05
-
-ഒടുവിൽ താരകൻ വധിക്കപ്പെട്ടു. ദേവന്മാരുടെ ഭീഷണി മാറി. യുവദേവന്റെ സേനാനായകസ്ഥാനം കഥയിൽ ഉറപ്പിക്കപ്പെട്ടു; ഉത്തരവാദിത്തം ഏറ്റെടുത്തതിന്റെ ഫലമായിരുന്നു ആ വിജയം.
-
-Staging: Taraka standard falls, Kartikeya lowers spear, devas regroup in relief.
-
-### 6. S06E07-SH06
-
-താരകന്റെ കഥ ഇവിടെ അവസാനിക്കുന്നു. ഇനി തമിഴ് കന്ദപുരാണപാരമ്പര്യത്തിലെ മറ്റൊരു പോരാട്ടത്തിലേക്ക്: സൂരപദ്മനും മുരുകനും.
-
-Staging: Spear silhouette against ocean sunrise, source-change card added in edit.
-
-## Continuity audit
+## Continuity and sensitivity audit
 
 Do not conflate Taraka and Surapadman. No exact six-day age or universal weapon provenance until sourced. No child-soldier triumph imagery.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
+## Version comparison (v0.1 → v0.3)
 
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+- v0.1 compressed draft: **6 short beats, 81 words** (preserved at [../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/STORY.md](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/STORY.md)).
+- v0.3 deep storytelling draft: **3 named parts, 341 words** (4.21×), removing the earlier <1-min / <2-min ceiling.

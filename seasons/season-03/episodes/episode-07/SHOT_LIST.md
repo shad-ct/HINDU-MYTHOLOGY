@@ -1,18 +1,16 @@
-# S03E07 — six-scene shot board
+# S03E07 — multipart storyboard framework (v0.3)
 
-All timecodes provisional; total 49s. Retime to approved narration. Each SH ID has matching SCRIPT, VISUALS and ANIMATION entries.
+**Provisional planning board: 3 named parts, ~218s (3.6 min) at 120 wpm + pauses.** No short-runtime cap applies. Do not generate final episode stills or video until the AI Studio recording for each part is supplied and measured (audio-first workflow).
 
-| Shot | Estimate | Scale / lens proposal | Cast IDs | Action and consequence |
+| Part ID | Provisional window | Words | Sub-episode focus | Shot breakdown plan |
 | --- | --- | --- | --- | --- |
-| S03E07-SH01 | 0–9s | Close / 65mm equivalent | CH-102, CH-079 | Shishupala stands across the assembly from composed Krishna; no visible offence counter. |
-| S03E07-SH02 | 9–17s | Wide / 28mm equivalent | CH-017, CH-019, CH-079, CH-102 | Yudhishthira hosts; Sahadeva gestures toward Krishna; Shishupala rises. |
-| S03E07-SH03 | 17–24s | Medium / 40mm equivalent | CH-102, CH-079 | Shishupala speaks angrily; delegates remain diverse and mostly still, Krishna listens. |
-| S03E07-SH04 | 24–33s | Medium close / 50mm equivalent | CH-103, CH-079, CH-102 | Brief memory of Shrutashrava petitioning Krishna, then return to same assembly angle. |
-| S03E07-SH05 | 33–41s | Close reaction / 65mm equivalent | CH-079, CH-102 | One discus exits frame; cut to fallen crown and symbolic light, no severed head. |
-| S03E07-SH06 | 41–49s | Closing wide / 35mm equivalent | CH-079 | Assembly fades to a small tied rice bundle before a palace threshold. |
+| S03E07-A | 0–73s (est.) | 142w | രാജസൂയത്തിനുള്ള വഴിയും ശിശുപാലന്റെ ജനനവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E07-B | 73–150s (est.) | 151w | നൂറു തെറ്റുകളുടെ വാഗ്ദാനവും സഭയിലെ അപമാനവും | Expand into 3–6 shots after AI Studio WAV is measured |
+| S03E07-C | 150–218s (est.) | 133w | പ്രകാശലയനവും മയസഭയിലെ അസൂയയും | Expand into 3–6 shots after AI Studio WAV is measured |
 
-## Edit instructions
+## Staging guidance
 
-Start the first narration over the opening image immediately. A narrative transformation, death or major battle action uses an intentional cut between separate approved stills. Do not ask a short loop to invent the missing event. Reserve the lower area for Malayalam captions and the right edge for platform UI; check a real phone preview before export. Keep geography and screen direction established in STORY.md.
-
-Output proposal: 1080×1920 portrait, 24 fps. This is a design choice, not a platform requirement. Use a clean master without platform watermarks. Number revised assets with the shot ID and version; no files are implied to exist.
+- Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
+- Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
+- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Preserved v0.1 six-shot breakdown for reference: [../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-07/SHOT_LIST.md](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-07/SHOT_LIST.md).

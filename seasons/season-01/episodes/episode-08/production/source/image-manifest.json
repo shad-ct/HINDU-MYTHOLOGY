@@ -1,0 +1,164 @@
+[
+  {
+    "id": "S01E08-SH01",
+    "old_board_estimate": "0–8s",
+    "lens": "Close / 65mm equivalent",
+    "cast_ids": [
+      "CH-036",
+      "CH-035"
+    ],
+    "staging": "Damayanti watches Bahuka arrive with a chariot; no miraculous reveal yet.",
+    "episode": "S01E08",
+    "episode_number": 8,
+    "order": 1,
+    "asset": "production/assets/S01E08-SH01-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH01. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Damayanti watches Bahuka arrive with a chariot; no miraculous reveal yet. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-3c18da24-3f89-4460-8add-e84af66a08dc.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2510584,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E08-SH02",
+    "old_board_estimate": "8–16s",
+    "lens": "Wide / 28mm equivalent",
+    "cast_ids": [
+      "CH-035",
+      "CH-036",
+      "CH-038"
+    ],
+    "staging": "Gaming pieces fall beside an empty throne; dissolve to couple in worn forest cloth.",
+    "episode": "S01E08",
+    "episode_number": 8,
+    "order": 2,
+    "asset": "production/assets/S01E08-SH02-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH02. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Gaming pieces fall beside an empty throne; dissolve to couple in worn forest cloth. Identity/state anchors: King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. Pushkara: Adult prince; medium brown skin, rounder face than Nala, thick brows, short dark beard. Ochre and dull plum royal cloth, dice as separate prop. Competitive satisfaction and later discomfort; no grotesque body used to signal vice. Episode state: gambling opponent at court. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/pushkara/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-3aefd7c1-b348-4bb2-ac28-50147e713415.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2458405,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E08-SH03",
+    "old_board_estimate": "16–25s",
+    "lens": "Medium / 40mm equivalent",
+    "cast_ids": [
+      "CH-036"
+    ],
+    "staging": "Damayanti wakes in an empty forest clearing; no romantic moonlit abandonment.",
+    "episode": "S01E08",
+    "episode_number": 8,
+    "order": 3,
+    "asset": "production/assets/S01E08-SH03-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH03. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Damayanti wakes in an empty forest clearing; no romantic moonlit abandonment. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-cadb913f-433d-46e1-8f9c-84e59d4dd20b.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2571496,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E08-SH04",
+    "old_board_estimate": "25–33s",
+    "lens": "Medium close / 50mm equivalent",
+    "cast_ids": [
+      "CH-035",
+      "CH-040"
+    ],
+    "staging": "Bahuka tends chariot at Rituparna’s court; a messenger scroll is an anonymous prop.",
+    "episode": "S01E08",
+    "episode_number": 8,
+    "order": 4,
+    "asset": "production/assets/S01E08-SH04-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH04. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Bahuka tends chariot at Rituparna’s court; a messenger scroll is an anonymous prop. Identity/state anchors: King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. King Rituparna: Mature king; brown skin, slender long face, fine dark beard streaked grey, neat hair. Muted green and pale gold royal drapery. Observant thoughtful gaze; dice knowledge and chariot sequences require independent prop planning. Episode state: royal passenger/employer. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-rituparna/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-d899730d-2657-455c-a444-9918cc66c6bf.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2649463,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E08-SH05",
+    "old_board_estimate": "33–43s",
+    "lens": "Close reaction / 65mm equivalent",
+    "cast_ids": [
+      "CH-036",
+      "CH-035"
+    ],
+    "staging": "Damayanti questions Bahuka at eye level; recognisable hand movement, creative continuity motif.",
+    "episode": "S01E08",
+    "episode_number": 8,
+    "order": 5,
+    "asset": "production/assets/S01E08-SH05-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH05. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Damayanti questions Bahuka at eye level; recognisable hand movement, creative continuity motif. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-31038fc7-9025-431a-846b-9f1b0ecdee96.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2593411,
+    "review_state": "awaiting visual QA"
+  },
+  {
+    "id": "S01E08-SH06",
+    "old_board_estimate": "43–53s",
+    "lens": "Closing wide / 35mm equivalent",
+    "cast_ids": [
+      "CH-036",
+      "CH-035"
+    ],
+    "staging": "Couple reunited without erasing worn clothing; recovered royal seal in background marks later restoration.",
+    "episode": "S01E08",
+    "episode_number": 8,
+    "order": 6,
+    "asset": "production/assets/S01E08-SH06-v01.png",
+    "prompt": "Create one original portrait 9:16 cinematic still for S01E08, shot S01E08-SH06. World: Vidarbha palace, exile forest, Rituparna’s chariot yard and reunion chamber; use a recurring tied cloth/hand gesture as an editorial recognition motif, explicitly a creative choice. Exact moment: Couple reunited without erasing worn clothing; recovered royal seal in background marks later restoration. Identity/state anchors: Damayanti: Adult princess then queen; warm brown skin, heart-shaped face, dark thoughtful eyes, long braided black hair. Rosewood and cream royal cloth; travel state uses faded ochre and fewer ornaments. Intelligence and decisive love, followed by exhaustion and hope. Episode state: royal adult then worn exile cloth, returning to court with agency. King Nala: Adult Nishadha king; brown skin, balanced oval face, expressive eyes, black wavy hair and neat moustache. Peacock-blue and ivory court cloth. Bahuka disguise changes posture, hair and clothing under a separately reviewed transformation brief; do not use disability as moral ugliness. Not the Vanara engineer. Episode state: royal adult, exile cloth, then Bahuka disguise; separate references needed. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/damayanti/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/king-nala/previews/review-sheet-v1.png"
+    ],
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-73137e44-a5ff-4ecc-93ad-24275973b5ff.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2653781,
+    "review_state": "awaiting visual QA"
+  }
+]

@@ -1,23 +1,33 @@
-# S05E05 — Malayalam publishing and cover draft
+# S05E05 — Malayalam publishing and cover draft (v0.3 multipart)
 
-**Copy draft; no channel update or upload performed.**
+**Copy draft only; nothing uploaded or scheduled.**
 
-## Primary video title
+## Series base title
 
 കാളി പ്രത്യക്ഷപ്പെട്ട നിമിഷം
 
-## Alternate title
+## Suggested multipart release titles
 
-കാളിയുടെ ജനനം: ഈ തീരുമാനത്തിന് പിന്നിലെ കഥ
+- **S05E05-A**: കാളിയുടെ ജനനം — ഭാഗം A: ചണ്ഡമുണ്ഡന്മാരുടെ മുന്നേറ്റവും കോപത്തിന്റെ അഗ്നിയും
+- **S05E05-B**: കാളിയുടെ ജനനം — ഭാഗം B: പുരികക്കൊടിയിൽനിന്നുയർന്ന ഉഗ്രസാന്നിധ്യം
+- **S05E05-C**: കാളിയുടെ ജനനം — ഭാഗം C: ഈ രംഗത്തിന് ശേഷം ശിവനില്ല
 
 ## Copyable description
 
 ```text
-കാളിക്ക് പല പാരമ്പര്യങ്ങളിൽ പല പ്രത്യക്ഷകഥകളുണ്ട്. ഇവിടെ പറയുന്നത് ദേവീമാഹാത്മ്യത്തിലെ ഒരു നിമിഷം: യുദ്ധത്തിനിടയിൽ ദേവിയുടെ ഭ്രൂമധ്യത്തിൽനിന്ന് ഉയർന്ന ശക്തി.
+കാളി പ്രത്യക്ഷപ്പെട്ട നിമിഷം — കഥാനേരം (ദേവീകഥകൾ). വിശദമായ 3 ഭാഗങ്ങളുള്ള (v0.3) അവതരണം.
 
-ശത്രുസൈന്യത്തിന്റെ മുന്നേറ്റം തകർന്നു. കാളിയുടെ ഇടപെടൽ യുദ്ധത്തിന്റെ ഗതി മാറ്റി. പക്ഷേ ചണ്ഡനും മുണ്ഡനും നേരിട്ട അവസാനം അടുത്ത കഥയിൽ വേറിട്ട് കാണാം.
+ശുംഭനിശുംഭന്മാരുടെ യുദ്ധം പൂർത്തിയായതെങ്കിലും, ആ യുദ്ധത്തിലെ ഒരു നിർണ്ണായകനിമിഷത്തിലേക്ക് ഇപ്പോൾ നമ്മൾ വീണ്ടും നോക്കുകയാണ്. ദൂതനായ സുഗ്രീവന്റെ വാക്കുകൾ പരാജയപ്പെട്ട്, ധൂമ്രലോചനൻ ഒരൊറ്റ ഹൂംകാരത്തിൽ ചാമ്പലായതിന് തൊട്ടുപിന്നാലെ നടന്ന രംഗമാണിത്. രോഷത്താൽ വിറച്ച ശുംഭൻ തന്റെ ഏറ്റവും വിശ്വസ്തരായ സേനാനായകരായ ചണ്ഡനെയും മുണ്ഡനെയും വിളിച്ചുവരുത്തി കല്പിച്ചു — വലിയൊരു സേനയുമായി പോയി, മുടിയിൽപ്പിടിച്ചോ വലിച്ചിഴച്ചോ ആ അഹങ്കാരിയായ ദേവിയെ ബലമായി എന്റെ മുന്നിലേക്ക് കൊണ്ടുവരൂ!
 
-കഥാനേരം — ദേവീകഥകൾ. വിവിധ പാഠങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിവരങ്ങൾ മാറാം. ഈ അവതരണത്തിന്റെ പാഠാധാരവും വ്യത്യാസങ്ങളും നിർമ്മാണക്കുറിപ്പുകളിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നു.
+ആ കല്പനയുമായി മഞ്ഞുമലകളുടെ ശാന്തമായ താഴ്വരയിലേക്ക് രഥങ്ങളുടെയും കുതിരകളുടെയും ഗജപ്പടയുടെയും കറുത്തൊരു തിരമാല ഇരച്ചുകയറി. സ്വർണ്ണക്കവചങ്ങളിട്ട ചണ്ഡനും മുണ്ഡനും മുന്നിൽ നിന്ന് അലറിവിളിച്ചു; അവരുടെ കൊടിമരങ്ങളും വാളുകളും പകൽവെളിച്ചത്തിൽ മിന്നിത്തിളങ്ങി. ഹിമാലയത്തിലെ തണുത്ത ശുദ്ധവായുവിൽ അസ്ത്രങ്ങളുടെയും കാഹളങ്ങളുടെയും അരോചകമായ ശബ്ദം കലർന്നു; താഴ്വരയിലെ പക്ഷികൾ പേടിച്ച് ആകാശത്തേക്ക് ചിറകടിച്ചുയർന്നു.
+
+ഉയർന്ന പാറപ്പുറത്ത് ദേവി അപ്പോൾ സൗമ്യയായി തന്റെ സ്വർണ്ണസിംഹത്തിനരികെ ഇരിക്കുകയായിരുന്നു. കാറ്റ് അവളുടെ പട്ടുവസ്ത്രത്തെ തലോടുകയായിരുന്നു. എന്നാൽ അവളുടെ സമ്മതമില്ലാതെ ബലമായി പിടിച്ചുകൊണ്ടുപോകാൻ വരുന്ന ആ അവഹേളനത്തിന്റെ മുന്നേറ്റം കണ്ട നിമിഷം, അംബികയുടെ മുഖത്തെ ശാന്തമായ മന്ദഹാസം പെട്ടെന്ന് മാഞ്ഞു. അവളുടെ വെളുത്ത മുഖം, പ്രത്യേകിച്ച് ഭ്രൂമധ്യം, കാർമേഘംപോലെ ഇരുണ്ടുകറുത്തു.
+
+അത് നിസ്സാരമായ കോപമോ കാരണമേയില്ലാത്ത ക്രൂരതയോ ആയിരുന്നില്ല; ഒരാളുടെ അന്തസ്സിനും സ്വാതന്ത്ര്യത്തിനും നേരെയുള്ള അതിക്രമത്തെ ചെറുക്കുന്ന പരമമായ പ്രതിരോധത്തിന്റെ തീകുണ്ഡമായിരുന്നു. ആ നിശ്ശബ്ദതയുടെ ആഴത്തിൽനിന്ന് ഒരു കൊടുങ്കാറ്റ് ഉണരാൻ പോകുകയായിരുന്നു.
+
+ചണ്ഡനും മുണ്ഡനും തങ്ങളുടെ ധിക്കാരപൂർവ്വമായ ചിരി തുടർന്നു; ഒരു പെണ്ണിനെ പിടിച്ചുകെട്ടാൻ ഇത്രയധികം സൈന്യം എന്തിനാണെന്ന് ചില പടയാളികൾ അടക്കംപറഞ്ഞുപോലും! എന്നാൽ അംബികയുടെ മുഖത്ത് കണ്ട ആ ഇരുട്ട്, ഏത് പർവതച്ചരിവിലും വീശാത്തത്ര കടുത്ത കൊടുങ്കാറ്റിന്റെ മുന്നറിയിപ്പായിരുന്നു. അവളുടെ നിശ്ചലമായ കണ്ണുകൾ താഴെയുള്ള സൈന്യത്തിലേക്ക് തറഞ്ഞു; ആകാശത്ത് കാർമേഘങ്ങൾ ഒരുമിച്ച് ഉരുണ്ടുകൂടി; ഭൂമി നിമിഷനേരത്തേക്ക് ശ്വാസം നിർത്തി. തൊട്ടരികിലെ മഞ്ഞുമരങ്ങളുടെ ഇലകൾ പോലും അനങ്ങാതായി; പഴയ ലോകത്തെ മുഴുവൻ അമ്പരപ്പിക്കുന്ന ഒരു ജന്മത്തിന് വേദി ഒരുങ്ങിക്കഴിഞ്ഞിരുന്നു.
+
+വിവിധ ഗ്രന്ഥങ്ങളിലും പ്രാദേശിക പാരമ്പര്യങ്ങളിലും വിശദാംശങ്ങൾ വ്യത്യാസപ്പെടാം; തിരഞ്ഞെടുത്ത പാരമ്പര്യം വിവരണത്തിൽത്തന്നെ വ്യക്തമാക്കിയിരിക്കുന്നു.
 ```
 
 ## Hashtags
@@ -26,18 +36,14 @@
 
 ## Pinned discussion prompt
 
-കാളിയുടെ ജനനം എന്ന കഥയിലെ ഏത് തീരുമാനമാണ് നിങ്ങളെ ഏറ്റവും ചിന്തിപ്പിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
+കാളിയുടെ ജനനം എന്ന കഥയിലെ ഏത് ഉപകഥയോ കഥാപാത്രത്തിന്റെ തീരുമാനമോ ആണ് നിങ്ങൾ ആദ്യമായി ശ്രദ്ധിച്ചത്? നിങ്ങൾ കേട്ട പാരമ്പര്യവും പങ്കുവയ്ക്കാം.
 
-## Cover / thumbnail copy
+## Cover / thumbnail label & spec
 
 **ഭയത്തിനുമുന്നിലെ ശക്തി**
 
-## Cover generation specification
-
 ```text
-Create an original cinematic cover illustration, portrait 9:16 master with a crop-safe central composition for an optional 16:9 companion thumbnail. Kali emerges as a separate composed silhouette beside Ambika’s fierce gaze; no torn skin or explosive head effect. Match the registered faces and episode states from CAST.md. Realistic materials and readable emotion, controlled light, one clear visual question. No text generated inside the image, no logos, no gore, no film/actor likeness. Keep space for a short Malayalam headline to be added in layout.
+Create an original cinematic portrait 9:16 cover (crop-safe centre for optional 16:9 companion) for S05E05 (കാളിയുടെ ജനനം). Kali emerges as a separate composed silhouette beside Ambika’s fierce gaze; no torn skin or explosive head effect. Maintain registered character identities, dignified clothing, natural light, zero text baked into the art, zero gore, and space for real Malayalam typography in layout.
 ```
 
-## Layout and release checks
-
-Add the supplied Malayalam headline in a real Malayalam font after generation. Test a small phone preview and the alternative crop; do not cut heads, weapons or essential clues. Caption, thumbnail, title and description must describe the same selected version. Confirm the actual channel name/rights settings and final media before upload. Release dates and visibility remain unset.
+Preserved v0.1 publishing draft: [../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-05/PUBLISHING.md](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-05/PUBLISHING.md).

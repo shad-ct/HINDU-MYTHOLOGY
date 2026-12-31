@@ -1,62 +1,74 @@
-# S05E02 — AI Studio audio copy sheet
+# S05E02 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക.]
-സൃഷ്ടിയുടെ തുടക്കത്തിൽ ബ്രഹ്മാവിന് മുന്നിൽ രണ്ടു ഭീഷണികൾ: മധുവും കൈടഭനും. വിഷ്ണു യോഗനിദ്രയിൽ. സഹായത്തിനായി ബ്രഹ്മാവ് ദേവിയെ സ്തുതിച്ചു.
+### S05E02-A — പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ദേവീമാഹാത്മ്യത്തിൽ യോഗനിദ്രയും ദേവിയുടെ ശക്തിയായി പ്രത്യക്ഷപ്പെടുന്നു. അവൾ വിഷ്ണുവിൽനിന്ന് പിന്മാറിയപ്പോൾ വിഷ്ണു ഉണർന്നു. കഥയിലെ ഇടപെടൽ അവിടെ തുടങ്ങി.
+<storytelling> ദേവീമാഹാത്മ്യത്തിലെ ആദ്യചരിത്രത്തിലേക്കാണ് നമ്മളിപ്പോൾ ശാന്തമായി മടങ്ങുന്നത്. അതിപുരാതനമായ ഒരു കൽപ്പാവസാനത്തിലെ മഹാപ്രളയകാലം. സൂര്യനില്ല, ചന്ദ്രനില്ല, നക്ഷത്രങ്ങളോ കരയോ കാറ്റോ ഒന്നുമില്ല — അറ്റമില്ലാത്ത നീലക്കറുത്ത പ്രളയജലം മാത്രം സർവ്വത്ര നിശ്ചലമായി വ്യാപിച്ചുകിടക്കുന്നു. <softly> ആ അനന്തമായ ജലപ്പരപ്പിൽ, ആയിരം തലകളുള്ള അനന്തനാഗത്തിന്റെ മടിത്തട്ടിൽ മഹാവിഷ്ണു ഗാഢമായ യോഗനിദ്രയിലാണ്. പ്രപഞ്ചത്തിന്റെ മുഴുവൻ ചുമതലയും തന്റെ ഉള്ളിൽ അടക്കി ഉറങ്ങുന്ന ആ നിശ്ശബ്ദതയിൽ, സൃഷ്ടികർത്താവായ ബ്രഹ്മാവ് വിഷ്ണുവിന്റെ നാഭിയിൽനിന്നുയർന്ന സ്വർണ്ണത്താമരയിൽ ഇരുന്ന് പുതിയൊരു ലോകത്തെ സ്വപ്നം കാണുകയായിരുന്നു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-വിഷ്ണു അസുരന്മാരെ നേരിട്ടു. ദീർഘമായ പോരാട്ടത്തിലും അവർ അഭിമാനത്തോടെ ചെറുത്തുനിന്നു. സ്വന്തം ബലത്തിൽ മതിമറന്നവർ വിഷ്ണുവിന് വരം നൽകാമെന്ന് പറഞ്ഞു.
+<pause> എന്നാൽ ആദിമമായ ആ പ്രശാന്തതയിലാണ് ആദ്യത്തെ ഇരുണ്ട ഭീഷണി ഉണർന്നത്. പുരാണകഥയുടെ ഗാംഭീര്യമാർന്ന ഭാഷയിൽ പറഞ്ഞാൽ, നിദ്രയിലായിരുന്ന വിഷ്ണുവിന്റെ ചെവിയിലെ മാലിന്യത്തിൽനിന്ന്, ആദികാലത്തെ തമസ്സും അഹന്തയും ഉറഞ്ഞുകൂടിയതുപോലെ രണ്ട് ഭീമാകാരരായ അസുരന്മാർ ഉയർന്നുവന്നു — മധുവും കൈടഭനും! <tense> ഇരുളിന്റെ വലിയ തിരകളെപ്പോലെ ജലത്തിനു മുകളിലൂടെ നടന്നെത്തിയ അവർ, നാഭികമലത്തിൽ തനിച്ചിരുന്ന ബ്രഹ്മാവിനെ കണ്ട് കൊല്ലാനായി പാഞ്ഞടുത്തു. അവരുടെ കാൽച്ചുവട്ടിൽ പ്രളയജലം വിറച്ചു; ഭയപ്പെടുത്തുന്ന അട്ടഹാസം അന്ധകാരത്തിൽ അലയടിച്ചു.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവരുടെ തന്നെ വാഗ്ദാനം വിഷ്ണു ഉപയോഗിച്ചു. നിങ്ങൾ എന്നാൽ വധിക്കപ്പെടട്ടെ എന്നായിരുന്നു ആവശ്യം. അസുരന്മാർ നിബന്ധനവച്ച് രക്ഷപ്പെടാൻ ശ്രമിച്ചു എന്നാണ് കഥ.
+<whispering> ആയുധമില്ല, സഹായിക്കാൻ ആരുമില്ല; തൊട്ടരികെ കിടക്കുന്ന മഹാവിഷ്ണുവാകട്ടെ ആഴമേറിയ നിദ്രയിൽനിന്ന് ഉണരുന്നുമില്ല. ഒരു നിമിഷത്തിനുള്ളിൽ തന്റെ സൃഷ്ടി സ്വപ്നങ്ങളെല്ലാം ഇരുട്ടിൽ മാഞ്ഞുപോകുമെന്നറിഞ്ഞ നിസ്സഹായതയുടെ ആ അങ്ങേയറ്റത്താണ് ബ്രഹ്മാവ് തന്റെ കണ്ണുകൾ അടച്ചത്. <reverent> വിഷ്ണുവിന്റെ ഇമകളിൽ ഉറങ്ങിയിരുന്ന ആ പരമശക്തിയെ അദ്ദേഹം നേരിട്ട് വിളിച്ചു — യോഗനിദ്രാദേവിയെ!
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഒടുവിൽ മധുവും കൈടഭനും വധിക്കപ്പെട്ടു. ബ്രഹ്മാവിന്റെ ഭീഷണി മാറി. ദേവിയുടെ മായാശക്തിയും വിഷ്ണുവിന്റെ ഇടപെടലും ചേർന്നാണ് ഈ പതിപ്പ് പരിഹാരം വിവരിക്കുന്നത്.
+<reverent> ഭയത്തിൽനിന്ന് ഉദിച്ച, എക്കാലത്തെയും മഹത്തായ പ്രാർത്ഥനയായിരുന്നു അത്: സ്വാഹയും സ്വധയും പ്രപഞ്ചമാതാവുമായ മഹാമായയേ, സൃഷ്ടിയും സ്ഥിതിയും സംഹാരവും നടത്തുന്ന വിശ്വേശ്വരിയേ, നീയാണ് ഈ ജഗന്നാഥനെപ്പോലും നിദ്രയിലാഴ്ത്തിയത്; ഈ പ്രപഞ്ചത്തിന്റെ തുടർച്ച കാക്കാൻ നീ സൗമ്യമായി പിന്മാറി, ആ പ്രഭുവിനെ ഉണർത്തി അസുരന്മാരെ കീഴടക്കൂ എന്നായിരുന്നു ബ്രഹ്മാവിന്റെ വികാരഭരിതമായ സ്തുതി. <softly> അളക്കാനാവാത്ത ആ ഇരുട്ടിന്റെ കടലിന് നടുവിൽ, ബ്രഹ്മാവിന്റെ ഓരോ വാക്കും ഓരോ ദീപനാളംപോലെ പ്രകാശിച്ച് മുകളിലേക്കുയർന്നു. കാറ്റില്ലാത്ത ആ പ്രളയരാത്രിയിൽ, ജഗത്തിന്റെ അമ്മയുടെ കാതുകളിലേക്ക് ആ ആർദ്രമായ വിളി ഒടുവിൽ എത്തുകതന്നെ ചെയ്തു.
 
-[ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.]
-അഹങ്കാരത്തിന്റെ വാക്ക് തന്നെ കെണിയായി. അടുത്ത കഥയിൽ, ഓരോ തുള്ളി രക്തവും പുതിയ ശത്രുവാകുന്ന രക്തബീജനെ ദേവി എങ്ങനെ നേരിട്ടു?
+### S05E02-B — അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും
 
+<softly> ബ്രഹ്മാവിന്റെ ആ ആർദ്രമായ സ്തുതിയിൽ പ്രസന്നയായ യോഗനിദ്രാദേവി, വിഷ്ണുവിന്റെ കണ്ണുകളിൽനിന്നും മുഖത്തുനിന്നും ഹൃദയത്തിൽനിന്നും നെഞ്ചിൽനിന്നും ബാഹുക്കളിൽനിന്നും സൗമ്യമായ നിലാവുപോലെ പിന്മാറി. അവളുടെ പ്രഭാവം അന്തരീക്ഷത്തിലേക്ക് ഉയർന്നതോടെ, ആ നിശ്ചലതയ്ക്ക് ജീവൻ വച്ചു. <pause> നിമിഷത്തിനുള്ളിൽ താമരക്കണ്ണുകൾ തുറന്ന മഹാവിഷ്ണു, നാഭികമലത്തിനരികെ ബ്രഹ്മാവിനെ ഭീഷണിപ്പെടുത്തുന്ന മധുവിനെയും കൈടഭനെയും കണ്ടു. ഒട്ടും മടിക്കാതെ അദ്ദേഹം അനന്തനാഗത്തിൽനിന്ന് എഴുന്നേറ്റ് പ്രളയസമുദ്രത്തിലേക്ക് ഇറങ്ങി; അതോടെ ആദിമമായ ഒരു മഹായുദ്ധം ആരംഭിച്ചു.
+
+<tense> ഇരുവരും തമ്മിൽ അഞ്ഞൂറല്ല, ആയിരമല്ല — അയ്യായിരം വർഷങ്ങളോളം നീണ്ടുനിന്ന കഠിനമായ കൈയുദ്ധം! ആയുധങ്ങളുടെ തളർച്ചയില്ല, വിശ്രമമില്ല, പകലും രാത്രിയുമില്ല; ആഘാതങ്ങളിൽ പ്രളയജലം ആകാശത്തോളമുയർന്നു; ഇരുണ്ട തിരമാലകൾ പരസ്പരം തകർന്ന് നുരപതച്ചു. <thoughtful> ആയിരക്കണക്കിന് വർഷങ്ങൾ കടന്നിട്ടും മധുവും കൈടഭനും തെല്ലും തളർന്നില്ല; വിഷ്ണുവും പിന്മാറിയില്ല. ആ യുദ്ധത്തിന്റെ ഉച്ചസ്ഥായിയിൽ, ബ്രഹ്മാവിന്റെ പ്രാർത്ഥന കേട്ട മഹാമായ തന്നെ അവരുടെ ബുദ്ധിയെ മോഹത്താൽ മൂടി.
+
+<firm> വിജയത്തിനായല്ല, സ്വന്തം ശക്തിയിലുള്ള അതിരറ്റ അഹങ്കാരത്തിൽ മുങ്ങി അവർ ഉറക്കെ പൊട്ടിച്ചിരിച്ചു! മുന്നിൽ നിൽക്കുന്ന ജഗന്നാഥനോട് അവർ തന്നെ പറഞ്ഞു: നിന്റെ ഈ അപാരമായ പോരാട്ടമികവിൽ ഞങ്ങൾ അത്യന്തം സന്തുഷ്ടരാണ്; ഇഷ്ടമുള്ള ഏത് വരവും ഞങ്ങളോട് ചോദിച്ചുകൊള്ളൂ! <thoughtful> നോക്കൂ, ഇവിടെ വരദാതാവായ ദേവനെ അസുരൻ വിരട്ടുന്ന വൃകാസുരകഥയല്ല നടക്കുന്നത്; മഹാമായയുടെ മോഹംമൂലം ശത്രുക്കൾ തന്നെ തങ്ങൾ ദൈവത്തിനും മുകളിലാണെന്ന് ധരിച്ച് വരം വാഗ്ദാനം ചെയ്ത അപൂർവ്വനിമിഷമാണിത്.
+
+<storytelling> ഒരൊറ്റ നിമിഷംപോലും പാഴാക്കാതെ വിഷ്ണു ശാന്തമായ പുഞ്ചിരിയോടെ ചോദിച്ചു: നിങ്ങളുടെ വാക്ക് സത്യമാണെങ്കിൽ, നിങ്ങൾ രണ്ടുപേരും എന്റെ കൈകളാൽ വധിക്കപ്പെടണം! <tense> ആ വാക്കുകൾ കേട്ടതും അസുരന്മാരുടെ പൊട്ടിച്ചിരി പെട്ടെന്ന് മാഞ്ഞു. കെണിയിലായെന്ന് തിരിച്ചറിഞ്ഞെങ്കിലും, ചുറ്റും കരയില്ലാത്ത പ്രളയജലം മാത്രം കണ്ട അവർ ഒരു കൗശലനിബന്ധന കൂട്ടിച്ചേർത്തു: ഞങ്ങളെ വധിക്കാമെങ്കിൽ, ഒരൊറ്റ തുള്ളി വെള്ളംപോലുമില്ലാത്ത ഉണങ്ങിയ ഇടത്തുവച്ചു മാത്രമേ ആകാവൂ! ആ വാക്ക് പറഞ്ഞതോടെ തങ്ങൾ മരണത്തെ തോൽപ്പിച്ചുവെന്നായിരുന്നു അവരുടെ ധിക്കാരം നിറഞ്ഞ വിശ്വാസം.
+
+### S05E02-C — ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും
+
+<reflective> അറ്റമില്ലാത്ത പ്രളയജലത്തിന് നടുവിൽ എവിടെയാണ് ഒരൊറ്റ തുള്ളി വെള്ളംപോലുമില്ലാത്ത ഉണങ്ങിയ ഇടം? എങ്ങോട്ട് നോക്കിയാലും തിരകളില്ലാത്ത, ആഴമുള്ള നീലജലം മാത്രം! തങ്ങൾ എക്കാലത്തേക്കുമായി സുരക്ഷിതരാണെന്ന് വിശ്വസിച്ച് മധുവും കൈടഭനും ആശ്വസിച്ചു. <pause> എന്നാൽ സർവ്വലോകത്തെയും താങ്ങുന്ന മഹാവിഷ്ണു ശാന്തമായി പുഞ്ചിരിച്ചുകൊണ്ട് തന്റെ വിശാലമായ തുടയുയർത്തി. പ്രളയജലത്തിനപ്പുറമുള്ള ആ ഉറച്ച, ഉണങ്ങിയ ഇടത്ത് ഇരുവരെയും കിടത്തിക്കൊണ്ട്, ശംഖചക്രധാരിയായ അദ്ദേഹം അവരുടെ അഹങ്കാരത്തിന് വിരാമമിട്ടു. ചോരയോ ഭീകരമായ കാഴ്ചകളോ ഒന്നുമല്ല, സ്വന്തം വാക്കിന്റെയും അഹന്തയുടെയും കെണിയിലകപ്പെട്ട മൂഢമായ ധിക്കാരത്തിന്റെ ശാന്തമായ അന്ത്യമായിരുന്നു അത്.
+
+<softly> അതോടെ നാഭികമലത്തിലെ ഭീഷണി ഒഴിഞ്ഞു; കറുത്ത തിരമാലകൾ ശാന്തമായി. പേടിയൊഴിഞ്ഞ ബ്രഹ്മാവിന് വീണ്ടും സൃഷ്ടിയുടെ ആദ്യപ്രഭാതത്തിലേക്ക് സ്വതന്ത്രമായി ഉണരാൻ കഴിഞ്ഞു; നക്ഷത്രങ്ങളുടെയും ഭൂമിയുടെയും ജീവന്റെയും പാട്ടുകൾ ആരംഭിക്കാൻ വഴിയൊരുങ്ങി. <reverent> എന്നാൽ ഈ കഥയിലെ ഏറ്റവും വലിയ അത്ഭുതം ഒന്ന് ശ്രദ്ധിച്ചു നോക്കൂ — മഹിഷാസുരയുദ്ധത്തിലെന്നപോലെ ദേവി ഇവിടെ മുന്നിൽ വാളെടുത്ത് പോരാടുന്നില്ല. എന്നിട്ടും ഉറങ്ങുന്ന വിഷ്ണുവിന്റെ നിദ്രയിലും ഉണർവിലും, ബ്രഹ്മാവിന്റെ കാവൽപ്രാർത്ഥനയിലും, അസുരന്മാരുടെ ബുദ്ധിയെ മറച്ച മോഹത്തിലും ചലിച്ചത് ഒരേയൊരു ദേവിയാണ്!
+
+<thoughtful> ആരാധനാപാരമ്പര്യങ്ങളിൽ ഈ മൂന്ന് ചരിത്രങ്ങളെ മഹാകാളി, മഹാലക്ഷ്മി, മഹാസരസ്വതി എന്നീ മൂന്ന് തിളങ്ങുന്ന നാമങ്ങളുമായി ചേർത്തുവയ്ക്കാറുണ്ട് — നിദ്രയുടെയും ഉണർവിന്റെയും മഹാകാളി, മഹിഷനെ കീഴടക്കിയ വീരസൗന്ദര്യമുള്ള മഹാലക്ഷ്മി, അറിവിന്റെയും ശുദ്ധബുദ്ധിയുടെയും മഹാസരസ്വതി. എന്നാൽ അവർ മൂന്ന് അപരിചിതരായ ദേവിമാരല്ല; ഒരേ സമുദ്രത്തിന്റെ ആഴവും തിരയും നുരയുംപോലെ, കാലത്തിനൊത്ത് പല ഭാവമെടുക്കുന്ന ഒരേയൊരു മഹാശക്തിയാണ്.
+
+<storytelling> മേധസ്സുമഹർഷിയുടെ വിവരണത്തിലെ ഈ സത്യം പൂർണമായി തെളിയിക്കാൻ ഇനി മൂന്നാം ചരിത്രത്തിന്റെ കൊടുങ്കാറ്റിലേക്കാണ് നമ്മൾ കടക്കുന്നത്. ഓരോ തുള്ളി വീഴുമ്പോഴും പുതിയ ശത്രുക്കൾ മുളയ്ക്കുന്ന ഒരു വിചിത്രമായ യുദ്ധഭൂമിയും, അവിടെ തന്ത്രം മാറ്റുന്ന കാളിയും ഇനി നമ്മളെ കാത്തിരിക്കുന്നു. <reflective> നിദ്രയിൽനിന്ന് ഉണർന്ന പ്രപഞ്ചത്തിന്റെ വെളിച്ചം, ഇനി കൊടുംയുദ്ധത്തിന്റെ കനത്ത നിഴലുകളെ എങ്ങനെയാണ് കീഴടക്കുന്നതെന്ന് നമുക്കൊരുമിച്ച് കേൾക്കാം; ആ കാഴ്ച ദേവീമാഹാത്മ്യത്തിന്റെ ഏറ്റവും തീവ്രമായ ഹൃദയമാണ്.
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- മഹാദേവി / യോഗനിദ്ര — Mahadevi / Mahamaya / Yoganidra; test the name in the actual sentence, not in isolation.
-- വിഷ്ണു — Vishnu; test the name in the actual sentence, not in isolation.
-- അനന്തശേഷൻ — Ananta Shesha; test the name in the actual sentence, not in isolation.
-- ബ്രഹ്മാവ് — Brahma; test the name in the actual sentence, not in isolation.
-- മധു — Madhu; test the name in the actual sentence, not in isolation.
-- കൈടഭൻ — Kaitabha; test the name in the actual sentence, not in isolation.
+- മഹാദേവി / യോഗനിദ്ര — Mahadevi / Mahamaya / Yoganidra; audition inside the sentence.
+- വിഷ്ണു — Vishnu; audition inside the sentence.
+- അനന്തശേഷൻ — Ananta Shesha; audition inside the sentence.
+- ബ്രഹ്മാവ് — Brahma; audition inside the sentence.
+- മധു — Madhu; audition inside the sentence.
+- കൈടഭൻ — Kaitabha; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S05E02-SH01 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S05E02-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S05E02-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S05E02-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S05E02-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S05E02-SH06 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Quiet water movement and open-air wind; reduce under every spoken name. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S05E02-A | പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 83–113s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S05E02-B | അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും | മൃദുലമായ സ്വരത്തിൽ, സ്നേഹത്തോടും സംവേദനക്ഷമതയോടും കൂടി; വികാരം അമിതമാക്കാതെ. | 82–110s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S05E02-C | ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും | ചിന്താപരമായി, അല്പം സാവധാനത്തിൽ; ശ്രോതാവിന് ഓർക്കാനും ബന്ധിപ്പിക്കാനും സമയം നൽകുക. | 83–112s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 90 (whitespace heuristic). Planning speech range: 39–52 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **571** (up from 90 in v0.1). Provisional speech range: **248–335s** (4.1–5.6 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

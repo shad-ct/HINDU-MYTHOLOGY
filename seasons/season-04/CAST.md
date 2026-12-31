@@ -1,6 +1,6 @@
-# Season 04 — full cast and episode states
+# Season 04 — full cast and v0.3 deep storytelling mentions
 
-| ID | Character | Episodes and states |
+| ID | Character | Episodes and states (base CH/EXP registry) |
 | --- | --- | --- |
 | CH-153 | [അഗ്നിദേവൻ / Agni Deva](../../characters/agni-deva/DESIGN.md) | [S04E16](episodes/episode-16/CAST.md): divine witness returning Sita unharmed |
 | CH-123 | [അഹല്യ / Ahalya](../../characters/ahalya/DESIGN.md) | [S04E01](episodes/episode-01/CAST.md): adult ascetic, unseen presence to visible honoured host |
@@ -37,3 +37,19 @@
 | CH-132 | [വാലി / Vali](../../characters/vali/DESIGN.md) | [S04E08](episodes/episode-08/CAST.md): adult vanara king, duelling to covered mortal injury |
 | CH-139 | [വിഭീഷണൻ / Vibhishana](../../characters/vibhishana/DESIGN.md) | [S04E11](episodes/episode-11/CAST.md): court adviser defending envoy protocol · [S04E12](episodes/episode-12/CAST.md): adult court adviser to unarmed asylum seeker · [S04E14](episodes/episode-14/CAST.md): mentioned family alternative, optional reaction · [S04E15](episodes/episode-15/CAST.md): brother and successor, grieving duty · [S04E17](episodes/episode-17/CAST.md): new Lanka king, departure guest role |
 | CH-122 | [വിശ്വാമിത്രൻ / Vishwamitra](../../characters/vishwamitra/DESIGN.md) | [S04E01](episodes/episode-01/CAST.md): elder guide · [S04E02](episodes/episode-02/CAST.md): guide authorising attempt |
+
+## Additional characters/figures foregrounded in v0.3 narration (pending registry review)
+
+- [S04E01](episodes/episode-01/CAST.md): Shatananda (ശതാനന്ദൻ); Rishyashringa (ഋശ്യശൃംഗൻ); Tataka & Subahu (താടക, സുബാഹു)
+- [S04E02](episodes/episode-02/CAST.md): Kushadhvaja (കുശധ്വജൻ); Mandavi & Shrutakirti (മണ്ഡവി, ശ്രുതകീർത്തി)
+- [S04E03](episodes/episode-03/CAST.md): Sumantra (സുമന്ത്രൻ)
+- [S04E04](episodes/episode-04/CAST.md): Jabali (ജാബാലി); Atri & Anasuya (അത്രി, അനസൂയ)
+- [S04E05](episodes/episode-05/CAST.md): Viradha (വിരാധൻ); Sharabhanga & Sutikshna (ശരഭംഗൻ, സുതീക്ഷ്ണൻ); Agastya (അഗസ്ത്യൻ)
+- [S04E06](episodes/episode-06/CAST.md): Kabandha (കബന്ധൻ); Matanga (മതംഗമുനി); Ayomukhi (അയോമുഖി)
+- [S04E07](episodes/episode-07/CAST.md): Mayavi (മായാവി); Ruma (രുമ)
+- [S04E08](episodes/episode-08/CAST.md): Tara (താര) — political counsel & mediation
+- [S04E09](episodes/episode-09/CAST.md): Swayamprabha (സ്വയംപ്രഭ); Mainaka (മൈനാകപർവതം); Surasa (സുരസ); Simhika (സിംഹിക); Lankini (ലങ്കിനി)
+- [S04E10](episodes/episode-10/CAST.md): Trijata (ത്രിജട); Kakasura (കാകാസുരൻ — remembered context)
+- [S04E14](episodes/episode-14/CAST.md): Dhumraksha, Vajradamshtra, Akampana, Prahasta, Atikaya (ലങ്കാനേതാക്കൾ); Sushena (സുശേണൻ)
+- [S04E15](episodes/episode-15/CAST.md): Matali (മാതലി); Agastya (അഗസ്ത്യൻ — Aditya Hridaya context)
+- [S04E17](episodes/episode-17/CAST.md): Lava & Kusha (ലവകുശന്മാർ); Valmiki (വാല്മീകി); Kaladuta / Durvasa (കാലദൂതൻ, ദുർവാസാവ് — Uttara Kanda)

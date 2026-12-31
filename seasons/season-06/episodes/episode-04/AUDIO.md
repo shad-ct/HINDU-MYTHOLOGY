@@ -1,59 +1,61 @@
-# S06E04 — AI Studio audio copy sheet
+# S06E04 — AI Studio audio copy sheet (v0.3 deep storytelling multipart)
 
-**Written audio plan only. No audio generated or auditioned.** Use the direction block as instructions and the clean narration as spoken content. Bracket cues in the expressive version are editorial directions, not a supported command syntax guaranteed by every TTS model. If they are spoken aloud, use AUDIO_CLEAN.md.
+**Written audio plan only. No audio generated or auditioned.** Audio-first order applies: record from this sheet (or per-part sheets in [PARTS.md](PARTS.md)) before generating episode visuals/video. Inline English `<expression>` tags follow [planning/AUDIO_EXPRESSION_STANDARD.md](../../../../planning/AUDIO_EXPRESSION_STANDARD.md).
+
+Plain raw tagged whole-episode copy: [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) · Untagged companion: [AUDIO_CLEAN.md](AUDIO_CLEAN.md) · Per-part sheets: [PARTS.md](PARTS.md)
 
 ## 1. Copy into the voice direction/instruction field
 
 ```text
-സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും ചതുരബ്രാക്കറ്റിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
+സ്വാഭാവികമായ കേരള മലയാളത്തിൽ, മുതിർന്ന പൊതുപ്രേക്ഷകർക്കായി കഥ പറയുക. ശബ്ദം ഊഷ്മളവും വ്യക്തവുമായിരിക്കണം. ഒരേയൊരു കഥാകൃത്തിന്റെ ശബ്ദം തുടരുക. ആദരവും കൗതുകവും ആവശ്യമായിടത്ത് പ്രകടിപ്പിക്കുക; കഥാപാത്രങ്ങളെ കാർട്ടൂൺ ശബ്ദത്തിൽ അനുകരിക്കരുത്. നൽകിയ മലയാളം മാത്രം വായിക്കുക. തലക്കെട്ടുകളും <expression> ടാഗുകളിലുള്ള ഭാവനിർദേശങ്ങളും വായിക്കരുത്. പുതിയ വാക്കുകളോ സംഗീതമോ ചേർക്കരുത്. നഷ്ടവും വേദനയും പറയുമ്പോൾ ശബ്ദം താഴ്ത്തുക; നിർണായക തീരുമാനത്തിനുശേഷം ചെറിയ ഇടവേള നൽകുക. വേഗം കൂട്ടി കഥ ഒതുക്കരുത്.
 ```
 
-## 2. Complete Malayalam narration with expression cues
+## 2. Complete Malayalam narration with inline `<expression>` tags
+
+For direct copy-paste without headings, open [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) or each part’s `parts/PART_X_TAGGED.txt`.
 
 ```text
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഒരാളുടെ വീഴ്ച കണ്ടു ചിരിച്ച ചന്ദ്രൻ. അതിൽ വേദനിച്ച ഗണേശൻ. ജനപ്രിയ ഗണേശകഥകളിൽ ഈ പരിഹാസം ഒരു ശാപത്തിലേക്കാണ് നീങ്ങുന്നത്.
+### S06E04-A — നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ചന്ദ്രൻ സ്വന്തം സൗന്ദര്യത്തിൽ അഭിമാനിച്ചിരുന്നുവെന്നാണ് കഥ. മറ്റൊരാളുടെ രൂപത്തെ പരിഹസിച്ചപ്പോൾ ആ അഭിമാനം അപമാനമായി മാറി. ഗണേശൻ പ്രതിഷേധിച്ചു.
+<storytelling> ആ ആനന്ദകരമായ വിരുന്നിനുശേഷം മഞ്ഞുവിരിച്ച കാട്ടുവഴിയിലൂടെ ഗണപതി വീട്ടിലേക്ക് മടങ്ങുന്ന ശാന്തമായ രാത്രിയായിരുന്നു അത്. ആകാശത്ത് പാൽനിലാവ് പൊഴിക്കുന്ന പൂർണ്ണചന്ദ്രൻ, പുൽനാമ്പുകളിൽ വെള്ളിമുത്തുകൾ പോലെ തിളങ്ങുന്ന മഞ്ഞുതുള്ളികൾ, സമീപത്തുള്ള അരുവിയുടെ മൃദുവായ കളകളശബ്ദം, ഇടയ്ക്കിടെ ഇരുട്ടിൽ മിന്നുന്ന മിന്നാമിനുങ്ങുകൾ — ചുറ്റുപാടും ഒരു കവിതപോലെ നിശ്ചലവും മനോഹരവുമായിരുന്നു. <warm> മുന്നിൽ ചെറിയ ചുവടുകളോടെ തന്റെ പ്രിയപ്പെട്ട കൂട്ടുകാരനായ മൂഷികൻ വഴികാട്ടിയായി ഓടി.
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഗണേശന്റെ ശാപത്തോടെ ചന്ദ്രന്റെ മഹിമയ്ക്ക് തടസ്സം വന്നതായി ഭക്തിപാരമ്പര്യം പറയുന്നു. ചെയ്ത പരിഹാസം നിസ്സാരമല്ലെന്ന് ചന്ദ്രൻ തിരിച്ചറിഞ്ഞു.
+<curious> പക്ഷേ പെട്ടെന്ന് പായൽ നിറഞ്ഞ കല്ലിനിടയിൽനിന്ന് മെലിഞ്ഞൊരു പാമ്പ് ശബ്ദമില്ലാതെ പാത കുറുകെ ഇഴഞ്ഞുനീങ്ങി. ആ അപ്രതീക്ഷിതകാഴ്ചയിൽ ഞെട്ടിവിറച്ച ചെറിയ മൂഷികൻ പെട്ടെന്ന് ഒരു വശത്തേക്ക് ചാടിമാറിയപ്പോൾ, ഗണപതി ചെറുതായൊന്ന് കാലിടറി പതുക്കെ നിലത്തുവീണു. ആ വീഴ്ചയിൽ പരിഹാസമോ വിരൂപതയോ ഒട്ടുമുണ്ടായിരുന്നില്ല; വേഗംതന്നെ ശാന്തമായി എഴുന്നേറ്റ ഗണപതി, പൊടിതട്ടിക്കൊണ്ട് പേടിച്ചുവിറച്ച തന്റെ ചെറിയ കൂട്ടുകാരനെ സ്നേഹത്തോടെ തലോടി ആശ്വസിപ്പിച്ചു. <pause>
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-അവൻ ക്ഷമ ചോദിച്ചു. ഗണേശൻ ശാപത്തിന്റെ കാഠിന്യം ലഘൂകരിച്ചു എന്നാണ് തുടർകഥ. തെറ്റ് അംഗീകരിക്കുന്നതിനും തിരുത്തലിനും ഇടം ലഭിച്ചു.
+<tense> എന്നാൽ അപ്പോഴേക്കും മേഘക്കീറുകൾക്കിടയിലൂടെ തിളങ്ങുന്ന വെള്ളിരഥത്തിൽ സഞ്ചരിച്ചിരുന്ന ചന്ദ്രൻ താഴേക്ക് നോക്കി. തന്റെ തണുത്ത സൗന്ദര്യത്തിലും പ്രകാശത്തിലും അമിതമായി അഭിമാനിച്ചിരുന്ന ചന്ദ്രൻ, ആ വീഴ്ച കണ്ട് അടക്കാനാവാത്ത അഹങ്കാരത്തോടെ നിർദ്ദയമായി പൊട്ടിച്ചിരിച്ചു! നിലാവൊഴുകിയ വനത്തിന്റെ സമാധാനം കീറിമുറിച്ച ആ പരിഹാസച്ചിരി മരക്കൊമ്പുകളിൽ തട്ടി പ്രതിധ്വനിച്ചു; ഒരു ചെറിയ കാലിടർച്ചയെക്കാൾ ഏറെ ആഴത്തിൽ ആ ക്രൂരമായ ചിരി ഗണപതിയുടെ ഹൃദയത്തെ മുറിവേൽപ്പിച്ചു. കാട്ടരുവിയുടെ പാട്ടുപോലും ആ നിമിഷം നിശ്ചലമായതുപോലെ തോന്നി. <solemn>
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-ഈ വിശ്വാസവുമായി ചില ആചാരങ്ങൾ ബന്ധിപ്പിക്കപ്പെടുന്നു. അവയെ ശാസ്ത്രീയ അപകടമായി കാണിക്കാതെ, പാരമ്പര്യത്തിന്റെ ഭാഗമായി മാത്രം മനസ്സിലാക്കാം. കേന്ദ്രത്തിൽ മറ്റുള്ളവരുടെ മാന്യതയാണ്.
+### S06E04-B — ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും
 
-[ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.]
-പരിഹാസത്തിൽനിന്ന് ഉത്തരവാദിത്തത്തിലേക്കുള്ള കഥ അവസാനിക്കുന്നു. അടുത്തത്, വ്യാസന്റെ വാക്കുകൾ എഴുത്താകുമ്പോൾ ഗണേശൻ മുന്നോട്ടുവച്ച നിബന്ധന.
+<solemn> ഗണപതി ശാന്തമായി തലയുയർത്തി, മേഘങ്ങൾക്ക് മുകളിൽ ചിരിച്ചുനിൽക്കുന്ന ചന്ദ്രനെ ഉറച്ചതും ആഴമേറിയതുമായ കണ്ണുകളോടെ നോക്കി. മറ്റൊരാളുടെ രൂപത്തെയോ ഇടർച്ചയെയോ നോക്കി പരിഹസിക്കുന്ന ആ അഹങ്കാരം സൗന്ദര്യമല്ല, ഹൃദയത്തെ കല്ലാക്കുന്ന ക്രൂരതയാണെന്ന് അവന്റെ ഗംഭീരമായ വാക്കുകൾ ഓർമിപ്പിച്ചു. <firm> ഗണപതി ശാപം ഉച്ചരിച്ചു: നിന്റെ അഹങ്കാരത്തിനു കാരണമായ ഈ തിളക്കം ഇനി മങ്ങട്ടെ; ഗണേശചതുർത്ഥി നാളിൽ നിന്റെ മുഖം കാണുന്നവർക്കുപോലും അനാവശ്യ അപവാദവും കള്ളാരോപണവും നേരിടേണ്ടിവരട്ടെ! നിമിഷങ്ങൾക്കുള്ളിൽ ആകാശത്തുനിന്ന് വെള്ളിപ്രഭ പൂർണമായി മാഞ്ഞുപോയി; നദികളും കാട്ടുപാതകളും മലനിരകളും കനത്ത ഇരുട്ടിലാണ്ടു, പ്രപഞ്ചമാകെ വിഷാദത്തിന്റെ നിശ്ശബ്ദനിഴൽ വീണു.
 
+<softly> നിലാവ് അണഞ്ഞതോടെ അങ്കലാപ്പിലായ ദേവന്മാർ ഓടിയെത്തി ഗണപതിയോട് കരുണയ്ക്കായി വിനയപൂർവം അപേക്ഷിച്ചു. തെറ്റുപറ്റിയതറിഞ്ഞ് അഹങ്കാരം തകർന്ന ചന്ദ്രനും വെള്ളിരഥം വിട്ടിറങ്ങി, കിരീടം താഴ്ത്തി, നിറഞ്ഞ പശ്ചാത്താപത്തോടെ കൈകൂപ്പി മാപ്പുചോദിച്ചു; തന്റെ നിർദ്ദയമായ ചിരി ഉണ്ടാക്കിയ മുറിവിനെക്കുറിച്ച് അവൻ ഹൃദയം തുറന്ന് ഏറ്റുപറഞ്ഞു. <warm> ആത്മാർത്ഥമായ ആ മാപ്പപേക്ഷയിൽ ഗണപതിയുടെ മനസ്സ് മെല്ലെ അലിഞ്ഞു. ശാപം പൂർണമായി മായ്ച്ചില്ലെങ്കിലും അവൻ അതിന് ദയവുള്ളൊരു ഇളവു നൽകി: നീ എന്നെന്നും ഇരുളിൽ മറഞ്ഞുകിടക്കേണ്ടതില്ല; പക്ഷേ ഓരോ മാസവും വളരുകയും ക്ഷയിക്കുകയും ചെയ്തുകൊണ്ട് പ്രകാശവും ഇരുട്ടും ഒരുപോലെ അറിഞ്ഞ് വിനയം എന്നും ഓർമ്മിക്കട്ടെ. <reflective> ചതുർത്ഥിയിലെ ചന്ദ്രദർശനവുമായി ബന്ധപ്പെട്ട ഈ ഭക്തിവിശ്വാസം, പരിഹാസം വിതയ്ക്കുന്ന മുറിവിനെക്കുറിച്ചുള്ളൊരു ജീവനുള്ള ഓർമയായി ജനഹൃദയങ്ങളിൽ ഇന്നും നിലനിൽക്കുന്നു. <pause>
+
+### S06E04-C — സ്യമന്തകമണിയുടെ നിഴൽ
+
+<storytelling> ചതുർത്ഥി നാളിലെ ചന്ദ്രനെ കണ്ടാൽ അനാവശ്യ അപവാദം ഉണ്ടാകുമെന്ന ആ ഭക്തിപാരമ്പര്യം, നമ്മൾ മൂന്നാം സീസണിൽ കേട്ടൊരു പ്രസിദ്ധമായ കൃഷ്ണകഥയുമായും ചേർത്താണ് ഭക്തർ ഓർക്കുന്നത് — സ്യമന്തകമണിയുടെ വിസ്മയകരമായ കഥ! <pause> സൂര്യദേവൻ സ്നേഹത്തോടെ നൽകിയ, പകൽവെളിച്ചം പോലെ തിളങ്ങുന്ന ആ ദിവ്യരത്നം സത്രാജിത്തിൽ നിന്ന് വാങ്ങി അണിഞ്ഞുകൊണ്ട് സഹോദരനായ പ്രസേനൻ നായാട്ടിനായി കൊടുംവനത്തിലേക്ക് പോയി. ദിവസങ്ങൾ കഴിഞ്ഞിട്ടും പ്രസേനൻ മടങ്ങിവരാതിരുന്നപ്പോൾ ദ്വാരകയിലെ തെരുവുകളിലെങ്ങും വേദനാജനകമായൊരു കിംവദന്തി പടർന്നു: ആ അമൂല്യമണി മോഷ്ടിക്കാനായി കൃഷ്ണൻതന്നെയാണ് അയാളെ വകവരുത്തിയതെന്ന കള്ളാരോപണം! നിരപരാധിയായിരുന്നിട്ടും ആ സംശയം കൃഷ്ണന്റെ മനസ്സിനെ ആഴത്തിൽ നൊമ്പരപ്പെടുത്തി.
+
+<tense> തന്റെ സത്യസന്ധത തെളിയിക്കാൻ ശാന്തനായി പുറപ്പെട്ട കൃഷ്ണൻ കാട്ടുപാതയിലൂടെ പ്രസേനന്റെ കാൽപ്പാടുകൾ പിന്തുടർന്നു. കൊടുംവനത്തിനുള്ളിൽ ഒരു കരുത്തനായ സിംഹം പ്രസേനനെ കൊന്നുവെന്ന് അദ്ദേഹം കണ്ടെത്തി; തുടർന്ന് ആ സിംഹത്തിന്റെ അടയാളങ്ങൾ തേടി ഇരുണ്ടൊരു പർവതഗുഹയിലേക്ക് കടന്നു. അവിടെ ആ സിംഹത്തെ വീഴ്ത്തിയ കരുത്തനായ കരടിരാജാവ് ജാംബവാൻ, തന്റെ കൊച്ചുകുഞ്ഞിന് കളിപ്പാട്ടമായി ആ തിളങ്ങുന്ന മണി സൂക്ഷിച്ചുവെച്ചിരുന്നു! <reverent> ഗുഹയ്ക്കുള്ളിൽ നടന്ന നീണ്ടതും ആദരണീയവുമായ ഏറ്റുമുട്ടലിനൊടുവിൽ കൃഷ്ണന്റെ യഥാർത്ഥ മഹത്വം തിരിച്ചറിഞ്ഞ ജാംബവാൻ, നിറഞ്ഞ ഭക്തിയോടെ ആ രത്നം തിരികെ ഏൽപ്പിച്ചു; അങ്ങനെ സത്രാജിത്തിനും ദ്വാരകവാസികൾക്കും മുന്നിൽ കൃഷ്ണന്റെ പേരിൽ വീണ കള്ളാരോപണത്തിന്റെ കരിനിഴൽ പൂർണമായി മാഞ്ഞു. <reflective> ഒരു ചെറിയ പരിഹാസത്തിനും കള്ളവാക്കിനും എത്ര വലിയ ഇരുട്ടുണ്ടാക്കാനാകുമെന്നും, സത്യവും വിനയവും എങ്ങനെ ആകാശത്തിനു വീണ്ടും തെളിഞ്ഞ നിലാവേകുമെന്നും ചന്ദ്രന്റെയും സ്യമന്തകത്തിന്റെയും ഈ ബന്ധം നമ്മെ ശാന്തമായി ഓർമ്മിപ്പിക്കുന്നു. ഇനി ഒരു വിളക്കിനരികെ പനയോലയും നാരായവും കാത്തിരിക്കുന്ന ശാന്തമായൊരു ഗുഹയിലേക്കാണ് നമ്മൾ കടക്കുന്നത്. <pause>
 ```
 
-## 3. Clean copy and segment workflow
+## 3. Part-by-part recording workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+Record each part (`Part A`–`Part C`) separately with the same voice and direction field, keeping 0.4–0.8s pauses around key transitions and reversals. Use [AUDIO_CLEAN.md](AUDIO_CLEAN.md) if the voice reads tags aloud.
 
 ## Pronunciation audition list
 
-- ഗണേശൻ — Ganesha; test the name in the actual sentence, not in isolation.
-- ചന്ദ്രൻ — Chandra; test the name in the actual sentence, not in isolation.
-- മൂഷികൻ — Mushika; test the name in the actual sentence, not in isolation.
+- ഗണേശൻ — Ganesha; audition inside the sentence.
+- ചന്ദ്രൻ — Chandra; audition inside the sentence.
+- മൂഷികൻ — Mushika; audition inside the sentence.
 
-## Scene sound and delivery plan
+## Part delivery and sound plan
 
-| Shot | Narration delivery | Planned ambience/effects |
-| --- | --- | --- |
-| S06E04-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E04-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E04-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E04-SH04 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E04-SH05 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S06E04-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| Part | Title | Delivery direction | Provisional speech | Post-production audio direction |
+| --- | --- | --- | --- | --- |
+| S06E04-A | നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 58–80s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E04-B | ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; പ്രധാന ആശയങ്ങൾക്കിടയിൽ ചെറിയ ഇടവേള. | 58–80s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
+| S06E04-C | സ്യമന്തകമണിയുടെ നിഴൽ | സ്വാഭാവികമായ കഥാകഥനശൈലിയിൽ, വ്യക്തമായും സാവധാനത്തിലും; പ്രധാന പേരുകൾക്കും ബന്ധങ്ങൾക്കും ചെറിയ ഊന്നൽ. | 70–95s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
-Word count: 83 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Total spoken words: **428** (up from 83 in v0.1). Provisional speech range: **186–255s** (3.1–4.2 min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.

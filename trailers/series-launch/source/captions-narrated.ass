@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Malayalam,44,&H00EEE5D6,&H00EEE5D6,&H00111A1C,&H80000000,0,0,0,0,100,100,0,0,1,2,0,2,95,95,230,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.61,Default,,0,0,0,,{\fad(60,60)}ഒരു തീരുമാനത്തിന് ഒരു ലോകത്തെ\Nമാറ്റാൻ കഴിയുമോ?
+Dialogue: 0,0:00:04.44,0:00:06.08,Default,,0,0,0,,{\fad(60,60)}ത്യാഗത്തിന്റെ വില.
+Dialogue: 0,0:00:06.08,0:00:08.05,Default,,0,0,0,,{\fad(60,60)}ഭക്തിയുടെ കരുത്ത്.
+Dialogue: 0,0:00:08.05,0:00:10.17,Default,,0,0,0,,{\fad(60,60)}സ്നേഹത്തിന്റെ ആഴം.
+Dialogue: 0,0:00:10.17,0:00:13.18,Default,,0,0,0,,{\fad(60,60)}ധർമ്മവും ശക്തിയും.
+Dialogue: 0,0:00:13.18,0:00:15.76,Default,,0,0,0,,{\fad(60,60)}ജ്ഞാനവും അന്വേഷണവും.
+Dialogue: 0,0:00:16.79,0:00:20.61,Default,,0,0,0,,{\fad(60,60)}മഹാഭാരതം മുതൽ കേരളത്തിന്റെ\Nനാട്ടുകഥകൾ വരെ...
+Dialogue: 0,0:00:21.51,0:00:25.63,Default,,0,0,0,,{\fad(60,60)}ഓരോ കഥയ്ക്കുള്ളിലും, നമ്മളെ\Nകാത്തിരിക്കുന്ന ഒരു ചോദ്യം.
+Dialogue: 0,0:00:26.55,0:00:27.82,Default,,0,0,0,,{\fad(60,60)}കഥാനേരം.
+Dialogue: 0,0:00:28.00,0:00:30.78,Default,,0,0,0,,{\fad(60,60)}മലയാളത്തിൽ, പുതിയൊരു കാഴ്ചയിൽ.
+Dialogue: 0,0:00:31.34,0:00:32.30,Default,,0,0,0,,{\fad(60,60)}ഉടൻ വരുന്നു.
+Dialogue: 0,0:00:32.30,0:00:33.21,Default,,0,0,0,,{\fad(60,60)}കൂടെ ചേരൂ.

@@ -1,0 +1,563 @@
+{
+  "skill": "sound-effects (~/.gemini/config/skills/sound-effects)",
+  "ambience": {
+    "source": "../../../../demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.wav",
+    "segments_used_sec": [
+      [
+        0.0,
+        20.5
+      ],
+      [
+        49.5,
+        61.8
+      ]
+    ],
+    "note": "Project's own generated outdoor Kurukshetra wind and cloth flutter ambience; bow snap segment (41.5s) excluded. Crossfaded across the full runtime and ducked under narration, dropping steeply into near-stillness when Drona lays down his bow.",
+    "resolved_source": "/home/mrrobot/D/HINDU MYTHOLOGY/demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.wav"
+  },
+  "cues": [
+    {
+      "id": "C01_opening_shock",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 0.04,
+      "align_mode": "onset",
+      "gain_db": -12.5,
+      "lowpass_hz": 1600,
+      "fade_out_sec": 2.4,
+      "desc": "Grave opening weight right under 'അശ്വത്ഥാമാവ് മരിച്ചു.'"
+    },
+    {
+      "id": "C02_sh01_reveal_pulse",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 8.28,
+      "align_mode": "onset",
+      "gain_db": -16.0,
+      "lowpass_hz": 320,
+      "desc": "Subtle hollow low pulse in the pause before 'അതേ പേരുള്ള ആനയായിരുന്നു.'"
+    },
+    {
+      "id": "C03_sh02_battle_sweep",
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "anchor_sec": 10.85,
+      "align_mode": "peak",
+      "trim_start": 1.2,
+      "trim_end": 3.85,
+      "gain_db": -13.5,
+      "lowpass_hz": 1500,
+      "desc": "Dusty battlefield transition into SH02 stalemate and counsel"
+    },
+    {
+      "id": "C04_sh02_strategy_tension",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 15.06,
+      "align_mode": "onset",
+      "gain_db": -17.5,
+      "lowpass_hz": 280,
+      "desc": "Low uneasy weight as the stratagem is introduced"
+    },
+    {
+      "id": "C05_sh03_transition",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 21.5,
+      "align_mode": "peak",
+      "gain_db": -14.0,
+      "lowpass_hz": 1600,
+      "desc": "Sweeping dust cut into Bhima's announcement"
+    },
+    {
+      "id": "C06_sh03_announcement_hit",
+      "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
+      "anchor_sec": 24.76,
+      "align_mode": "onset",
+      "gain_db": -14.5,
+      "lowpass_hz": 360,
+      "desc": "Distant heavy thud in silence pause before Bhima calls the name aloud"
+    },
+    {
+      "id": "C07_sh03_turn_tension",
+      "file": "riser/fs-685256-riser-sound-effect-short-wav.ogg",
+      "anchor_sec": 31.2,
+      "align_mode": "end",
+      "trim_start": 0.4,
+      "trim_end": 2.42,
+      "gain_db": -16.5,
+      "lowpass_hz": 1400,
+      "fade_out_sec": 0.35,
+      "desc": "Restrained dread swelling as Drona turns toward Yudhishthira"
+    },
+    {
+      "id": "C08_sh04a_silence_drop",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 31.22,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.85,
+      "gain_db": -15.0,
+      "lowpass_hz": 900,
+      "fade_out_sec": 2.4,
+      "desc": "Heavy moral stillness entering Yudhishthira's confession"
+    },
+    {
+      "id": "C09_sh04a_hesitation_riser",
+      "file": "riser/fs-464250-echo-chromatic-riser-wav.ogg",
+      "anchor_sec": 38.13,
+      "align_mode": "end",
+      "trim_start": 0.5,
+      "trim_end": 4.3,
+      "gain_db": -13.5,
+      "lowpass_hz": 1900,
+      "fade_out_sec": 0.4,
+      "desc": "Haunting chromatic dread rising right up to the moment the half-truth lands"
+    },
+    {
+      "id": "C10_sh04b_heartbreak_hit",
+      "file": "impact/fs-347561-micheal-bay-hit.ogg",
+      "anchor_sec": 38.16,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.95,
+      "gain_db": -10.5,
+      "lowpass_hz": 1200,
+      "fade_out_sec": 2.4,
+      "desc": "Muffled devastating realization hitting Drona in the silence gap at 36.08s"
+    },
+    {
+      "id": "C11_sh04b_sub_hollow",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 38.18,
+      "align_mode": "peak",
+      "gain_db": -11.5,
+      "lowpass_hz": 240,
+      "fade_out_sec": 1.9,
+      "desc": "Deep hollow drop beneath the muted impact as Drona's world breaks"
+    },
+    {
+      "id": "C12_sh05a_bow_laid_down",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 43.58,
+      "align_mode": "onset",
+      "gain_db": -15.5,
+      "lowpass_hz": 450,
+      "desc": "Quiet wooden thump as Drona sets down his bow into total stillness"
+    },
+    {
+      "id": "C13_sh05b_transition",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 46.88,
+      "align_mode": "peak",
+      "gain_db": -16.0,
+      "lowpass_hz": 1100,
+      "desc": "Somber air shift as Dhrishtadyumna strides forward"
+    },
+    {
+      "id": "C14_sh05b_offscreen_cut",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 50.04,
+      "align_mode": "onset",
+      "gain_db": -14.5,
+      "lowpass_hz": 520,
+      "fade_out_sec": 2.4,
+      "desc": "Low distant funeral thud in the silence pause after 'അദ്ദേഹത്തെ വധിച്ചു.'"
+    },
+    {
+      "id": "C15_sh06_epilogue_resonance",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 54.48,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.85,
+      "gain_db": -14.0,
+      "lowpass_hz": 1000,
+      "fade_out_sec": 2.5,
+      "desc": "Empty-chariot solemn resonance opening SH06"
+    },
+    {
+      "id": "C16_sh06_halftruth_pulse",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 59.18,
+      "align_mode": "onset",
+      "gain_db": -18.0,
+      "lowpass_hz": 250,
+      "desc": "Chilling subtle heartbeat pulse before 'യഥാർത്ഥ അശ്വത്ഥാമാവ് ജീവനോടെയുണ്ടായിരുന്നു.'"
+    },
+    {
+      "id": "C17_outro_revenge_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 65.95,
+      "align_mode": "end",
+      "trim_start": 0.0,
+      "trim_end": 1.98,
+      "gain_db": -14.5,
+      "lowpass_hz": 1450,
+      "fade_out_sec": 0.85,
+      "desc": "Ominous rising teaser into Episode 6 (Ashwatthama's nocturnal vengeance)"
+    }
+  ],
+  "placed_cues": [
+    {
+      "id": "C01_opening_shock",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 0.04,
+      "align_mode": "onset",
+      "gain_db": -12.5,
+      "lowpass_hz": 1600,
+      "fade_out_sec": 2.4,
+      "desc": "Grave opening weight right under 'അശ്വത്ഥാമാവ് മരിച്ചു.'",
+      "placed_start": 0.04,
+      "placed_end": 4.018
+    },
+    {
+      "id": "C02_sh01_reveal_pulse",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 8.28,
+      "align_mode": "onset",
+      "gain_db": -16.0,
+      "lowpass_hz": 320,
+      "desc": "Subtle hollow low pulse in the pause before 'അതേ പേരുള്ള ആനയായിരുന്നു.'",
+      "placed_start": 8.28,
+      "placed_end": 8.807
+    },
+    {
+      "id": "C03_sh02_battle_sweep",
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "anchor_sec": 10.85,
+      "align_mode": "peak",
+      "trim_start": 1.2,
+      "trim_end": 3.85,
+      "gain_db": -13.5,
+      "lowpass_hz": 1500,
+      "desc": "Dusty battlefield transition into SH02 stalemate and counsel",
+      "placed_start": 8.471,
+      "placed_end": 11.121
+    },
+    {
+      "id": "C04_sh02_strategy_tension",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 15.06,
+      "align_mode": "onset",
+      "gain_db": -17.5,
+      "lowpass_hz": 280,
+      "desc": "Low uneasy weight as the stratagem is introduced",
+      "placed_start": 15.06,
+      "placed_end": 16.05
+    },
+    {
+      "id": "C05_sh03_transition",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 21.5,
+      "align_mode": "peak",
+      "gain_db": -14.0,
+      "lowpass_hz": 1600,
+      "desc": "Sweeping dust cut into Bhima's announcement",
+      "placed_start": 20.942,
+      "placed_end": 22.438
+    },
+    {
+      "id": "C06_sh03_announcement_hit",
+      "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
+      "anchor_sec": 24.76,
+      "align_mode": "onset",
+      "gain_db": -14.5,
+      "lowpass_hz": 360,
+      "desc": "Distant heavy thud in silence pause before Bhima calls the name aloud",
+      "placed_start": 24.76,
+      "placed_end": 25.308
+    },
+    {
+      "id": "C07_sh03_turn_tension",
+      "file": "riser/fs-685256-riser-sound-effect-short-wav.ogg",
+      "anchor_sec": 31.2,
+      "align_mode": "end",
+      "trim_start": 0.4,
+      "trim_end": 2.42,
+      "gain_db": -16.5,
+      "lowpass_hz": 1400,
+      "fade_out_sec": 0.35,
+      "desc": "Restrained dread swelling as Drona turns toward Yudhishthira",
+      "placed_start": 29.18,
+      "placed_end": 31.2
+    },
+    {
+      "id": "C08_sh04a_silence_drop",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 31.22,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.85,
+      "gain_db": -15.0,
+      "lowpass_hz": 900,
+      "fade_out_sec": 2.4,
+      "desc": "Heavy moral stillness entering Yudhishthira's confession",
+      "placed_start": 30.372,
+      "placed_end": 33.772
+    },
+    {
+      "id": "C09_sh04a_hesitation_riser",
+      "file": "riser/fs-464250-echo-chromatic-riser-wav.ogg",
+      "anchor_sec": 38.13,
+      "align_mode": "end",
+      "trim_start": 0.5,
+      "trim_end": 4.3,
+      "gain_db": -13.5,
+      "lowpass_hz": 1900,
+      "fade_out_sec": 0.4,
+      "desc": "Haunting chromatic dread rising right up to the moment the half-truth lands",
+      "placed_start": 34.33,
+      "placed_end": 38.13
+    },
+    {
+      "id": "C10_sh04b_heartbreak_hit",
+      "file": "impact/fs-347561-micheal-bay-hit.ogg",
+      "anchor_sec": 38.16,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.95,
+      "gain_db": -10.5,
+      "lowpass_hz": 1200,
+      "fade_out_sec": 2.4,
+      "desc": "Muffled devastating realization hitting Drona in the silence gap at 36.08s",
+      "placed_start": 36.957,
+      "placed_end": 40.457
+    },
+    {
+      "id": "C11_sh04b_sub_hollow",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 38.18,
+      "align_mode": "peak",
+      "gain_db": -11.5,
+      "lowpass_hz": 240,
+      "fade_out_sec": 1.9,
+      "desc": "Deep hollow drop beneath the muted impact as Drona's world breaks",
+      "placed_start": 37.957,
+      "placed_end": 39.95
+    },
+    {
+      "id": "C12_sh05a_bow_laid_down",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 43.58,
+      "align_mode": "onset",
+      "gain_db": -15.5,
+      "lowpass_hz": 450,
+      "desc": "Quiet wooden thump as Drona sets down his bow into total stillness",
+      "placed_start": 43.58,
+      "placed_end": 44.146
+    },
+    {
+      "id": "C13_sh05b_transition",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 46.88,
+      "align_mode": "peak",
+      "gain_db": -16.0,
+      "lowpass_hz": 1100,
+      "desc": "Somber air shift as Dhrishtadyumna strides forward",
+      "placed_start": 46.322,
+      "placed_end": 47.818
+    },
+    {
+      "id": "C14_sh05b_offscreen_cut",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 50.04,
+      "align_mode": "onset",
+      "gain_db": -14.5,
+      "lowpass_hz": 520,
+      "fade_out_sec": 2.4,
+      "desc": "Low distant funeral thud in the silence pause after 'അദ്ദേഹത്തെ വധിച്ചു.'",
+      "placed_start": 50.04,
+      "placed_end": 54.018
+    },
+    {
+      "id": "C15_sh06_epilogue_resonance",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 54.48,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.85,
+      "gain_db": -14.0,
+      "lowpass_hz": 1000,
+      "fade_out_sec": 2.5,
+      "desc": "Empty-chariot solemn resonance opening SH06",
+      "placed_start": 53.632,
+      "placed_end": 57.032
+    },
+    {
+      "id": "C16_sh06_halftruth_pulse",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 59.18,
+      "align_mode": "onset",
+      "gain_db": -18.0,
+      "lowpass_hz": 250,
+      "desc": "Chilling subtle heartbeat pulse before 'യഥാർത്ഥ അശ്വത്ഥാമാവ് ജീവനോടെയുണ്ടായിരുന്നു.'",
+      "placed_start": 59.18,
+      "placed_end": 60.17
+    },
+    {
+      "id": "C17_outro_revenge_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 65.95,
+      "align_mode": "end",
+      "trim_start": 0.0,
+      "trim_end": 1.98,
+      "gain_db": -14.5,
+      "lowpass_hz": 1450,
+      "fade_out_sec": 0.85,
+      "desc": "Ominous rising teaser into Episode 6 (Ashwatthama's nocturnal vengeance)",
+      "placed_start": 63.97,
+      "placed_end": 65.95
+    }
+  ],
+  "credits": [
+    {
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "category": "impact",
+      "duration_s": 4.0,
+      "source_url": "https://freesound.org/people/qubodup/sounds/222517/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "qubodup via Freesound (CC0; credit optional)",
+      "note": "Freesound HQ preview of a CC0 sound",
+      "bundled": true
+    },
+    {
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "category": "impact",
+      "duration_s": 0.53,
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Kenney (kenney.nl), CC0; credit optional",
+      "note": "Kenney impact-sounds pack",
+      "bundled": true,
+      "original_file": "kenney_impact-sounds.zip → Audio/impactSoft_heavy_000.ogg"
+    },
+    {
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "category": "whoosh",
+      "duration_s": 4.0,
+      "length": "long",
+      "source_url": "https://freesound.org/people/Shinplaster/sounds/264777/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Shinplaster via Freesound (CC0; credit optional)",
+      "note": "Freesound HQ preview of a CC0 sound",
+      "bundled": true
+    },
+    {
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "category": "impact",
+      "duration_s": 0.99,
+      "source_url": "https://kenney.nl/assets/sci-fi-sounds",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Kenney (kenney.nl), CC0; credit optional",
+      "note": "Kenney sci-fi-sounds pack",
+      "bundled": true,
+      "original_file": "kenney_sci-fi-sounds.zip → Audio/lowFrequency_explosion_001.ogg"
+    },
+    {
+      "file": "transition/fs-683096-woosh.ogg",
+      "category": "transition",
+      "duration_s": 1.59,
+      "length": "long",
+      "source_url": "https://freesound.org/people/florianreichelt/sounds/683096/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "florianreichelt via Freesound (CC0; credit optional)",
+      "note": "Freesound HQ preview of a CC0 sound",
+      "bundled": true
+    },
+    {
+      "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
+      "category": "impact",
+      "duration_s": 0.65,
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Kenney (kenney.nl), CC0; credit optional",
+      "note": "Kenney impact-sounds pack",
+      "bundled": true,
+      "original_file": "kenney_impact-sounds.zip → Audio/impactPunch_heavy_000.ogg"
+    },
+    {
+      "file": "riser/fs-685256-riser-sound-effect-short-wav.ogg",
+      "category": "riser",
+      "duration_s": 2.46,
+      "source_url": "https://freesound.org/people/syntheffects/sounds/685256/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "syntheffects via Freesound (CC0; credit optional)",
+      "note": "Freesound HQ preview of a CC0 sound",
+      "bundled": true
+    },
+    {
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "category": "impact",
+      "duration_s": 4.0,
+      "source_url": "https://freesound.org/people/deleted_user_3277771/sounds/177242/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "deleted_user_3277771 via Freesound (CC0; credit optional)",
+      "note": "Freesound HQ preview of a CC0 sound",
+      "bundled": true
+    },
+    {
+      "file": "riser/fs-464250-echo-chromatic-riser-wav.ogg",
+      "category": "riser",
+      "duration_s": 6.0,
+      "source_url": "https://freesound.org/people/DylanTheFish/sounds/464250/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "DylanTheFish via Freesound (CC0; credit optional)",
+      "note": "Freesound HQ preview of a CC0 sound",
+      "bundled": true
+    },
+    {
+      "file": "impact/fs-347561-micheal-bay-hit.ogg",
+      "category": "impact",
+      "duration_s": 4.0,
+      "source_url": "https://freesound.org/people/Kinoton/sounds/347561/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Kinoton via Freesound (CC0; credit optional)",
+      "note": "Freesound HQ preview of a CC0 sound",
+      "bundled": true
+    },
+    {
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "category": "impact",
+      "duration_s": 1.99,
+      "source_url": "https://kenney.nl/assets/sci-fi-sounds",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Kenney (kenney.nl), CC0; credit optional",
+      "note": "Kenney sci-fi-sounds pack",
+      "bundled": true,
+      "original_file": "kenney_sci-fi-sounds.zip → Audio/lowFrequency_explosion_000.ogg"
+    },
+    {
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "category": "impact",
+      "duration_s": 0.57,
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Kenney (kenney.nl), CC0; credit optional",
+      "note": "Kenney impact-sounds pack",
+      "bundled": true,
+      "original_file": "kenney_impact-sounds.zip → Audio/impactSoft_heavy_001.ogg"
+    },
+    {
+      "category": "riser",
+      "title": "Cinematic Riser #3 subtle",
+      "creator": "BeaconStudio",
+      "source": "Freesound (CC0)",
+      "source_url": "https://freesound.org/people/BeaconStudio/sounds/859482/",
+      "license": "CC0 1.0",
+      "credit": "\"Cinematic Riser #3 subtle\" by BeaconStudio (https://freesound.org/people/BeaconStudio/sounds/859482/), CC0",
+      "file": "kit/riser.ogg",
+      "bundled": true,
+      "attribution": "\"Cinematic Riser #3 subtle\" by BeaconStudio (https://freesound.org/people/BeaconStudio/sounds/859482/), CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "note": "Effects only; no music. Existing project ambience segments and bundled CC0 effects. Retimed to 2_47PM voice. Final renderer ducks effects below narration."
+}
