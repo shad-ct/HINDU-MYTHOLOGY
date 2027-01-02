@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S08E07-A` | പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും | `storytelling` | 154 | 67–91s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S08E07-B` | രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും | `curious` | 150 | 65–89s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S08E07-C` | ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും | `reflective` | 135 | 59–80s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S08E07-A` | പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും | `curious` | 205 | 89–121s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S08E07-B` | രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും | `curious` | 196 | 85–116s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S08E07-C` | ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും | `thoughtful` | 167 | 73–99s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

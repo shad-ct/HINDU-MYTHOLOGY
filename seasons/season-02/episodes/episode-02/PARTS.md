@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E02-A` | നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും | `storytelling` | 209 | 91–122s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E02-B` | വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും | `tense` | 183 | 80–109s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E02-C` | ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും | `storytelling` | 212 | 92–125s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E02-A` | നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും | `curious` | 234 | 101–137s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E02-B` | വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും | `tense` | 217 | 94–128s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E02-C` | ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും | `curious` | 252 | 109–148s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

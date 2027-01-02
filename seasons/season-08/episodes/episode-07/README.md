@@ -18,17 +18,17 @@ Proposed base title: **കല്ല് വീണ്ടും താഴേക്�
 
 - Preserved episode ID: `S08E07` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **439 words** (up from **89 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-07/README.md), 4.93×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **191–260s total** (3.2–4.3 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **568 words** (up from **89 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-07/README.md), 6.38×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **247–336s total** (4.1–5.6 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E07-A | [പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും](parts/part-a.md) | 154 | 67–91s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E07-B | [രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും](parts/part-b.md) | 150 | 65–89s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E07-C | [ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും](parts/part-c.md) | 135 | 59–80s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E07-A | [പറയിപെറ്റ പന്തിരുകുലവും വരരുചിയുടെ യാത്രയും](parts/part-a.md) | 205 | 89–121s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E07-B | [രായിരനെല്ലൂർ കുന്നും താഴേക്കുരുളുന്ന കല്ലും](parts/part-b.md) | 196 | 85–116s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E07-C | [ആവർത്തനത്തിലെ അർത്ഥവും നാടോടിക്കഥയുടെ സ്വാതന്ത്ര്യവും](parts/part-c.md) | 167 | 73–99s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

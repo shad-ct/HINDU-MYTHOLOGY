@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E04-A` | നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി | `storytelling` | 134 | 58–80s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E04-B` | ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും | `solemn` | 134 | 58–80s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E04-C` | സ്യമന്തകമണിയുടെ നിഴൽ | `storytelling` | 160 | 70–95s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E04-A` | നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി | `curious` | 177 | 78–106s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E04-B` | ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും | `tense` | 165 | 72–98s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E04-C` | സ്യമന്തകമണിയുടെ നിഴൽ | `curious` | 190 | 83–113s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

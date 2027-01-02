@@ -1,0 +1,96 @@
+{
+  "license": "Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)",
+  "approved_library": "planning/MUSIC_LIBRARY.md",
+  "zero_synthetic_noise_bed": true,
+  "rejected_tracks_excluded": [184, 205, 525],
+  "crossfade_sec": 2.2,
+  "eq_filter": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+  "target_pre_duck_lufs": -35.0,
+  "sidechain": "threshold=0.025:ratio=6:attack=15:release=380",
+  "segments": [
+    {
+      "cue_id": "quiet_aftermath_fade",
+      "file": "audio-library/music/cues/quiet_aftermath_fade.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "src_offset_sec": 0.0,
+      "timeline_start": 0.0,
+      "timeline_end": 21.0,
+      "target_rms_dbfs": -20.0,
+      "story_beat": "Opening hook, Halahala smoke dissolves, clean cool air returns and stars brighten"
+    },
+    {
+      "cue_id": "indian_flute_resolution",
+      "file": "audio-library/music/cues/indian_flute_resolution.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "src_offset_sec": 0.0,
+      "timeline_start": 18.8,
+      "timeline_end": 60.0,
+      "target_rms_dbfs": -20.0,
+      "story_beat": "Neelakantha gratitude, tender Parvati gaze on Kailasa dawn, churning resumes on luminous ocean"
+    },
+    {
+      "cue_id": "indian_flute_sitar_warm",
+      "file": "audio-library/music/cues/indian_flute_sitar_warm.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "src_offset_sec": 0.0,
+      "timeline_start": 57.8,
+      "timeline_end": 86.4,
+      "target_rms_dbfs": -20.0,
+      "story_beat": "Celestial sea treasures emerge: Kamadhenu, Uchchaihshravas, Airavata, Kaustubha, Chandra, Parijata, Lakshmi"
+    },
+    {
+      "cue_id": "epic_orchestral_climax",
+      "file": "audio-library/music/cues/epic_orchestral_climax.wav",
+      "source_mixkit_id": 587,
+      "source_title": "Discover",
+      "source_artist": "Eugenio Mininni",
+      "src_offset_sec": 0.0,
+      "timeline_start": 84.2,
+      "timeline_end": 109.2,
+      "target_rms_dbfs": -20.0,
+      "story_beat": "Dhanvantari arrives holding golden nectar vessel; renewed rivalry flares between devas and asuras"
+    },
+    {
+      "cue_id": "epic_piano_strings_outro",
+      "file": "audio-library/music/cues/epic_piano_strings_outro.wav",
+      "source_mixkit_id": 587,
+      "source_title": "Discover",
+      "source_artist": "Eugenio Mininni",
+      "src_offset_sec": 0.0,
+      "timeline_start": 107.0,
+      "timeline_end": 125.4,
+      "target_rms_dbfs": -20.0,
+      "story_beat": "Reflection on unified Samudra Manthana arc (Kurma, Halahala, Amrita, Mohini)"
+    },
+    {
+      "cue_id": "deep_penance_horizon",
+      "file": "audio-library/music/cues/deep_penance_horizon.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "src_offset_sec": 10.0,
+      "timeline_start": 123.2,
+      "timeline_end": 139.0,
+      "target_rms_dbfs": -20.0,
+      "story_beat": "Premonition of Shiva's next cosmic test: mighty celestial Ganga descent teaser for S02E04"
+    },
+    {
+      "cue_id": "hushed_piano_epilogue",
+      "file": "audio-library/music/cues/hushed_piano_epilogue.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "src_offset_sec": 4.0,
+      "timeline_start": 136.8,
+      "timeline_end": 150.0,
+      "target_rms_dbfs": -22.5,
+      "story_beat": "Intimate haunting piano epilogue resolving the cliffhanger question into S02E04"
+    }
+  ]
+}

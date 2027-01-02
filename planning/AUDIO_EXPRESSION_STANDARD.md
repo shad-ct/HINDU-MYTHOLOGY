@@ -16,3 +16,14 @@ The user requires **copy-ready Malayalam narration with inline English angle-bra
 These tags are the user's authoring convention, not a claim of universal Google AI Studio command support. Keep the requested format; if a selected voice reads a tag aloud, use the untagged companion with performance directions in the instruction field for that recording.
 
 The generator in `tools/build_episode_packages.py` must preserve this convention for future episode generation. Existing episode spoken text must remain unchanged when adding tags.
+
+## Starting catch (hook) and ending cliffhanger — explicit user preference
+
+Every episode AND every standalone sub-episode part (`Part A`, `Part B`, `Part C`, …) across all seasons must be crafted to hold viewers from the first second through the final beat:
+
+- **Opening hook (first 1–2 sentences, 3–6 seconds spoken):** Lead immediately with a paradox, high-stakes dilemma, moral clash, surprising reversal, or gripping unanswered question grounded strictly in that part's actual events. Do **not** open with textbook/chapter citations (move source framing smoothly into sentence 2–3 or paragraph 2) or flat chronological continuations ("meanwhile / next day / the third boon remained…").
+- **Ending cliffhanger (last 1–2 sentences):**
+  - Between parts (`Part A → B → C`): stop at a peak of suspense, threat, hidden motive, reversal, or burning question leading straight into the next part.
+  - Between episodes and seasons: deliver the emotional payoff of the current story, then close with a sharp curiosity-gap bridge into the next episode/season rather than a flat announcement.
+- **Tone & honesty:** Keep hooks dignified, poetic, and idiomatic in Kerala Malayalam — no cheap clickbait, no invented verses or dates, no graphic gore, and never strip tradition/variant labels (simply place them cleanly after the catch).
+- **Pre-hook backup:** Prior drafts before the hook/cliffhanger rewrite are preserved in `archive/pre-hook-cliffhanger/`. For Season 1 (`S01E01`–`S01E12`), existing `.wav`/`.mp4` files were recorded from the archived v0.1 scripts (preserved beside each WAV as `AUDIO_TAGGED_RECORDED_V01.txt`).

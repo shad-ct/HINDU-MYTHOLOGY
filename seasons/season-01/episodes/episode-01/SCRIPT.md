@@ -1,8 +1,10 @@
-# S01E01 — complete Malayalam voice-over
+# S01E01 — complete Malayalam voice-over (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 **One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
 
-Provisional board length: 48s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+Provisional board length: 53s (93 words). Native-language polish, pronunciation audition and measured TTS timing remain open.
 
 ## S01E01-SH01 · 00–08s (estimate)
 
@@ -44,10 +46,10 @@ Performance: solemn; no triumphant rise.
 
 ഗുരുദക്ഷിണയായി ദ്രോണർ ആവശ്യപ്പെട്ടത് വലതു പെരുവിരൽ. ഏകലവ്യൻ അത് നൽകി. കഴിവിന്റെ ആഘോഷം നിറഞ്ഞിരുന്ന കാട്ടിൽ നിശ്ശബ്ദത ശേഷിച്ചു.
 
-## S01E01-SH06 · 38–48s (estimate)
+## S01E01-SH06 · 38–53s (estimate)
 
-Performance: reflective question; gentle transition.
+Performance: reflective question; suspenseful bridge.
 
-മലയാളം ഭാവനിർദേശം: സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.
+മലയാളം ഭാവനിർദേശം: കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.
 
-ഭക്തിയുടെ പേരിൽ നൽകിയ ത്യാഗമോ, അവസരം നിഷേധിക്കപ്പെട്ട കഴിവിന്റെ വിലയോ? ആ ചോദ്യം ശേഷിക്കുന്നു. അടുത്തത്, സ്വന്തം കവചം ദാനം ചെയ്ത കർണ്ണൻ.
+ഭക്തിയുടെ പേരിൽ നൽകിയ ത്യാഗമോ, അവസരം നിഷേധിക്കപ്പെട്ട കഴിവിന്റെ വിലയോ? ആ ചോദ്യം ഇന്നും ബാക്കിയാണ്. പക്ഷേ അടുത്തവൻ കഴിവിനെയല്ല, സ്വന്തം ജീവന്റെ കവചത്തെയാണ് മുറിച്ചുനൽകാൻ പോകുന്നത് — അതും തന്നെ തോൽപ്പിക്കാൻ വേഷം മാറിയെത്തിയ ശത്രുവിന്റെ അച്ഛന്!

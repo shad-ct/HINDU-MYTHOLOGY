@@ -18,17 +18,17 @@ Proposed base title: **ഗജേന്ദ്രന്റെ സഹായവി�
 
 - Preserved episode ID: `S07E06` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **443 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-06/README.md), 5.27×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **192–260s total** (3.2–4.3 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **560 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-06/README.md), 6.67×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **242–327s total** (4.0–5.5 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E06-A | [ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ](parts/part-a.md) | 161 | 69–94s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E06-B | [ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും](parts/part-b.md) | 151 | 66–89s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E06-C | [ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും](parts/part-c.md) | 131 | 57–77s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E06-A | [ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ](parts/part-a.md) | 206 | 89–120s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E06-B | [ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും](parts/part-b.md) | 194 | 84–114s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E06-C | [ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും](parts/part-c.md) | 160 | 69–93s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

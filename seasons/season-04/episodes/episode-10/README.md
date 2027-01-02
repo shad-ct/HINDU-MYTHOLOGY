@@ -18,17 +18,17 @@ Proposed base title: **സീതയുടെ മുന്നിലെത്ത�
 
 - Preserved episode ID: `S04E10` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **658 words** (up from **94 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-10/README.md), 7.00×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **285–386s total** (4.8–6.4 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **775 words** (up from **94 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-10/README.md), 8.24×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **336–453s total** (5.6–7.5 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E10-A | [ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും](parts/part-a.md) | 231 | 100–136s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E10-B | [മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും](parts/part-b.md) | 225 | 97–132s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E10-C | [സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും](parts/part-c.md) | 202 | 88–118s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E10-A | [ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും](parts/part-a.md) | 267 | 116–157s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E10-B | [മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും](parts/part-b.md) | 272 | 118–158s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E10-C | [സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും](parts/part-c.md) | 236 | 102–138s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

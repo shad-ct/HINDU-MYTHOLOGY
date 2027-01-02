@@ -18,17 +18,17 @@ Proposed base title: **ഒരു പരിഹാസത്തിന് ചന്�
 
 - Preserved episode ID: `S06E04` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **428 words** (up from **83 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/README.md), 5.16×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **186–255s total** (3.1–4.2 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **532 words** (up from **83 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-04/README.md), 6.41×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **233–317s total** (3.9–5.3 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S06E04-A | [നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി](parts/part-a.md) | 134 | 58–80s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S06E04-B | [ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും](parts/part-b.md) | 134 | 58–80s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S06E04-C | [സ്യമന്തകമണിയുടെ നിഴൽ](parts/part-c.md) | 160 | 70–95s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E04-A | [നിലാവൊഴുകുന്ന വഴിയിലെ ആ ചിരി](parts/part-a.md) | 177 | 78–106s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E04-B | [ഇരുണ്ട ആകാശവും ക്ഷമയുടെ നിലാവും](parts/part-b.md) | 165 | 72–98s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E04-C | [സ്യമന്തകമണിയുടെ നിഴൽ](parts/part-c.md) | 190 | 83–113s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

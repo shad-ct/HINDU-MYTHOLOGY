@@ -18,18 +18,18 @@ Proposed base title: **സീതയ്ക്കായി രാവണനെ ത�
 
 - Preserved episode ID: `S04E05` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **647 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-05/README.md), 7.35×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **280–379s total** (4.7–6.3 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **795 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-05/README.md), 9.03×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **343–464s total** (5.7–7.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E05-A | [ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും](parts/part-a.md) | 169 | 73–99s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E05-B | [ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും](parts/part-b.md) | 157 | 68–92s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E05-C | [മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും](parts/part-c.md) | 172 | 74–100s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S04E05-D | [ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും](parts/part-d.md) | 149 | 65–88s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S04E05-A | [ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും](parts/part-a.md) | 197 | 85–115s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E05-B | [ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും](parts/part-b.md) | 193 | 83–112s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E05-C | [മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും](parts/part-c.md) | 211 | 91–123s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E05-D | [ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും](parts/part-d.md) | 194 | 84–114s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

@@ -88,6 +88,9 @@ def main():
  print('Effects picture master ready',flush=True)
  effect=next((P/'audio/effects').glob('*.wav'))
  voice=P/T['audio'];mix=P/'audio'/f'{ID}-effects-mix.wav'
+# DEPRECATED AUDIO BED (2027-01-01): Historical wind-only ambience bed.
+# Do NOT reuse for S02E02+ episodes — use quiet, melodic background music (-34 to -36 LUFS
+# pre-duck, EQ pocket around 2.2-3.0 kHz, sidechain ratio=6) per planning/POST_PRODUCTION_STANDARD.md.
  mixgraph=f'[0:a]apad,atrim=0:{D},aresample=48000,asplit=2[voice][key];[1:a]apad,atrim=0:{D},loudnorm=I=-31:LRA=9:TP=-9,aresample=48000,afade=t=in:d=0.8,afade=t=out:st={D-1}:d=1[bed];[bed][key]sidechaincompress=threshold=0.025:ratio=5:attack=12:release=400[duck];[voice][duck]amix=inputs=2:normalize=0,alimiter=limit=0.84:level=0:latency=1[a]'
  run(['-i',voice,'-i',effect,'-filter_complex_threads','2','-filter_complex',mixgraph,'-map','[a]','-t',D,'-ar','48000','-c:a','pcm_s16le',mix],P)
  for captions in [False,True]:

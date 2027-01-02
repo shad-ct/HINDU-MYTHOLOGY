@@ -18,18 +18,18 @@ Proposed base title: **ഒരു വാക്ക് കൂട്ടനാശം 
 
 - Preserved episode ID: `S08E06` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **639 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-06/README.md), 7.26×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **278–377s total** (4.6–6.3 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **783 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-06/README.md), 8.90×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **341–463s total** (5.7–7.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E06-A | [കദ്രുവിന്റെ ശാപവും ആസ്തീകന്റെ ജനനവും](parts/part-a.md) | 173 | 75–102s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E06-B | [പരീക്ഷിത്തിന്റെ ശാപവും തക്ഷകനും](parts/part-b.md) | 163 | 71–96s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E06-C | [ജനമേജയന്റെ സർപ്പസത്രവും ഇന്ദ്രസഭയും](parts/part-c.md) | 147 | 64–87s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S08E06-D | [നിർത്താൻ പറഞ്ഞ വരവും ഇതിഹാസത്തിന്റെ തുടക്കവും](parts/part-d.md) | 156 | 68–92s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S08E06-A | [കദ്രുവിന്റെ ശാപവും ആസ്തീകന്റെ ജനനവും](parts/part-a.md) | 221 | 96–130s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E06-B | [പരീക്ഷിത്തിന്റെ ശാപവും തക്ഷകനും](parts/part-b.md) | 192 | 84–114s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E06-C | [ജനമേജയന്റെ സർപ്പസത്രവും ഇന്ദ്രസഭയും](parts/part-c.md) | 179 | 78–106s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E06-D | [നിർത്താൻ പറഞ്ഞ വരവും ഇതിഹാസത്തിന്റെ തുടക്കവും](parts/part-d.md) | 191 | 83–113s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E08-A` | ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും | `storytelling` | 130 | 56–76s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E08-B` | മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും | `firm` | 123 | 53–72s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E08-C` | വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും | `reverent` | 114 | 49–67s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S07E08-D` | യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും | `reflective` | 106 | 46–63s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S07E08-A` | ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും | `softly` | 179 | 77–104s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E08-B` | മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും | `curious` | 157 | 68–92s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E08-C` | വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും | `reflective` | 152 | 66–89s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E08-D` | യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും | `solemn` | 157 | 68–92s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

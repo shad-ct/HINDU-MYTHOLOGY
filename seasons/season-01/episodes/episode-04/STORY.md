@@ -1,4 +1,6 @@
-# S01E04 — story, world and continuity
+# S01E04 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Ghatotkacha forces Karna to spend the single-use Shakti. Separate the family’s grief from Krishna’s recognition of the strategic consequence.
 
@@ -28,7 +30,7 @@ Staging: Huge warrior emerges through torch haze; Bhima watches from friendly fl
 
 ### 3. S01E04-SH03
 
-സൈന്യം തകരുമെന്ന ഭയത്തിൽ കൗരവവീരന്മാർ കർണ്ണനോട് സഹായം തേടി. ഘടോൽക്കചനെ ഉടൻ തടയണം. പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
+സൈന്യം തകരുമെന്ന ഭയത്തിൽ ദുര്യോധനൻ കർണ്ണനോട് സഹായം തേടി. ഘടോൽക്കചനെ ഉടൻ തടയണം. പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
 
 Staging: Duryodhana points toward retreating torch lines; Karna holds back the weapon.
 
@@ -46,7 +48,7 @@ Staging: Giant shadow falls beyond frame; Bhima grieves; Krishna registers the s
 
 ### 6. S01E04-SH06
 
-ഒരാളുടെ നഷ്ടം മറ്റൊരാളുടെ രക്ഷയായി. പക്ഷേ അതുകൊണ്ട് ആ ദുഃഖം ചെറുതാകുന്നില്ല. അടുത്തത്, ദ്രോണരെ ആയുധം താഴെയിടാൻ പ്രേരിപ്പിച്ച വാർത്ത.
+ഒരാളുടെ നഷ്ടം മറ്റൊരാളുടെ രക്ഷയായി. പക്ഷേ ആ ദുഃഖം തോരാത്ത യുദ്ധക്കളത്തിൽ ഇനി വരുന്നത് അമ്പല്ല — ഒരു അർധസത്യം! ദ്രോണർക്ക് ആയുധം താഴെയിടാൻ കാരണമാകുന്ന ആ രണ്ടു വാക്കുകൾ എന്തായിരുന്നു?
 
 Staging: Bhima alone in the torch haze; spent light dissolves into an unoccupied teacher’s bow.
 
@@ -54,8 +56,4 @@ Staging: Bhima alone in the torch haze; spent light dissolves into an unoccupied
 
 Do not put this on Abhimanyu’s death night. One Shakti only, consumed at use. A falling giant is suggested through shadows rather than crushed bodies.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

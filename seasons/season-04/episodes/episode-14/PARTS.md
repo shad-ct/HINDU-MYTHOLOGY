@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E14-A` | ആദ്യപോരുകളും നാഗപാശവും ഗരുഡന്റെ വരവും | `tense` | 180 | 78–106s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E14-B` | കുംഭകർണ്ണന്റെ ഉണർവ്വും ധർമവും ബന്ധുത്വവും | `tense` | 186 | 81–109s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E14-C` | രാവണന്റെ തകർച്ചയും അതികായന്റെ യുദ്ധവും | `solemn` | 176 | 76–104s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S04E14-D` | ഇന്ദ്രജിത്തിന്റെ മായായുദ്ധവും ദ്രോണഗിരിയും നികുംഭിലയും | `tense` | 187 | 81–110s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S04E14-A` | ആദ്യപോരുകളും നാഗപാശവും ഗരുഡന്റെ വരവും | `tense` | 222 | 97–131s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E14-B` | കുംഭകർണന്റെ ഉണർവ്വും ധർമവും ബന്ധുത്വവും | `solemn` | 220 | 95–129s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E14-C` | രാവണന്റെ തകർച്ചയും അതികായന്റെ യുദ്ധവും | `tense` | 212 | 92–124s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E14-D` | ഇന്ദ്രജിത്തിന്റെ മായായുദ്ധവും ദ്രോണഗിരിയും നികുംഭിലയും | `tense` | 235 | 102–138s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

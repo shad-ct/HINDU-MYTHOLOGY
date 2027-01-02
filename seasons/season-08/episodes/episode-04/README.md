@@ -18,18 +18,18 @@ Proposed base title: **മാറിയ രൂപത്തിലും സുക�
 
 - Preserved episode ID: `S08E04` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **684 words** (up from **86 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/README.md), 7.95×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **298–402s total** (5.0–6.7 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **833 words** (up from **86 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-04/README.md), 9.69×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **364–492s total** (6.1–8.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E04-A | [ചിതലുറുമ്പിൻപുറ്റും ശര്യാതിയുടെ സൈന്യവും](parts/part-a.md) | 174 | 76–102s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E04-B | [സുകന്യയുടെ ഉത്തരവാദിത്തവും ആശ്രമജീവിതവും](parts/part-b.md) | 177 | 77–104s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E04-C | [അശ്വിനികളുടെ പരീക്ഷയും തടാകത്തിലെ തിരിച്ചറിവും](parts/part-c.md) | 163 | 71–96s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S08E04-D | [അശ്വിനികളുടെ സോമഭാഗവും ഇന്ദ്രന്റെ തടസ്സവും](parts/part-d.md) | 170 | 74–100s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S08E04-A | [ചിതലുറുമ്പിൻപുറ്റും ശര്യാതിയുടെ സൈന്യവും](parts/part-a.md) | 208 | 91–123s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E04-B | [സുകന്യയുടെ ഉത്തരവാദിത്തവും ആശ്രമജീവിതവും](parts/part-b.md) | 216 | 94–127s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E04-C | [അശ്വിനികളുടെ പരീക്ഷയും തടാകത്തിലെ തിരിച്ചറിവും](parts/part-c.md) | 208 | 91–123s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E04-D | [അശ്വിനികളുടെ സോമഭാഗവും ഇന്ദ്രന്റെ തടസ്സവും](parts/part-d.md) | 201 | 88–119s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

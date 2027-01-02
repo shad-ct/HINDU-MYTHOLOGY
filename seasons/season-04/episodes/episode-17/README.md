@@ -1,6 +1,6 @@
 # S04E17 — രാമപട്ടാഭിഷേകം (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: v0.3 deep storytelling draft (5 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
+**Status: v0.3 deep storytelling draft (6 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
 
 [Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-17/README.md)
 
@@ -17,20 +17,21 @@ Proposed base title: **പതിനാലു വർഷത്തിനുശേ�
 ## v0.3 deep storytelling summary
 
 - Preserved episode ID: `S04E17` (linked to the original roadmap and character registry)
-- Named sub-episode parts: **5 parts** (`Part A`–`Part E`)
-- Spoken Malayalam words: **880 words** (up from **93 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-17/README.md), 9.46×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **381–519s total** (6.3–8.7 min) at 105–140 wpm before measured audio
+- Named sub-episode parts: **6 parts** (`Part A`–`Part F`)
+- Spoken Malayalam words: **1269 words** (up from **93 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-17/README.md), 13.65×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **552–745s total** (9.2–12.4 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E17-A | [പുഷ്പകയാത്രയും ഭരദ്വാജന്റെ ആശ്രമവും](parts/part-a.md) | 185 | 80–109s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E17-B | [നന്ദിഗ്രാമത്തിലെ സംഗമവും പട്ടാഭിഷേകവും](parts/part-b.md) | 176 | 76–104s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E17-C | [ഉത്തരകാണ്ഡത്തിന്റെ തുടക്കവും വാല്മീകിയുടെ ആശ്രമവും](parts/part-c.md) | 173 | 75–102s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S04E17-D | [അശ്വമേധവേദിയിലെ ഗാനവും ഭൂമിമാതാവിന്റെ വിളിയും](parts/part-d.md) | 176 | 76–104s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
-| S04E17-E | [കാലദൂതനും ദുർവാസാവും സരയുവിലെ അവസാനയാത്രയും](parts/part-e.md) | 170 | 74–100s | [Tagged TXT](parts/PART_E_TAGGED.txt) |
+| S04E17-A | [പുഷ്പകയാത്രയും ഭരദ്വാജന്റെ ആശ്രമവും](parts/part-a.md) | 223 | 97–130s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E17-B | [നന്ദിഗ്രാമത്തിലെ സംഗമവും പട്ടാഭിഷേകവും](parts/part-b.md) | 212 | 92–125s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E17-C | [ഉത്തരകാണ്ഡത്തിന്റെ തുടക്കവും വാല്മീകിയുടെ ആശ്രമവും](parts/part-c.md) | 214 | 93–125s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E17-D | [ശംബൂകന്റെ തപസ്സും ഉത്തരകാണ്ഡത്തിലെ കഠിനചോദ്യവും](parts/part-d.md) | 174 | 76–103s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S04E17-E | [അശ്വമേധവേദിയിലെ ഗാനവും ഭൂമിമാതാവിന്റെ വിളിയും](parts/part-e.md) | 217 | 94–127s | [Tagged TXT](parts/PART_E_TAGGED.txt) |
+| S04E17-F | [കാലദൂതനും ദുർവാസാവും സരയുവിലെ അവസാനയാത്രയും](parts/part-f.md) | 229 | 100–135s | [Tagged TXT](parts/PART_F_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

@@ -1,0 +1,92 @@
+{
+  "episode": "S02E02",
+  "part": "C",
+  "code_label": "S02 / E02C",
+  "license": "Mixkit Stock Music Free License (verified 2027-01-01; https://mixkit.co/license/#musicFree)",
+  "crossfade_sec": 2.2,
+  "eq_filter": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+  "target_pre_duck_lufs": -35.0,
+  "sidechain": "threshold=0.025:ratio=6:attack=15:release=380",
+  "no_synthetic_noise_bed": true,
+  "rejected_tracks_excluded": [184, 205, 525],
+  "segments": [
+    {
+      "id": "M01_banyan_question",
+      "cue_id": "solemn_piano_dilemma",
+      "file": "audio-library/music/cues/solemn_piano_dilemma.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 0.0,
+      "timeline_end": 40.0,
+      "src_offset_sec": 0.0,
+      "target_rms_dbfs": -24.5,
+      "story_beat": "Opening hook & Brahmachari's gentle question beneath banyan"
+    },
+    {
+      "id": "M02_doubt_rising",
+      "cue_id": "emotional_strings_weight",
+      "file": "audio-library/music/cues/emotional_strings_weight.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 37.8,
+      "timeline_end": 91.8,
+      "src_offset_sec": 0.0,
+      "target_rms_dbfs": -23.5,
+      "story_beat": "Soft logic of Vishnu's disguise -> spark of doubt -> trembling hand rising"
+    },
+    {
+      "id": "M03_offscreen_stillness",
+      "cue_id": "quiet_aftermath_fade",
+      "file": "audio-library/music/cues/quiet_aftermath_fade.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "timeline_start": 89.6,
+      "timeline_end": 112.0,
+      "src_offset_sec": 4.0,
+      "target_rms_dbfs": -26.5,
+      "story_beat": "Extraordinary silence, dry leaves, golden dust settling (threat ends offscreen)"
+    },
+    {
+      "id": "M04_divine_resolution",
+      "cue_id": "indian_flute_resolution",
+      "file": "audio-library/music/cues/indian_flute_resolution.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "timeline_start": 109.8,
+      "timeline_end": 144.8,
+      "src_offset_sec": 10.0,
+      "target_rms_dbfs": -23.5,
+      "story_beat": "Vishnu revealed in divine four-arm form, Shiva relieved, Bhagavata 10.88 takeaway"
+    },
+    {
+      "id": "M05_halahala_teaser",
+      "cue_id": "deep_penance_horizon",
+      "file": "audio-library/music/cues/deep_penance_horizon.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "timeline_start": 142.6,
+      "timeline_end": 162.8,
+      "src_offset_sec": 12.0,
+      "target_rms_dbfs": -24.0,
+      "story_beat": "Halahala black poison teaser bridging to S02E03"
+    },
+    {
+      "id": "M06_whisper_epilogue",
+      "cue_id": "hushed_piano_epilogue",
+      "file": "audio-library/music/cues/hushed_piano_epilogue.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 160.6,
+      "timeline_end": 170.833,
+      "src_offset_sec": 0.0,
+      "target_rms_dbfs": -26.0,
+      "story_beat": "Whispered cliffhanger question & hushed solo piano fade to black"
+    }
+  ]
+}

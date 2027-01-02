@@ -1,0 +1,61 @@
+{
+  "policy": "Sparse CC0 1.0 one-shot SFX placed strictly inside measured breath pauses; NO continuous hiss/whooshes over speech.",
+  "cues": [
+    {
+      "id": "dawn_stars_chime",
+      "file": "ding/fs-571513-soft-notifications-bell-ding-d.ogg",
+      "anchor_sec": 12.10,
+      "align_mode": "onset",
+      "pitch_rate": 0.68,
+      "lowpass_hz": 3200,
+      "fade_out_sec": 0.35,
+      "gain_db": -16.5,
+      "story_note": "Soft temple chime inside 11.60-12.60s pause as Halahala smoke dissolves and stars brighten"
+    },
+    {
+      "id": "treasures_emerge_pulse",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 64.00,
+      "align_mode": "onset",
+      "pitch_rate": 0.58,
+      "lowpass_hz": 520,
+      "fade_out_sec": 0.25,
+      "gain_db": -15.5,
+      "story_note": "Subtle deep ocean swell inside 63.66-64.30s pause as Kamadhenu and sea treasures begin emerging"
+    },
+    {
+      "id": "lakshmi_shimmer_chime",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 79.72,
+      "align_mode": "onset",
+      "trim_end": 2.3,
+      "pitch_rate": 0.80,
+      "lowpass_hz": 4800,
+      "fade_out_sec": 0.55,
+      "gain_db": -15.0,
+      "story_note": "Gentle luminous shimmer chime inside 79.34-80.10s pause right after Lakshmi Devi reveal"
+    },
+    {
+      "id": "dhanvantari_sacred_bell",
+      "file": "ding/fs-571513-soft-notifications-bell-ding-d.ogg",
+      "anchor_sec": 90.20,
+      "align_mode": "onset",
+      "pitch_rate": 0.52,
+      "lowpass_hz": 2400,
+      "fade_out_sec": 0.45,
+      "gain_db": -14.0,
+      "story_note": "Subtle resonant sacred bronze bell inside 90.00-90.46s pause on Dhanvantari holding the golden nectar vessel"
+    },
+    {
+      "id": "ganga_teaser_rumble",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 133.12,
+      "align_mode": "onset",
+      "trim_end": 1.85,
+      "lowpass_hz": 260,
+      "fade_out_sec": 1.0,
+      "gain_db": -14.5,
+      "story_note": "Deep muted celestial river rumble inside 2.00s pause (132.12-134.12s) launching S02E04 Ganga descent teaser"
+    }
+  ]
+}

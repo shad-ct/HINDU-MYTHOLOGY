@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E03-A` | ക്ഷീണിച്ച ദേവലോകവും കടലിലെ ഒരുമയും | `storytelling` | 180 | 78–106s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E03-B` | ഹാലാഹലത്തിന്റെ കാർമേഘവും പാർവതിയുടെ സമ്മതവും | `tense` | 179 | 78–105s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E03-C` | വിഷത്തിൽനിന്ന് അമൃതത്തിലേക്കുള്ള പാലം | `warm` | 183 | 79–107s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E03-A` | ക്ഷീണിച്ച ദേവലോകവും കടലിലെ ഒരുമയും | `solemn` | 217 | 94–127s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E03-B` | ഹാലാഹലത്തിന്റെ കാർമേഘവും പാർവതിയുടെ സമ്മതവും | `tense` | 212 | 92–124s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E03-C` | വിഷത്തിൽനിന്ന് അമൃതത്തിലേക്കുള്ള പാലം | `reflective` | 217 | 93–126s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

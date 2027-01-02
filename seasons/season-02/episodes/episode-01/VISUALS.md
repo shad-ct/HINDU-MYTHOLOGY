@@ -9,13 +9,13 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S02E01-A — മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S02E01-A (മാർക്കണ്ഡേയൻ — മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും). World: A small forest shrine with a stone linga, oil lamp and doorway open to wind; parental concern is an optional memory, not an extended origin scene. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S02E01-A (മാർക്കണ്ഡേയൻ — മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും). World: A small forest shrine with a stone linga, oil lamp and doorway open to wind; parental concern is an optional memory, not an extended origin scene. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S02E01-B — സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S02E01-B (മാർക്കണ്ഡേയൻ — സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും). World: A small forest shrine with a stone linga, oil lamp and doorway open to wind; parental concern is an optional memory, not an extended origin scene. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S02E01-B (മാർക്കണ്ഡേയൻ — സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും). World: A small forest shrine with a stone linga, oil lamp and doorway open to wind; parental concern is an optional memory, not an extended origin scene. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S02E01-C — കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും (primary keyframe brief)

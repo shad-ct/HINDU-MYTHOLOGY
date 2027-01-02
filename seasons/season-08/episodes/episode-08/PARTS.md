@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S08E08-A` | വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും | `storytelling` | 147 | 64–87s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S08E08-B` | ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും | `storytelling` | 146 | 64–86s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S08E08-C` | പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും | `solemn` | 147 | 64–87s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S08E08-D` | എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും | `warm` | 141 | 61–84s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S08E08-A` | വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും | `curious` | 192 | 84–114s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S08E08-B` | ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും | `thoughtful` | 177 | 77–105s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S08E08-C` | പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും | `whispering` | 187 | 82–111s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S08E08-D` | എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും | `reverent` | 186 | 82–112s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

@@ -18,18 +18,18 @@ Proposed base title: **മഹിഷാസുരനെ നേരിട്ട ദ�
 
 - Preserved episode ID: `S05E01` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **782 words** (up from **77 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-01/README.md), 10.16×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **339–459s total** (5.7–7.7 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **939 words** (up from **77 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-01/README.md), 12.19×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **407–551s total** (6.8–9.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S05E01-A | [കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും](parts/part-a.md) | 210 | 91–123s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S05E01-B | [ദേവതേജസ്സുകൾ ഒത്തുചേർന്ന ആ നിമിഷം](parts/part-b.md) | 187 | 81–110s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S05E01-C | [ചിക്ഷുരനും ചാമരനും വീണ പോരാട്ടഭൂമി](parts/part-c.md) | 202 | 88–118s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S05E01-D | [രൂപങ്ങൾ മാറിയ മഹിഷനും ദേവന്മാരുടെ സ്തുതിയും](parts/part-d.md) | 183 | 79–108s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S05E01-A | [കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും](parts/part-a.md) | 252 | 109–148s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S05E01-B | [ദേവതേജസ്സുകൾ ഒത്തുചേർന്ന ആ നിമിഷം](parts/part-b.md) | 233 | 101–137s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S05E01-C | [ചിക്ഷുരനും ചാമരനും വീണ പോരാട്ടഭൂമി](parts/part-c.md) | 228 | 99–133s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S05E01-D | [രൂപങ്ങൾ മാറിയ മഹിഷനും ദേവന്മാരുടെ സ്തുതിയും](parts/part-d.md) | 226 | 98–133s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

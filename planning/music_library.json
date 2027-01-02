@@ -1,0 +1,225 @@
+{
+  "version": "1.0",
+  "updated_at": "2027-01-01",
+  "license": "Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)",
+  "allowed_uses": "YouTube (incl. monetized), Instagram, TikTok, social media video, podcasts, online ads, education. No credit required.",
+  "restrictions": "No CD/DVD, TV/radio broadcast, video games, music-only remix/release, Content ID registration, or standalone redistribution. Keep audio files gitignored.",
+  "rejected_tracks": [
+    {
+      "id": 184,
+      "title": "Vastness",
+      "reason": "Modern electronic beat/hi-hat; unsuitable for epic mythology"
+    },
+    {
+      "id": 205,
+      "title": "India",
+      "reason": "Noisy percussion / high spectral flatness (0.1184, HF 6.7%)"
+    },
+    {
+      "id": 525,
+      "title": "Spiritual Moment",
+      "reason": "Excluded by user during audition review (not epic mythology tone)"
+    }
+  ],
+  "mix_standard": {
+    "pre_duck_lufs": -35.0,
+    "pre_duck_range_lufs": [
+      -36.0,
+      -34.0
+    ],
+    "eq": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+    "sidechain": "threshold=0.025:ratio=6:attack=15:release=380",
+    "crossfade_sec": 2.2,
+    "master_lufs": -16.0,
+    "master_tp_dbfs_max": -2.0,
+    "min_voice_over_music_db": 16.0
+  },
+  "sources": {
+    "21": {
+      "file": "mixkit-21.mp3",
+      "title": "Indian Meditations",
+      "artist": "Ahjay Stelino",
+      "url": "https://mixkit.co/free-stock-music/indian/",
+      "dur": 168.0
+    },
+    "127": {
+      "file": "mixkit-127.mp3",
+      "title": "Valley Sunset",
+      "artist": "Alejandro Magaña (A. M.)",
+      "url": "https://mixkit.co/free-stock-music/meditation/",
+      "dur": 133.8
+    },
+    "587": {
+      "file": "mixkit-587.mp3",
+      "title": "Discover",
+      "artist": "Eugenio Mininni",
+      "url": "https://mixkit.co/free-stock-music/orchestral/",
+      "dur": 144.0
+    },
+    "614": {
+      "file": "mixkit-614.mp3",
+      "title": "Silent Descent",
+      "artist": "Eugenio Mininni",
+      "url": "https://mixkit.co/free-stock-music/cinematic/",
+      "dur": 160.4
+    }
+  },
+  "cues": [
+    {
+      "id": "sacred_flute_opening",
+      "file": "audio-library/music/cues/sacred_flute_opening.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "start_sec": 0.0,
+      "end_sec": 55.0,
+      "duration_sec": 55.0,
+      "texture": "Serene tanpura pad + bansuri flute",
+      "best_for": "Ashram/Himalayan dawn, sage wisdom, Narada's counsel, sacred calm",
+      "median_spectral_flatness": 0.00207
+    },
+    {
+      "id": "indian_flute_sitar_warm",
+      "file": "audio-library/music/cues/indian_flute_sitar_warm.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "start_sec": 55.0,
+      "end_sec": 99.0,
+      "duration_sec": 44.0,
+      "texture": "Warm bansuri + gentle sitar plucks",
+      "best_for": "Story journey, banyan tree shade, Vishnu in student disguise, curiosity",
+      "median_spectral_flatness": 0.00142
+    },
+    {
+      "id": "indian_flute_resolution",
+      "file": "audio-library/music/cues/indian_flute_resolution.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "start_sec": 99.0,
+      "end_sec": 168.0,
+      "duration_sec": 69.0,
+      "texture": "Reflective bansuri + tanpura resolving cadence",
+      "best_for": "Emotional payoff, divine grace, relief, gratitude, calm ending",
+      "median_spectral_flatness": 0.00151
+    },
+    {
+      "id": "mist_sunset_intro",
+      "file": "audio-library/music/cues/mist_sunset_intro.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "start_sec": 0.0,
+      "end_sec": 35.0,
+      "duration_sec": 35.0,
+      "texture": "Soft airy harmonic pad shimmer",
+      "best_for": "Misty twilight opening, gentle transition, serene atmosphere",
+      "median_spectral_flatness": 0.00871
+    },
+    {
+      "id": "deep_penance_horizon",
+      "file": "audio-library/music/cues/deep_penance_horizon.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "start_sec": 35.0,
+      "end_sec": 95.0,
+      "duration_sec": 60.0,
+      "texture": "Vast warm sustained harmonic swell (no hiss)",
+      "best_for": "Austere penance, suspenseful stillness, looming threat, Halahala teaser",
+      "median_spectral_flatness": 0.01014
+    },
+    {
+      "id": "quiet_aftermath_fade",
+      "file": "audio-library/music/cues/quiet_aftermath_fade.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "start_sec": 95.0,
+      "end_sec": 133.8,
+      "duration_sec": 38.8,
+      "texture": "Receding soothing ambient chords",
+      "best_for": "Threat dissolving offscreen, peaceful empty path, hushed silence",
+      "median_spectral_flatness": 0.02231
+    },
+    {
+      "id": "epic_strings_setup",
+      "file": "audio-library/music/cues/epic_strings_setup.wav",
+      "source_mixkit_id": 587,
+      "source_title": "Discover",
+      "source_artist": "Eugenio Mininni",
+      "start_sec": 0.0,
+      "end_sec": 55.0,
+      "duration_sec": 55.0,
+      "texture": "Noble cello/strings + gentle piano",
+      "best_for": "Mythic premise, solemn vow, boon granted, rising moral stakes",
+      "median_spectral_flatness": 0.00037
+    },
+    {
+      "id": "epic_orchestral_climax",
+      "file": "audio-library/music/cues/epic_orchestral_climax.wav",
+      "source_mixkit_id": 587,
+      "source_title": "Discover",
+      "source_artist": "Eugenio Mininni",
+      "start_sec": 55.0,
+      "end_sec": 100.0,
+      "duration_sec": 45.0,
+      "texture": "Sweeping orchestral strings + piano swell",
+      "best_for": "Epic pursuit, cosmic chase, divine revelation, awe & wonder",
+      "median_spectral_flatness": 0.00047
+    },
+    {
+      "id": "epic_piano_strings_outro",
+      "file": "audio-library/music/cues/epic_piano_strings_outro.wav",
+      "source_mixkit_id": 587,
+      "source_title": "Discover",
+      "source_artist": "Eugenio Mininni",
+      "start_sec": 100.0,
+      "end_sec": 144.0,
+      "duration_sec": 44.0,
+      "texture": "Descending strings settling to soft piano",
+      "best_for": "Dignified ending, moral summary, smooth bridge to next part",
+      "median_spectral_flatness": 0.00027
+    },
+    {
+      "id": "solemn_piano_dilemma",
+      "file": "audio-library/music/cues/solemn_piano_dilemma.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "start_sec": 0.0,
+      "end_sec": 42.0,
+      "duration_sec": 42.0,
+      "texture": "Intimate, fragile solo piano",
+      "best_for": "Inner conflict, subtle question, seed of doubt, quiet realization",
+      "median_spectral_flatness": 0.0
+    },
+    {
+      "id": "emotional_strings_weight",
+      "file": "audio-library/music/cues/emotional_strings_weight.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "start_sec": 42.0,
+      "end_sec": 125.0,
+      "duration_sec": 83.0,
+      "texture": "Moving bowed strings over piano",
+      "best_for": "Burden of promise, pride turning to peril, grief, sacrifice",
+      "median_spectral_flatness": 0.00097
+    },
+    {
+      "id": "hushed_piano_epilogue",
+      "file": "audio-library/music/cues/hushed_piano_epilogue.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "start_sec": 125.0,
+      "end_sec": 160.4,
+      "duration_sec": 35.4,
+      "texture": "Sparse haunting solo piano fade",
+      "best_for": "Stillness before turning point, solemn aftermath, eerie epilogue",
+      "median_spectral_flatness": 1e-05
+    }
+  ]
+}

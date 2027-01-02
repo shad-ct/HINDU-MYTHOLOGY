@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E03-A` | രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം | `storytelling` | 196 | 85–115s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E03-B` | ഓരോ തുള്ളിയിലും മുളയ്ക്കുന്ന പ്രതികൾ | `tense` | 196 | 85–116s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E03-C` | തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും | `tense` | 194 | 84–114s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E03-A` | രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം | `tense` | 243 | 106–143s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E03-B` | ഓരോ തുള്ളിയിലും മുളയ്ക്കുന്ന പ്രതികൾ | `tense` | 231 | 100–136s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E03-C` | തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും | `curious` | 248 | 107–145s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

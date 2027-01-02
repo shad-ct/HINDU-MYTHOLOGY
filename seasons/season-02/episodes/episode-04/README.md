@@ -1,6 +1,6 @@
 # S02E04 — ഗംഗാവതരണം (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: v0.3 deep storytelling draft (4 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
+**Status: v0.3 deep storytelling draft (4 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final video remain pending. **All 16 provisional still images are generated and verified** (four per part); see [SHOT_LIST.md](SHOT_LIST.md) and [manifest](production/source/image-manifest.json).
 
 [Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-04/README.md)
 
@@ -18,18 +18,18 @@ Proposed base title: **ഭൂമി താങ്ങാത്ത ഗംഗയെ 
 
 - Preserved episode ID: `S02E04` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **638 words** (up from **93 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-04/README.md), 6.86×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **276–376s total** (4.6–6.3 min) at 105–140 wpm before measured audio
-- Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
+- Spoken Malayalam words: **793 words** (up from **93 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-04/README.md), 8.53×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **343–465s total** (5.7–7.8 min) at 105–140 wpm before measured audio
+- Production order: **Audio before video** (image-only preparation explicitly authorized ahead of recording) — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S02E04-A | [സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും](parts/part-a.md) | 166 | 72–98s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S02E04-B | [തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം](parts/part-b.md) | 155 | 67–92s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S02E04-C | [സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ](parts/part-c.md) | 152 | 66–90s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S02E04-D | [ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും](parts/part-d.md) | 165 | 71–96s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S02E04-A | [സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും](parts/part-a.md) | 211 | 91–124s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S02E04-B | [തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം](parts/part-b.md) | 193 | 84–113s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S02E04-C | [സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ](parts/part-c.md) | 190 | 82–112s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S02E04-D | [ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും](parts/part-d.md) | 199 | 86–116s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

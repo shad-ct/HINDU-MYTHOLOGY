@@ -416,7 +416,7 @@ No audio or video has been generated for this part. Do not fabricate SRT timesta
         audio_parts.append(f'### {p["id"]} — {p["title"]}\n\n{p["tagged"]}')
     audio_joined = '\n\n'.join(audio_parts)
     sound_rows = '\n'.join(
-        f'| {p["id"]} | {p["title"]} | {p["cue_ml"]} | {p["low_s"]}–{p["high_s"]}s | Scene-appropriate ambience + restrained CC0 SFX ducked under narration (per POST_PRODUCTION_STANDARD.md). |'
+        f'| {p["id"]} | {p["title"]} | {p["cue_ml"]} | {p["low_s"]}–{p["high_s"]}s | Quiet, melodic story-matched background music (lowered & ducked beneath narration; no white-noise ambience) + sparse CC0 one-shot SFX in pauses (per POST_PRODUCTION_STANDARD.md). |'
         for p in enriched
     )
     pron_lines = [f'- {chars[slug]["ml"]} — {chars[slug]["name"]}; audition inside the sentence.' for slug in e['cast']]
@@ -458,7 +458,7 @@ Record each part (`Part A`–`Part {enriched[-1]["letter"]}`) separately with th
 
 ## Mix and validation
 
-Keep Malayalam narration dominant and intelligible on phone speakers; apply subtle ducked ambient beds and scene-appropriate SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
+Keep Malayalam narration dominant and intelligible on phone speakers; score each scene/act using the approved 4-track epic Mixkit library (`#21`, `#127`, `#587`, `#614` — labeled cues in [MUSIC_LIBRARY.md](../../../../planning/MUSIC_LIBRARY.md), `2.0–2.5 s` crossfades, `-35.0 LUFS` pre-duck, sidechain `ratio=6`; **no white/pink/brown-noise beds, wind hiss, or rejected tracks `#184`/`#205`/`#525`**) plus sparse CC0 one-shot SFX in breath pauses per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md) (no S01E04 exception here). Measure actual WAV duration and retime visuals/captions to the real recording.
 
 Total spoken words: **{total_words}** (up from {old_words} in v0.1). Provisional speech range: **{total_low}–{total_high}s** ({total_low/60:.1f}–{total_high/60:.1f} min) before additional editorial pauses. Recorded voice/model/date/duration: **pending**.''')
     write(folder / 'AUDIO_TAGGED.txt', all_tagged_plain)
@@ -519,7 +519,7 @@ Total spoken words: **{total_words}** (up from {old_words} in v0.1). Provisional
 
 - Portrait 9:16 master (1080×1920, 24 fps) unless a widescreen cut is later requested.
 - Each part introduces its characters clearly before their decisive action, separates cause from consequence, and avoids graphic violence.
-- Apply scene-appropriate atmospheric effects, grading, animation, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
+- Apply scene-appropriate atmospheric effects, grading, animation, quiet ducked melodic background music (no white-noise ambient beds), and sparse CC0 one-shot SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).
 - Preserved v0.1 six-shot breakdown for reference: [{archive_rel}/SHOT_LIST.md]({archive_rel}/SHOT_LIST.md).''')
 
     vis = [
@@ -535,7 +535,7 @@ Total spoken words: **{total_words}** (up from {old_words} in v0.1). Provisional
     ani = [
         f'# {code} — animation and effects plan (v0.3 multipart)',
         '',
-        '**Planned only — no video rendered.** Apply subtle character motion, scene-appropriate atmospheric effects (wind, dust, water, fire, divine light, rain only where justified), cinematic grading, and ducked CC0 sound design per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).',
+        '**Planned only — no video rendered.** Apply subtle character motion, scene-appropriate atmospheric effects (wind, dust, water, fire, divine light, rain only where justified), cinematic grading, quiet ducked melodic background music (no white-noise ambient beds), and sparse CC0 one-shot SFX per [POST_PRODUCTION_STANDARD.md](../../../../planning/POST_PRODUCTION_STANDARD.md).',
         '',
         f'Preserved v0.1 six-scene motion drafts: [{archive_rel}/ANIMATION.md]({archive_rel}/ANIMATION.md).',
         '',
@@ -684,7 +684,7 @@ Updated at {stamp}.
 | Native Malayalam read-through & name audition | Pending | Pronunciation list in [AUDIO.md](AUDIO.md) |
 | Review new v0.3 character mentions for registry | Pending | [CAST.md](CAST.md) |
 | Record AI Studio narration (audio-first) | Pending | Copy from `parts/PART_*_TAGGED.txt` or [AUDIO_TAGGED.txt](AUDIO_TAGGED.txt) |
-| Build timed visuals, effects, CC0 SFX & captions | Pending | Depends on supplied recording; follow POST_PRODUCTION_STANDARD.md |
+| Build timed visuals, effects, quiet background music, sparse CC0 SFX & captions | Pending | Depends on supplied recording; follow POST_PRODUCTION_STANDARD.md (no white-noise ambient beds) |
 | Approve and publish | Pending | No dates or uploads booked |
 
 ## Rationale
@@ -897,7 +897,7 @@ def render_root_season_md(s, s_entries, roster, meta_eps, extra_roster, chars, s
         '',
         '## Production & post-production standard',
         '',
-        'Record tagged Malayalam narration in Google AI Studio first (no short-runtime cap). Build and time portrait 9:16 visuals, Malayalam captions, atmospheric effects, cinematic grading, and ducked CC0 SFX/ambience strictly around the measured recordings per [planning/POST_PRODUCTION_STANDARD.md](planning/POST_PRODUCTION_STANDARD.md). No media is generated by this document update.',
+        'Record tagged Malayalam narration in Google AI Studio first (no short-runtime cap). Build and time portrait 9:16 visuals, Malayalam captions, atmospheric effects, cinematic grading, quiet ducked melodic background music (no white-noise ambient beds), and sparse CC0 one-shot SFX strictly around the measured recordings per [planning/POST_PRODUCTION_STANDARD.md](planning/POST_PRODUCTION_STANDARD.md). No media is generated by this document update.',
     ]
     write(ROOT / f'season{s}.md', '\n'.join(lines))
 
@@ -912,47 +912,71 @@ def main():
     baseline_list = json.loads((ARCHIVE_V01 / 'baseline.json').read_text(encoding='utf-8'))
     baseline_map = {e['code']: e for e in baseline_list}
 
-    # Keep Season 1 manifest entries intact from archived v0.1 manifest
+    # Build live Season 1 manifest entries from season01.py (v0.2 hooks & cliffhangers)
     old_manifest = json.loads((ARCHIVE_V01 / 'planning/WRITING_MANIFEST.json').read_text(encoding='utf-8'))
-    s1_manifest_entries = [x for x in old_manifest['episodes'] if x['season'] == 1]
+    old_s1_map = {x['code']: x for x in old_manifest['episodes'] if x['season'] == 1}
     s1_py = load_season_py(1)
+    s1_manifest_entries = []
+    s1_total_words = 0
+    for n in range(1, 13):
+        code = f'S01E{n:02d}'
+        ep = s1_py[code]
+        old_m = old_s1_map[code]
+        beats = [dict(vo=sc.split(' || ')[0].strip(), cast=sc.split(' || ')[2].strip().split(',')) for sc in ep['scenes']]
+        counts = [len(b['vo'].split()) for b in beats]
+        durations = [max(5, math.ceil(w * 0.5 + 0.7)) for w in counts]
+        words = sum(counts)
+        total_s = sum(durations)
+        s1_total_words += words
+        clock = 0
+        shots = []
+        for i, (b, dur) in enumerate(zip(beats, durations), 1):
+            shots.append(dict(id=f'{code}-SH{i:02d}', cast=[chars[x]['id'] for x in b['cast']], start=clock, end=clock + dur))
+            clock += dur
+        s1_manifest_entries.append({
+            **old_m,
+            'words': words,
+            'board_seconds': total_s,
+            'status': 'editorial-draft-v02-hooks',
+            'shots': shots,
+        })
 
     new_manifest_eps = list(s1_manifest_entries)
     season_summaries = {}
     dashboard = [
-        '# Writing dashboard — eight seasons, 80 episode IDs (v0.2 expanded S02–S08)',
+        '# Writing dashboard — eight seasons, 80 episode IDs (hooks & cliffhangers edition)',
         '',
-        f'Updated at {stamp}. **Season 1 remains untouched v0.1 (12 episodes, 6-beat packages, active production batch).** '
-        '**Seasons 2–8 are upgraded to v0.3 deep storytelling multipart editions (68 episodes, 236 named parts, ~38,735 Malayalam words, no short-runtime cap).** '
-        'Previous S02–S08 short drafts remain preserved in [archive/pre-detail-rewrite](../archive/pre-detail-rewrite/).',
+        f'Updated at {stamp}. **Season 1 (v0.2 hooks & cliffhangers: 12 episodes, {s1_total_words} words; prior recorded v0.1 audio scripts preserved as `AUDIO_TAGGED_RECORDED_V01.txt`).** '
+        '**Seasons 2–8 are upgraded to v0.3 deep storytelling multipart + hooks & cliffhangers (68 episodes, {TOTAL_PARTS} named parts, {TOTAL_NEW_WORDS} Malayalam words, no short-runtime cap).** '
+        'Previous drafts remain preserved in [archive/pre-detail-rewrite](../archive/pre-detail-rewrite/), [archive/pre-v03-deep-rewrite](../archive/pre-v03-deep-rewrite/), [archive/pre-continuation-detail](../archive/pre-continuation-detail/), and [archive/pre-hook-cliffhanger](../archive/pre-hook-cliffhanger/).',
         '',
         '[Series bible](SERIES_BIBLE.md) · [All-episode audio index](AUDIO_INDEX.md) · [Source queue](WRITING_RESEARCH.md) · [Character appearances](../characters/EPISODE_APPEARANCES.md) · [Writing validation](WRITING_VALIDATION.md)',
         '',
-        '| Season | Episode | Version / parts | Words (v0.1 → v0.3) | Parts / Script | AI Studio audio | Cast | Sources |',
+        '| Season | Episode | Version / parts | Words (v0.1 → latest) | Parts / Script | AI Studio audio | Cast | Sources |',
         '| --- | --- | --- | --- | --- | --- | --- | --- |',
     ]
     audios = [
-        '# AI Studio copy index — all 8 seasons (S02–S08 v0.2 expanded multipart)',
+        '# AI Studio copy index — all 8 seasons (hooks & cliffhangers edition)',
         '',
-        'Season 1 remains v0.1 (with its separate `AUDIO_GENERATION_EP06-12.md` batch sheet). '
-        'Seasons 2–8 provide **full episode tagged/clean scripts plus standalone per-part copy sheets** (`Part A`–`Part E`). '
+        'Season 1 includes upgraded v0.2 hook/cliffhanger scripts (recorded v0.1 scripts preserved beside each WAV as `AUDIO_TAGGED_RECORDED_V01.txt`). '
+        'Seasons 2–8 provide **full episode tagged/clean scripts plus standalone per-part copy sheets** (`Part A`–`Part L`), each opening with a starting catch and ending on a cliffhanger. '
         'No short-runtime cap applies from Season 2 onward. Audio-first order applies to all new recordings.',
         '',
         '| Episode | Malayalam topic | Version | Parts | Expressive audio sheet | Raw tagged / Clean |',
         '| --- | --- | --- | --- | --- | --- |',
     ]
 
-    # Season 1 rows (unchanged)
+    # Season 1 rows (v0.2 hooks & cliffhangers; v0.1 recorded preserved separately)
     for n in range(1, 13):
         code = f'S01E{n:02d}'
         e = s1_py[code]
         m = next(x for x in s1_manifest_entries if x['code'] == code)
         rel = f'../seasons/season-01/episodes/episode-{n:02d}'
         dashboard.append(
-            f'| 01 | [{code}: {e["topic"]}]({rel}/README.md) | v0.1 (6 beats) | {m["words"]} | [Script]({rel}/SCRIPT.md) | [AUDIO]({rel}/AUDIO.md) | [Mapped]({rel}/CAST.md) | [Open review]({rel}/SOURCES.md) |'
+            f'| 01 | [{code}: {e["topic"]}]({rel}/README.md) | v0.2 (6 beats) | {m["words"]} | [Script]({rel}/SCRIPT.md) | [AUDIO]({rel}/AUDIO.md) | [Mapped]({rel}/CAST.md) | [Open review]({rel}/SOURCES.md) |'
         )
         audios.append(
-            f'| {code} | {e["topic"]} | v0.1 | 1 (6 beats) | [AUDIO]({rel}/AUDIO.md) | [TAGGED]({rel}/AUDIO_TAGGED.txt) · [CLEAN]({rel}/AUDIO_CLEAN.md) |'
+            f'| {code} | {e["topic"]} | v0.2 | 1 (6 beats) | [AUDIO]({rel}/AUDIO.md) | [TAGGED]({rel}/AUDIO_TAGGED.txt) · [CLEAN]({rel}/AUDIO_CLEAN.md) |'
         )
 
     grand_old = 0
@@ -1082,7 +1106,7 @@ def main():
         bible += [
             '## Production & post-production standard',
             '',
-            'Audio-first workflow (`<expression>`-tagged Malayalam script → AI Studio recording → measured picture/caption timing). Apply scene-appropriate animation, cinematic grading, atmospheric effects, and ducked CC0 SFX/ambience per [POST_PRODUCTION_STANDARD.md](../../planning/POST_PRODUCTION_STANDARD.md). No short-runtime ceiling applies from Season 2 onward.',
+            'Audio-first workflow (`<expression>`-tagged Malayalam script → AI Studio recording → measured picture/caption timing). Apply scene-appropriate animation, cinematic grading, atmospheric effects, quiet ducked melodic background music (no white-noise ambient beds), and sparse CC0 one-shot SFX per [POST_PRODUCTION_STANDARD.md](../../planning/POST_PRODUCTION_STANDARD.md). No short-runtime ceiling applies from Season 2 onward.',
         ]
         write(sf / 'STORY_BIBLE.md', '\n'.join(bible))
 
@@ -1105,7 +1129,8 @@ Updated at {stamp}.
 - AI Studio recordings (audio-first) per part, then measured timed visuals, effects, CC0 SFX and captions.
 - Final review and release scheduling (no dates booked).''')
 
-    write(ROOT / 'planning/WRITING_DASHBOARD.md', '\n'.join(dashboard))
+    dashboard_text = '\n'.join(dashboard).replace('{TOTAL_PARTS}', str(grand_parts)).replace('{TOTAL_NEW_WORDS}', f'{grand_new:,}')
+    write(ROOT / 'planning/WRITING_DASHBOARD.md', dashboard_text)
     write(ROOT / 'planning/AUDIO_INDEX.md', '\n'.join(audios))
     # Keep WRITING_MANIFEST.json lean (do not duplicate full narration strings inside manifest)
     slim_manifest_eps = []
@@ -1119,19 +1144,23 @@ Updated at {stamp}.
     write(ROOT / 'planning/WRITING_MANIFEST.json', json.dumps({
         'generated_at': stamp,
         'version': '0.3-deep-storytelling',
-        'scope': 'eight seasons, 80 episode IDs: S01 v0.1 (12 episodes, untouched) + S02–S08 v0.3 deep storytelling (68 episodes, 236 named parts, no short-runtime cap)',
+        'hooks_and_cliffhangers': True,
+        'scope': f'eight seasons, 80 episode IDs: S01 v0.2 hooks (12 episodes, {s1_total_words} words; v0.1 recorded preserved) + S02–S08 v0.3 deep storytelling with hooks & cliffhangers (68 episodes, {grand_parts} named parts, {grand_new} words, no short-runtime cap)',
         'media_generated': False,
-        'season1_untouched': True,
+        'season1_untouched': False,
         'archive_v01': 'archive/pre-detail-rewrite/',
+        'archive_pre_hooks': 'archive/pre-hook-cliffhanger/',
         'totals': {
             'seasons': 8,
             'episode_ids': 80,
             's01_episodes': 12,
+            's01_words': s1_total_words,
             's02_s08_episodes': 68,
             's02_s08_parts': grand_parts,
             'deliverable_units': 12 + grand_parts,
             's02_s08_v01_words': grand_old,
             's02_s08_v03_words': grand_new,
+            'total_series_words': s1_total_words + grand_new,
         },
         'season_summaries': {f'S{k:02d}': v for k, v in season_summaries.items()},
         'episodes': slim_manifest_eps,

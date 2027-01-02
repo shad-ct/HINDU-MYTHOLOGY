@@ -78,13 +78,13 @@ These staging decisions serve the selected stories and audience. They do not cla
 
 ## Sound, captions and export
 
-The default edit can use clear narration and restrained ambience without music. Quiet water, cloth, wind and a few isolated accents support speech. Any later music must be newly original or supplied with appropriate permission; these documents do not generate or reconstruct music. The image-writing task has made no speech, sound, still, video or thumbnail media.
+The default edit from **S02E02 onward** uses clear Malayalam narration over **quiet, soothing, epic, story-matched background music** assembled via `2.0–2.5 s` crossfades from the **user-approved 4-track Mixkit library** (`#21`, `#127`, `#587`, `#614` — 12 labeled situational cues in [MUSIC_LIBRARY.md](MUSIC_LIBRARY.md) — normalized to `-35.0 LUFS` pre-duck, presence-carved EQ, strongly sidechain-ducked beneath speech so narration stays crisp on phone speakers) plus optional sparse CC0 one-shot SFX in measured breath pauses. **Do not** use synthetic white/pink/brown-noise ambient beds, wind-hiss loops, or rejected tracks (`#184`, `#205`, `#525`). Never copy or reconstruct copyrighted film or devotional-song melodies. See [POST_PRODUCTION_STANDARD.md](POST_PRODUCTION_STANDARD.md).
 
 Proposed master: portrait 1080×1920 at 24 fps. Check Malayalam conjunct rendering, captions against faces and platform controls, the last word of every audio segment and the first/middle/last frames of every animated asset. A separate 16:9 thumbnail crop is an optional companion export; the portrait cover is primary. Do not imply estimated timecodes are aligned subtitles.
 
 ## Practical next production sequence
 
-Begin with S01E01 as the pilot, because the release order is established and a character reference already exists. Check the selected source passage, read the Malayalam aloud, audition the names, generate a voice sample, and measure it. Confirm required Ekalavya hand states and Drona/Arjuna references, then test one still and one ambient loop. Use the result to revise the actual edit budget before batching the season.
+Begin with S01E01 as the pilot, because the release order is established and a character reference already exists. Check the selected source passage, read the Malayalam aloud, audition the names, generate a voice sample, and measure it. Confirm required Ekalavya hand states and Drona/Arjuna references, then test one still and one motion pass with quiet melodic background music. Use the result to revise the actual edit budget before batching the season.
 
 In parallel, research the especially uncertain Shaiva/regional episodes and decide new EXP iconography. Written drafts do not need to wait for every image to finish. Final production locks do depend on the sources, language and assets actually used.
 

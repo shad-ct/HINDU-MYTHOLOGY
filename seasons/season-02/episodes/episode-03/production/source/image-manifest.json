@@ -1,0 +1,378 @@
+[
+  {
+    "id": "S02E03-A-SH01",
+    "episode": "S02E03",
+    "part": "S02E03-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH01-v01.png",
+    "story_use": "Durvasa's discarded garland",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. Elder Durvasa dark ochre cloth, thick grey matted hair, long beard and weathered face watches sadly and sternly as Indra beside his majestic white elephant sees the divine flower garland fallen on ground near elephant feet. Overcast celestial sandstone courtyard fading grandeur, nonviolent.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "indra"
+    ],
+    "status": "generated",
+    "narration_sha256": "93df0a51fc0a903258f22fe55b390094c91d1ee3a6aba0cad678f01ff3f2143b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2769206,
+    "sha256": "41551df70e29635172082dc51bdc460a3c10155ce5b43623c04e1d218bf5c677",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-A-SH02",
+    "episode": "S02E03",
+    "part": "S02E03-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH02-v01.png",
+    "story_use": "Devas seek Vishnu's counsel",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. Vishnu on a modest carved golden throne in a celestial hall listens with grave compassion as Indra and diverse exhausted devas seek counsel. Vishnu's divine attributes faithfully from reference. Indra visibly crestfallen, no luxurious excess. Reference Vishnu is a student disguise; match only his face identity and explicitly show divine form: muted blue-grey skin, yellow silk, restrained gold crown, four arms holding conch/discus/mace/lotus. Indra appears only once using his personal reference.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devas/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vishnu",
+      "indra",
+      "devas"
+    ],
+    "status": "generated",
+    "narration_sha256": "93df0a51fc0a903258f22fe55b390094c91d1ee3a6aba0cad678f01ff3f2143b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      940,
+      1672
+    ],
+    "bytes": 2864260,
+    "sha256": "25537c0513692c58a78c62b142f024def0b91fad898b0ac2db2258c48151fa16",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-A-SH03",
+    "episode": "S02E03",
+    "part": "S02E03-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH03-v01.png",
+    "story_use": "Uneasy alliance at the churning ocean",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. Vast turbulent mythic ocean, ochre Mandara mountain upright at center. Deva ensemble dressed ivory gold and storm blue pull one end, bronze and maroon asura ensemble pull the other end of a single colossal olive-black hooded serpent Vasuki coiled around mountain. Distinct human faces, diverse complexions.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devas/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasuki/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/mandara-mountain/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "devas",
+      "asuras",
+      "vasuki",
+      "mandara-mountain"
+    ],
+    "status": "generated",
+    "narration_sha256": "93df0a51fc0a903258f22fe55b390094c91d1ee3a6aba0cad678f01ff3f2143b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3290694,
+    "sha256": "7c14a2b4a00dd25a85570c6c7f41753801fd69fda35eeac81b3fd734f61659a2",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-A-SH04",
+    "episode": "S02E03",
+    "part": "S02E03-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH04-v01.png",
+    "story_use": "Kurma supports sinking Mandara",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. Cinematic underwater cross-sectional view, colossal divine tortoise with worn slate shell bearing the bottom of golden-ochre rocky Mandara in luminous teal depths, white foam at surface and hints of Vasuki coils above. Majestic believable tortoise anatomy, no humanoid face.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/mandara-mountain/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasuki/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "mandara-mountain",
+      "vasuki"
+    ],
+    "status": "generated",
+    "narration_sha256": "93df0a51fc0a903258f22fe55b390094c91d1ee3a6aba0cad678f01ff3f2143b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2612416,
+    "sha256": "1ab8d9aada1beb5e2edc557bb0aa16b0aefe516a6a388fd38ef9c7e26af0a9c8",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-B-SH01",
+    "episode": "S02E03",
+    "part": "S02E03-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH01-v01.png",
+    "story_use": "Halahala rises from the sea",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. At the same vast ocean churn, a dark crimson-purple noxious magical cloud billows from the waves below Mandara; devas and asuras abandon serpent and retreat alarmed, no wounds or explicit physical distress. Dramatic moody light and wind.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devas/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasuki/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/mandara-mountain/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "devas",
+      "asuras",
+      "vasuki",
+      "mandara-mountain"
+    ],
+    "status": "generated",
+    "narration_sha256": "4b001c36cf7a92976fc3e913313b8153ab6e7dd6516177f8000cebaca29c7418",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2808217,
+    "sha256": "a103c573c3d84718bf747b71805c27b22d08c731ac1be1f62d52e2e6c2f7bb1d",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-B-SH02",
+    "episode": "S02E03",
+    "part": "S02E03-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH02-v01.png",
+    "story_use": "Devas and Asuras appeal to Shiva",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. At rocky snowy Kailasa doorway high above clouds, Shiva and Parvati at center listen gravely to representatives of the devas and asuras, their humble hand gestures and concerned faces pleading. Shiva pale ash natural complexion before blue throat.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devas/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "parvati",
+      "devas",
+      "asuras"
+    ],
+    "status": "generated",
+    "narration_sha256": "4b001c36cf7a92976fc3e913313b8153ab6e7dd6516177f8000cebaca29c7418",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3177272,
+    "sha256": "b07b2c692009001ebf0ab71f0045301b4868f5f3d143aa1c0298378ac04e1eae",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-B-SH03",
+    "episode": "S02E03",
+    "part": "S02E03-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH03-v01.png",
+    "story_use": "Parvati shares Shiva's decision",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. Quiet medium two-shot at Kailasa snow-rock terrace, pre-poison Shiva's natural brown skin pale ash, talking with Parvati who regards him with serious independent resolve. No touching neck; expressive eyes, subtle drifting wind, dark clouds in the distance.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "4b001c36cf7a92976fc3e913313b8153ab6e7dd6516177f8000cebaca29c7418",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2993527,
+    "sha256": "7453f64a30c6f350d003cae4432791a11537c3230b5d60485680c227e436e142",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-B-SH04",
+    "episode": "S02E03",
+    "part": "S02E03-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH04-v01.png",
+    "story_use": "Shiva accepts the burden",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. Symbolic divine miracle, Shiva at Kailasa holding a condensed small supernatural purple-black cloud above open palm, compassionate face calm, Parvati composed witness beside him. No drinking pose, no realistic poison or container. No throat gripping.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "4b001c36cf7a92976fc3e913313b8153ab6e7dd6516177f8000cebaca29c7418",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      940,
+      1672
+    ],
+    "bytes": 3112347,
+    "sha256": "23903c04597ab9b62b0f9bb977f04d7583524c2e5502f9cf11555e6b33d0b161",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-C-SH01",
+    "episode": "S02E03",
+    "part": "S02E03-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH01-v01.png",
+    "story_use": "Neelakantha and the return of clear skies",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. At dawn on cold Kailasa rock Shiva now has localized blue throat only, rest of body natural complexion with sacred ash; Parvati gazes with pride and tenderness, clear luminous stars fading, distant clouds disperse. Two figures, serene.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "cd17d0af2cf63952bafa4e8eefac9c9e1ec4540ca0e73c72b475171e23dbc145",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2974404,
+    "sha256": "5a7463d392492425ed67d49652e2707e299d419c2892fd386c7cec2760cd7416",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-C-SH02",
+    "episode": "S02E03",
+    "part": "S02E03-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH02-v01.png",
+    "story_use": "Churning resumes",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. The cosmic ocean is luminous blue and gold again; diverse devas and asuras pull opposite ends of one enormous Vasuki coiled around weathered ochre Mandara in a broad cinematic sea scene. Clear water, no smoke.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devas/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasuki/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/mandara-mountain/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "devas",
+      "asuras",
+      "vasuki",
+      "mandara-mountain"
+    ],
+    "status": "generated",
+    "narration_sha256": "cd17d0af2cf63952bafa4e8eefac9c9e1ec4540ca0e73c72b475171e23dbc145",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3241663,
+    "sha256": "7a9f8dc364b1da0223a239a1932c6a8bf3dfdd2ab0874bf03f4fed1185f8612b",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-C-SH03",
+    "episode": "S02E03",
+    "part": "S02E03-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH03-v01.png",
+    "story_use": "Treasures emerge",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. Peaceful luminous sea shore, celestial cow, fine white horse, majestic white elephant, brilliant jewel and flowering tree are visible near the waves, diverse devas and asuras watch in awe. In distant middle ground gentle lotus-borne radiant goddess in red and gold traditional drapery with face not close up, no new unreviewed named portraits foregrounded.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devas/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "devas",
+      "asuras"
+    ],
+    "status": "generated",
+    "narration_sha256": "cd17d0af2cf63952bafa4e8eefac9c9e1ec4540ca0e73c72b475171e23dbc145",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3468921,
+    "sha256": "26ae7ec298501caf2b35e882b13c792b7755984bc705131280ada25b33bd7fb1",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E03-C-SH04",
+    "episode": "S02E03",
+    "part": "S02E03-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-03",
+    "asset": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH04-v01.png",
+    "story_use": "Dhanvantari brings nectar",
+    "prompt": "Original cinematic photoreal single portrait 9:16 still for Malayalam Hindu mythology series. Use character sheet references for identity and costume only; never recreate sheet or lettering. Natural cloth, restrained gold, nuanced distinct faces, cinematic lighting, detailed mythic South Asian landscape. Leave lower 18% clean for captions and no baked text, logos, watermark, gore, collage, modern objects. Respect Bhagavata Purana 8.7 narrative; no alternative throat-gripping or medical implication. At the radiant waves a serene divine healer adult with warm brown skin, long oval face, dark curls and ivory-blue robes carries one golden nectar vessel while devas and asuras gaze with renewed rivalry from distinct opposing banks. No medical equipment, no violence, no duplicate pots.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devas/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "devas",
+      "asuras"
+    ],
+    "status": "generated",
+    "narration_sha256": "cd17d0af2cf63952bafa4e8eefac9c9e1ec4540ca0e73c72b475171e23dbc145",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3372907,
+    "sha256": "2eab248376a2454e567dbeebd262c00ab9d5c4d08b8db3bfe7f65899f62444b0",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  }
+]

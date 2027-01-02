@@ -18,17 +18,17 @@ Proposed base title: **അംബരീഷന്റെ വിനയത്തി�
 
 - Preserved episode ID: `S07E09` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **346 words** (up from **86 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-09/README.md), 4.02×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **150–205s total** (2.5–3.4 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **476 words** (up from **86 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-09/README.md), 5.53×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **206–279s total** (3.4–4.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E09-A | [ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും](parts/part-a.md) | 116 | 50–68s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E09-B | [കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും](parts/part-b.md) | 115 | 50–69s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E09-C | [ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ](parts/part-c.md) | 115 | 50–68s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E09-A | [ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും](parts/part-a.md) | 156 | 67–91s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E09-B | [കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും](parts/part-b.md) | 156 | 68–92s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E09-C | [ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ](parts/part-c.md) | 164 | 71–96s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

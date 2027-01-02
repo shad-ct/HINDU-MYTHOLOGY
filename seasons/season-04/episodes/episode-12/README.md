@@ -18,17 +18,17 @@ Proposed base title: **ശത്രുവിന്റെ സഹോദരന് �
 
 - Preserved episode ID: `S04E12` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **564 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/README.md), 6.71×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **244–332s total** (4.1–5.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **692 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-12/README.md), 8.24×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **299–406s total** (5.0–6.8 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E12-A | [രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം](parts/part-a.md) | 191 | 83–112s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E12-B | [തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും](parts/part-b.md) | 190 | 82–112s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E12-C | [ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും](parts/part-c.md) | 183 | 79–108s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E12-A | [രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം](parts/part-a.md) | 231 | 100–136s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E12-B | [തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും](parts/part-b.md) | 232 | 100–136s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E12-C | [ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും](parts/part-c.md) | 229 | 99–134s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

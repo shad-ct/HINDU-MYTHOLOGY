@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E05-A` | മഹാകാവ്യത്തിന് ഒരു എഴുത്തുകാരനെ തേടി | `storytelling` | 154 | 67–91s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E05-B` | കുരുക്കഴിഞ്ഞ കൂടശ്ലോകങ്ങളുടെ ബുദ്ധിയുദ്ധം | `storytelling` | 143 | 62–85s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E05-C` | ഓർമയും എഴുത്തും തുടങ്ങുന്ന പുണ്യമുഹൂർത്തം | `softly` | 125 | 55–74s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S06E05-D` | പരശുരാമന്റെ കോടാലിയും ഏകദന്തന്റെ മഹിമയും | `storytelling` | 177 | 77–104s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S06E05-A` | മഹാകാവ്യത്തിന് ഒരു എഴുത്തുകാരനെ തേടി | `curious` | 211 | 92–125s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E05-B` | കുരുക്കഴിഞ്ഞ കൂടശ്ലോകങ്ങളുടെ ബുദ്ധിയുദ്ധം | `curious` | 199 | 87–118s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E05-C` | ഓർമയും എഴുത്തും തുടങ്ങുന്ന പുണ്യമുഹൂർത്തം | `curious` | 145 | 64–87s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E05-D` | പരശുരാമന്റെ കോടാലിയും ഏകദന്തന്റെ മഹിമയും | `tense` | 230 | 101–136s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

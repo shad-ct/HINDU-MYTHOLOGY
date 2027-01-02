@@ -9,13 +9,13 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S06E01-A — പാർവതി തീർത്ത കാവൽക്കാരൻ (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E01-A (ഗണേശന്റെ ജനനം — പാർവതി തീർത്ത കാവൽക്കാരൻ). World: Kailasa household threshold, private inner space kept unseen, public confrontation outside and restored family circle. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E01-A (ഗണേശന്റെ ജനനം — പാർവതി തീർത്ത കാവൽക്കാരൻ). World: Kailasa household threshold, private inner space kept unseen, public confrontation outside and restored family circle. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S06E01-B — വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E01-B (ഗണേശന്റെ ജനനം — വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും). World: Kailasa household threshold, private inner space kept unseen, public confrontation outside and restored family circle. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E01-B (ഗണേശന്റെ ജനനം — വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും). World: Kailasa household threshold, private inner space kept unseen, public confrontation outside and restored family circle. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S06E01-C — ആനത്തലയും പ്രഥമപൂജ്യസ്ഥാനവും (primary keyframe brief)

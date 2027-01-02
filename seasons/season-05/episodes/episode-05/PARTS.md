@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E05-A` | ചണ്ഡമുണ്ഡന്മാരുടെ മുന്നേറ്റവും കോപത്തിന്റെ അഗ്നിയും | `storytelling` | 193 | 84–113s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E05-B` | പുരികക്കൊടിയിൽനിന്നുയർന്ന ഉഗ്രസാന്നിധ്യം | `tense` | 192 | 83–113s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E05-C` | ഈ രംഗത്തിന് ശേഷം ശിവനില്ല | `thoughtful` | 193 | 84–113s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E05-A` | ചണ്ഡമുണ്ഡന്മാരുടെ മുന്നേറ്റവും കോപത്തിന്റെ അഗ്നിയും | `tense` | 225 | 97–132s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E05-B` | പുരികക്കൊടിയിൽനിന്നുയർന്ന ഉഗ്രസാന്നിധ്യം | `solemn` | 242 | 105–141s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E05-C` | ഈ രംഗത്തിന് ശേഷം ശിവനില്ല | `curious` | 248 | 108–146s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

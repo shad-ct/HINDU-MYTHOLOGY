@@ -18,18 +18,18 @@ Proposed base title: **പാർവതി തിരഞ്ഞെടുത്ത �
 
 - Preserved episode ID: `S05E08` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **754 words** (up from **92 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-08/README.md), 8.20×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **327–441s total** (5.5–7.3 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **886 words** (up from **92 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-08/README.md), 9.63×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **383–518s total** (6.4–8.6 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S05E08-A | [ഹിമാലയത്തിലെ പെൺകുട്ടിയും താരകന്റെ വരവും](parts/part-a.md) | 184 | 80–108s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S05E08-B | [അകാലവസന്തവും രതിയുടെ കണ്ണുനീരും](parts/part-b.md) | 198 | 85–115s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S05E08-C | [തപസ്സിന്റെ ദൃഢതയും ബ്രഹ്മചാരിയുടെ പരീക്ഷണവും](parts/part-c.md) | 186 | 81–109s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S05E08-D | [രണ്ടു ലോകങ്ങൾ ഒന്നിച്ച ആ വിവാഹവും അടുത്ത അധ്യായവും](parts/part-d.md) | 186 | 81–109s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S05E08-A | [ഹിമാലയത്തിലെ പെൺകുട്ടിയും താരകന്റെ വരവും](parts/part-a.md) | 227 | 98–133s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S05E08-B | [അകാലവസന്തവും രതിയുടെ കണ്ണുനീരും](parts/part-b.md) | 241 | 104–140s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S05E08-C | [തപസ്സിന്റെ ദൃഢതയും ബ്രഹ്മചാരിയുടെ പരീക്ഷണവും](parts/part-c.md) | 231 | 100–135s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S05E08-D | [രണ്ടു ലോകങ്ങൾ ഒന്നിച്ച ആ വിവാഹവും അടുത്ത അധ്യായവും](parts/part-d.md) | 187 | 81–110s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

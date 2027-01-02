@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E08-A` | അഗ്നിയിൽനിന്ന് ഉദിച്ച കടൽമകനും വൃന്ദയും | `storytelling` | 128 | 55–75s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E08-B` | അമൃതത്തർക്കവും നീണ്ടുനിന്ന കൈലാസയുദ്ധവും | `tense` | 116 | 51–69s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E08-C` | വഞ്ചനയുടെ നിഴലും തകർന്ന വിശ്വാസവും | `whispering` | 123 | 54–73s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S02E08-D` | വൃന്ദയുടെ ശാപവും വിജയത്തിന്റെ മറുവശവും | `solemn` | 133 | 57–78s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S02E08-A` | അഗ്നിയിൽനിന്ന് ഉദിച്ച കടൽമകനും വൃന്ദയും | `tense` | 162 | 70–95s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E08-B` | അമൃതത്തർക്കവും നീണ്ടുനിന്ന കൈലാസയുദ്ധവും | `tense` | 147 | 64–87s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E08-C` | വഞ്ചനയുടെ നിഴലും തകർന്ന വിശ്വാസവും | `whispering` | 158 | 69–93s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E08-D` | വൃന്ദയുടെ ശാപവും വിജയത്തിന്റെ മറുവശവും | `solemn` | 184 | 80–109s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

@@ -18,17 +18,17 @@ Proposed base title: **യുദ്ധം കഴിഞ്ഞിട്ടും �
 
 - Preserved episode ID: `S04E16` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **516 words** (up from **92 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-16/README.md), 5.61×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **224–304s total** (3.7–5.1 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **629 words** (up from **92 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-16/README.md), 6.84×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **272–370s total** (4.5–6.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E16-A | [പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും](parts/part-a.md) | 178 | 77–105s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E16-B | [അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും](parts/part-b.md) | 174 | 76–102s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E16-C | [തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും](parts/part-c.md) | 164 | 71–97s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E16-A | [പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും](parts/part-a.md) | 220 | 95–129s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E16-B | [അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും](parts/part-b.md) | 203 | 88–120s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E16-C | [തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും](parts/part-c.md) | 206 | 89–121s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

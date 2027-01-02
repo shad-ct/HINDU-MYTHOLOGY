@@ -1,8 +1,11 @@
 # S01E11 — production tracker
 
-- Images generated: 5 / 6
-- Visual QA: pending contact-sheet review
-- Ordered image usage: [IMAGE_SEQUENCE.md](IMAGE_SEQUENCE.md)
-- Source manifest: [production/source/image-manifest.json](production/source/image-manifest.json)
-- Recording: awaiting user WAV. Silent preview will have provisional picture timing.
-- Recording script: [AUDIO_GENERATION.md](AUDIO_GENERATION.md)
+- Images: 6/6 selected PNGs available; dimensions and file integrity checked.
+- Basic visual check: character state, composition and non-graphic staging reviewed.
+- Latest user instruction: images only; video production is deferred.
+- New video/audio generation in this continuation: none.
+- Existing local WAV files: 1; preserved unchanged.
+- Earlier image versions and existing video exports: preserved unchanged.
+- Final edit, captions and recording alignment: separate future work.
+
+[Image order](IMAGE_SEQUENCE.md) · [Contact sheet](production/review/image-only-contact-sheet.jpg)

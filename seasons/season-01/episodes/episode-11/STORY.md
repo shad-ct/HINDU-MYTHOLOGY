@@ -1,4 +1,6 @@
-# S01E11 — story, world and continuity
+# S01E11 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Distinguish choosing the time of death from invulnerability. The vow’s cost and later teaching frame the long wait.
 
@@ -46,7 +48,7 @@ Staging: Post-war Yudhishthira sits beside elder Bhishma; armour removed, winter
 
 ### 6. S01E11-SH06
 
-ഒടുവിൽ തിരഞ്ഞെടുത്ത സമയത്ത് ഭീഷ്മർ ജീവൻ വെടിഞ്ഞു. അടുത്ത കഥ മുഖ്യ ഇതിഹാസത്തിൽനിന്നല്ല, ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിൽനിന്നാണ്: മൂന്ന് അമ്പുകളുള്ള ബർബരീകൻ.
+ഒടുവിൽ തിരഞ്ഞെടുത്ത സമയത്ത് ഭീഷ്മർ ജീവൻ വെടിഞ്ഞു. പക്ഷേ കുരുക്ഷേത്രത്തിൽ ഒരിക്കൽപോലും അമ്പെയ്യാത്ത ഒരു വീരനെ അറിയാമോ? വെറും മൂന്ന് അമ്പുകൾകൊണ്ട് യുദ്ധത്തിന്റെ ഗതി മാറ്റാൻ കഴിയുമായിരുന്ന ബർബരീകനോട് കൃഷ്ണൻ ചോദിച്ചത് എന്തായിരുന്നു?
 
 Staging: Empty arrow-bed silhouette at dawn; transition to three arrows resting on cloth, no new face yet.
 
@@ -54,8 +56,4 @@ Staging: Empty arrow-bed silhouette at dawn; transition to three arrows resting 
 
 No universal immortality. Arrow-bed anatomy needs separate reference; avoid impossible shafts through the face. Satyavati’s marriage context is narrated without adding an unregistered face.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

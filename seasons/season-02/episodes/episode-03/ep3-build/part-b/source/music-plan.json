@@ -1,0 +1,86 @@
+{
+  "episode": "S02E03",
+  "part": "B",
+  "license": "Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)",
+  "crossfade_sec": 2.2,
+  "per_cue_rms_target_dbfs": -20.0,
+  "music_eq": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+  "music_target_lufs_pre_duck": -35.0,
+  "sidechain": "threshold=0.025:ratio=6:attack=15:release=380",
+  "fade_in_sec": 1.0,
+  "fade_out_sec": 2.2,
+  "segments": [
+    {
+      "id": "M01_halahala_eruption",
+      "cue_id": "deep_penance_horizon",
+      "file": "audio-library/music/cues/deep_penance_horizon.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "timeline_start": 0.00,
+      "timeline_end": 43.89,
+      "cue_offset_sec": 0.0,
+      "reason": "Halahala eruption, poisoned skies, fleeing devas & asuras heading to Kailasa"
+    },
+    {
+      "id": "M02_kailasa_appeal",
+      "cue_id": "emotional_strings_weight",
+      "file": "audio-library/music/cues/emotional_strings_weight.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 43.89,
+      "timeline_end": 70.47,
+      "cue_offset_sec": 4.0,
+      "reason": "Shiva & Parvati listening gravely to pleading cosmos; moral compassion"
+    },
+    {
+      "id": "M03_parvati_consent",
+      "cue_id": "solemn_piano_dilemma",
+      "file": "audio-library/music/cues/solemn_piano_dilemma.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 70.47,
+      "timeline_end": 103.50,
+      "cue_offset_sec": 1.0,
+      "reason": "Shiva's quiet counsel and Parvati's silent courageous partnership"
+    },
+    {
+      "id": "M04_sacred_absorption",
+      "cue_id": "sacred_flute_opening",
+      "file": "audio-library/music/cues/sacred_flute_opening.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "timeline_start": 103.50,
+      "timeline_end": 123.77,
+      "cue_offset_sec": 0.0,
+      "reason": "Shiva holds condensed cosmic cloud above open palm; sacred cosmic hush"
+    },
+    {
+      "id": "M05_neelakantha_grace",
+      "cue_id": "indian_flute_resolution",
+      "file": "audio-library/music/cues/indian_flute_resolution.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "timeline_start": 123.77,
+      "timeline_end": 138.40,
+      "cue_offset_sec": 2.0,
+      "reason": "Bhagavata account — compassion's mark earns the name Neelakantha"
+    },
+    {
+      "id": "M06_greed_cliffhanger",
+      "cue_id": "hushed_piano_epilogue",
+      "file": "audio-library/music/cues/hushed_piano_epilogue.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 138.40,
+      "timeline_end": 153.00,
+      "cue_offset_sec": 2.0,
+      "reason": "Storm-of-greed cliffhanger when true nectar rises from the ocean"
+    }
+  ]
+}

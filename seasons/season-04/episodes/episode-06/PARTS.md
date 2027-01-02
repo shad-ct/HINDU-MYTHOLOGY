@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E06-A` | കബന്ധന്റെ മോചനവും മതംഗാശ്രമത്തിലേക്കുള്ള വഴിയും | `storytelling` | 150 | 65–88s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E06-B` | ശബരിയുടെ ശാന്തമായ ആതിഥ്യം | `warm` | 144 | 62–84s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E06-C` | പമ്പാതീരത്തെ വേദനയും ഹനുമാന്റെ വരവും | `softly` | 140 | 60–82s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E06-A` | കബന്ധന്റെ മോചനവും മതംഗാശ്രമത്തിലേക്കുള്ള വഴിയും | `tense` | 186 | 80–108s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E06-B` | ശബരിയുടെ ശാന്തമായ ആതിഥ്യം | `softly` | 186 | 80–108s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E06-C` | പമ്പാതീരത്തെ വേദനയും ഹനുമാന്റെ വരവും | `solemn` | 173 | 75–101s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

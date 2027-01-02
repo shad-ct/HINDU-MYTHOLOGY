@@ -18,17 +18,17 @@ Proposed base title: **പഴത്തിനപ്പുറം പാലനി�
 
 - Preserved episode ID: `S06E09` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **375 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-09/README.md), 4.31×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **165–224s total** (2.8–3.7 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **539 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-09/README.md), 6.20×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **237–323s total** (4.0–5.4 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S06E09-A | [നാരദന്റെ ജ്ഞാനപ്പഴവും മുരുകന്റെ വേദനയും](parts/part-a.md) | 117 | 52–71s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S06E09-B | [പാലനിയിലെ ലാളിത്യവും “പഴം നീ” എന്ന വിളിയും](parts/part-b.md) | 114 | 50–68s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S06E09-C | [വള്ളിയുടെ കാടും രണ്ടു സഹോദരന്മാരുടെ വഴികളും](parts/part-c.md) | 144 | 63–85s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E09-A | [നാരദന്റെ ജ്ഞാനപ്പഴവും മുരുകന്റെ വേദനയും](parts/part-a.md) | 154 | 68–93s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E09-B | [പാലനിയിലെ ലാളിത്യവും “പഴം നീ” എന്ന വിളിയും](parts/part-b.md) | 164 | 72–99s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E09-C | [വള്ളിയുടെ കാടും രണ്ടു സഹോദരന്മാരുടെ വഴികളും](parts/part-c.md) | 221 | 97–131s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

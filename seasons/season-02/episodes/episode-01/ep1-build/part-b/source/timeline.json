@@ -1,0 +1,255 @@
+{
+  "episode": "S02E01",
+  "part": "B",
+  "code_label": "S02 / E01B",
+  "footer_title": "യമന്റെ വരവ്",
+  "cover_title": "യമൻ വന്നപ്പോൾ",
+  "cover_subtitle": "സത്യം അറിഞ്ഞ ബാലന്റെ അചഞ്ചലമായ ഭക്തി",
+  "cover_meta_ml": "ഭാഗം B  /  ",
+  "cover_meta_lat": "S02E01-B",
+  "cover_base_image": "../../production/assets/S02E01-B-SH03-v01.png",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "audio_duration": 144.08,
+  "duration": 145.75,
+  "total_frames": 3498,
+  "audio": "audio/recordings/S02E01-B-narration-original.wav",
+  "scenes": [
+    {
+      "id": "B01",
+      "asset": "B-SH01",
+      "mode": "wide_family",
+      "start": 0.0,
+      "end": 15.65,
+      "lut_a": "fading_evening",
+      "lut_b": "fading_evening",
+      "lut_mix": "const0",
+      "transition_in": "none",
+      "tr_dur": 0.0,
+      "desc": "Fading evening ashram: Markandeya finds parents silently grieving",
+      "duration": 15.666666666666666,
+      "start_frame": 0,
+      "end_frame": 376
+    },
+    {
+      "id": "B02",
+      "asset": "B-SH01",
+      "mode": "mother_tear_cu",
+      "start": 15.666666666666666,
+      "end": 27.38,
+      "lut_a": "fading_evening",
+      "lut_b": "solemn_confession",
+      "lut_mix": "ease",
+      "transition_in": "exhale_dissolve",
+      "tr_dur": 0.7,
+      "desc": "Tight emotional focus on Marudvati's glistening tear and held hands",
+      "duration": 11.708333333333334,
+      "start_frame": 376,
+      "end_frame": 657
+    },
+    {
+      "id": "B03",
+      "asset": "B-SH01",
+      "mode": "boy_asks",
+      "start": 27.375,
+      "end": 39.55,
+      "lut_a": "solemn_confession",
+      "lut_b": "solemn_confession",
+      "lut_mix": "const0",
+      "transition_in": "soft_dissolve",
+      "tr_dur": 0.55,
+      "desc": "Markandeya gently questioning why his parents weep",
+      "duration": 12.166666666666666,
+      "start_frame": 657,
+      "end_frame": 949
+    },
+    {
+      "id": "B04",
+      "asset": "B-SH01",
+      "mode": "father_confess",
+      "start": 39.541666666666664,
+      "end": 57.05,
+      "lut_a": "solemn_confession",
+      "lut_b": "longing_shadow",
+      "lut_mix": "ease",
+      "transition_in": "shadow_dip",
+      "tr_dur": 0.65,
+      "desc": "Mrikandu reveals the painful boon and sixteen-year limit",
+      "duration": 17.5,
+      "start_frame": 949,
+      "end_frame": 1369
+    },
+    {
+      "id": "B05",
+      "asset": "B-SH01",
+      "mode": "comfort_wide",
+      "start": 57.041666666666664,
+      "end": 68.18,
+      "lut_a": "longing_shadow",
+      "lut_b": "devotion_amber",
+      "lut_mix": "ease",
+      "transition_in": "soft_dissolve",
+      "tr_dur": 0.65,
+      "desc": "Markandeya refuses despair, comforting his mother with steady faith",
+      "duration": 11.125,
+      "start_frame": 1369,
+      "end_frame": 1636
+    },
+    {
+      "id": "B06",
+      "asset": "B-SH02",
+      "mode": "devotion_wide",
+      "start": 68.16666666666667,
+      "end": 83.2,
+      "lut_a": "devotion_amber",
+      "lut_b": "devotion_amber",
+      "lut_mix": "const0",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.8,
+      "desc": "Young devotee absorbed in deep unwavering prayer before the linga",
+      "duration": 15.041666666666666,
+      "start_frame": 1636,
+      "end_frame": 1997
+    },
+    {
+      "id": "B07",
+      "asset": "B-SH02",
+      "mode": "fateful_day",
+      "start": 83.20833333333333,
+      "end": 95.0,
+      "lut_a": "devotion_amber",
+      "lut_b": "yama_slate",
+      "lut_mix": "ease",
+      "transition_in": "shadow_dip",
+      "tr_dur": 0.7,
+      "desc": "Fateful noon arrives: forest birds hush, tree shadows lengthen cold",
+      "duration": 11.791666666666666,
+      "start_frame": 1997,
+      "end_frame": 2280
+    },
+    {
+      "id": "B08",
+      "asset": "B-SH02",
+      "mode": "lamp_sway",
+      "start": 95.0,
+      "end": 99.0,
+      "lut_a": "yama_slate",
+      "lut_b": "tense_threshold",
+      "lut_mix": "ease",
+      "transition_in": "mist_dissolve",
+      "tr_dur": 0.5,
+      "desc": "Sudden chill gust bends the clay oil lamp flame sideways",
+      "duration": 4.0,
+      "start_frame": 2280,
+      "end_frame": 2376
+    },
+    {
+      "id": "B09",
+      "asset": "B-SH03",
+      "mode": "yama_reveal",
+      "start": 99.0,
+      "end": 113.6,
+      "lut_a": "yama_slate",
+      "lut_b": "tense_threshold",
+      "lut_mix": "ease",
+      "transition_in": "sharp_cut",
+      "tr_dur": 0.16,
+      "desc": "Yama appears solemnly at the doorway holding mace and coiled noose",
+      "duration": 14.583333333333334,
+      "start_frame": 2376,
+      "end_frame": 2726
+    },
+    {
+      "id": "B10",
+      "asset": "B-SH03",
+      "mode": "yama_close",
+      "start": 113.58333333333333,
+      "end": 127.36,
+      "lut_a": "tense_threshold",
+      "lut_b": "tense_threshold",
+      "lut_mix": "const0",
+      "transition_in": "soft_dissolve",
+      "tr_dur": 0.6,
+      "desc": "Yama calmly invokes cosmic dharma's law of lifespan",
+      "duration": 13.791666666666666,
+      "start_frame": 2726,
+      "end_frame": 3057
+    },
+    {
+      "id": "B11",
+      "asset": "B-SH04",
+      "mode": "linga_refuge",
+      "start": 127.375,
+      "end": 145.75,
+      "lut_a": "tense_threshold",
+      "lut_b": "tense_threshold",
+      "lut_mix": "const0",
+      "transition_in": "wind_sweep",
+      "tr_dur": 0.6,
+      "desc": "Markandeya embraces the stone linga as the coiled rope curves into foreground",
+      "duration": 18.375,
+      "start_frame": 3057,
+      "end_frame": 3498
+    }
+  ],
+  "ambience_env": [
+    [
+      0.0,
+      0.35
+    ],
+    [
+      1.0,
+      0.72
+    ],
+    [
+      39.5,
+      0.52
+    ],
+    [
+      57.0,
+      0.44
+    ],
+    [
+      68.4,
+      0.76
+    ],
+    [
+      83.5,
+      0.55
+    ],
+    [
+      86.8,
+      0.18
+    ],
+    [
+      94.8,
+      0.92
+    ],
+    [
+      99.0,
+      0.28
+    ],
+    [
+      102.5,
+      0.45
+    ],
+    [
+      127.5,
+      0.65
+    ],
+    [
+      136.0,
+      0.85
+    ],
+    [
+      143.8,
+      0.3
+    ],
+    [
+      145.75,
+      0.0
+    ]
+  ],
+  "timing_method": "Recorded pre-hook v0.2 script aligned to exact 10ms RMS breath pauses of original 24kHz WAV (anchored via full listening pass). Listening review recommended."
+}

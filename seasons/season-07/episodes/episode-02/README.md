@@ -18,18 +18,18 @@ Proposed base title: **പർവതത്തിന് അടിയിൽ നി�
 
 - Preserved episode ID: `S07E02` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **701 words** (up from **89 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-02/README.md), 7.88×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **304–412s total** (5.1–6.9 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **846 words** (up from **89 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-02/README.md), 9.51×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **366–494s total** (6.1–8.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E02-A | [ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും](parts/part-a.md) | 176 | 76–104s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E02-B | [മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം](parts/part-b.md) | 173 | 75–101s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E02-C | [കടലാഴത്തിൽ പർവതത്തെ താങ്ങിയ കൂർമ്മം](parts/part-c.md) | 184 | 80–108s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S07E02-D | [കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും](parts/part-d.md) | 168 | 73–99s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S07E02-A | [ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും](parts/part-a.md) | 207 | 90–121s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E02-B | [മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം](parts/part-b.md) | 210 | 90–122s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E02-C | [കടലാഴത്തിൽ പർവതത്തെ താങ്ങിയ കൂർമ്മം](parts/part-c.md) | 224 | 97–131s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E02-D | [കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും](parts/part-d.md) | 205 | 89–120s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

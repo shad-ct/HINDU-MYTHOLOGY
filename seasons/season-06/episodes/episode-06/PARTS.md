@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E06-A` | ശരവണപ്പൊയ്കയിലെ തേജസ്സ് | `storytelling` | 138 | 60–82s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E06-B` | കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും | `warm` | 132 | 58–78s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E06-C` | ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക് | `firm` | 129 | 56–77s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E06-A` | ശരവണപ്പൊയ്കയിലെ തേജസ്സ് | `tense` | 163 | 71–97s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E06-B` | കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും | `curious` | 159 | 70–95s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E06-C` | ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക് | `curious` | 151 | 67–91s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

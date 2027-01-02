@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E09-A` | സ്വയംപ്രഭയുടെ ഗുഹയും സമ്പാതിയുടെ വാക്കുകളും | `storytelling` | 148 | 64–87s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E09-B` | ജാംബവാന്റെ പ്രേരണയും കടൽച്ചാട്ടവും | `storytelling` | 166 | 72–97s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E09-C` | രാത്രിയിലെ ലങ്കയും ലങ്കിനിയുടെ തോൽവിയും | `storytelling` | 141 | 61–84s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S04E09-D` | മണ്ഡോദരിയെ കണ്ട തെറ്റും അശോകവനത്തിലെ സീതയും | `storytelling` | 158 | 69–93s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S04E09-A` | സ്വയംപ്രഭയുടെ ഗുഹയും സമ്പാതിയുടെ വാക്കുകളും | `solemn` | 192 | 83–112s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E09-B` | ജാംബവാന്റെ പ്രേരണയും കടൽച്ചാട്ടവും | `curious` | 209 | 90–121s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E09-C` | രാത്രിയിലെ ലങ്കയും ലങ്കിനിയുടെ തോൽവിയും | `whispering` | 183 | 79–108s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E09-D` | മണ്ഡോദരിയെ കണ്ട തെറ്റും അശോകവനത്തിലെ സീതയും | `tense` | 187 | 81–110s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

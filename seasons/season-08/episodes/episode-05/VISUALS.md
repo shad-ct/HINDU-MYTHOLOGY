@@ -9,7 +9,7 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S08E05-A — സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S08E05-A (രുരുവും പ്രമദ്വരയും — സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും). World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S08E05-A (രുരുവും പ്രമദ്വരയും — സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും). World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S08E05-B — പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും (primary keyframe brief)
@@ -21,5 +21,5 @@ Create portrait 9:16 cinematic stills for S08E05-B (രുരുവും പ്
 ## S08E05-C — ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S08E05-C (രുരുവും പ്രമദ്വരയും — ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും). World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S08E05-C (രുരുവും പ്രമദ്വരയും — ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും). World: Forest hermitage, snakebite aftermath kept unseen, restored couple, later encounter with an innocent snake. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

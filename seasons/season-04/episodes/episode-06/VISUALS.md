@@ -9,17 +9,17 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S04E06-A — കബന്ധന്റെ മോചനവും മതംഗാശ്രമത്തിലേക്കുള്ള വഴിയും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E06-A (ശബരിയുടെ കാത്തിരിപ്പ് — കബന്ധന്റെ മോചനവും മതംഗാശ്രമത്തിലേക്കുള്ള വഴിയും). World: Matanga’s forest hermitage near Pampa, swept path and modest fruit offering; the environment shows patient care, not exotic poverty. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E06-A (ശബരിയുടെ കാത്തിരിപ്പ് — കബന്ധന്റെ മോചനവും മതംഗാശ്രമത്തിലേക്കുള്ള വഴിയും). World: Matanga’s forest hermitage near Pampa, swept path and modest fruit offering; the environment shows patient care, not exotic poverty. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E06-B — ശബരിയുടെ ശാന്തമായ ആതിഥ്യം (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E06-B (ശബരിയുടെ കാത്തിരിപ്പ് — ശബരിയുടെ ശാന്തമായ ആതിഥ്യം). World: Matanga’s forest hermitage near Pampa, swept path and modest fruit offering; the environment shows patient care, not exotic poverty. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E06-B (ശബരിയുടെ കാത്തിരിപ്പ് — ശബരിയുടെ ശാന്തമായ ആതിഥ്യം). World: Matanga’s forest hermitage near Pampa, swept path and modest fruit offering; the environment shows patient care, not exotic poverty. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E06-C — പമ്പാതീരത്തെ വേദനയും ഹനുമാന്റെ വരവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E06-C (ശബരിയുടെ കാത്തിരിപ്പ് — പമ്പാതീരത്തെ വേദനയും ഹനുമാന്റെ വരവും). World: Matanga’s forest hermitage near Pampa, swept path and modest fruit offering; the environment shows patient care, not exotic poverty. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E06-C (ശബരിയുടെ കാത്തിരിപ്പ് — പമ്പാതീരത്തെ വേദനയും ഹനുമാന്റെ വരവും). World: Matanga’s forest hermitage near Pampa, swept path and modest fruit offering; the environment shows patient care, not exotic poverty. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

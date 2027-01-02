@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "id": "A_C01_hook_pulse",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 5.26,
+      "align_mode": "onset",
+      "gain_db": -20.5,
+      "lowpass_hz": 230,
+      "pitch_rate": 0.78,
+      "fade_out_sec": 0.42,
+      "desc": "Subtle solemn pulse in post-hook pause (4.76-5.76s)"
+    },
+    {
+      "id": "A_C02_curse_weight",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 49.90,
+      "align_mode": "peak",
+      "trim_start": 0.6,
+      "trim_end": 3.4,
+      "gain_db": -20.5,
+      "lowpass_hz": 250,
+      "fade_out_sec": 1.6,
+      "desc": "Muted low impact sealing Durvasa's curse (49.42-50.54s pause)"
+    },
+    {
+      "id": "A_C03_vishnu_bell",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 66.60,
+      "align_mode": "onset",
+      "gain_db": -19.0,
+      "lowpass_hz": 1850,
+      "pitch_rate": 0.54,
+      "fade_out_sec": 2.9,
+      "desc": "Soft bronze temple bell entering Vishnu's court (66.30-66.90s pause)"
+    },
+    {
+      "id": "A_C04_kurma_bell",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 127.20,
+      "align_mode": "onset",
+      "gain_db": -18.5,
+      "lowpass_hz": 1600,
+      "pitch_rate": 0.48,
+      "fade_out_sec": 3.2,
+      "desc": "Deep reverent bronze resonance as Kurma supports Mandara (126.66-127.74s pause)"
+    },
+    {
+      "id": "A_C05_abyss_cliffhanger",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 151.61,
+      "align_mode": "onset",
+      "gain_db": -19.5,
+      "lowpass_hz": 200,
+      "pitch_rate": 0.68,
+      "fade_out_sec": 0.55,
+      "desc": "Ominous deep teaser pulse before rising-disaster cliffhanger (151.16-152.06s pause)"
+    }
+  ]
+}

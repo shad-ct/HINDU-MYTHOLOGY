@@ -9,17 +9,17 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S08E02-A — ജാബാലയുടെ സത്യസന്ധമായ മറുപടി (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S08E02-A (സത്യകാമ ജാബാലൻ — ജാബാലയുടെ സത്യസന്ധമായ മറുപടി). World: Jabala’s modest home, Gautama Haridrumata’s forest school, then cattle-tending landscape; distinct from Ahalya’s Gautama reference. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S08E02-A (സത്യകാമ ജാബാലൻ — ജാബാലയുടെ സത്യസന്ധമായ മറുപടി). World: Jabala’s modest home, Gautama Haridrumata’s forest school, then cattle-tending landscape; distinct from Ahalya’s Gautama reference. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S08E02-B — നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S08E02-B (സത്യകാമ ജാബാലൻ — നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും). World: Jabala’s modest home, Gautama Haridrumata’s forest school, then cattle-tending landscape; distinct from Ahalya’s Gautama reference. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S08E02-B (സത്യകാമ ജാബാലൻ — നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും). World: Jabala’s modest home, Gautama Haridrumata’s forest school, then cattle-tending landscape; distinct from Ahalya’s Gautama reference. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S08E02-C — ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക് (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S08E02-C (സത്യകാമ ജാബാലൻ — ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക്). World: Jabala’s modest home, Gautama Haridrumata’s forest school, then cattle-tending landscape; distinct from Ahalya’s Gautama reference. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S08E02-C (സത്യകാമ ജാബാലൻ — ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക്). World: Jabala’s modest home, Gautama Haridrumata’s forest school, then cattle-tending landscape; distinct from Ahalya’s Gautama reference. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

@@ -18,18 +18,18 @@ Proposed base title: **ദേവി ആരുടെയും സ്വന്ത�
 
 - Preserved episode ID: `S05E04` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **767 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-04/README.md), 9.02×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **331–448s total** (5.5–7.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **911 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-04/README.md), 10.72×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **394–531s total** (6.6–8.8 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S05E04-A | [വിവാഹനിർദേശവും ദേവിയുടെ ഉറച്ച പ്രതിജ്ഞയും](parts/part-a.md) | 196 | 84–114s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S05E04-B | [നിശുംഭന്റെ അന്ത്യവും ഹൃദയത്തിൽനിന്നുയർന്ന യോദ്ധാവും](parts/part-b.md) | 196 | 85–115s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S05E04-C | [ഇവയെല്ലാം എന്റെ രൂപങ്ങൾ തന്നെ](parts/part-c.md) | 182 | 79–107s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S05E04-D | [നാരായണീസ്തുതിയും രണ്ടു വ്യത്യസ്ത വരങ്ങളും](parts/part-d.md) | 193 | 83–112s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S05E04-A | [വിവാഹനിർദേശവും ദേവിയുടെ ഉറച്ച പ്രതിജ്ഞയും](parts/part-a.md) | 233 | 100–135s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S05E04-B | [നിശുംഭന്റെ അന്ത്യവും ഹൃദയത്തിൽനിന്നുയർന്ന യോദ്ധാവും](parts/part-b.md) | 227 | 98–133s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S05E04-C | [ഇവയെല്ലാം എന്റെ രൂപങ്ങൾ തന്നെ](parts/part-c.md) | 228 | 99–133s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S05E04-D | [നാരായണീസ്തുതിയും രണ്ടു വ്യത്യസ്ത വരങ്ങളും](parts/part-d.md) | 223 | 97–130s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

@@ -1,0 +1,68 @@
+{
+  "episode": "S02E03",
+  "part": "B",
+  "policy": "Sparse CC0 1.0 one-shot SFX placed strictly inside measured breath pauses; ZERO continuous hiss/wind loops or broadband whooshes over speech.",
+  "cues": [
+    {
+      "id": "B_SFX01_halahala_eruption",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "trim_start": 0.80,
+      "trim_end": 2.40,
+      "anchor_sec": 8.42,
+      "align_mode": "peak",
+      "pitch_rate": 0.84,
+      "lowpass_hz": 380,
+      "gain_db": -16.0,
+      "fade_out_sec": 0.95,
+      "pause_window": [7.98, 8.86],
+      "description": "Muted low ocean-eruption rumble right after the first burst of fiery poison smoke"
+    },
+    {
+      "id": "B_SFX02_halahala_doom",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 27.59,
+      "align_mode": "peak",
+      "pitch_rate": 0.70,
+      "lowpass_hz": 300,
+      "gain_db": -16.5,
+      "fade_out_sec": 0.38,
+      "pause_window": [27.00, 28.18],
+      "description": "Deep muted ominous pulse as the Halahala poison name lands and creatures scatter"
+    },
+    {
+      "id": "B_SFX03_kailasa_sanctuary",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 51.38,
+      "align_mode": "onset",
+      "pitch_rate": 0.72,
+      "lowpass_hz": 3200,
+      "gain_db": -19.0,
+      "fade_out_sec": 2.40,
+      "pause_window": [50.62, 52.14],
+      "description": "Soft sacred bronze chime entering Shiva & Parvati's quiet sanctuary at Kailasa"
+    },
+    {
+      "id": "B_SFX04_cosmic_acceptance",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 103.50,
+      "align_mode": "onset",
+      "pitch_rate": 0.82,
+      "lowpass_hz": 3800,
+      "gain_db": -19.5,
+      "fade_out_sec": 2.30,
+      "pause_window": [103.16, 103.86],
+      "description": "Delicate luminous chime as Shiva calmly gathers the cosmic cloud above his palm"
+    },
+    {
+      "id": "B_SFX05_cliffhanger_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 146.50,
+      "align_mode": "end",
+      "lowpass_hz": 1550,
+      "gain_db": -19.5,
+      "fade_out_sec": 0.22,
+      "pause_window": [144.94, 146.94],
+      "description": "Hushed soft suspense riser inside the 2.0s breath before the storm-of-greed finale"
+    }
+  ]
+}

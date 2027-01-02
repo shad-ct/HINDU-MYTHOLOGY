@@ -1,0 +1,435 @@
+[
+  {
+    "id": "S03E02-A-SH01",
+    "episode": "S03E02",
+    "part": "S03E02-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-A-SH01-v01.png",
+    "story_use": "The poisoned Yamuna pool",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Aerial-to-bank cinematic establishing view from opposite sandy bank looking toward the left-bank kadamba tree. A black violet vortex and unnatural dark silver vapor among fading reeds, distant cows and tiny cowherd silhouettes staying on green bank, an ominous contrast between the healthy river and the isolated poisoned pool. A hazy glimpse of Kaliya's five hood silhouettes among waves.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/cowherd-boys-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "kaliya",
+      "cowherd-boys-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "77a82da4e66761b616813f2c13dfa2631fa5c568bb71a70b4588ecbdb3105d7b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2872343,
+    "sha256": "9f06624aa272a2bf8d6c7ccd5dd5d021bf0092d04b63840ced3e63a5ff5688ff",
+    "review": "visually inspected; Krishna visible as foreshadowing in opening hook, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E02-A-SH02",
+    "episode": "S03E02",
+    "part": "S03E02-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-A-SH02-v01.png",
+    "story_use": "Kaliya's old fear of Garuda",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Flashback: a vast coastal island under dark storm sky, Kaliya one great five-hooded snake retreats along remote rocks toward distant waters as Garuda's great winged silhouette passes high in clouds; mythical separation, no strike, no bloody injuries, preserve the serpent's fear and urgency. Garuda is far away and matches eagle-like divine character sheet only in silhouette.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/garuda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "kaliya",
+      "garuda"
+    ],
+    "status": "generated",
+    "narration_sha256": "77a82da4e66761b616813f2c13dfa2631fa5c568bb71a70b4588ecbdb3105d7b",
+    "generated_from": "built-in image_gen (Library recovery)",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2579402,
+    "sha256": "5c13e717a251132b0c0d886349063e2bc4a61fb881c7a984cfec920cca4a1c2e",
+    "review": "visually inspected; original preserved when portrait crop required, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E02-A-SH03",
+    "episode": "S03E02",
+    "part": "S03E02-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-A-SH03-v01.png",
+    "story_use": "Krishna's divine recovery of the cowherds",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. At dry sandy bank beside the kadamba, pastoral Krishna kneels compassionately among distinct recovering cowherd boys seated upright in safe dry area, nearby healthy cows standing; soft miraculous blue-golden light, friends relieved and grateful. No depiction of drinking toxic water, unconscious children or medical treatment; no modern items.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/cowherd-boys-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "cowherd-boys-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "77a82da4e66761b616813f2c13dfa2631fa5c568bb71a70b4588ecbdb3105d7b",
+    "source_original": {
+      "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-A-SH03-v01.original.png",
+      "dimensions": [
+        1049,
+        1499
+      ],
+      "sha256": "48d074bed987681d5bdf3bcad8a02bdc0df4fba91aed9a6d19c1811aa877f0b1",
+      "bytes": 3095521
+    },
+    "framing": "center crop to 9:16; original preserved unchanged",
+    "generated_from": "built-in image_gen (Library recovery)",
+    "dimensions": [
+      843,
+      1499
+    ],
+    "bytes": 2307046,
+    "sha256": "69438048a46011bb91695fba061efbb3b12b202c82cef70ab17369b50fde1709",
+    "review": "visually inspected; original preserved when portrait crop required, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E02-A-SH04",
+    "episode": "S03E02",
+    "part": "S03E02-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-A-SH04-v01.png",
+    "story_use": "Resolve to save the river",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Medium contemplative portrait of Krishna pastoral child standing firmly on safe dry near bank beneath kadamba looking at distant poisoned expanse; impassive courageous gaze, half-light blue and gold, friends looking back from afar, no instruction-like risky action. Warm natural brown skin with subdued blue cast.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/cowherd-boys-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "cowherd-boys-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "77a82da4e66761b616813f2c13dfa2631fa5c568bb71a70b4588ecbdb3105d7b",
+    "source_original": {
+      "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-A-SH04-v01.original.png",
+      "dimensions": [
+        1051,
+        1497
+      ],
+      "sha256": "d430b93122c07003d8469e7bb4b37e1fea980275e74865be72bde9e0eefa2cf3",
+      "bytes": 2798066
+    },
+    "framing": "center crop to 9:16; original preserved unchanged",
+    "generated_from": "built-in image_gen (Library recovery)",
+    "dimensions": [
+      842,
+      1497
+    ],
+    "bytes": 2148628,
+    "sha256": "e8896334fc2941548f6523c1f5353db7a31e83aaba4e50a6b33ded2b1cf50ce6",
+    "review": "visually inspected; original preserved when portrait crop required, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E02-B-SH01",
+    "episode": "S03E02",
+    "part": "S03E02-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-B-SH01-v01.png",
+    "story_use": "The divine boy over the poisoned pool",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Wide mythic composition with kadamba branch silhouetted high along edge of dark water and Krishna portrayed unmistakably as a divine luminous airborne silhouette suspended above the rippling river, far from branch, no physically replicable jumping technique or child drowning. Below black purple mist and giant softly glowing wave ripples, powerful contrast.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "1c2da8ae6d9d77dcf4e6ba6cef8c1e297acfdb8f52292465a936696e21a8b790",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2272016,
+    "sha256": "4dd9f54b716390a56e638322ced47b66f898e25667576291e52b3e40e6e1292d",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E02-B-SH02",
+    "episode": "S03E02",
+    "part": "S03E02-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-B-SH02-v01.png",
+    "story_use": "Kaliya emerges from darkness",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. One mighty five-hooded Kaliya surges above dark foam, gigantic compared with distant luminous Krishna silhouette separated safely by a halo of light and parting coils; no biting, contact, injury or drowning realism. Moody clouds, dynamic spray, the serpent identity faithfully from sheet.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "kaliya"
+    ],
+    "status": "generated",
+    "narration_sha256": "1c2da8ae6d9d77dcf4e6ba6cef8c1e297acfdb8f52292465a936696e21a8b790",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3202160,
+    "sha256": "2d111ae0115d7c8d5b240a5e2827cb94df56914ce5b7539ed460a5b648be5e36",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E02-B-SH03",
+    "episode": "S03E02",
+    "part": "S03E02-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-B-SH03-v01.png",
+    "story_use": "Yashoda and Nanda hurry through the village after receiving news",
+    "prompt": "One original 9:16 tall phone-format cinematic photograph-like illustration for Malayalam mythic storytelling. In an ancient Vrindavan village's dry dusty lane, an adult mother Yashoda in modest indigo-and-ochre cotton sari, her mature husband Nanda in cream cotton and terracotta shawl, and several distinct adult village neighbors hurry toward a distant landmark. Their expressions are concerned and purposeful, Yashoda in clear foreground with expressive eyes, wind catching shawls, early golden light, weathered mud houses and flowering trees. No water, no animals, no children, no peril or harm, no modern objects, no text, no collage. Use attached Yashoda and Nanda character sheets strictly for adult faces and period clothing. Leave clean lower 18% of frame for Malayalam captions, no baked text.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "yashoda",
+      "nanda"
+    ],
+    "status": "queued",
+    "narration_sha256": "1c2da8ae6d9d77dcf4e6ba6cef8c1e297acfdb8f52292465a936696e21a8b790",
+    "previous_prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Looking from land at the river and tall kadamba in middle distance, Yashoda in simple indigo-and-warm ochre cotton, Nanda her mature husband and worried cowherd boys with village adults hurry toward the dry safe bank. Yashoda's maternal fear is legible in her face. Modest rural cloth, dust, no crowd clones.",
+    "previous_attempt": "output moderation rejected; replaced with benign adult village journey scene"
+  },
+  {
+    "id": "S03E02-B-SH04",
+    "episode": "S03E02",
+    "part": "S03E02-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-B-SH04-v01.png",
+    "story_use": "Balarama steadies the frightened family",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Medium group shot with young elder brother Balarama visibly calm, fairer warm-brown complexion, simple blue cloth, protective gesture reassuring Yashoda and Nanda on dry bank; worried villagers look toward distant pool. Balarama sheet supplies identity only, show age-appropriate slightly older pastoral boy not adult; distinct faces and familial concern.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "balarama",
+      "yashoda",
+      "nanda"
+    ],
+    "status": "generated",
+    "narration_sha256": "1c2da8ae6d9d77dcf4e6ba6cef8c1e297acfdb8f52292465a936696e21a8b790",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3379416,
+    "sha256": "670615bcc4d8b615ac7eeb7869663e4874fbbbbdc836ba0df4378402130e7724",
+    "review": "visually inspected, editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E02-C-SH01",
+    "episode": "S03E02",
+    "part": "S03E02-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-C-SH01-v01.png",
+    "story_use": "The serpent coils loosen",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Mythic underwater-inspired luminous scene in which one giant five-hooded Kaliya's tense coils unfold AWAY from safely hovering and wholly unharmed radiant Krishna, his divine silhouette shining softly like gold through abstract teal black waves, no restraint, no choking, no drowning realism, no injury. A moment of supernatural release.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "kaliya"
+    ],
+    "status": "queued",
+    "narration_sha256": "3a21b391ca2754dc8ead22dc4f47fe8b3c7a45c130da63d049d5fb12ea2d6829"
+  },
+  {
+    "id": "S03E02-C-SH02",
+    "episode": "S03E02",
+    "part": "S03E02-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-C-SH02-v01.png",
+    "story_use": "Krishna dances on Kaliya's hoods",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Reverent iconic divine vision of Krishna as youthful pastoral child dancing with a single graceful lifted foot above Kaliya's five raised hoods surrounded by celestial golden halo and jeweled spray, deliberately otherworldly and not realistic child imitation. Kaliya's one body coils in water, no wounds or graphic injury, distant bank in depth.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "kaliya"
+    ],
+    "status": "queued",
+    "narration_sha256": "3a21b391ca2754dc8ead22dc4f47fe8b3c7a45c130da63d049d5fb12ea2d6829"
+  },
+  {
+    "id": "S03E02-C-SH03",
+    "episode": "S03E02",
+    "part": "S03E02-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-C-SH03-v01.png",
+    "story_use": "Naga queens rise from the waters",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Dignified distinct adult Naga queens with beautiful but modest pearl-gold and sea-green drapery emerge gracefully at shallows, human upper bodies with visible serpent tails in iconographic state, hands joined in beseeching prayer to distant small radiant Krishna and Kaliya. Expression concerned but composed, realistic cloth, nonsexual.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya-s-wives-naga-queens/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "kaliya-s-wives-naga-queens",
+      "krishna",
+      "kaliya"
+    ],
+    "status": "queued",
+    "narration_sha256": "3a21b391ca2754dc8ead22dc4f47fe8b3c7a45c130da63d049d5fb12ea2d6829"
+  },
+  {
+    "id": "S03E02-C-SH04",
+    "episode": "S03E02",
+    "part": "S03E02-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-C-SH04-v01.png",
+    "story_use": "A family's plea for mercy",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Eye-level emotional composition: three distinct adult richly but modestly clothed Naga queens (matching reference) kneel at safe sandy shallows in folded-hand prayer before serene small pastoral Krishna standing on dry rock, Kaliya's five hoods lowered behind them in nonviolent submission. Soft compassionate Krishna gaze and individual concerned faces, no blood.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya-s-wives-naga-queens/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "kaliya-s-wives-naga-queens",
+      "krishna",
+      "kaliya"
+    ],
+    "status": "queued",
+    "narration_sha256": "3a21b391ca2754dc8ead22dc4f47fe8b3c7a45c130da63d049d5fb12ea2d6829"
+  },
+  {
+    "id": "S03E02-D-SH01",
+    "episode": "S03E02",
+    "part": "S03E02-D",
+    "order": 13,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-D-SH01-v01.png",
+    "story_use": "Krishna spares Kaliya and tells him to leave",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Brightening late-afternoon river bank, pastoral Krishna safely standing on dry bank raises an open palm in compassionate blessing as one giant five-hooded Kaliya respectfully bows toward him at waterline; naga queens respectfully behind Kaliya. No violence, no serpent death, peaceful moral resolution, no garuda cameo.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya-s-wives-naga-queens/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "kaliya",
+      "kaliya-s-wives-naga-queens"
+    ],
+    "status": "queued",
+    "narration_sha256": "6a6baaf282a5108ea25646a6431c9854ed73d8f356c485502e454eac17490056"
+  },
+  {
+    "id": "S03E02-D-SH02",
+    "episode": "S03E02",
+    "part": "S03E02-D",
+    "order": 14,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-D-SH02-v01.png",
+    "story_use": "Divine lotus-like marks offer protection",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Close dignified mythic detail of the central lowered hood of Kaliya: delicate small gold luminous lotus-like footprint mark, other four recognisable hoods behind, and Krishna beside it on dry bank with a gentle reassuring gesture. No actual contact instructions, no lettering; significance conveyed through restrained supernatural warm light and serpent's peaceful gaze.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "kaliya"
+    ],
+    "status": "queued",
+    "narration_sha256": "6a6baaf282a5108ea25646a6431c9854ed73d8f356c485502e454eac17490056"
+  },
+  {
+    "id": "S03E02-D-SH03",
+    "episode": "S03E02",
+    "part": "S03E02-D",
+    "order": 15,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-D-SH03-v01.png",
+    "story_use": "Kaliya and family leave the cleared river",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Wide view along Yamuna downstream toward a distant bright horizon, Kaliya's five lowered hoods and one sinuous charcoal-olive body gliding calmly away with distinct adult naga queens beside in dignified serpentine form, no violence. The formerly black pool visibly clearing blue, mist dissolving, peaceful relocation.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kaliya-s-wives-naga-queens/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "kaliya",
+      "kaliya-s-wives-naga-queens"
+    ],
+    "status": "queued",
+    "narration_sha256": "6a6baaf282a5108ea25646a6431c9854ed73d8f356c485502e454eac17490056"
+  },
+  {
+    "id": "S03E02-D-SH04",
+    "episode": "S03E02",
+    "part": "S03E02-D",
+    "order": 16,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-02",
+    "asset": "seasons/season-03/episodes/episode-02/production/assets/S03E02-D-SH04-v01.png",
+    "story_use": "The river is safe and the family reunited",
+    "prompt": "Create ONE original cinematic photoreal single portrait 9:16 still for Kathaneram Malayalam Hindu mythology anthology, no text or labels, no collage, no watermark, no borders, no modern objects, no actor likeness, no gore. Believable rural ancient South Asian landscape, natural cloth, restrained gold, expressive faces, cinematic atmospheric lighting. Leave lower 18% and top corners clear for Malayalam captions/branding. Reference sheets establish character identity/costume only, never recreate their layout. Keep the same Yamuna pool geography across river scenes: spreading old kadamba tree with cream-yellow spherical flowers leaning from left bank, worn reddish sandy banks, reed grass, faint Vrindavan woodland beyond. Kaliya is ONE charcoal-olive five-hooded serpent from approved visual simplification of many hoods, accurate reptile scale and pale undersides. Krishna is a divine pastoral BOY of about 8, not the adult royal reference: match youthful facial heredity, oval face, natural dusky blue-brown complexion, curly black hair, peacock feather, light simple ochre-yellow dhoti and short teal sash, no adult body proportions. No graphic harm, realistic drowning, direct dangerous child imitation staging or action instructions. Mythic symbolism and visibly divine magic where needed. Return to opening opposite-bank camera position: identical old left-bank kadamba and reddish sandy bank, Yamuna now blue and luminous, healthy reeds and cows, on safe dry shore Yashoda tenderly hugs unharmed Krishna wearing modest wet yellow cloth, Nanda and Balarama nearby, grateful cowherd boys rejoicing quietly. Warm cinematic sunset, hopeful closure, distant dark storm bank foreshadowing without overt spectacle.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/cowherd-boys-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "yashoda",
+      "nanda",
+      "balarama",
+      "cowherd-boys-of-vrindavan"
+    ],
+    "status": "queued",
+    "narration_sha256": "6a6baaf282a5108ea25646a6431c9854ed73d8f356c485502e454eac17490056"
+  }
+]

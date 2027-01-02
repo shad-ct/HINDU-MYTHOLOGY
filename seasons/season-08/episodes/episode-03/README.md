@@ -18,17 +18,17 @@ Proposed base title: **വജ്രത്തിന് പിന്നിലെ �
 
 - Preserved episode ID: `S08E03` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **541 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/README.md), 5.95×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **235–318s total** (3.9–5.3 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **655 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-03/README.md), 7.20×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **285–386s total** (4.8–6.4 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E03-A | [വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും](parts/part-a.md) | 181 | 79–106s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E03-B | [കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും](parts/part-b.md) | 192 | 83–113s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E03-C | [വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും](parts/part-c.md) | 168 | 73–99s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E03-A | [വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും](parts/part-a.md) | 223 | 97–131s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E03-B | [കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും](parts/part-b.md) | 233 | 101–137s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E03-C | [വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും](parts/part-c.md) | 199 | 87–118s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

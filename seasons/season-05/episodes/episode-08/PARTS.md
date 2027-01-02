@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E08-A` | ഹിമാലയത്തിലെ പെൺകുട്ടിയും താരകന്റെ വരവും | `storytelling` | 184 | 80–108s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E08-B` | അകാലവസന്തവും രതിയുടെ കണ്ണുനീരും | `storytelling` | 198 | 85–115s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E08-C` | തപസ്സിന്റെ ദൃഢതയും ബ്രഹ്മചാരിയുടെ പരീക്ഷണവും | `warm` | 186 | 81–109s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S05E08-D` | രണ്ടു ലോകങ്ങൾ ഒന്നിച്ച ആ വിവാഹവും അടുത്ത അധ്യായവും | `warm` | 186 | 81–109s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S05E08-A` | ഹിമാലയത്തിലെ പെൺകുട്ടിയും താരകന്റെ വരവും | `curious` | 227 | 98–133s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E08-B` | അകാലവസന്തവും രതിയുടെ കണ്ണുനീരും | `tense` | 241 | 104–140s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E08-C` | തപസ്സിന്റെ ദൃഢതയും ബ്രഹ്മചാരിയുടെ പരീക്ഷണവും | `curious` | 231 | 100–135s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E08-D` | രണ്ടു ലോകങ്ങൾ ഒന്നിച്ച ആ വിവാഹവും അടുത്ത അധ്യായവും | `warm` | 187 | 81–110s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

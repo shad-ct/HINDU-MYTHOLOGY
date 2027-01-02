@@ -25,6 +25,8 @@ P = Path(__file__).resolve().parents[1]          # .../episode-04/ep4-antigrvity
 EP = P.parent                                    # .../episode-04
 PROJECT = EP.parents[3]                          # .../HINDU MYTHOLOGY
 VOICE = EP / "Generated Audio December 31, 2026 - 11_20AM.wav"
+# Historical S01E04-enhanced asset only (2027-01-01): Do NOT reuse wind-only ambience beds on S02E02+;
+# use quiet melodic background music per planning/POST_PRODUCTION_STANDARD.md.
 WIND_SRC = PROJECT / "demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.wav"
 SFX_ROOT = Path.home() / ".gemini/config/skills/sound-effects/sfx"
 SFX_MANIFEST = SFX_ROOT / "manifest.json"

@@ -9,7 +9,7 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S04E15-A — മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E15-A (രാവണവധം — മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും). World: Lanka plain at the final duel, celestial chariot and battlefield aftermath; Matali’s arrival is context, not an unseeded modern vehicle. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E15-A (രാവണവധം — മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും). World: Lanka plain at the final duel, celestial chariot and battlefield aftermath; Matali’s arrival is context, not an unseeded modern vehicle. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E15-B — അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും (primary keyframe brief)

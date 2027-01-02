@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E04-A` | പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും | `solemn` | 176 | 76–103s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E04-B` | ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും | `storytelling` | 172 | 74–100s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E04-C` | സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും | `tense` | 158 | 69–93s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S07E04-D` | ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം | `solemn` | 159 | 69–93s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S07E04-A` | പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും | `tense` | 221 | 95–128s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E04-B` | ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും | `curious` | 211 | 91–123s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E04-C` | സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും | `tense` | 193 | 84–113s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E04-D` | ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം | `whispering` | 202 | 87–117s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

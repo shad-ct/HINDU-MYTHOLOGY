@@ -1,4 +1,6 @@
-# S01E08 — story, world and continuity
+# S01E08 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Anchor a long romance in separation and recognition. Damayanti drives the reunion; Nala’s departure causes real harm and must not be romanticised.
 
@@ -16,7 +18,7 @@ Camera language: portrait 9:16, eye-level human/deity encounters, restrained war
 
 ### 1. S01E08-SH01
 
-മറ്റൊരു സ്വയംവരത്തിന്റെ വാർത്ത കേട്ട് ഒരാൾ രഥമോടിച്ചെത്തി. രാജാവായിട്ടല്ല, സാരഥിയായി. പക്ഷേ ദമയന്തി അന്വേഷിച്ചിരുന്ന നളൻ അയാളായിരുന്നു.
+സ്വന്തം വിവാഹം വീണ്ടുമെന്ന് അവൾ വാർത്ത പരത്തി. അതു കേട്ട് രഥമോടിച്ചെത്തിയത് രാജാവല്ല, ഒരു സാരഥിയായിരുന്നു! പക്ഷേ ദമയന്തി അന്വേഷിച്ചിരുന്ന നളൻ അയാളായിരുന്നു.
 
 Staging: Damayanti watches Bahuka arrive with a chariot; no miraculous reveal yet.
 
@@ -46,7 +48,7 @@ Staging: Damayanti questions Bahuka at eye level; recognisable hand movement, cr
 
 ### 6. S01E08-SH06
 
-നളൻ തിരിച്ചറിയപ്പെട്ടു. ഇരുവരും വീണ്ടും ഒന്നിച്ചു; പിന്നീട് രാജ്യം വീണ്ടെടുത്തു. സ്നേഹത്തിനൊപ്പം ദമയന്തിയുടെ ബുദ്ധിയും കഥയെ മാറ്റി. അടുത്തത്, യമനെ പിന്തുടർന്ന സാവിത്രി.
+നളൻ തിരിച്ചറിയപ്പെട്ടു; ഇരുവരും ഒന്നിച്ചു, രാജ്യവും വീണ്ടെടുത്തു. എന്നാൽ പ്രിയപ്പെട്ടവനെ തേടി കാട്ടിൽ നിന്നത് ദമയന്തി മാത്രമല്ല... മരണദേവൻ ജീവൻ കൊണ്ടുപോകുമ്പോൾ തിരികെ പോകാൻ പറഞ്ഞിട്ടും പിന്നാലെ നടന്ന ഒരു സ്ത്രീ — വാക്കുകൾകൊണ്ട് യമനെത്തന്നെ കുടുക്കിയ സാവിത്രി!
 
 Staging: Couple reunited without erasing worn clothing; recovered royal seal in background marks later restoration.
 
@@ -54,8 +56,4 @@ Staging: Couple reunited without erasing worn clothing; recovered royal seal in 
 
 The proposed second swayamvara is a search strategy, not an actual remarriage. Bahuka’s appearance must not equate disability or complexion with moral corruption. Swan courtship omitted from screen for time.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

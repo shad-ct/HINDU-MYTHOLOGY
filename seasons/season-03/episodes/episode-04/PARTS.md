@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S03E04-A` | അക്രൂരന്റെ ധർമ്മസങ്കടം | `tense` | 160 | 69–93s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S03E04-B` | ഒരു രഥവും മൂന്ന് ഹൃദയങ്ങളും | `softly` | 156 | 68–92s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S03E04-C` | മഥുരയിലെ വഴികളിൽ | `storytelling` | 154 | 66–90s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S03E04-D` | കംസന്റെ വീഴ്ചയും തിരികെപ്പോകാനാവാത്ത ദൂരവും | `tense` | 147 | 63–86s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S03E04-A` | അക്രൂരന്റെ ധർമ്മസങ്കടം | `tense` | 212 | 92–124s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S03E04-B` | ഒരു രഥവും മൂന്ന് ഹൃദയങ്ങളും | `whispering` | 206 | 90–122s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S03E04-C` | മഥുരയിലെ വഴികളിൽ | `curious` | 200 | 87–117s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S03E04-D` | കംസന്റെ വീഴ്ചയും തിരികെപ്പോകാനാവാത്ത ദൂരവും | `tense` | 210 | 91–123s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

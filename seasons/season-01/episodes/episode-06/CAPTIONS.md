@@ -1,12 +1,16 @@
-# S01E06 — Malayalam caption draft
+# S01E06 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E06-SH01
 
-- യുദ്ധം അവസാനിക്കുമ്പോഴും ഒരാളുടെ പ്രതികാരം
-- അവസാനിച്ചില്ല. ദ്രോണരുടെ മകൻ അശ്വത്ഥാമാവ്,
-- ഉറങ്ങിക്കിടന്ന പാളയത്തിലേക്കാണ് രാത്രിയിൽ കടന്നത്.
+- യുദ്ധം കഴിഞ്ഞെന്ന് കരുതിയ ആ
+- രാത്രിയിലായിരുന്നു ഏറ്റവും ക്രൂരമായ പ്രതികാരം.
+- ഉറങ്ങിക്കിടന്ന പാളയത്തിന്റെ വാതിൽക്കൽ ഒരാൾ
+- നിന്നു — ദ്രോണരുടെ മകൻ
+- അശ്വത്ഥാമാവ്.
 
 ## S01E06-SH02
 
@@ -38,9 +42,11 @@ These are text chunks in reading order, not timed subtitle files. After approved
 
 ## S01E06-SH06
 
-- അവന്റെ കഥ ഭയത്തിനപ്പുറം ഉത്തരവാദിത്തത്തിന്റെ
-- ചോദ്യമാണ്. ഇനി യുദ്ധത്തിൽനിന്ന് വനത്തിലേക്ക്
-- പോകാം. നാലു സഹോദരങ്ങൾ വീണ
-- തടാകത്തിൽ യുധിഷ്ഠിരനെ കാത്തിരുന്നത് ആരായിരുന്നു?
+- പ്രതികാരം പിതാവിനെ തിരികെ കൊണ്ടുവന്നില്ല;
+- കൂടുതൽ ജീവിതങ്ങളെ തകർത്തു. ഇനി
+- യുദ്ധത്തിൽനിന്ന് നിശ്ശബ്ദമായ ഒരു വനതടാകത്തിലേക്ക്
+- — നാലു സഹോദരങ്ങൾ അനക്കമില്ലാതെ
+- വീണുകിടക്കുന്ന കരയിൽ, ഒറ്റയ്ക്കായ യുധിഷ്ഠിരനോട്
+- ആ അദൃശ്യശബ്ദം ചോദിച്ചത് എന്തായിരുന്നു?
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

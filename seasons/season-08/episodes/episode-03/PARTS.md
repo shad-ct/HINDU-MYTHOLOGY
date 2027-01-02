@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S08E03-A` | വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും | `storytelling` | 181 | 79–106s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S08E03-B` | കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും | `softly` | 192 | 83–113s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S08E03-C` | വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും | `storytelling` | 168 | 73–99s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S08E03-A` | വിശ്വരൂപനും വൃത്രന്റെ ഉത്ഭവവും | `tense` | 223 | 97–131s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S08E03-B` | കഠിനമായ അപേക്ഷയും സ്വമേധയായുള്ള ത്യാഗവും | `solemn` | 233 | 101–137s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S08E03-C` | വജ്രവും വിജയത്തിനു ശേഷമുള്ള കടവും | `curious` | 199 | 87–118s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

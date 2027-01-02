@@ -18,17 +18,17 @@ Proposed base title: **മാർക്കണ്ഡേയനെ തേടി യ�
 
 - Preserved episode ID: `S02E01` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **628 words** (up from **82 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-01/README.md), 7.66×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **272–369s total** (4.5–6.2 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **723 words** (up from **82 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-01/README.md), 8.82×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **314–424s total** (5.2–7.1 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S02E01-A | [മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും](parts/part-a.md) | 219 | 95–128s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S02E01-B | [സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും](parts/part-b.md) | 210 | 91–124s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S02E01-C | [കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും](parts/part-c.md) | 199 | 86–117s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S02E01-A | [മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും](parts/part-a.md) | 270 | 117–157s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S02E01-B | [സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും](parts/part-b.md) | 241 | 105–142s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S02E01-C | [കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും](parts/part-c.md) | 212 | 92–125s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

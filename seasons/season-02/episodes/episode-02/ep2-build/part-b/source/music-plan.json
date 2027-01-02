@@ -1,0 +1,86 @@
+{
+  "episode": "S02E02",
+  "part": "B",
+  "license": "Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)",
+  "crossfade_sec": 2.2,
+  "per_cue_rms_target_dbfs": -20.0,
+  "music_eq": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+  "music_target_lufs_pre_duck": -35.0,
+  "sidechain": "threshold=0.025:ratio=6:attack=15:release=380",
+  "fade_in_sec": 1.0,
+  "fade_out_sec": 2.2,
+  "segments": [
+    {
+      "id": "M01_turning_palm",
+      "cue_id": "solemn_piano_dilemma",
+      "file": "audio-library/music/cues/solemn_piano_dilemma.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 0.00,
+      "timeline_end": 38.09,
+      "cue_offset_sec": 0.0,
+      "reason": "Turning on Shiva, shock at open palm, rising dark thought"
+    },
+    {
+      "id": "M02_shiva_burden",
+      "cue_id": "emotional_strings_weight",
+      "file": "audio-library/music/cues/emotional_strings_weight.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 38.09,
+      "timeline_end": 55.51,
+      "cue_offset_sec": 4.0,
+      "reason": "Shiva's moral weight of honoring the boon he granted"
+    },
+    {
+      "id": "M03_mountain_chase",
+      "cue_id": "epic_orchestral_climax",
+      "file": "audio-library/music/cues/epic_orchestral_climax.wav",
+      "source_mixkit_id": 587,
+      "source_title": "Discover",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 55.51,
+      "timeline_end": 80.95,
+      "cue_offset_sec": 2.0,
+      "reason": "Epic pursuit across Himalayan ridges, birds fleeing, cosmic stakes"
+    },
+    {
+      "id": "M04_forest_descent",
+      "cue_id": "mist_sunset_intro",
+      "file": "audio-library/music/cues/mist_sunset_intro.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "timeline_start": 80.95,
+      "timeline_end": 102.27,
+      "cue_offset_sec": 1.5,
+      "reason": "Warm harmonic transition down the sunlit forest path into banyan shade"
+    },
+    {
+      "id": "M05_vishnu_banyan",
+      "cue_id": "indian_flute_sitar_warm",
+      "file": "audio-library/music/cues/indian_flute_sitar_warm.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "timeline_start": 102.27,
+      "timeline_end": 139.82,
+      "cue_offset_sec": 1.2,
+      "reason": "Vishnu revealed in disguise, calm greeting, rest, water cup, boastful confession"
+    },
+    {
+      "id": "M06_eye_glint_cliffhanger",
+      "cue_id": "hushed_piano_epilogue",
+      "file": "audio-library/music/cues/hushed_piano_epilogue.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start": 139.82,
+      "timeline_end": 158.208333,
+      "cue_offset_sec": 1.5,
+      "reason": "Knowing glint in the brahmachari's eyes and cliffhanger question fading out"
+    }
+  ]
+}

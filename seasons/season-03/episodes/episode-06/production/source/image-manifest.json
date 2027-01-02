@@ -1,0 +1,862 @@
+[
+  {
+    "id": "S03E06-A-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-A-SH01-v01.png",
+    "story_use": "Mathura faces two approaching armies",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. At the parapet of Mathura a royal adult Krishna in yellow silk and restrained gold looks out thoughtfully at distant opposing army banners and dusty roads, anxious civilians gather below. No visible enemy king face. Single coherent TALL VERTICAL frame, absolutely not horizontal. No prominent or royal woman accompanying Krishna. ",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "e4ac575e5acac8206fd4f5edec86b657c32e5ad834fea35accce1d27a5465868",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2351333,
+    "sha256": "58e10087ff84b1334dd103c03b81b7603eb0161ff99b639c25097cdc734aa32b",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "674a9aed79da32af0603068093560df3bc9280af75174b10a4ae6af51f116897",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S03E06-A-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-A-SH02-v01.png",
+    "story_use": "Yadavas reach coastal Dwaraka",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Wide establishing view of a newly built ancient Indian coastal fortified city Dwaraka at dawn, citizens and families arriving safely by the shoreline; Krishna welcomes them in the middle ground, city and sea dominate. Single coherent TALL VERTICAL frame, absolutely not horizontal. No prominent or royal woman accompanying Krishna. ",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "e4ac575e5acac8206fd4f5edec86b657c32e5ad834fea35accce1d27a5465868",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2412920,
+    "sha256": "a590b0f8bb21d0f0374092a34b1107247428697412f47a3504f480bc7d8d5605",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "ef6b8e5fc1f2e8040f92906f185aa145477f01c2adca325ba8c398293515ef41",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S03E06-A-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-A-SH03-v01.png",
+    "story_use": "Kalayavana follows Krishna into Muchukunda’s cave",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Dark ancient mountain cave, Krishna quietly moving into shadow, a pursuing warrior seen solely from behind approaches a sleeping elderly king wrapped modestly on a rock bed. No assigned faces for the unregistered men. Single coherent TALL VERTICAL frame, absolutely not horizontal. No prominent or royal woman accompanying Krishna.  Krishna enters unarmed, precisely three men in frame (Krishna, pursuing man from behind, sleeping man), no women.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "e4ac575e5acac8206fd4f5edec86b657c32e5ad834fea35accce1d27a5465868",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 1907324,
+    "sha256": "30c066230c3db7519f72f692f62f435548635226df38ca23dfa9789a371b8b5e",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "613d87f337d64ba8e8f5ead4a0c8b6d845c94ff71cd48de1e2003e24191947c1",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S03E06-A-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-A-SH04-v01.png",
+    "story_use": "Muchukunda awakens and chooses spiritual life",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. At the beams of morning light from a cave mouth, elderly bearded king seen from behind, seated facing calm Krishna, abandoned crown on the nearby stone, reflective compassionate mood. No unregistered face visible. Single coherent TALL VERTICAL frame, absolutely not horizontal. No prominent or royal woman accompanying Krishna.  Precisely two men, Krishna and the elderly king, no third figure, no women.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "e4ac575e5acac8206fd4f5edec86b657c32e5ad834fea35accce1d27a5465868",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2102314,
+    "sha256": "9e3965bcd2d4d4a4a6ca4923eef41e5067228204733c834f20d6eb210d98392d",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "f33604e8ff3c9f5041be3d0982ac861e3424fe1cf87aeb6ec937fc6c297e51b1",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S03E06-B-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-B-SH01-v01.png",
+    "story_use": "Vidarbha’s marriage arrangements constrict Rukmini’s choice",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Rukmini stands dignified at a carved palace doorway looking toward a distant ceremonial hall where a royal assembly prepares an elaborate marriage; Shishupala visible among courtiers, tense atmosphere, no forced contact. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rukmini/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shishupala/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "rukmini",
+      "shishupala"
+    ],
+    "status": "generated",
+    "narration_sha256": "fbb921b06aa8a045d18320838162eaf9691090ac12297deabf013b8b36cab718",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2485169,
+    "sha256": "19ae8ed25097a2f6e46c795968ab34226c8c5cf3f5fdd6fc9723a68839baeb2e",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "8ed9a51d88bb8b1f1b1f38b1ff85ddf2986d38b59d822151f7d51721bab22a6d",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S03E06-B-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-B-SH02-v01.png",
+    "story_use": "Rukmini sends her secret message",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Private palace chamber, Rukmini earnestly entrusts a folded unmarked palm-leaf scroll to a modest mature Brahmin messenger in plain cream cotton, messenger face angled away; her purposeful expression is central. No legible writing. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rukmini/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "rukmini"
+    ],
+    "status": "generated",
+    "narration_sha256": "fbb921b06aa8a045d18320838162eaf9691090ac12297deabf013b8b36cab718",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2170116,
+    "sha256": "884383da59997ad845ea359587238d79ef4c4f33c1ad7bbac5b52f15b8287562",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "f3fbd9adfe1cb706fb91f067dc0fe4c264d27e0f29435c550dd6334fc2785ddb",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S03E06-B-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-B-SH03-v01.png",
+    "story_use": "Krishna receives Rukmini’s letter",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Royal Dwaraka reception at candlelight: adult Krishna welcomes the plain-garbed Brahmin who presents sealed palm-leaf letter; calm concern and attentive eyes, messenger shown from side/back. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "fbb921b06aa8a045d18320838162eaf9691090ac12297deabf013b8b36cab718",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2280315,
+    "sha256": "cc45fdc865402c80037ce1ab174cff9d9cd2e970151206b2106a1adc3640d66d",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E06-B-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-B-SH04-v01.png",
+    "story_use": "Krishna travels toward Vidarbha",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Ancient chariot at the outskirts of Vidarbha at sunrise, adult Krishna sitting behind driver and messenger seen from behind, distant army banners and closed city gate, no battle yet. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "fbb921b06aa8a045d18320838162eaf9691090ac12297deabf013b8b36cab718",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2248657,
+    "sha256": "18d2fe726570b2c752d832df87881e138a40228a5bbb3c039f45971ccd3663b9",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "aef4118b20d95e1e36d241bb09c52ca477e47180ad21315bb2066ee4b1daa6c0",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S03E06-C-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-C-SH01-v01.png",
+    "story_use": "Rukmini waits at Ambika temple",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Quiet carved Ambika shrine stairs before dawn, Rukmini in bridal attire palms together, anxious but determined, faint silhouettes of attendants; deity in shrine only indistinct sacred sculpture. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rukmini/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "rukmini"
+    ],
+    "status": "queued",
+    "narration_sha256": "23fee4f8d5369ebec825cef6e4d2a91a6f90c54cb433915fde78c6abd9c2d0b0"
+  },
+  {
+    "id": "S03E06-C-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-C-SH02-v01.png",
+    "story_use": "Rukmini willingly joins Krishna’s chariot",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. At Ambika temple entrance Krishna extends open hand to Rukmini, she confidently steps into chariot by her own choice, distant armored soldiers gathering, dynamic yet dignified no abduction struggle. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rukmini/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "rukmini",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "23fee4f8d5369ebec825cef6e4d2a91a6f90c54cb433915fde78c6abd9c2d0b0"
+  },
+  {
+    "id": "S03E06-C-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-C-SH03-v01.png",
+    "story_use": "Rukmini pleads for her brother’s life",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. On dusty battlefield Krishna lowers his weapon as Rukmini appeals with folded hands; kneeling defeated warrior Rukmi seen from behind with broken weapons and no injury, Balarama approaching disapprovingly. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rukmini/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "rukmini",
+      "balarama"
+    ],
+    "status": "queued",
+    "narration_sha256": "23fee4f8d5369ebec825cef6e4d2a91a6f90c54cb433915fde78c6abd9c2d0b0"
+  },
+  {
+    "id": "S03E06-C-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-C-SH04-v01.png",
+    "story_use": "Wedding at Dwaraka",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. A dignified Dwaraka wedding under a flower-festooned canopy with sacred fire and two adult royal spouses seated beside each other, affectionate reflective atmosphere with no crowd duplication. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rukmini/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "rukmini"
+    ],
+    "status": "queued",
+    "narration_sha256": "23fee4f8d5369ebec825cef6e4d2a91a6f90c54cb433915fde78c6abd9c2d0b0"
+  },
+  {
+    "id": "S03E06-D-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-D",
+    "order": 13,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-D-SH01-v01.png",
+    "story_use": "Satrajit receives the Syamantaka from Surya",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Radiant Surya against warm dawn sky offers a single glowing amber jewel to a royally dressed man seen from behind. Keep jewel design warm amber oval mounted in antique gold setting, no lettering. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/surya/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "surya"
+    ],
+    "status": "queued",
+    "narration_sha256": "dc99b2895eb38ba473a00cac2d14d30ec1f695677dc77a4149d106620b3d0456"
+  },
+  {
+    "id": "S03E06-D-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-D",
+    "order": 14,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-D-SH02-v01.png",
+    "story_use": "Krishna follows lion tracks",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Forest clearing, Krishna and a few townsmen examining large lion pawmarks and a fallen empty saddle beside tracks; symbolic evidence only, no dead bodies or graphic animal harm, investigative mood. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "dc99b2895eb38ba473a00cac2d14d30ec1f695677dc77a4149d106620b3d0456"
+  },
+  {
+    "id": "S03E06-D-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-D",
+    "order": 15,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-D-SH03-v01.png",
+    "story_use": "Krishna confronts Jambavan in the cave",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Ancient cavern, adult Krishna and registered bear-king Jambavan face one another after a long non-graphic contest, warm golden jewel on a distant rock ledge, solemn recognition starting; not a gore scene. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/jambavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "jambavan"
+    ],
+    "status": "queued",
+    "narration_sha256": "dc99b2895eb38ba473a00cac2d14d30ec1f695677dc77a4149d106620b3d0456"
+  },
+  {
+    "id": "S03E06-D-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-D",
+    "order": 16,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-D-SH04-v01.png",
+    "story_use": "Syamantaka returned and accusations resolved",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Dwaraka court, Krishna respectfully hands the amber jewel back to a royal man Satrajit seen over shoulder; Satyabhama watches the truthful resolution dignified. No duplicate Krishna, no invented Jambavati face. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "satyabhama"
+    ],
+    "status": "queued",
+    "narration_sha256": "dc99b2895eb38ba473a00cac2d14d30ec1f695677dc77a4149d106620b3d0456"
+  },
+  {
+    "id": "S03E06-E-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-E",
+    "order": 17,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-E-SH01-v01.png",
+    "story_use": "Satyabhama learns of her father’s death",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Empty royal family chamber lit by a single lamp, Satyabhama grieving, a vacant throne and dropped gold jewelry signify a tragic night without depicting a corpse. Restrained drama. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "satyabhama"
+    ],
+    "status": "queued",
+    "narration_sha256": "e89575805c8ac7cd06b55f802d90a8c29ccf7c1539ab1301271fefd1c79f7ad7"
+  },
+  {
+    "id": "S03E06-E-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-E",
+    "order": 18,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-E-SH02-v01.png",
+    "story_use": "Akrura secretly receives the Syamantaka",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Shadowed corridor before dawn, a man seen from behind passes a cloth-wrapped amber jewel to registered Akrura; Kritavarma stands aside with a troubled look. No violent act shown. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kritavarma/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "akrura",
+      "kritavarma"
+    ],
+    "status": "queued",
+    "narration_sha256": "e89575805c8ac7cd06b55f802d90a8c29ccf7c1539ab1301271fefd1c79f7ad7"
+  },
+  {
+    "id": "S03E06-E-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-E",
+    "order": 19,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-E-SH03-v01.png",
+    "story_use": "Balarama departs for Mithila",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Ancient Dwaraka gate at dawn, registered Balarama aboard simple royal chariot turning away with dignified hurt expression, city in distance, no battle. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "balarama"
+    ],
+    "status": "queued",
+    "narration_sha256": "e89575805c8ac7cd06b55f802d90a8c29ccf7c1539ab1301271fefd1c79f7ad7"
+  },
+  {
+    "id": "S03E06-E-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-E",
+    "order": 20,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-E-SH04-v01.png",
+    "story_use": "Akrura reveals the jewel to relatives",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Dwaraka council chamber, Akrura presents the lustrous amber Syamantaka jewel openly on a folded cloth before calm Krishna and seated indistinct witnesses, solemn accountability. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "akrura",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "e89575805c8ac7cd06b55f802d90a8c29ccf7c1539ab1301271fefd1c79f7ad7"
+  },
+  {
+    "id": "S03E06-F-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-F",
+    "order": 21,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-F-SH01-v01.png",
+    "story_use": "Indra appeals to Krishna and Satyabhama",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Royal Dwaraka hall, registered Indra appeals earnestly to Krishna; Satyabhama in green-gold warrior travel attire stands beside Krishna with resolve. Three distinct faces and modest posture. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "indra",
+      "krishna",
+      "satyabhama"
+    ],
+    "status": "queued",
+    "narration_sha256": "69123defa6e84a5c77b962329d7c7f9b9ce416ec970c43b40befc6f0e84f08a4"
+  },
+  {
+    "id": "S03E06-F-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-F",
+    "order": 22,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-F-SH02-v01.png",
+    "story_use": "Garuda carries the two toward Pragjyotisha",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Single enormous avian divine carrier Garuda with coherent wings, adult Krishna and Satyabhama secured seated on his back, descending toward the high rocky fortress Pragjyotisha in distant mist, no other bird. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/garuda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "garuda",
+      "krishna",
+      "satyabhama"
+    ],
+    "status": "queued",
+    "narration_sha256": "69123defa6e84a5c77b962329d7c7f9b9ce416ec970c43b40befc6f0e84f08a4"
+  },
+  {
+    "id": "S03E06-F-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-F",
+    "order": 23,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-F-SH03-v01.png",
+    "story_use": "Panchajanya sounds before the fortress",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. At the imposing fortress outer gate, Krishna raises a single conch shell to his lips, Satyabhama holds a bow nearby, waves of dust and flickering defensive fires; non-graphic mythic cinematic still. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "satyabhama"
+    ],
+    "status": "queued",
+    "narration_sha256": "69123defa6e84a5c77b962329d7c7f9b9ce416ec970c43b40befc6f0e84f08a4"
+  },
+  {
+    "id": "S03E06-F-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-F",
+    "order": 24,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-F-SH04-v01.png",
+    "story_use": "Mura rises above the moat",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. The powerful fortress guardian Mura emerges from dark water moat, five-headed mythic form suggested by a single visible face and restrained multiple silhouetted profiles behind in mist; Krishna defends while Satyabhama stands with drawn bow, no gore. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/mura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "mura",
+      "krishna",
+      "satyabhama"
+    ],
+    "status": "queued",
+    "narration_sha256": "69123defa6e84a5c77b962329d7c7f9b9ce416ec970c43b40befc6f0e84f08a4"
+  },
+  {
+    "id": "S03E06-G-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-G",
+    "order": 25,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-G-SH01-v01.png",
+    "story_use": "Naraka confronts the two defenders",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Ancient fortress battlefield, Narakasura in compact crown dark red copper stands on an armored elephant, Krishna with poised weapon and Satyabhama with bow face him from a safe distance. Dust not blood. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/narakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "narakasura",
+      "krishna",
+      "satyabhama"
+    ],
+    "status": "queued",
+    "narration_sha256": "a99bfc0b14a067e071bf74a88cc527c4094a65b9c10874c09f85978d78f9c9ff"
+  },
+  {
+    "id": "S03E06-G-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-G",
+    "order": 26,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-G-SH02-v01.png",
+    "story_use": "Krishna’s Sudarshana ends Naraka’s rule",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Symbolic decisive but non-graphic scene: one radiant golden Sudarshana disc arcs across battlefield toward Naraka, fallen royal flag signals his downfall, no contact or injury depiction. Only Krishna wields the decisive weapon. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/narakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "narakasura",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "a99bfc0b14a067e071bf74a88cc527c4094a65b9c10874c09f85978d78f9c9ff"
+  },
+  {
+    "id": "S03E06-G-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-G",
+    "order": 27,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-G-SH03-v01.png",
+    "story_use": "Bhudevi approaches with the returned objects",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Dust clears at Pragjyotisha courtyard, Bhudevi wearing earth-red and leaf-green offers a pair of gold earrings and one ornate royal parasol to compassionate Krishna, sorrow dignified. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhudevi/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "bhudevi",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "a99bfc0b14a067e071bf74a88cc527c4094a65b9c10874c09f85978d78f9c9ff"
+  },
+  {
+    "id": "S03E06-G-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-G",
+    "order": 28,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-G-SH04-v01.png",
+    "story_use": "Krishna protects Bhagadatta",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Bhudevi stands beside a young royal boy seen from behind, Krishna rests one hand gently atop the boy’s head in blessing, clean quiet courtyard after battle, no unregistered face shown. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhudevi/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "bhudevi",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "a99bfc0b14a067e071bf74a88cc527c4094a65b9c10874c09f85978d78f9c9ff"
+  },
+  {
+    "id": "S03E06-H-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-H",
+    "order": 29,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-H-SH01-v01.png",
+    "story_use": "Captives step into daylight",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Massive fortress iron gates open onto sunrise; diverse mature royal women in modest dusty cream, rose and indigo begin walking out together with relief and uncertainty, dignity and mutual support, no bars framing faces or voyeurism. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/the-imprisoned-princesses-collective-character-group/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "the-imprisoned-princesses-collective-character-group"
+    ],
+    "status": "queued",
+    "narration_sha256": "4fa4481cebbac8b1122ee9782af7e1ee4e5194e20401e053e78af93e7d95602b"
+  },
+  {
+    "id": "S03E06-H-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-H",
+    "order": 30,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-H-SH02-v01.png",
+    "story_use": "Krishna meets liberated women respectfully",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Open bright courtyard, adult Krishna listens attentively to several adult women discussing their future; faces distinct and dignified, calm distance and agency, non-romantic reception. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/the-imprisoned-princesses-collective-character-group/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "the-imprisoned-princesses-collective-character-group"
+    ],
+    "status": "queued",
+    "narration_sha256": "4fa4481cebbac8b1122ee9782af7e1ee4e5194e20401e053e78af93e7d95602b"
+  },
+  {
+    "id": "S03E06-H-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-H",
+    "order": 31,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-H-SH03-v01.png",
+    "story_use": "Safe and dignified homes in Dwaraka",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Coastal Dwaraka residential courtyards with flowering plants and lamps, several distinct adult royal women independently choosing activities, talking and arranging homes, quiet safety and agency. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/the-imprisoned-princesses-collective-character-group/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "the-imprisoned-princesses-collective-character-group"
+    ],
+    "status": "queued",
+    "narration_sha256": "4fa4481cebbac8b1122ee9782af7e1ee4e5194e20401e053e78af93e7d95602b"
+  },
+  {
+    "id": "S03E06-H-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-H",
+    "order": 32,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-H-SH04-v01.png",
+    "story_use": "Krishna and Satyabhama leave to return lost objects",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. At shoreline terrace Krishna and Satyabhama prepare to board the single divine Garuda with a wrapped jewelry box and a carefully carried ceremonial parasol, Dwaraka homes beyond, golden evening. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/garuda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "satyabhama",
+      "garuda"
+    ],
+    "status": "queued",
+    "narration_sha256": "4fa4481cebbac8b1122ee9782af7e1ee4e5194e20401e053e78af93e7d95602b"
+  },
+  {
+    "id": "S03E06-I-SH01",
+    "episode": "S03E06",
+    "part": "S03E06-I",
+    "order": 33,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-I-SH01-v01.png",
+    "story_use": "Aditi receives her earrings back",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Heavenly court in warm soft light; Krishna and Satyabhama respectfully present a matched pair of gold earrings to Aditi, Indra stands nearby. Four distinct figures, no crowns on unregistered extras. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/aditi/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "aditi",
+      "krishna",
+      "satyabhama",
+      "indra"
+    ],
+    "status": "queued",
+    "narration_sha256": "91856829b97ba2e4a0abdc5e2c7ba0542258afd3376d12419773005e1fc61b22"
+  },
+  {
+    "id": "S03E06-I-SH02",
+    "episode": "S03E06",
+    "part": "S03E06-I",
+    "order": 34,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-I-SH02-v01.png",
+    "story_use": "Satyabhama requests the Parijata tree",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Celestial Nandana garden with singular flowering Parijata, white blossom petals with vivid orange centers; Satyabhama and Krishna calmly look at the beautiful tree, Indra stands opposed in the middle distance. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "satyabhama",
+      "krishna",
+      "indra"
+    ],
+    "status": "queued",
+    "narration_sha256": "91856829b97ba2e4a0abdc5e2c7ba0542258afd3376d12419773005e1fc61b22"
+  },
+  {
+    "id": "S03E06-I-SH03",
+    "episode": "S03E06",
+    "part": "S03E06-I",
+    "order": 35,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-I-SH03-v01.png",
+    "story_use": "Indra’s resistance ends",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Mythic aerial confrontation in heavenly garden, Indra holding a single vajra and Krishna poised calmly with one luminous Sudarshana, distant flowering Parijata, no contact, injury or destructive gore; a symbolic clash of pride. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "indra",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "91856829b97ba2e4a0abdc5e2c7ba0542258afd3376d12419773005e1fc61b22"
+  },
+  {
+    "id": "S03E06-I-SH04",
+    "episode": "S03E06",
+    "part": "S03E06-I",
+    "order": 36,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-06",
+    "asset": "seasons/season-03/episodes/episode-06/production/assets/S03E06-I-SH04-v01.png",
+    "story_use": "Parijata thrives at Satyabhama’s garden",
+    "prompt": "Create ONE TALL VERTICAL PORTRAIT PHONE IMAGE 9:16 (941 pixels wide, 1672 pixels tall), height greater than width, ignore landscape aspect of character references. Cinematic realistic South Asian mythic story illustration for the Malayalam Kathaneram series, use referenced sheets strictly for exact identity and wardrobe, never their layout or labels. Match expressive recognizable faces, physically plausible ancient stone, cloth and jewelry, natural lighting, restrained gold. Keep lower 18 percent and top corners free for later branding/captions. No text, caption, logos, watermarks, collage, modern objects, celebrity likenesses, gore, sexual staging or gratuitous harm. Only depict people explicitly identified in this individual scene; no extra foreground companions or motifs from other parts. Unregistered characters only as silhouettes or back-facing with no reused faces. Dwaraka garden at sunset, newly planted Parijata with white-and-orange fragrant blossoms, Satyabhama and Krishna stand peacefully beside it, no competition with other wives, warm reflective closing image. Single coherent TALL VERTICAL frame, absolutely not horizontal.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/satyabhama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "satyabhama",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "91856829b97ba2e4a0abdc5e2c7ba0542258afd3376d12419773005e1fc61b22"
+  }
+]

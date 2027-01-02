@@ -18,17 +18,17 @@ Proposed base title: **കാളി പ്രത്യക്ഷപ്പെട�
 
 - Preserved episode ID: `S05E05` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **578 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-05/README.md), 6.42×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **251–339s total** (4.2–5.7 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **715 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-05/README.md), 7.94×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **310–419s total** (5.2–7.0 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S05E05-A | [ചണ്ഡമുണ്ഡന്മാരുടെ മുന്നേറ്റവും കോപത്തിന്റെ അഗ്നിയും](parts/part-a.md) | 193 | 84–113s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S05E05-B | [പുരികക്കൊടിയിൽനിന്നുയർന്ന ഉഗ്രസാന്നിധ്യം](parts/part-b.md) | 192 | 83–113s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S05E05-C | [ഈ രംഗത്തിന് ശേഷം ശിവനില്ല](parts/part-c.md) | 193 | 84–113s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S05E05-A | [ചണ്ഡമുണ്ഡന്മാരുടെ മുന്നേറ്റവും കോപത്തിന്റെ അഗ്നിയും](parts/part-a.md) | 225 | 97–132s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S05E05-B | [പുരികക്കൊടിയിൽനിന്നുയർന്ന ഉഗ്രസാന്നിധ്യം](parts/part-b.md) | 242 | 105–141s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S05E05-C | [ഈ രംഗത്തിന് ശേഷം ശിവനില്ല](parts/part-c.md) | 248 | 108–146s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

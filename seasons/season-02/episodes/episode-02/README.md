@@ -1,6 +1,6 @@
 # S02E02 — വൃകാസുരൻ (v0.3 Deep Storytelling Multipart Edition)
 
-**Status: v0.3 deep storytelling draft (3 named parts, no short-runtime cap).** Source verification, native Malayalam read-through, AI Studio recording, and final media remain pending.
+**Status: v0.3 deep storytelling draft (3 named parts, no short-runtime cap).** Image-only preparation is complete (12/12 verified stills; see [manifest](production/source/image-manifest.json) and [shot order](SHOT_LIST.md)). Source verification, native Malayalam read-through, AI Studio recording, and final narrated media remain pending.
 
 [Season](../../README.md) · [Series bible](../../../../planning/SERIES_BIBLE.md) · [Archived v0.1 short draft](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-02/README.md)
 
@@ -18,17 +18,17 @@ Proposed base title: **വൃകാസുരൻ സ്വന്തം വരത�
 
 - Preserved episode ID: `S02E02` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **604 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-02/README.md), 6.94×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **263–356s total** (4.4–5.9 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **703 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-02/episodes/episode-02/README.md), 8.08×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **304–413s total** (5.1–6.9 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S02E02-A | [നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും](parts/part-a.md) | 209 | 91–122s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S02E02-B | [വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും](parts/part-b.md) | 183 | 80–109s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S02E02-C | [ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും](parts/part-c.md) | 212 | 92–125s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S02E02-A | [നാരദന്റെ വഴികാട്ടലും കേദാരത്തിലെ തപസ്സും](parts/part-a.md) | 234 | 101–137s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S02E02-B | [വരദാതാവിനെ പിന്തുടർന്ന അസുരനും ബ്രഹ്മചാരിയും](parts/part-b.md) | 217 | 94–128s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S02E02-C | [ഒരു സംശയത്തിന്റെ ശക്തിയും വേറിട്ട വഴിയും](parts/part-c.md) | 252 | 109–148s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

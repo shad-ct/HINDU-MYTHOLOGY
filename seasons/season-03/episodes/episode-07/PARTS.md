@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S03E07-A` | രാജസൂയത്തിനുള്ള വഴിയും ശിശുപാലന്റെ ജനനവും | `storytelling` | 142 | 61–83s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S03E07-B` | നൂറു തെറ്റുകളുടെ വാഗ്ദാനവും സഭയിലെ അപമാനവും | `softly` | 151 | 65–88s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S03E07-C` | പ്രകാശലയനവും മയസഭയിലെ അസൂയയും | `reverent` | 133 | 57–78s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S03E07-A` | രാജസൂയത്തിനുള്ള വഴിയും ശിശുപാലന്റെ ജനനവും | `tense` | 213 | 92–125s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S03E07-B` | നൂറു തെറ്റുകളുടെ വാഗ്ദാനവും സഭയിലെ അപമാനവും | `thoughtful` | 211 | 91–124s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S03E07-C` | പ്രകാശലയനവും മയസഭയിലെ അസൂയയും | `reverent` | 198 | 86–116s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

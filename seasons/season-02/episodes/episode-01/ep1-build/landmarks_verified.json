@@ -1,0 +1,1343 @@
+{
+  "A-SH01": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.694,
+        "v": 0.5814,
+        "radius": 0.0268,
+        "intensity": 1.0,
+        "glow_radius": 0.12
+      },
+      {
+        "id": "hut_door_lamp",
+        "role": "background",
+        "u": 0.104,
+        "v": 0.369,
+        "radius": 0.012,
+        "intensity": 0.35,
+        "glow_radius": 0.05
+      }
+    ],
+    "bells": [],
+    "tears": [],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "mrikandu": {
+        "head": [
+          0.27,
+          0.36
+        ],
+        "chest": [
+          0.28,
+          0.47
+        ],
+        "hands": [
+          0.34,
+          0.42
+        ],
+        "cloth": [
+          0.27,
+          0.56
+        ]
+      },
+      "marudvati": {
+        "head": [
+          0.51,
+          0.375
+        ],
+        "chest": [
+          0.51,
+          0.47
+        ],
+        "hands": [
+          0.555,
+          0.43
+        ],
+        "cloth": [
+          0.52,
+          0.55
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.8,
+        0.44
+      ],
+      "doorway": [
+        0.16,
+        0.33
+      ],
+      "foliage_zones": [
+        [
+          0.55,
+          0.12,
+          0.25
+        ],
+        [
+          0.85,
+          0.18,
+          0.2
+        ]
+      ]
+    }
+  },
+  "A-SH02": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.5501,
+        "v": 0.4856,
+        "radius": 0.0193,
+        "intensity": 0.9,
+        "glow_radius": 0.1
+      },
+      {
+        "id": "hut_door_lamp",
+        "role": "background",
+        "u": 0.0998,
+        "v": 0.2918,
+        "radius": 0.012,
+        "intensity": 0.35,
+        "glow_radius": 0.045
+      }
+    ],
+    "bells": [],
+    "tears": [],
+    "aura": {
+      "u": 0.76,
+      "v": 0.25,
+      "rx": 0.24,
+      "ry": 0.22
+    },
+    "crescent": {
+      "u": 0.695,
+      "v": 0.125,
+      "radius": 0.032
+    },
+    "characters": {
+      "mrikandu": {
+        "head": [
+          0.17,
+          0.39
+        ],
+        "chest": [
+          0.11,
+          0.53
+        ],
+        "hands": [
+          0.19,
+          0.64
+        ],
+        "cloth": [
+          0.16,
+          0.63
+        ]
+      },
+      "marudvati": {
+        "head": [
+          0.33,
+          0.41
+        ],
+        "chest": [
+          0.32,
+          0.53
+        ],
+        "hands": [
+          0.38,
+          0.64
+        ],
+        "cloth": [
+          0.39,
+          0.62
+        ]
+      },
+      "shiva": {
+        "head": [
+          0.75,
+          0.165
+        ],
+        "chest": [
+          0.76,
+          0.28
+        ],
+        "hands": [
+          0.585,
+          0.375
+        ],
+        "cloth": [
+          0.81,
+          0.46
+        ],
+        "hair": [
+          0.83,
+          0.15
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.495,
+        0.39
+      ],
+      "cobra": [
+        0.68,
+        0.225
+      ],
+      "trident": [
+        0.955,
+        0.16
+      ],
+      "trident_staff": [
+        0.95,
+        0.4
+      ],
+      "doorway": [
+        0.1,
+        0.3
+      ],
+      "foliage_zones": [
+        [
+          0.22,
+          0.08,
+          0.2
+        ],
+        [
+          0.55,
+          0.09,
+          0.18
+        ]
+      ]
+    }
+  },
+  "A-SH03": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shelf_lamp",
+        "role": "primary",
+        "u": 0.9401,
+        "v": 0.3055,
+        "radius": 0.0352,
+        "intensity": 0.95,
+        "glow_radius": 0.11
+      }
+    ],
+    "bells": [],
+    "tears": [],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "marudvati": {
+        "head": [
+          0.35,
+          0.36
+        ],
+        "chest": [
+          0.27,
+          0.5
+        ],
+        "hands": [
+          0.33,
+          0.58
+        ],
+        "cloth": [
+          0.34,
+          0.72
+        ]
+      },
+      "newborn": {
+        "head": [
+          0.46,
+          0.49
+        ],
+        "bundle": [
+          0.3,
+          0.59
+        ]
+      },
+      "mrikandu": {
+        "head": [
+          0.58,
+          0.33
+        ],
+        "chest": [
+          0.69,
+          0.5
+        ],
+        "hands": [
+          0.78,
+          0.59
+        ],
+        "cloth": [
+          0.79,
+          0.65
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.31,
+        0.205
+      ],
+      "doorway": [
+        0.85,
+        0.25
+      ],
+      "foliage_zones": [
+        [
+          0.9,
+          0.12,
+          0.14
+        ]
+      ]
+    }
+  },
+  "A-SH04": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.8717,
+        "v": 0.4258,
+        "radius": 0.0159,
+        "intensity": 0.85,
+        "glow_radius": 0.095
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.935,
+        "v": 0.228,
+        "anchor_u": 0.935,
+        "anchor_v": 0.178,
+        "radius": 0.042
+      }
+    ],
+    "tears": [],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "marudvati": {
+        "head": [
+          0.195,
+          0.15
+        ],
+        "chest": [
+          0.19,
+          0.26
+        ],
+        "hands": [
+          0.3,
+          0.22
+        ],
+        "cloth": [
+          0.16,
+          0.36
+        ]
+      },
+      "mrikandu": {
+        "head": [
+          0.365,
+          0.38
+        ],
+        "chest": [
+          0.3,
+          0.5
+        ],
+        "hands": [
+          0.49,
+          0.54
+        ],
+        "cloth": [
+          0.24,
+          0.63
+        ]
+      },
+      "markandeya": {
+        "head": [
+          0.685,
+          0.42
+        ],
+        "chest": [
+          0.71,
+          0.54
+        ],
+        "hands": [
+          0.74,
+          0.575
+        ],
+        "cloth": [
+          0.72,
+          0.64
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.9,
+        0.365
+      ],
+      "palm_leaf": [
+        0.68,
+        0.565
+      ],
+      "doorway": [
+        0.19,
+        0.22
+      ],
+      "foliage_zones": [
+        [
+          0.56,
+          0.16,
+          0.22
+        ],
+        [
+          0.8,
+          0.12,
+          0.18
+        ]
+      ]
+    }
+  },
+  "B-SH01": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.9453,
+        "v": 0.4016,
+        "radius": 0.0234,
+        "intensity": 0.8,
+        "glow_radius": 0.09
+      },
+      {
+        "id": "hut_door_lamp",
+        "role": "background",
+        "u": 0.0931,
+        "v": 0.2869,
+        "radius": 0.014,
+        "intensity": 0.35,
+        "glow_radius": 0.045
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.922,
+        "v": 0.258,
+        "anchor_u": 0.922,
+        "anchor_v": 0.219,
+        "radius": 0.036
+      }
+    ],
+    "tears": [
+      {
+        "id": "marudvati_right_cheek",
+        "start": [
+          0.505,
+          0.34
+        ],
+        "end": [
+          0.499,
+          0.366
+        ],
+        "intensity": 0.85
+      },
+      {
+        "id": "marudvati_left_cheek",
+        "start": [
+          0.556,
+          0.341
+        ],
+        "end": [
+          0.552,
+          0.354
+        ],
+        "intensity": 0.65
+      }
+    ],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "mrikandu": {
+        "head": [
+          0.28,
+          0.35
+        ],
+        "chest": [
+          0.16,
+          0.5
+        ],
+        "hands": [
+          0.44,
+          0.55
+        ],
+        "cloth": [
+          0.2,
+          0.65
+        ]
+      },
+      "marudvati": {
+        "head": [
+          0.515,
+          0.335
+        ],
+        "chest": [
+          0.515,
+          0.48
+        ],
+        "hands": [
+          0.59,
+          0.6
+        ],
+        "cloth": [
+          0.52,
+          0.57
+        ]
+      },
+      "markandeya": {
+        "head": [
+          0.745,
+          0.39
+        ],
+        "chest": [
+          0.79,
+          0.52
+        ],
+        "hands": [
+          0.625,
+          0.595
+        ],
+        "cloth": [
+          0.76,
+          0.65
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.92,
+        0.33
+      ],
+      "doorway": [
+        0.14,
+        0.26
+      ],
+      "foliage_zones": [
+        [
+          0.62,
+          0.14,
+          0.2
+        ]
+      ]
+    }
+  },
+  "B-SH02": {
+    "image_size": [
+      940,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.9118,
+        "v": 0.5786,
+        "radius": 0.045,
+        "intensity": 1.0,
+        "glow_radius": 0.13
+      },
+      {
+        "id": "hut_door_lamp",
+        "role": "background",
+        "u": 0.0904,
+        "v": 0.2853,
+        "radius": 0.014,
+        "intensity": 0.35,
+        "glow_radius": 0.045
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.896,
+        "v": 0.262,
+        "anchor_u": 0.896,
+        "anchor_v": 0.22,
+        "radius": 0.036
+      }
+    ],
+    "tears": [
+      {
+        "id": "markandeya_cheek",
+        "start": [
+          0.366,
+          0.324
+        ],
+        "end": [
+          0.362,
+          0.349
+        ],
+        "intensity": 0.8
+      }
+    ],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "markandeya": {
+        "head": [
+          0.33,
+          0.315
+        ],
+        "chest": [
+          0.25,
+          0.48
+        ],
+        "hands": [
+          0.425,
+          0.43
+        ],
+        "cloth": [
+          0.24,
+          0.63
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.855,
+        0.39
+      ],
+      "doorway": [
+        0.14,
+        0.26
+      ],
+      "foliage_zones": [
+        [
+          0.56,
+          0.18,
+          0.2
+        ]
+      ]
+    }
+  },
+  "B-SH03": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.1642,
+        "v": 0.7264,
+        "radius": 0.0419,
+        "intensity": 1.0,
+        "glow_radius": 0.13
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.072,
+        "v": 0.283,
+        "anchor_u": 0.072,
+        "anchor_v": 0.228,
+        "radius": 0.042
+      }
+    ],
+    "tears": [],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "markandeya": {
+        "head": [
+          0.27,
+          0.4
+        ],
+        "chest": [
+          0.29,
+          0.52
+        ],
+        "hands": [
+          0.245,
+          0.525
+        ],
+        "cloth": [
+          0.31,
+          0.66
+        ]
+      },
+      "yama": {
+        "head": [
+          0.81,
+          0.195
+        ],
+        "crown": [
+          0.81,
+          0.14
+        ],
+        "chest": [
+          0.81,
+          0.3
+        ],
+        "hands": [
+          0.68,
+          0.32
+        ],
+        "cloth": [
+          0.81,
+          0.48
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.05,
+        0.53
+      ],
+      "mace_head": [
+        0.675,
+        0.255
+      ],
+      "mace_staff": [
+        0.675,
+        0.44
+      ],
+      "rope": [
+        0.94,
+        0.495
+      ],
+      "doorway": [
+        0.74,
+        0.38
+      ],
+      "foliage_zones": [
+        [
+          0.78,
+          0.08,
+          0.18
+        ]
+      ]
+    }
+  },
+  "B-SH04": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.5362,
+        "v": 0.4417,
+        "radius": 0.036,
+        "intensity": 1.0,
+        "glow_radius": 0.115
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.343,
+        "v": 0.203,
+        "anchor_u": 0.343,
+        "anchor_v": 0.138,
+        "radius": 0.045
+      }
+    ],
+    "tears": [
+      {
+        "id": "markandeya_cheek",
+        "start": [
+          0.24,
+          0.415
+        ],
+        "end": [
+          0.236,
+          0.439
+        ],
+        "intensity": 0.85
+      }
+    ],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "markandeya": {
+        "head": [
+          0.235,
+          0.41
+        ],
+        "chest": [
+          0.16,
+          0.52
+        ],
+        "hands": [
+          0.48,
+          0.515
+        ],
+        "cloth": [
+          0.16,
+          0.63
+        ]
+      },
+      "yama": {
+        "head": [
+          0.84,
+          0.235
+        ],
+        "chest": [
+          0.84,
+          0.32
+        ],
+        "hands": [
+          0.76,
+          0.325
+        ],
+        "cloth": [
+          0.84,
+          0.42
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.425,
+        0.365
+      ],
+      "mace_head": [
+        0.755,
+        0.265
+      ],
+      "rope_hand": [
+        0.955,
+        0.43
+      ],
+      "floor_rope_center": [
+        0.5,
+        0.695
+      ],
+      "doorway": [
+        0.85,
+        0.32
+      ],
+      "foliage_zones": [
+        [
+          0.14,
+          0.26,
+          0.18
+        ],
+        [
+          0.58,
+          0.22,
+          0.16
+        ]
+      ]
+    }
+  },
+  "C-SH01": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.5828,
+        "v": 0.4646,
+        "radius": 0.0444,
+        "intensity": 1.15,
+        "glow_radius": 0.13
+      },
+      {
+        "id": "yama_door_lamp",
+        "role": "background",
+        "u": 0.9491,
+        "v": 0.251,
+        "radius": 0.014,
+        "intensity": 0.32,
+        "glow_radius": 0.042
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.338,
+        "v": 0.089,
+        "anchor_u": 0.338,
+        "anchor_v": 0.048,
+        "radius": 0.036
+      }
+    ],
+    "tears": [],
+    "aura": {
+      "u": 0.46,
+      "v": 0.28,
+      "rx": 0.27,
+      "ry": 0.25
+    },
+    "crescent": {
+      "u": 0.397,
+      "v": 0.138,
+      "radius": 0.03
+    },
+    "characters": {
+      "shiva": {
+        "head": [
+          0.455,
+          0.165
+        ],
+        "chest": [
+          0.455,
+          0.28
+        ],
+        "hands": [
+          0.605,
+          0.27
+        ],
+        "cloth": [
+          0.5,
+          0.4
+        ],
+        "hair": [
+          0.38,
+          0.22
+        ]
+      },
+      "markandeya": {
+        "head": [
+          0.205,
+          0.405
+        ],
+        "chest": [
+          0.145,
+          0.52
+        ],
+        "hands": [
+          0.485,
+          0.525
+        ],
+        "cloth": [
+          0.16,
+          0.63
+        ]
+      },
+      "yama": {
+        "head": [
+          0.845,
+          0.235
+        ],
+        "chest": [
+          0.845,
+          0.31
+        ],
+        "hands": [
+          0.76,
+          0.31
+        ],
+        "cloth": [
+          0.845,
+          0.42
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.455,
+        0.41
+      ],
+      "cobra": [
+        0.382,
+        0.238
+      ],
+      "trident": [
+        0.605,
+        0.175
+      ],
+      "trident_staff": [
+        0.605,
+        0.33
+      ],
+      "mace_head": [
+        0.76,
+        0.255
+      ],
+      "rope_hand": [
+        0.95,
+        0.425
+      ],
+      "floor_rope_center": [
+        0.49,
+        0.7
+      ],
+      "doorway": [
+        0.85,
+        0.32
+      ]
+    }
+  },
+  "C-SH02": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.4941,
+        "v": 0.5602,
+        "radius": 0.0318,
+        "intensity": 1.0,
+        "glow_radius": 0.115
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.205,
+        "v": 0.161,
+        "anchor_u": 0.205,
+        "anchor_v": 0.115,
+        "radius": 0.038
+      }
+    ],
+    "tears": [],
+    "aura": {
+      "u": 0.39,
+      "v": 0.27,
+      "rx": 0.23,
+      "ry": 0.22
+    },
+    "crescent": {
+      "u": 0.32,
+      "v": 0.16,
+      "radius": 0.028
+    },
+    "characters": {
+      "shiva": {
+        "head": [
+          0.385,
+          0.2
+        ],
+        "chest": [
+          0.36,
+          0.31
+        ],
+        "hands": [
+          0.625,
+          0.345
+        ],
+        "cloth": [
+          0.41,
+          0.44
+        ],
+        "hair": [
+          0.3,
+          0.24
+        ]
+      },
+      "markandeya": {
+        "head": [
+          0.16,
+          0.415
+        ],
+        "chest": [
+          0.11,
+          0.53
+        ],
+        "hands": [
+          0.21,
+          0.475
+        ],
+        "cloth": [
+          0.12,
+          0.64
+        ]
+      },
+      "yama": {
+        "head": [
+          0.815,
+          0.22
+        ],
+        "crown": [
+          0.815,
+          0.17
+        ],
+        "chest": [
+          0.855,
+          0.33
+        ],
+        "hands": [
+          0.745,
+          0.335
+        ],
+        "cloth": [
+          0.88,
+          0.49
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.35,
+        0.49
+      ],
+      "cobra": [
+        0.285,
+        0.268
+      ],
+      "mace_head": [
+        0.74,
+        0.275
+      ],
+      "rope": [
+        0.84,
+        0.53
+      ],
+      "doorway": [
+        0.6,
+        0.24
+      ]
+    }
+  },
+  "C-SH03": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "shrine_lamp",
+        "role": "primary",
+        "u": 0.694,
+        "v": 0.5809,
+        "radius": 0.045,
+        "intensity": 1.0,
+        "glow_radius": 0.125
+      }
+    ],
+    "bells": [
+      {
+        "id": "pavilion_bell",
+        "u": 0.318,
+        "v": 0.168,
+        "anchor_u": 0.318,
+        "anchor_v": 0.105,
+        "radius": 0.044
+      }
+    ],
+    "tears": [],
+    "aura": {
+      "u": 0.65,
+      "v": 0.34,
+      "rx": 0.25,
+      "ry": 0.23
+    },
+    "crescent": {
+      "u": 0.562,
+      "v": 0.232,
+      "radius": 0.032
+    },
+    "characters": {
+      "markandeya": {
+        "head": [
+          0.28,
+          0.385
+        ],
+        "chest": [
+          0.22,
+          0.51
+        ],
+        "hands": [
+          0.305,
+          0.505
+        ],
+        "cloth": [
+          0.21,
+          0.65
+        ]
+      },
+      "shiva": {
+        "head": [
+          0.64,
+          0.285
+        ],
+        "chest": [
+          0.72,
+          0.41
+        ],
+        "hands": [
+          0.365,
+          0.43
+        ],
+        "cloth": [
+          0.72,
+          0.58
+        ],
+        "hair": [
+          0.8,
+          0.31
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.525,
+        0.495
+      ],
+      "cobra": [
+        0.578,
+        0.355
+      ],
+      "trident": [
+        0.105,
+        0.265
+      ],
+      "trident_staff": [
+        0.105,
+        0.42
+      ],
+      "doorway": [
+        0.8,
+        0.22
+      ]
+    }
+  },
+  "C-SH04": {
+    "image_size": [
+      941,
+      1672
+    ],
+    "lamps": [
+      {
+        "id": "doorway_shrine_lamp",
+        "role": "primary",
+        "u": 0.1206,
+        "v": 0.2961,
+        "radius": 0.0427,
+        "intensity": 0.85,
+        "glow_radius": 0.09
+      },
+      {
+        "id": "hanging_shrine_lamp",
+        "role": "background",
+        "u": 0.1866,
+        "v": 0.1727,
+        "radius": 0.014,
+        "intensity": 0.55,
+        "glow_radius": 0.065
+      }
+    ],
+    "bells": [],
+    "tears": [],
+    "aura": null,
+    "crescent": null,
+    "characters": {
+      "mrikandu": {
+        "head": [
+          0.445,
+          0.315
+        ],
+        "chest": [
+          0.275,
+          0.5
+        ],
+        "hands": [
+          0.55,
+          0.5
+        ],
+        "cloth": [
+          0.22,
+          0.66
+        ]
+      },
+      "markandeya": {
+        "head": [
+          0.74,
+          0.385
+        ],
+        "chest": [
+          0.67,
+          0.52
+        ],
+        "hands": [
+          0.76,
+          0.54
+        ],
+        "cloth": [
+          0.52,
+          0.67
+        ]
+      },
+      "marudvati": {
+        "head": [
+          0.76,
+          0.275
+        ],
+        "chest": [
+          0.89,
+          0.47
+        ],
+        "hands": [
+          0.78,
+          0.54
+        ],
+        "cloth": [
+          0.9,
+          0.62
+        ]
+      }
+    },
+    "props": {
+      "linga": [
+        0.17,
+        0.23
+      ],
+      "doorway": [
+        0.15,
+        0.3
+      ],
+      "foliage_zones": [
+        [
+          0.65,
+          0.1,
+          0.22
+        ],
+        [
+          0.88,
+          0.16,
+          0.18
+        ]
+      ]
+    }
+  }
+}

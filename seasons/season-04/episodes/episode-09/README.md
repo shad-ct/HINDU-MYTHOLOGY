@@ -18,18 +18,18 @@ Proposed base title: **സമുദ്രം കടന്ന ഹനുമാന�
 
 - Preserved episode ID: `S04E09` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **613 words** (up from **82 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-09/README.md), 7.48×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **266–361s total** (4.4–6.0 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **771 words** (up from **82 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-09/README.md), 9.40×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **333–451s total** (5.5–7.5 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E09-A | [സ്വയംപ്രഭയുടെ ഗുഹയും സമ്പാതിയുടെ വാക്കുകളും](parts/part-a.md) | 148 | 64–87s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E09-B | [ജാംബവാന്റെ പ്രേരണയും കടൽച്ചാട്ടവും](parts/part-b.md) | 166 | 72–97s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E09-C | [രാത്രിയിലെ ലങ്കയും ലങ്കിനിയുടെ തോൽവിയും](parts/part-c.md) | 141 | 61–84s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S04E09-D | [മണ്ഡോദരിയെ കണ്ട തെറ്റും അശോകവനത്തിലെ സീതയും](parts/part-d.md) | 158 | 69–93s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S04E09-A | [സ്വയംപ്രഭയുടെ ഗുഹയും സമ്പാതിയുടെ വാക്കുകളും](parts/part-a.md) | 192 | 83–112s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E09-B | [ജാംബവാന്റെ പ്രേരണയും കടൽച്ചാട്ടവും](parts/part-b.md) | 209 | 90–121s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E09-C | [രാത്രിയിലെ ലങ്കയും ലങ്കിനിയുടെ തോൽവിയും](parts/part-c.md) | 183 | 79–108s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E09-D | [മണ്ഡോദരിയെ കണ്ട തെറ്റും അശോകവനത്തിലെ സീതയും](parts/part-d.md) | 187 | 81–110s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

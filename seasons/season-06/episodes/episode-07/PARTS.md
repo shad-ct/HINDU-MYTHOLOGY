@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E07-A` | താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും | `storytelling` | 122 | 53–73s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E07-B` | സേനകളേറ്റുമുട്ടിയ മഹാസമരം | `tense` | 108 | 47–65s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E07-C` | വേലിന്റെ പ്രകാശവും പുതിയ പ്രഭാതവും | `solemn` | 111 | 49–66s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E07-A` | താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും | `curious` | 162 | 71–97s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E07-B` | സേനകളേറ്റുമുട്ടിയ മഹാസമരം | `tense` | 139 | 62–84s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E07-C` | വേലിന്റെ പ്രകാശവും പുതിയ പ്രഭാതവും | `solemn` | 125 | 55–75s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

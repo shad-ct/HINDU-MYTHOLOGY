@@ -1,0 +1,24 @@
+S02E03 Part C (S02 / E03C — വിഷത്തിൽനിന്ന് അമൃതത്തിലേക്കുള്ള പാലം) Audio Credits
+==============================================================================
+Narration: User-supplied original WAV preserved byte-for-byte in audio/recordings/S02E03-C-narration-original.wav (true duration 147.93s @ 24 kHz PCM, polyphase upsampled to 48 kHz; header byterate=96000 quirk bypassed).
+Master Timeline: 150.000s (includes 2.070s epilogue tail pad so the Ganga-descent cliffhanger question resolves cleanly before fade-out).
+
+Background Music (NO white/pink/brown-noise beds, NO wind loops, NO #184/#205/#525):
+  License: Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)
+  Allowed: YouTube (incl. monetized), Instagram, TikTok, podcasts, social media. No Content ID registration or standalone redistribution.
+  Processing: 2.2s equal-power cosine crossfades | EQ: highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500 | Pre-duck norm: -35.0 LUFS | Sidechain: threshold=0.025:ratio=6:attack=15:release=380
+
+  Cue Timeline:
+    -   0.00s- 21.00s | quiet_aftermath_fade (Mixkit #127 'Valley Sunset' by Alejandro Magaña (A. M.), off=0.0s, gain=+3.44 dB) — Opening hook, Halahala smoke dissolves, clean cool air returns and stars brighten
+    -  18.80s- 60.00s | indian_flute_resolution (Mixkit #21 'Indian Meditations' by Ahjay Stelino, off=0.0s, gain=-4.33 dB) — Neelakantha gratitude, tender Parvati gaze on Kailasa dawn, churning resumes on luminous ocean
+    -  57.80s- 86.40s | indian_flute_sitar_warm (Mixkit #21 'Indian Meditations' by Ahjay Stelino, off=0.0s, gain=-5.49 dB) — Celestial sea treasures emerge: Kamadhenu, Uchchaihshravas, Airavata, Kaustubha, Chandra, Parijata, Lakshmi
+    -  84.20s-109.20s | epic_orchestral_climax (Mixkit #587 'Discover' by Eugenio Mininni, off=0.0s, gain=-3.60 dB) — Dhanvantari arrives holding golden nectar vessel; renewed rivalry flares between devas and asuras
+    - 107.00s-125.40s | epic_piano_strings_outro (Mixkit #587 'Discover' by Eugenio Mininni, off=0.0s, gain=-4.03 dB) — Reflection on unified Samudra Manthana arc (Kurma, Halahala, Amrita, Mohini)
+    - 123.20s-139.00s | deep_penance_horizon (Mixkit #127 'Valley Sunset' by Alejandro Magaña (A. M.), off=10.0s, gain=-2.27 dB) — Premonition of Shiva's next cosmic test: mighty celestial Ganga descent teaser for S02E04
+    - 136.80s-150.00s | hushed_piano_epilogue (Mixkit #614 'Silent Descent' by Eugenio Mininni, off=4.0s, gain=+5.38 dB) — Intimate haunting piano epilogue resolving the cliffhanger question into S02E04
+
+Sparse CC0 1.0 One-Shot SFX (via sound-effects skill manifest.json; CC0 requires no credit, logged for provenance):
+- [ding/fs-571513-soft-notifications-bell-ding-d.ogg] (CC0 1.0) LegitCheese via Freesound (CC0; credit optional) https://freesound.org/people/LegitCheese/sounds/571513/
+- [impact/kenney-impact-impactsoft-heavy-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [ding/fs-349504-triangle-open-04.ogg] (CC0 1.0) cabled_mess via Freesound (CC0; credit optional) https://freesound.org/people/cabled_mess/sounds/349504/
+- [impact/kenney-sci-lowfrequency-explosion-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/sci-fi-sounds

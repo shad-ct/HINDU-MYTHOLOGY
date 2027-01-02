@@ -9,17 +9,17 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S04E04-A — ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E04-A (ഭരതന്റെ ത്യാഗം — ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E04-A (ഭരതന്റെ ത്യാഗം — ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-## S04E04-B — മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും (primary keyframe brief)
+## S04E04-B — മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമവാദവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E04-B (ഭരതന്റെ ത്യാഗം — മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E04-B (ഭരതന്റെ ത്യാഗം — മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമവാദവും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E04-C — പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E04-C (ഭരതന്റെ ത്യാഗം — പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: reverent. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E04-C (ഭരതന്റെ ത്യാഗം — പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും). World: Bereaved Ayodhya, Chitrakuta forest meeting, then Nandigrama stewardship; two wooden sandals bridge the locations. Tone: firm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

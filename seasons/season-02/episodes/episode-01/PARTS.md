@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E01-A` | മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും | `storytelling` | 219 | 95–128s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E01-B` | സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും | `storytelling` | 210 | 91–124s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E01-C` | കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും | `tense` | 199 | 86–117s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E01-A` | മൃകണ്ഡുവിന്റെ പ്രാർത്ഥനയും ഒരു അദൃശ്യദുഃഖവും | `curious` | 270 | 117–157s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E01-B` | സത്യം അറിഞ്ഞ ബാലനും യമന്റെ വരവും | `softly` | 241 | 105–142s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E01-C` | കാലാന്തകന്റെ സംരക്ഷണവും നിലയ്ക്കാത്ത വിളക്കും | `tense` | 212 | 92–125s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

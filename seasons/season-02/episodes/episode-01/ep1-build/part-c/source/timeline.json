@@ -1,0 +1,239 @@
+{
+  "episode": "S02E01",
+  "part": "C",
+  "code_label": "S02 / E01C",
+  "footer_title": "കാലാന്തകന്റെ സംരക്ഷണം",
+  "cover_title": "കാലാന്തകൻ",
+  "cover_subtitle": "മരണത്തിന്റെ നിയമം ഭക്തിക്കു മുന്നിൽ വണങ്ങിയ നിമിഷം",
+  "cover_meta_ml": "ഭാഗം C  /  ",
+  "cover_meta_lat": "S02E01-C",
+  "cover_base_image": "../../production/assets/S02E01-C-SH01-v01.png",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "audio_duration": 146.84,
+  "duration": 149.0,
+  "total_frames": 3576,
+  "audio": "audio/recordings/S02E01-C-narration-original.wav",
+  "scenes": [
+    {
+      "id": "C01",
+      "asset": "B-SH04",
+      "mode": "noose_freeze",
+      "start": 0.0,
+      "end": 15.55,
+      "lut_a": "tense_threshold",
+      "lut_b": "tense_threshold",
+      "lut_mix": "const0",
+      "transition_in": "none",
+      "tr_dur": 0.0,
+      "desc": "Time freezes as the rope touches the linga; subtle tremor rocks the stone floor",
+      "duration": 15.541666666666666,
+      "start_frame": 0,
+      "end_frame": 373
+    },
+    {
+      "id": "C02",
+      "asset": "C-SH01",
+      "mode": "dawn_flare",
+      "start": 15.541666666666666,
+      "end": 27.78,
+      "lut_a": "tense_threshold",
+      "lut_b": "divine_gold",
+      "lut_mix": "ease",
+      "transition_in": "mist_dissolve",
+      "tr_dur": 0.7,
+      "desc": "Unseen radiance pierces forest darkness; clay lamp flares brilliantly gold",
+      "duration": 12.25,
+      "start_frame": 373,
+      "end_frame": 667
+    },
+    {
+      "id": "C03",
+      "asset": "C-SH01",
+      "mode": "kalantaka_wide",
+      "start": 27.791666666666668,
+      "end": 41.28,
+      "lut_a": "divine_gold",
+      "lut_b": "divine_gold",
+      "lut_mix": "const0",
+      "transition_in": "divine_flash",
+      "tr_dur": 0.85,
+      "desc": "Kalantaka manifests in serene majesty behind the stone linga",
+      "duration": 13.5,
+      "start_frame": 667,
+      "end_frame": 991
+    },
+    {
+      "id": "C04",
+      "asset": "C-SH01",
+      "mode": "kalantaka_hero",
+      "start": 41.291666666666664,
+      "end": 53.15,
+      "lut_a": "divine_gold",
+      "lut_b": "still_majesty",
+      "lut_mix": "ease",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.65,
+      "desc": "Towering still radiance confronting cosmic law",
+      "duration": 11.875,
+      "start_frame": 991,
+      "end_frame": 1276
+    },
+    {
+      "id": "C05",
+      "asset": "C-SH02",
+      "mode": "standoff_wide",
+      "start": 53.166666666666664,
+      "end": 70.63,
+      "lut_a": "still_majesty",
+      "lut_b": "still_majesty",
+      "lut_mix": "const0",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.65,
+      "desc": "Shiva calmly raises palm; Yama freezes recognizing Time's Lord",
+      "duration": 17.458333333333332,
+      "start_frame": 1276,
+      "end_frame": 1695
+    },
+    {
+      "id": "C06",
+      "asset": "C-SH02",
+      "mode": "yama_bows",
+      "start": 70.625,
+      "end": 84.15,
+      "lut_a": "still_majesty",
+      "lut_b": "sacred_compassion",
+      "lut_mix": "ease",
+      "transition_in": "exhale_dissolve",
+      "tr_dur": 0.7,
+      "desc": "Yama lowers the noose respectfully and bows in acceptance",
+      "duration": 13.541666666666666,
+      "start_frame": 1695,
+      "end_frame": 2020
+    },
+    {
+      "id": "C07",
+      "asset": "C-SH03",
+      "mode": "blessing_close",
+      "start": 84.16666666666667,
+      "end": 102.34,
+      "lut_a": "sacred_compassion",
+      "lut_b": "morning_reunion",
+      "lut_mix": "ease",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.8,
+      "desc": "Shiva places compassionate hand on Markandeya's shoulder, blessing him",
+      "duration": 18.166666666666668,
+      "start_frame": 2020,
+      "end_frame": 2456
+    },
+    {
+      "id": "C08",
+      "asset": "C-SH04",
+      "mode": "reunion_morning",
+      "start": 102.33333333333333,
+      "end": 120.41,
+      "lut_a": "morning_reunion",
+      "lut_b": "morning_reunion",
+      "lut_mix": "const0",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.9,
+      "desc": "Next morning sunbeams: parents weep in joyful reunion hugging their son",
+      "duration": 18.083333333333332,
+      "start_frame": 2456,
+      "end_frame": 2890
+    },
+    {
+      "id": "C09",
+      "asset": "C-SH04",
+      "mode": "sage_epilogue",
+      "start": 120.41666666666667,
+      "end": 131.73,
+      "lut_a": "morning_reunion",
+      "lut_b": "sacred_compassion",
+      "lut_mix": "ease",
+      "transition_in": "soft_dissolve",
+      "tr_dur": 0.75,
+      "desc": "Peaceful reflection on Markandeya as timeless sage across traditions",
+      "duration": 11.333333333333334,
+      "start_frame": 2890,
+      "end_frame": 3162
+    },
+    {
+      "id": "C10",
+      "asset": "C-SH01",
+      "mode": "vrikasura_teaser",
+      "start": 131.75,
+      "end": 149.0,
+      "lut_a": "still_majesty",
+      "lut_b": "epilogue_vrikasura",
+      "lut_mix": "ease",
+      "transition_in": "fade_through_black",
+      "tr_dur": 0.95,
+      "desc": "Darkening twilight teaser hinting at S02E02 Vrikasura's dangerous boon",
+      "duration": 17.25,
+      "start_frame": 3162,
+      "end_frame": 3576
+    }
+  ],
+  "ambience_env": [
+    [
+      0.0,
+      0.28
+    ],
+    [
+      0.8,
+      0.08
+    ],
+    [
+      9.2,
+      0.3
+    ],
+    [
+      15.5,
+      0.55
+    ],
+    [
+      27.8,
+      0.85
+    ],
+    [
+      41.5,
+      0.65
+    ],
+    [
+      70.5,
+      0.42
+    ],
+    [
+      84.5,
+      0.6
+    ],
+    [
+      102.5,
+      0.95
+    ],
+    [
+      120.5,
+      0.78
+    ],
+    [
+      131.8,
+      0.35
+    ],
+    [
+      139.0,
+      0.52
+    ],
+    [
+      147.2,
+      0.24
+    ],
+    [
+      149.0,
+      0.0
+    ]
+  ],
+  "timing_method": "Recorded pre-hook v0.2 script aligned to exact 10ms RMS breath pauses of original 24kHz WAV (anchored via full listening pass). Listening review recommended."
+}

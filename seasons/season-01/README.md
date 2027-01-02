@@ -1,6 +1,8 @@
+**Episodes 6–12 image-only delivery:** [Review all 42 selected stills](IMAGE_REVIEW_EP06-12.html) · [Image order and prompts](IMAGE_DELIVERY_EP06-12.md). Latest continuation produces images and documentation; existing video exports remain preserved.
+
 # Season 01 — മഹാഭാരതം — യുദ്ധത്തിന് പിന്നിലെ കഥകൾ
 
-**12 complete written episode packages, editorial draft v0.1.** Source checking, native Malayalam review, asset approval, audio and video production remain open.
+**12 complete written episode packages, editorial draft v0.2 (hooks & cliffhangers).** All 12 episodes include upgraded starting catches and cliffhanger bridges; prior recorded v0.1 scripts are preserved verbatim in `../../archive/pre-hook-cliffhanger/` and beside each episode WAV as `AUDIO_TAGGED_RECORDED_V01.txt`. Source checking, native Malayalam review, and asset approval remain open.
 
 [Series bible](../../planning/SERIES_BIBLE.md) · [Backlog](BACKLOG.md) · [Story bible](STORY_BIBLE.md) · [Season cast](CAST.md) · [Audio index](AUDIO_INDEX.md)
 

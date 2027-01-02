@@ -1,0 +1,368 @@
+[
+  {
+    "id": "S02E07-A-SH01",
+    "episode": "S02E07",
+    "part": "S02E07-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-A-SH01-v01.png",
+    "story_use": "Parvati gently covers Shiva's eyes at Kailasa",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: At snowy Mount Kailasa, warm gold sunset over blue-white Himalayan peaks, Shiva meditating cross-legged on a flat rock with trident upright; Parvati approaches from behind and gently covers his two eyes with both palms, affectionate expression. The sky dims at frame edges, visual implication of cosmic darkness; no cosmic collage.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "a9d786e5a94deb032f5abe888ca0940863cbc0c6609543c4bb9683a81f3044f5",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2712273,
+    "sha256": "d88e5ce1a497acb6ca683bc3024ea0cd459714febd4510ff02f1788e45a3d9f0",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-A-SH02",
+    "episode": "S02E07",
+    "part": "S02E07-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-A-SH02-v01.png",
+    "story_use": "The child is entrusted to Hiranyaksha",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: In a sheltered rocky Kailasa hermitage lit by a small amber oil lamp after deep darkness, Shiva carefully places a modestly swaddled newborn into arms of the grateful, kneeling king Hiranyaksha; no supernatural deformities. Baby fully wrapped in cream cotton, safe natural sleeping face.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/hiranyaksha/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "hiranyaksha"
+    ],
+    "status": "generated",
+    "narration_sha256": "a9d786e5a94deb032f5abe888ca0940863cbc0c6609543c4bb9683a81f3044f5",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2516121,
+    "sha256": "9559aec0a1ae80eb6c2b52ca8580e0e8d7db42c62edc09b54fb92f8f1beac7e6",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-A-SH03",
+    "episode": "S02E07",
+    "part": "S02E07-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-A-SH03-v01.png",
+    "story_use": "Growing up at the palace",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: Inside a shadowed ancient stone-column palace court lit by warm daylight, young Andhaka, age-appropriate child variant of adult reference with broad face, dark wavy hair, simple modest woven ochre clothing, sits studying a tactile object with thoughtful expression while children in soft distant background turn away, king Hiranyaksha observing with concern from farther back. No cartoon bullying, no villainous blindness depiction, no odd eyes.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/hiranyaksha/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "hiranyaksha"
+    ],
+    "status": "generated",
+    "narration_sha256": "a9d786e5a94deb032f5abe888ca0940863cbc0c6609543c4bb9683a81f3044f5",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2560258,
+    "sha256": "ae4d399213d3519401106b5996a2fdcf664ab83c117265e49e3374c737746e8e",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-A-SH04",
+    "episode": "S02E07",
+    "part": "S02E07-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-A-SH04-v01.png",
+    "story_use": "Brahma grants the boon",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: Deep ancient forest clearing, mature Andhaka kneels after long austerities, eyes looking up with hope as Brahma with three visible bearded faces matching the sheet, seated on lotus, grants boon with blessing gesture. Golden filtered daylight, autumn leaves; no injury or graphic austerity.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/brahma/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "brahma"
+    ],
+    "status": "generated",
+    "narration_sha256": "a9d786e5a94deb032f5abe888ca0940863cbc0c6609543c4bb9683a81f3044f5",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2910464,
+    "sha256": "464e4cf524776207645ee9e85f3bddcfdbcf95c33dfe44052e7da8d1b6f7e2a0",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-B-SH01",
+    "episode": "S02E07",
+    "part": "S02E07-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-B-SH01-v01.png",
+    "story_use": "The king hears news of Parvati",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: Andhaka sits regally on dark carved throne in ancient stone court, attendants and diverse messengers solemnly address him. He listens with proud possessive ambition, warm oil-lit bronze and deep ochre palette. No Parvati apparition or objectification.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "asuras"
+    ],
+    "status": "generated",
+    "narration_sha256": "f8a56c4a0f508aa5123c9b148eca210cc1cbab16390318a101baf4ac27bd79c8",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2734689,
+    "sha256": "eabb2a1733bf2ffc14024bacfdd05c37811a98519ba2c5fc70306789af7836ab",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-B-SH02",
+    "episode": "S02E07",
+    "part": "S02E07-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-B-SH02-v01.png",
+    "story_use": "His ambition meets refusal",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: At a respectful distance outside the rocky snowy mountain abode, Andhaka stands proud with his hands at sides opposite self-possessed Parvati, who stands firmly on her own, expression resolute, refusing; distinct open terrain between them. This is symbolic staging of her autonomy, no contact, no threatening intimacy, no sexuality.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "f8a56c4a0f508aa5123c9b148eca210cc1cbab16390318a101baf4ac27bd79c8",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3065772,
+    "sha256": "8da7ad6964aa81b41563ff5840e853c50c1f089ebaf5445e299ce09fcc1c8236",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-B-SH03",
+    "episode": "S02E07",
+    "part": "S02E07-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-B-SH03-v01.png",
+    "story_use": "Battle of the two armies",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: Wide but readable vertical portrait view of immense rocky Kailasa valley, distant rows of warriors on both sides in ancient woven clothes and restrained bronze protections, contrasting flags with no writing, clouds of dust; Andhaka stands among his own troops in lower-middle foreground, no corpses, wounds, blood, graphic impact or modern militarism.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/asuras/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "asuras"
+    ],
+    "status": "generated",
+    "narration_sha256": "f8a56c4a0f508aa5123c9b148eca210cc1cbab16390318a101baf4ac27bd79c8",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3031483,
+    "sha256": "94626c417687dda3dd864dbe1d1c88595b6ecdef9c8294d4ec24112a22164839",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-B-SH04",
+    "episode": "S02E07",
+    "part": "S02E07-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-B-SH04-v01.png",
+    "story_use": "Shiva bars Andhaka's advance",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: At rocky mountain threshold after dust-filled clash, Andhaka holding a simple downward curved sword while Shiva stands calmly in his way, upright trident, a protective noncontact confrontation; wide gap, expressions reveal arrogance and calm determination, luminous clouds, no impact or blood.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_sha256": "f8a56c4a0f508aa5123c9b148eca210cc1cbab16390318a101baf4ac27bd79c8",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2861534,
+    "sha256": "c7d74b0b98614794b003f48599eed9ede2fe8a71af1504a08e59414a92ef27a5",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-C-SH01",
+    "episode": "S02E07",
+    "part": "S02E07-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-C-SH01-v01.png",
+    "story_use": "The fallen weapon",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: Same rocky battlefield below Kailasa; exhausted Andhaka kneels uninjured at feet-distance from standing Shiva, dropped sword on bare earth, scattered dust and distant empty battlefield, Shiva calm with upright trident. Andhaka in soft sorrow, no body gore, no blood.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_sha256": "d1bbd13282149d906858f447844add0328a1e643a61a519a857804d616242768",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2574484,
+    "sha256": "33c359a0800f04d127107472cc1932e1bf4e738d2a53119a3cbb3843003296a4",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-C-SH02",
+    "episode": "S02E07",
+    "part": "S02E07-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-C-SH02-v01.png",
+    "story_use": "Recognition before Shiva and Parvati",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: In quiet clearing after battle, Andhaka looks up with regret from kneeling at a respectful distance before composed Shiva and dignified autonomous Parvati beside him, both solemn rather than gloating; soft dawn light emerges from cloud.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "d1bbd13282149d906858f447844add0328a1e643a61a519a857804d616242768",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2973949,
+    "sha256": "632dc52e3b351bc3437525bbf9bcb6d0c6139ce836fae50426aab94ba85639aa",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-C-SH03",
+    "episode": "S02E07",
+    "part": "S02E07-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-C-SH03-v01.png",
+    "story_use": "Andhaka asks forgiveness",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: At same clearing, Andhaka lies respectfully prostrate on dry stone, arms extended in devotional submission with forehead toward ground, Shiva and Parvati stand apart at a respectful distance, no weapons in contact; calm diffused sunlight, tender solemn faces.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "d1bbd13282149d906858f447844add0328a1e643a61a519a857804d616242768",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2732287,
+    "sha256": "c0c382fdc7a17c480915a34e7b42cce3c043bd9746f2d8c31959f70bdbbfd3a1",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E07-C-SH04",
+    "episode": "S02E07",
+    "part": "S02E07-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-07",
+    "asset": "seasons/season-02/episodes/episode-07/production/assets/S02E07-C-SH04-v01.png",
+    "story_use": "A new life among Shiva's ganas",
+    "prompt": "Use case: illustration-story. ONE original cinematic photoreal still 9:16 portrait phone frame. Images are character identity guides only, never reproduce their sheet layout or letters. realistic South Asian mythic setting, natural skin texture, worn cotton, believable stone/wood, restrained gold, readable faces at phone size. Lower 18% clear for captions, top corners for branding. No text, logos, watermarks, collage, actor likenesses, modern objects, gore, duplicated people or limbs. Respect bodily anatomy and iconography. Do not equate blindness with villainy or portray Andhaka as Raktabija. Creative staging of labelled Shiva Purana tradition. Exact moment: Peaceful hillside at sacred Kailasa abode in dawn light, Andhaka stands modestly among a small diverse group of adult ganas in plain rust-and-cream fabric, head lowered in humility and relief, Shiva and Parvati stand on stone terrace behind and calmly welcome him, no triumphal framing, no armor or weapons held by Andhaka.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/andhakasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "andhakasura",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "d1bbd13282149d906858f447844add0328a1e643a61a519a857804d616242768",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2843805,
+    "sha256": "a55364fe9ed7caa7dd0d293efa4d01b193e556bec62808fbea64392a17372f2d",
+    "review": "Visually inspected; narrative, continuity, portrait and no-text checks passed. Final editorial approval pending",
+    "tool": "built-in image_gen"
+  }
+]

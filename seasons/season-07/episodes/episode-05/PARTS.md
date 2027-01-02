@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E05-A` | പ്രഹ്ലാദന്റെ പൗത്രനും അദിതിയുടെ വ്രതവും | `storytelling` | 167 | 72–97s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E05-B` | നർമദയിലെ യാഗശാലയും മൂന്നടി അപേക്ഷയും | `storytelling` | 172 | 74–100s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E05-C` | ത്രിവിക്രമരൂപവും വിന്ധ്യാവലിയുടെ നിലപാടും | `reverent` | 157 | 68–93s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S07E05-D` | സുതലത്തിന്റെ സമ്മാനവും കേരളത്തിന്റെ ഓണമോർമ്മയും | `warm` | 128 | 55–75s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S07E05-A` | പ്രഹ്ലാദന്റെ പൗത്രനും അദിതിയുടെ വ്രതവും | `thoughtful` | 206 | 89–120s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E05-B` | നർമദയിലെ യാഗശാലയും മൂന്നടി അപേക്ഷയും | `curious` | 218 | 94–127s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E05-C` | ത്രിവിക്രമരൂപവും വിന്ധ്യാവലിയുടെ നിലപാടും | `tense` | 192 | 83–113s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E05-D` | സുതലത്തിന്റെ സമ്മാനവും കേരളത്തിന്റെ ഓണമോർമയും | `reflective` | 162 | 70–95s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

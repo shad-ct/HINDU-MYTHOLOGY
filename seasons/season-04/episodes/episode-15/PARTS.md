@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E15-A` | മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും | `solemn` | 172 | 75–101s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E15-B` | അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും | `tense` | 176 | 76–104s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E15-C` | മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും | `solemn` | 179 | 78–105s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E15-A` | മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും | `softly` | 197 | 85–116s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E15-B` | അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും | `tense` | 225 | 98–133s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E15-C` | മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും | `solemn` | 214 | 93–126s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

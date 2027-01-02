@@ -20,7 +20,7 @@ This closes the chosen Yuddha Kanda return arc, not every Uttara Kanda controver
 
 ## Expanded v0.3 subplot check checklist
 
-- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–E.
+- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–F.
 - Confirm each spoken tradition qualifier matches the chosen primary edition before locking audio.
 - Review all newly foregrounded characters in [CAST.md](CAST.md) before visual generation.
 - Complete native Malayalam read-aloud check.

@@ -9,7 +9,7 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S04E03-A — ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E03-A (കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം). World: Ayodhya on the eve of coronation: decorated streets outside, dark private chamber inside, dawn departure gate. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E03-A (കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം). World: Ayodhya on the eve of coronation: decorated streets outside, dark private chamber inside, dawn departure gate. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E03-B — തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും (primary keyframe brief)
@@ -21,11 +21,11 @@ Create portrait 9:16 cinematic stills for S04E03-B (കൈകേയിയുട�
 ## S04E03-C — ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E03-C (കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും). World: Ayodhya on the eve of coronation: decorated streets outside, dark private chamber inside, dawn departure gate. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E03-C (കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും). World: Ayodhya on the eve of coronation: decorated streets outside, dark private chamber inside, dawn departure gate. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E03-D — ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E03-D (കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും). World: Ayodhya on the eve of coronation: decorated streets outside, dark private chamber inside, dawn departure gate. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E03-D (കൈകേയിയുടെ രണ്ട് വരങ്ങൾ — ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും). World: Ayodhya on the eve of coronation: decorated streets outside, dark private chamber inside, dawn departure gate. Tone: whispering. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

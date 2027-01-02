@@ -18,17 +18,17 @@ Proposed base title: **അറിയില്ലെന്ന് സത്യമ�
 
 - Preserved episode ID: `S08E02` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **564 words** (up from **92 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-02/README.md), 6.13×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **245–331s total** (4.1–5.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **685 words** (up from **92 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-02/README.md), 7.45×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **298–404s total** (5.0–6.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E02-A | [ജാബാലയുടെ സത്യസന്ധമായ മറുപടി](parts/part-a.md) | 191 | 83–112s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E02-B | [നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും](parts/part-b.md) | 187 | 81–110s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E02-C | [ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക്](parts/part-c.md) | 186 | 81–109s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E02-A | [ജാബാലയുടെ സത്യസന്ധമായ മറുപടി](parts/part-a.md) | 234 | 102–138s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E02-B | [നാനൂറ് പശുക്കളും നാല് അധ്യാപകരും](parts/part-b.md) | 238 | 103–140s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E02-C | [ആയിരം പശുക്കളുമായി ഗുരുകുലത്തിലേക്ക്](parts/part-c.md) | 213 | 93–126s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

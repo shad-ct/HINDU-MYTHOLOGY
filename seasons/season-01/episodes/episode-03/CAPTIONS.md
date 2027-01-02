@@ -1,6 +1,8 @@
-# S01E03 — Malayalam caption draft
+# S01E03 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E03-SH01
 
@@ -40,7 +42,10 @@ These are text chunks in reading order, not timed subtitle files. After approved
 
 - അവന്റെ ധൈര്യത്തിനൊപ്പം, എത്താതെ പോയ
 - സഹായവും ഓർക്കണം. യുദ്ധം പിന്നെയും
-- ഇരുണ്ടു. അടുത്ത കഥയിൽ, കർണ്ണന്റെ
-- ഒരേയൊരു ശക്തിയെ നേരിടുന്നത് ഘടോൽക്കചൻ.
+- ഇരുണ്ടു. വരാനിരിക്കുന്ന രാത്രിയിൽ കൗരവസൈന്യത്തെ
+- വിറപ്പിക്കാൻ ഒരാൾ ഉയരുകയാണ് —
+- അർജുനനുവേണ്ടി കർണ്ണൻ കാത്തുവച്ച ആ
+- ഒരൊറ്റ വാസവീശക്തി അന്നു രാത്രി
+- ആരുടെ മേലാണ് പതിക്കുക?
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

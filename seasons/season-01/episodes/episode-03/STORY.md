@@ -1,4 +1,6 @@
-# S01E03 — story, world and continuity
+# S01E03 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 A young warrior enters trusting promised support; the support is blocked and he dies isolated. The tragedy is failed protection, not a celebration of a child’s death.
 
@@ -46,7 +48,7 @@ Staging: Broken wheel near abandoned bow; imply final attack with closing silhou
 
 ### 6. S01E03-SH06
 
-അവന്റെ ധൈര്യത്തിനൊപ്പം, എത്താതെ പോയ സഹായവും ഓർക്കണം. യുദ്ധം പിന്നെയും ഇരുണ്ടു. അടുത്ത കഥയിൽ, കർണ്ണന്റെ ഒരേയൊരു ശക്തിയെ നേരിടുന്നത് ഘടോൽക്കചൻ.
+അവന്റെ ധൈര്യത്തിനൊപ്പം, എത്താതെ പോയ സഹായവും ഓർക്കണം. യുദ്ധം പിന്നെയും ഇരുണ്ടു. വരാനിരിക്കുന്ന രാത്രിയിൽ കൗരവസൈന്യത്തെ വിറപ്പിക്കാൻ ഒരാൾ ഉയരുകയാണ് — അർജുനനുവേണ്ടി കർണ്ണൻ കാത്തുവച്ച ആ ഒരൊറ്റ വാസവീശക്തി അന്നു രാത്രി ആരുടെ മേലാണ് പതിക്കുക?
 
 Staging: Settling dust on Abhimanyu’s empty chariot; cut to a night sky to signal a later battle.
 
@@ -54,8 +56,4 @@ Staging: Settling dust on Abhimanyu’s empty chariot; cut to a night sky to sig
 
 No womb-listening explanation or exact age as verified fact. Do not depict Drona as the sole killer. Make the sequence of isolation, disarming and death legible without gore.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

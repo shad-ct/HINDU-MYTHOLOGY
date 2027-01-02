@@ -1,6 +1,8 @@
-# S01E09 — Malayalam caption draft
+# S01E09 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E09-SH01
 
@@ -40,10 +42,11 @@ These are text chunks in reading order, not timed subtitle files. After approved
 
 ## S01E09-SH06
 
-- സത്യവാന്റെ ജീവൻ തിരികെ ലഭിച്ചു.
-- സാവിത്രി അവന്റെ അടുത്തെത്തി. വാക്കുകൾ
-- മാറ്റിയ വിധിയുടെ കഥ ഇവിടെ
-- പൂർത്തിയാകുന്നു. അടുത്തത്, അംബയുടെ തീരാത്ത
-- നീതിയന്വേഷണം.
+- സത്യവാന്റെ ജീവൻ തിരികെ ലഭിച്ചു;
+- വാക്കുകൾ മരണത്തിന്റെ വിധി തിരുത്തി.
+- പക്ഷേ ചില പ്രാർത്ഥനകൾ സ്നേഹത്തിനല്ല,
+- നീതിക്കുവേണ്ടിയാണ്... ആരെയും ഭയക്കാത്ത ഭീഷ്മർ
+- ഒരൊറ്റ യോദ്ധാവിനു മുന്നിൽ വില്ല്
+- താഴ്ത്തിയതിനു പിന്നിലെ ഭീകരരഹസ്യം എന്തായിരുന്നു?
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

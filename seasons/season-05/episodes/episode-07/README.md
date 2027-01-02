@@ -18,18 +18,18 @@ Proposed base title: **ദക്ഷയാഗത്തിലെ അപമാന�
 
 - Preserved episode ID: `S05E07` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **755 words** (up from **86 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-07/README.md), 8.78×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **327–442s total** (5.5–7.4 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **913 words** (up from **86 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-07/README.md), 10.62×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **395–533s total** (6.6–8.9 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S05E07-A | [ദക്ഷന്റെ പ്രൗഢിയും കൈലാസത്തിലെ ലാളിത്യവും](parts/part-a.md) | 196 | 85–115s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S05E07-B | [ആകാശത്തിലൂടെ പോയ രഥങ്ങളും ശിവന്റെ മുന്നറിയിപ്പും](parts/part-b.md) | 188 | 82–110s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S05E07-C | [ശൂന്യമായ ഇരിപ്പിടവും നിശ്ശബ്ദമായ വേർപാടും](parts/part-c.md) | 188 | 81–109s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S05E07-D | [വീരഭദ്രന്റെ കോപവും ശക്തിപീഠങ്ങളുടെ ഓർമ്മയും](parts/part-d.md) | 183 | 79–108s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S05E07-A | [ദക്ഷന്റെ പ്രൗഢിയും കൈലാസത്തിലെ ലാളിത്യവും](parts/part-a.md) | 234 | 101–137s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S05E07-B | [ആകാശത്തിലൂടെ പോയ രഥങ്ങളും ശിവന്റെ മുന്നറിയിപ്പും](parts/part-b.md) | 233 | 101–136s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S05E07-C | [ശൂന്യമായ ഇരിപ്പിടവും നിശ്ശബ്ദമായ വേർപാടും](parts/part-c.md) | 225 | 97–131s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S05E07-D | [വീരഭദ്രന്റെ കോപവും ശക്തിപീഠങ്ങളുടെ ഓർമ്മയും](parts/part-d.md) | 221 | 96–129s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

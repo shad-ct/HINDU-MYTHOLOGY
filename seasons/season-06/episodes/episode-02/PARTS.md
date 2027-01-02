@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E02-A` | സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും | `storytelling` | 170 | 74–100s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E02-B` | മാതാപിതാക്കൾതന്നെയാണ് ലോകം | `storytelling` | 182 | 79–107s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E02-C` | രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി | `reflective` | 144 | 63–85s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E02-A` | സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും | `curious` | 219 | 95–129s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E02-B` | മാതാപിതാക്കൾതന്നെയാണ് ലോകം | `curious` | 223 | 98–132s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E02-C` | രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി | `curious` | 192 | 84–114s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

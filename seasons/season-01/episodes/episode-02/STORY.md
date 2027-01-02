@@ -1,4 +1,6 @@
-# S01E02 — story, world and continuity
+# S01E02 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Stay with the armour donation and single-use weapon exchange; birth and adoption belong to supporting background, not a rushed second biography.
 
@@ -46,7 +48,7 @@ Staging: Divine reveal behind visitor; one luminous Shakti manifests above Karna
 
 ### 6. S01E02-SH06
 
-സംരക്ഷണം പോയി. പകരം കിട്ടിയത് ഒരൊറ്റ അവസരം. അത് അർജുനനിലേക്കെത്തുമോ? അതിന് മുമ്പ്, ചക്രവ്യൂഹത്തിലേക്ക് കടന്ന അഭിമന്യുവിന്റെ കഥ.
+സംരക്ഷണം പോയി. പകരം കിട്ടിയത് ഒരൊറ്റ അവസരം. ആ ഒരൊറ്റ ആയുധം അർജുനന്റെ ജീവനെടുക്കുമോ? പക്ഷേ അതിന് മുമ്പ്, തിരിച്ചിറങ്ങാൻ വഴിയില്ലാത്തൊരു മരണക്കെണിയിലേക്ക് ഒറ്റയ്ക്ക് പാഞ്ഞുകയറുകയാണ് ഒരു യുവവീരൻ — അഭിമന്യു!
 
 Staging: Karna studies the single weapon; fade to an abstract circular troop formation without a new character.
 
@@ -54,8 +56,4 @@ Staging: Karna studies the single weapon; fade to an abstract circular troop for
 
 No graphic armour removal. Surya warning is reported in narration; his appearance is optional. Do not imply the single-use Shakti is unlimited or that armour returns in later war scenes.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

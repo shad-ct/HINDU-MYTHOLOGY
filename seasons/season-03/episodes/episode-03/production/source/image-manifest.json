@@ -1,0 +1,453 @@
+[
+  {
+    "id": "S03E03-A-SH01",
+    "episode": "S03E03",
+    "part": "S03E03-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+    "story_use": "Village prepares the annual Indra ritual",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Wide view of a bright autumn Vrindavan village morning: milk and grain in brass vessels, cows by thatched huts, women string flowers, village elder Nanda directing people loading a wooden ox cart for Indra worship. Govardhana ridge visible beyond green grazing land. Calm festival anticipation.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "nanda"
+    ],
+    "status": "generated",
+    "narration_sha256": "fe6a9dc81f085b2ccd3e7599762002e3f843d5987c802e123b532b7330b5a873",
+    "generated_from": "built-in image_gen",
+    "tool": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3241381,
+    "sha256": "2402439941b0afa7439dac6ff40f3f1863d26e5641922c730c0c1374e4c89792",
+    "library_file_id": "libfile_3a021fdbb3d881918c1b13d55346b540",
+    "review": "visually inspected; editorial approval pending"
+  },
+  {
+    "id": "S03E03-A-SH02",
+    "episode": "S03E03",
+    "part": "S03E03-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH02-v01.png",
+    "story_use": "Krishna respectfully questions Nanda",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Medium eye-level father-and-son conversation beside a brass ritual pot; youthful Krishna asks with curious kind expression and one open palm, Nanda listens warmly beneath cream headwrap, two different village elders listen behind, green hill and cattle glimpsed beyond. No aggression or rejected faith.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "nanda"
+    ],
+    "status": "generated",
+    "narration_sha256": "fe6a9dc81f085b2ccd3e7599762002e3f843d5987c802e123b532b7330b5a873",
+    "generated_from": "built-in image_gen",
+    "tool": "built-in image_gen",
+    "dimensions": [
+      941,
+      1671
+    ],
+    "bytes": 3251353,
+    "sha256": "3f9c8ab2ef589d030c66297ce32bc6115c6a96923027a81cab1dbb3ebab16ba8",
+    "library_file_id": "libfile_40b5f195529c819192c15ba0a24edbcf",
+    "review": "visually inspected; editorial approval pending; Krishna appears older than incidental child in A-SH01; continuity revision recommended before final release"
+  },
+  {
+    "id": "S03E03-A-SH03",
+    "episode": "S03E03",
+    "part": "S03E03-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH03-v01.png",
+    "story_use": "Govardhana puja and generosity",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Wide village celebratory gathering at grassy foot of Govardhana, child Krishna and Nanda share offerings of cooked rice and fruits with villagers and feed cattle. Family groups, flower garlands and baskets, warm sunlight, one continuous space and one Krishna only. Joyful humble devotional gratitude.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "nanda"
+    ],
+    "status": "generated",
+    "narration_sha256": "fe6a9dc81f085b2ccd3e7599762002e3f843d5987c802e123b532b7330b5a873",
+    "generated_from": "built-in image_gen",
+    "tool": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3646986,
+    "sha256": "352e3ca5c8b278dbbf0a1ce0b115e8ee5f984d66658f15c4c80fbb4f76d972d6",
+    "library_file_id": "libfile_2b161801f1b48191b7e9984efcc8d9b3",
+    "review": "visually inspected; editorial approval pending; Krishna appears older than incidental child in A-SH01; continuity revision recommended before final release"
+  },
+  {
+    "id": "S03E03-A-SH04",
+    "episode": "S03E03",
+    "part": "S03E03-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH04-v01.png",
+    "story_use": "Indra’s wounded pride",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Portrait of mature celestial king Indra seated on regal but restrained golden throne in a cloud palace, storm-blue garments, compact crown and separate vajra resting nearby; anger held in narrowed eyes, turbulent dark clouds gathering behind an open balcony, no other featured figure. A clear contrast with the peaceful village.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "indra"
+    ],
+    "status": "generated",
+    "narration_sha256": "fe6a9dc81f085b2ccd3e7599762002e3f843d5987c802e123b532b7330b5a873",
+    "generated_from": "built-in image_gen",
+    "tool": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2671185,
+    "sha256": "163f9d827ca85b964846db910f834d4d0d5dc3ea350108862268546d39c4cd8c",
+    "library_file_id": "libfile_2441ae909fec8191a096292001adf02a",
+    "review": "visually inspected; editorial approval pending"
+  },
+  {
+    "id": "S03E03-B-SH01",
+    "episode": "S03E03",
+    "part": "S03E03-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-B-SH01-v01.png",
+    "story_use": "Indra releases Samvartaka storm clouds",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Celestial Indra stands before open pillared hall, commanding vast gathering dark gray rain clouds across the distant sky, firm raised hand, compact crown, subtle separate vajra prop at waist, violent lightning far below, no destruction visible. Layered mythic cloud depth, storm light.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "indra"
+    ],
+    "status": "generated",
+    "narration_sha256": "c33d65d43304edd63e798ea834b0b13bffec80747c5dceb4e187b5282fcfb1ca",
+    "generated_from": "built-in image_gen",
+    "tool": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2740297,
+    "sha256": "a4b777230fc6b19da279407e0c0814ef0ce5e983f78752548bf860e6ab696d21",
+    "review": "visually inspected; editorial approval pending"
+  },
+  {
+    "id": "S03E03-B-SH02",
+    "episode": "S03E03",
+    "part": "S03E03-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-B-SH02-v01.png",
+    "story_use": "Villagers flee the cold deluge",
+    "prompt": "Create one 941x1672 portrait 9:16 cinematic photorealistic visual of an ancient pastoral village in Vrindavan at monsoon onset, an evocative benign weather establishing image. Thick silver rain and slate clouds over empty thatched homes, wet grass and puddles, the distinctive Govardhana ridge in distance. In middle distance two fully clothed adults gently guide a calm white cow along covered verandah toward dry shelter, viewed from behind; no children visible, peaceful atmosphere with rain, no injuries or destruction. Warm oil light in sheltered doorway, natural cloth and historic Indian architecture, bottom 18% softly textured clear for captions. No text, watermark, logos, collage or modern objects.",
+    "references": [],
+    "cast_slugs": [],
+    "status": "generated",
+    "narration_sha256": "c33d65d43304edd63e798ea834b0b13bffec80747c5dceb4e187b5282fcfb1ca",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "initial_prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Storm in Vrindavan: hail and thick rain blur mud paths, roofs bend under wind. Yashoda in indigo-ochre cotton guides two children and leads a frightened cow/calf toward shelter; other adults guide families farther back. No injuries or drowning, natural relief and urgency, darker blue-gray weather.",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3138938,
+    "sha256": "8768eb11507c53ac1f6563c1a9d926e0438f409539ba93dee5561817a15e7ac5",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-03/production/source/recovered-library/S03E03-B-SH02-v01.png",
+    "raw_original_sha256": "8768eb11507c53ac1f6563c1a9d926e0438f409539ba93dee5561817a15e7ac5",
+    "raw_library_file_id": "libfile_77a32e0aa2f4819183f81a15457096e3"
+  },
+  {
+    "id": "S03E03-B-SH03",
+    "episode": "S03E03",
+    "part": "S03E03-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-B-SH03-v01.png",
+    "story_use": "Krishna raises Govardhana with left hand",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Low angle wide shot of same youthful Krishna standing on natural ground at the Govardhana foot, one vast grassy dark-stone hill raised overhead as an impossible canopy; his ANATOMICAL LEFT arm raised on viewer’s RIGHT in a frontal pose, LEFT little finger supports the single hill above, anatomical right arm relaxed down by his right side. No extra raised hand, no extra fingers, not an umbrella or flying hill separated from hand. Storm and lightning beyond shelter, villagers and cattle running under edge, look of serene resolve. Prioritize clear left-hand silhouette. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "c33d65d43304edd63e798ea834b0b13bffec80747c5dceb4e187b5282fcfb1ca",
+    "generated_from": "built-in image_gen",
+    "tool": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3168376,
+    "sha256": "dacb7ffb44481f668470717e4a6d00aa9c9efe280fbd94014f012a9d4146c46a",
+    "review": "visually inspected; editorial approval pending"
+  },
+  {
+    "id": "S03E03-B-SH04",
+    "episode": "S03E03",
+    "part": "S03E03-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-B-SH04-v01.png",
+    "story_use": "Seven days of shelter beneath the hill",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Underneath the same single lifted Govardhana ridge, cavern-like broad canopy above; child Krishna standing in near-midground maintaining LEFT hand supported upward with one little finger (front view: his left is viewer-right), right hand down. Nanda and Yashoda lead worried families; two children sleep near mother among cows, warm oil lamps in safe dry foreground, storm curtains outside, no water falling within. Tender communal solidarity. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "nanda",
+      "yashoda"
+    ],
+    "status": "generated",
+    "narration_sha256": "c33d65d43304edd63e798ea834b0b13bffec80747c5dceb4e187b5282fcfb1ca",
+    "generated_from": "built-in image_gen",
+    "tool": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2874447,
+    "sha256": "0fe6aa18d96b2c7b1bc75824a0ec8d6054d80fe47ea334b8d2ed558a4c1ffd38",
+    "review": "visually inspected; editorial approval pending"
+  },
+  {
+    "id": "S03E03-C-SH01",
+    "episode": "S03E03",
+    "part": "S03E03-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-C-SH01-v01.png",
+    "story_use": "Storm ends and villagers emerge",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: At Govardhana edge morning sunlight breaks through lifting clouds. Krishna lowers the hill gently into its natural position with anatomical left hand just withdrawing from the underside, one single ridge settles back onto its foothills, children and cattle have already emerged to safe foreground, wet grass glows, joy and relief. No one stands under moving rock. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/cowherd-boys-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "cowherd-boys-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "a7777b2b1bc71820d2058f9644da2c34ad85b6a22b10346db80eb56164c7788c",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3264597,
+    "sha256": "7e863aee2d5b8b472c89245aeb8ee1ce890f94427c5c0c950e73695db8b8bad3",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-03/production/source/recovered-library/S03E03-C-SH01-v01.png",
+    "raw_original_sha256": "7e863aee2d5b8b472c89245aeb8ee1ce890f94427c5c0c950e73695db8b8bad3",
+    "raw_library_file_id": "libfile_b4b4feb5fa848191bc1f02bfd35e7938"
+  },
+  {
+    "id": "S03E03-C-SH02",
+    "episode": "S03E03",
+    "part": "S03E03-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-C-SH02-v01.png",
+    "story_use": "Humbled Indra offers apology",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Quiet pastoral clearing, golden sunlight through damp trees; Indra kneels respectfully before youthful Krishna, crown removed and held low in folded hands or resting on ground, subdued royal blue-gold dress, tender repentance, Krishna offers calm forgiving smile. A white divine cow Surabhi in background, no invented human face, only one Krishna and Indra. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "indra"
+    ],
+    "status": "generated",
+    "narration_sha256": "a7777b2b1bc71820d2058f9644da2c34ad85b6a22b10346db80eb56164c7788c",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3280736,
+    "sha256": "dd03d15563b917fd6ad903bbaa5548d3a5f96ac6b8a2f029678cac05634ffc56",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-03/production/source/recovered-library/S03E03-C-SH02-v01.png",
+    "raw_original_sha256": "dd03d15563b917fd6ad903bbaa5548d3a5f96ac6b8a2f029678cac05634ffc56",
+    "raw_library_file_id": "libfile_59929c91fcb481918d17f93b15a133f4"
+  },
+  {
+    "id": "S03E03-C-SH03",
+    "episode": "S03E03",
+    "part": "S03E03-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-C-SH03-v01.png",
+    "story_use": "Surabhi’s Govinda consecration",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Sacred pastoral abhisheka in bright clearing: youthful Krishna seated fully clothed on low stone with yellow silk and peacock feather, venerable white divine cow Surabhi beside him, Indra respectfully holds a traditional brass vessel containing a symbolic milk offering next to Surabhi, visibly a devotional blessing. Krishna is fully clothed with a long yellow dhoti and saffron shoulder wrap covering chest and shoulders, modest and dry, seated peacefully receiving the blessing, no physical contact. Warm radiant soft daylight, no nudity or extra figures, reverence. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/indra/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "indra"
+    ],
+    "status": "generated",
+    "narration_sha256": "a7777b2b1bc71820d2058f9644da2c34ad85b6a22b10346db80eb56164c7788c",
+    "initial_prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Sacred pastoral abhisheka in bright clearing: youthful Krishna seated fully clothed on low stone with yellow silk and peacock feather, venerable white divine cow Surabhi beside him, Indra respectfully pours thin stream of white milk from small traditional brass ritual vessel over Krishna’s head, visibly a blessing and not bathing. Warm radiant soft daylight, no nudity or extra figures, reverence. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3228632,
+    "sha256": "bf21c68c5a1b790f8f9b2dd12de11ca3f1c7e5ed82eaf7e97ef8a6e7d1940ce4",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-03/production/source/recovered-library/S03E03-C-SH03-v01.png",
+    "raw_original_sha256": "bf21c68c5a1b790f8f9b2dd12de11ca3f1c7e5ed82eaf7e97ef8a6e7d1940ce4",
+    "raw_library_file_id": "libfile_1a803eb94c3081918eea150b9228d4e0"
+  },
+  {
+    "id": "S03E03-C-SH04",
+    "episode": "S03E03",
+    "part": "S03E03-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-C-SH04-v01.png",
+    "story_use": "The village sees their beloved child again",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Nanda and Yashoda seated in simple rustic courtyard after storm, youthful Krishna runs close and sits lovingly beside his mother, affectionate ordinary family warmth, two distinct villagers carry butter bowl and laugh softly in background, no miraculous effects. Softening sunset, green hill restored visible outside. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "nanda",
+      "yashoda"
+    ],
+    "status": "generated",
+    "narration_sha256": "a7777b2b1bc71820d2058f9644da2c34ad85b6a22b10346db80eb56164c7788c",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3096742,
+    "sha256": "25e5a2ecc1dd6fcb416cff716b2c100b0eee093a3af950040ecb8f0daa615606",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-03/production/source/recovered-library/S03E03-C-SH04-v01.png",
+    "raw_original_sha256": "25e5a2ecc1dd6fcb416cff716b2c100b0eee093a3af950040ecb8f0daa615606",
+    "raw_library_file_id": "libfile_cb94960b982c81919e15ae91c6ffaf17"
+  },
+  {
+    "id": "S03E03-D-SH01",
+    "episode": "S03E03",
+    "part": "S03E03-D",
+    "order": 13,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-D-SH01-v01.png",
+    "story_use": "Flute call at the Yamuna",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Sacred twilight landscape on Yamuna riverbank, same youthful Krishna sitting peacefully under a kadamba tree, playing a bamboo flute (hands naturally placed, one flute), moonlight in silver river, distant oil lamps of village, small birds on branches. Meditative narrative visual only; no audio or music generation, no others in frame. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_sha256": "290e8a4a329de195e93af05d94a637be78a4c2ef135a8acfd5e1289d8406cf54"
+  },
+  {
+    "id": "S03E03-D-SH02",
+    "episode": "S03E03",
+    "part": "S03E03-D",
+    "order": 14,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-D-SH02-v01.png",
+    "story_use": "Devotional moonlit raas dance",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Cool autumn full moon over Yamuna. Wide respectful scene of adult gopis in modest varied cotton clothing dancing in a loose devotional circle at a respectful distance around youthful Krishna standing at center holding a flute. No romantic pair pose, no sensual framing, no physical contact, no duplicated Krishna or identical faces. Moonlit jasmine, quietly joyous communal worship. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "gopis-of-vrindavan"
+    ],
+    "status": "queued",
+    "narration_sha256": "290e8a4a329de195e93af05d94a637be78a4c2ef135a8acfd5e1289d8406cf54"
+  },
+  {
+    "id": "S03E03-D-SH03",
+    "episode": "S03E03",
+    "part": "S03E03-D",
+    "order": 15,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-D-SH03-v01.png",
+    "story_use": "The gopis search after Krishna disappears",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: Same moonlit grove by river; four distinct adult pastoral women in indigo, ochre, madder and cream cotton search near kadamba and flowering shrubs, looking down at faint footprints in sand and toward empty clearing. Sorrowful longing and devotion; Krishna absent from entire image. Carefully distinct faces, modest clothing, muted moonlit blues.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "gopis-of-vrindavan"
+    ],
+    "status": "queued",
+    "narration_sha256": "290e8a4a329de195e93af05d94a637be78a4c2ef135a8acfd5e1289d8406cf54"
+  },
+  {
+    "id": "S03E03-D-SH04",
+    "episode": "S03E03",
+    "part": "S03E03-D",
+    "order": 16,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-03",
+    "asset": "seasons/season-03/episodes/episode-03/production/assets/S03E03-D-SH04-v01.png",
+    "story_use": "Devotion purified and Krishna returns",
+    "prompt": "Create ONE original cinematic photorealistic still for Malayalam Hindu mythology, a SINGLE coherent tall portrait 9:16 phone frame. Target exact 941 x 1672 pixels. Character sheet references are identity/costume only, never reproduce sheet layout or lettering. South Asian mythic pastoral setting, natural texture, worn cotton and stone/wood, restrained gold, readably expressive faces. Lower 18% and top corners clear for future captions/branding. No text, watermarks, borders, collage, modern objects, actor likeness, gore, sexualized staging, duplicated characters, or anatomically incorrect hands. Keep Vrindavan grazing land, one identifiable grassy Govardhana ridge with dark weathered stone strata, earthy village, Yamuna banks consistent. Krishna is same age-appropriate pastoral boy throughout, youthful face derived from reference, muted natural deep blue-brown skin, curly black hair, single peacock feather, yellow dhoti, modest gold. This is a sacred story, no romantic or sexual posing. Exact story moment: At pale moonlit Yamuna bank, same youthful Krishna returns from woodland into soft moonlight holding flute lowered at side. Adult gopis in modest cotton stand reverently at respectful distance with folded palms, their expressions relieved with humble devotional gratitude, no touch or romance, a calm spiritual reunion rather than a dance. Distant river horizon; no additional Krishna. Krishna age lock: visually match precisely the small youthful child holding the brass offering bowl in the supplied S03E03-A-SH01 story frame, not the adult Krishna reference. He is approximately 9–10, short compared with adult villagers, same deep blue-brown skin, curly black hair, yellow cotton dhoti, maroon shoulder cloth, simple gold necklace and one peacock feather. Preserve the story-frame child’s identity and proportions. No adult features or mature physique.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-03/production/assets/S03E03-A-SH01-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "gopis-of-vrindavan"
+    ],
+    "status": "queued",
+    "narration_sha256": "290e8a4a329de195e93af05d94a637be78a4c2ef135a8acfd5e1289d8406cf54"
+  }
+]

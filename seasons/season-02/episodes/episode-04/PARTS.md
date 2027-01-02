@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E04-A` | സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും | `storytelling` | 166 | 72–98s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E04-B` | തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം | `softly` | 155 | 67–92s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E04-C` | സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ | `tense` | 152 | 66–90s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S02E04-D` | ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും | `storytelling` | 165 | 71–96s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S02E04-A` | സഗരന്റെ യാഗക്കുതിരയും കപിലാശ്രമത്തിലെ അഗ്നിയും | `tense` | 211 | 91–124s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E04-B` | തലമുറകളിലൂടെ കൈമാറിയ ഒരു വാഗ്ദാനം | `solemn` | 193 | 84–113s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E04-C` | സ്വർഗീയപ്രവാഹത്തെ താങ്ങിയ ജടകൾ | `tense` | 190 | 82–112s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E04-D` | ജഹ്നുവിന്റെ ആശ്രമവും അസ്ഥികൾ തൊട്ട പുഴയും | `curious` | 199 | 86–116s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

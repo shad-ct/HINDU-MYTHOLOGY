@@ -1,0 +1,27 @@
+S02E03 Part A (S02 / E03A) Audio Credits & License Log
+====================================================================
+Narration: User-supplied S02E03-A-narration-original.wav (copied byte-for-byte; decoded via raw PCM frames, true 167.06s polyphase-upsampled to 48 kHz; zero speed/word edits).
+Background Ambience Noise Beds: NONE (zero synthetic white/pink/brown noise, zero wind-hiss loops).
+
+Background Music Library: Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)
+Allowed: YouTube (incl. monetized), Instagram, TikTok, social media video, podcasts, online ads, education. No credit required.
+Restrictions: No CD/DVD, TV/radio broadcast, video games, music-only remix/release, Content ID registration, or standalone redistribution. Keep audio files gitignored.
+Music Cues Assembled (2.2s equal-power cosine crossfades, -20.0 dBFS pre-level, presence EQ, -35.0 LUFS pre-duck):
+-   0.00- 33.20s | solemn_piano_dilemma (Mixkit #614 'Silent Descent' by Eugenio Mininni, offset 0.0s) — Opening hook, Durvasa's garland & Indra's pride
+-  33.20- 66.60s | emotional_strings_weight (Mixkit #614 'Silent Descent' by Eugenio Mininni, offset 2.0s) — Trampled garland, Durvasa's curse, dimmed heaven & defeated devas
+-  66.60-105.76s | epic_strings_setup (Mixkit #587 'Discover' by Eugenio Mininni, offset 2.0s) — Vishnu's counsel, truce between rivals, Mandara & Vasuki pact
+- 105.76-127.20s | epic_orchestral_climax (Mixkit #587 'Discover' by Eugenio Mininni, offset 4.0s) — Turbulent ocean churning, Mandara mountain sinking & panic
+- 127.20-151.61s | sacred_flute_opening (Mixkit #21 'Indian Meditations' by Ahjay Stelino, offset 0.0s) — Reverent Kurma avatar supporting Mandara; divided hearts
+- 151.61-169.00s | deep_penance_horizon (Mixkit #127 'Valley Sunset' by Alejandro Magaña (A. M.), offset 12.0s) — Dark abyssal disaster rising cliffhanger & tail fade
+
+Mixkit Source URLs (verified 2027-01-01):
+- Mixkit #21: 'Indian Meditations' by Ahjay Stelino — https://mixkit.co/free-stock-music/indian/
+- Mixkit #127: 'Valley Sunset' by Alejandro Magaña (A. M.) — https://mixkit.co/free-stock-music/meditation/
+- Mixkit #587: 'Discover' by Eugenio Mininni — https://mixkit.co/free-stock-music/orchestral/
+- Mixkit #614: 'Silent Descent' by Eugenio Mininni — https://mixkit.co/free-stock-music/cinematic/
+
+Sparse CC0 1.0 One-Shot SFX (bundled sound-effects skill; placed strictly in measured breath pauses):
+- [impact/kenney-impact-impactsoft-heavy-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [impact/fs-177242-cinematic-impact.ogg] (CC0 1.0) deleted_user_3277771 via Freesound (CC0; credit optional) https://freesound.org/people/deleted_user_3277771/sounds/177242/
+- [ding/fs-349504-triangle-open-04.ogg] (CC0 1.0) cabled_mess via Freesound (CC0; credit optional) https://freesound.org/people/cabled_mess/sounds/349504/
+- [impact/kenney-impact-impactsoft-heavy-001.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds

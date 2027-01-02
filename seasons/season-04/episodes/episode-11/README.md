@@ -18,17 +18,17 @@ Proposed base title: **ശിക്ഷയായി കൊളുത്തിയ �
 
 - Preserved episode ID: `S04E11` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **585 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-11/README.md), 6.88×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **254–343s total** (4.2–5.7 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **707 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-11/README.md), 8.32×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **307–416s total** (5.1–6.9 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E11-A | [ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും](parts/part-a.md) | 191 | 83–112s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E11-B | [വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും](parts/part-b.md) | 194 | 84–114s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E11-C | [അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും](parts/part-c.md) | 200 | 87–117s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E11-A | [ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും](parts/part-a.md) | 232 | 101–137s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E11-B | [വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും](parts/part-b.md) | 237 | 103–139s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E11-C | [അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും](parts/part-c.md) | 238 | 103–140s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

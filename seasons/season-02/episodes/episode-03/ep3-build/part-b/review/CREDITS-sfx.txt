@@ -1,0 +1,19 @@
+S02E03 Part B (S02 / E03B) Audio, Music & SFX Credits
+==================================================================
+Narration: User-supplied original WAV preserved byte-for-byte in audio/recordings/S02E03-B-narration-original.wav (true duration 151.47s at 24 kHz mono, header byterate=96000 quirk bypassed via wave.readframes() -> polyphase upsampled to 48 kHz; +1.53s breathing tail).
+
+Background Music (Approved Mixkit Library — ZERO synthetic white/pink/brown noise, ZERO wind-only loops, ZERO rejected tracks #184/#205/#525):
+License: Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree) — YouTube (incl. monetized), Instagram, TikTok allowed; no standalone redistribution or Content ID registration.
+- [0.00s–43.89s] deep_penance_horizon.wav (Mixkit #127 'Valley Sunset' by Alejandro Magaña (A. M.), gain=-1.2 dB, offset=0.0s)
+- [43.89s–70.47s] emotional_strings_weight.wav (Mixkit #614 'Silent Descent' by Eugenio Mininni, gain=-2.9 dB, offset=4.0s)
+- [70.47s–103.50s] solemn_piano_dilemma.wav (Mixkit #614 'Silent Descent' by Eugenio Mininni, gain=+7.9 dB, offset=1.0s)
+- [103.50s–123.77s] sacred_flute_opening.wav (Mixkit #21 'Indian Meditations' by Ahjay Stelino, gain=-4.4 dB, offset=0.0s)
+- [123.77s–138.40s] indian_flute_resolution.wav (Mixkit #21 'Indian Meditations' by Ahjay Stelino, gain=-1.1 dB, offset=2.0s)
+- [138.40s–153.00s] hushed_piano_epilogue.wav (Mixkit #614 'Silent Descent' by Eugenio Mininni, gain=+8.3 dB, offset=2.0s)
+Music EQ: highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500 | pre-duck integrated: -35.0 LUFS | median spectral flatness: 3.8e-05 | voice-over-music sep (pre-duck): 18.93 dB
+
+Sparse CC0 1.0 One-Shot SFX (bundled sound-effects skill; CC0 1.0 requires no attribution, logged for provenance):
+- [impact/fs-177242-cinematic-impact.ogg] (CC0 1.0) deleted_user_3277771 via Freesound (CC0; credit optional) https://freesound.org/people/deleted_user_3277771/sounds/177242/
+- [impact/kenney-impact-impactsoft-heavy-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [ding/fs-349504-triangle-open-04.ogg] (CC0 1.0) cabled_mess via Freesound (CC0; credit optional) https://freesound.org/people/cabled_mess/sounds/349504/
+- [kit/riser.ogg] (CC0 1.0) "Cinematic Riser #3 subtle" by BeaconStudio (https://freesound.org/people/BeaconStudio/sounds/859482/), CC0 https://freesound.org/people/BeaconStudio/sounds/859482/

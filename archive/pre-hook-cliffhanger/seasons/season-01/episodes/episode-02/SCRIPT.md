@@ -1,0 +1,53 @@
+# S01E02 — complete Malayalam voice-over
+
+**One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
+
+Provisional board length: 48s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+
+## S01E02-SH01 · 00–08s (estimate)
+
+Performance: compelling question, then firm answer.
+
+മലയാളം ഭാവനിർദേശം: കൗതുകത്തോടെ; ചോദ്യത്തിന് ശേഷം അരനിമിഷം നിർത്തുക.
+
+തന്നെ രക്ഷിക്കുന്ന കവചം ചോദിച്ചാൽ ആരെങ്കിലും അത് ദാനം ചെയ്യുമോ? കർണ്ണൻ നൽകി. അപകടം അറിയാതെയായിരുന്നില്ല ആ തീരുമാനം.
+
+## S01E02-SH02 · 08–16s (estimate)
+
+Performance: clear contextual explanation.
+
+മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
+
+ജന്മം മുതൽ ലഭിച്ച കവചവും കുണ്ഡലങ്ങളും അവന്റെ വലിയ സംരക്ഷണമായിരുന്നു. അർജുനന്റെ പിതാവായ ഇന്ദ്രൻ അതാണ് സ്വന്തമാക്കാൻ തീരുമാനിച്ചത്.
+
+## S01E02-SH03 · 16–24s (estimate)
+
+Performance: restrained tension; no villain caricature.
+
+മലയാളം ഭാവനിർദേശം: ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.
+
+ഒരു ബ്രാഹ്മണന്റെ വേഷത്തിൽ ഇന്ദ്രൻ എത്തി. സൂര്യന്റെ മുന്നറിയിപ്പ് ഉണ്ടായിട്ടും, വന്നയാളെ വെറുംകൈയോടെ മടക്കാൻ കർണ്ണൻ തയ്യാറായില്ല.
+
+## S01E02-SH04 · 24–31s (estimate)
+
+Performance: slow, weight on lost protection.
+
+മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
+
+അവൻ കവചവും കുണ്ഡലങ്ങളും നൽകി. ദാനത്തിന്റെ മഹത്വത്തിനൊപ്പം, യുദ്ധത്തിൽ താൻ നഷ്ടപ്പെടുത്തുന്ന സംരക്ഷണവും ആ നിമിഷത്തിലുണ്ടായിരുന്നു.
+
+## S01E02-SH05 · 31–40s (estimate)
+
+Performance: precise emphasis on one use.
+
+മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
+
+പകരമായി ഇന്ദ്രൻ വാസവീശക്തി നൽകി. അതിശക്തമായ ആയുധം. പക്ഷേ ഒരേയൊരു പ്രയോഗം മാത്രം. അർജുനനെതിരേ ഉപയോഗിക്കാനാണ് കർണ്ണൻ അത് കരുതിവച്ചത്.
+
+## S01E02-SH06 · 40–48s (estimate)
+
+Performance: thoughtful ending, contained suspense.
+
+മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
+
+സംരക്ഷണം പോയി. പകരം കിട്ടിയത് ഒരൊറ്റ അവസരം. അത് അർജുനനിലേക്കെത്തുമോ? അതിന് മുമ്പ്, ചക്രവ്യൂഹത്തിലേക്ക് കടന്ന അഭിമന്യുവിന്റെ കഥ.

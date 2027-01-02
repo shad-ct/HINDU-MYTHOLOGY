@@ -1,6 +1,8 @@
-# S01E01 — Malayalam caption draft
+# S01E01 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E01-SH01
 
@@ -39,8 +41,10 @@ These are text chunks in reading order, not timed subtitle files. After approved
 
 - ഭക്തിയുടെ പേരിൽ നൽകിയ ത്യാഗമോ,
 - അവസരം നിഷേധിക്കപ്പെട്ട കഴിവിന്റെ വിലയോ?
-- ആ ചോദ്യം ശേഷിക്കുന്നു. അടുത്തത്,
-- സ്വന്തം കവചം ദാനം ചെയ്ത
-- കർണ്ണൻ.
+- ആ ചോദ്യം ഇന്നും ബാക്കിയാണ്.
+- പക്ഷേ അടുത്തവൻ കഴിവിനെയല്ല, സ്വന്തം
+- ജീവന്റെ കവചത്തെയാണ് മുറിച്ചുനൽകാൻ പോകുന്നത്
+- — അതും തന്നെ തോൽപ്പിക്കാൻ
+- വേഷം മാറിയെത്തിയ ശത്രുവിന്റെ അച്ഛന്!
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

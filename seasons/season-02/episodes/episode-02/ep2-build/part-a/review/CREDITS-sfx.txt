@@ -1,0 +1,27 @@
+S02E02 Part A (S02 / E02A) Audio Credits & License Log
+====================================================================
+Narration: User-supplied S02E02-A-narration-original.wav (copied byte-for-byte; decoded via raw PCM frames, true 165.71s upsampled to 48 kHz; zero speed/word edits).
+Background Ambience Noise Beds: NONE (zero synthetic white/pink/brown noise, zero wind-hiss loops).
+
+Background Music Library: Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)
+Allowed: YouTube (incl. monetized), Instagram, TikTok, social media video, podcasts, online ads, education. No credit required.
+Restrictions: No CD/DVD, TV/radio broadcast, video games, music-only remix/release, Content ID registration, or standalone redistribution. Keep audio files gitignored.
+Music Cues Assembled (2.2s equal-power cosine crossfades, -20.0 dBFS pre-level, presence EQ, -35.0 LUFS pre-duck):
+-   0.00- 31.00s | sacred_flute_opening (Mixkit #21 'Indian Meditations' by Ahjay Stelino, offset 0.0s) — Opening hook, Vrikasura intro, snowy Himalayan mystery
+-  31.00- 67.50s | indian_flute_sitar_warm (Mixkit #21 'Indian Meditations' by Ahjay Stelino, offset 1.5s) — Meeting Narada, impatient question, gentle smile & counsel
+-  67.50-102.20s | deep_penance_horizon (Mixkit #127 'Valley Sunset' by Alejandro Magaña (A. M.), offset 6.0s) — Austere Kedara snow/fire penance & rising sacrifice stakes
+- 102.20-124.20s | epic_strings_setup (Mixkit #587 'Discover' by Eugenio Mininni, offset 28.5s) — Radiant light tears mist, compassionate Shiva appears & offers boon
+- 124.20-150.00s | solemn_piano_dilemma (Mixkit #614 'Silent Descent' by Eugenio Mininni, offset 1.5s) — Cunning gleam, terrifying boon requested, promise kept
+- 150.00-167.50s | hushed_piano_epilogue (Mixkit #614 'Silent Descent' by Eugenio Mininni, offset 1.5s) — Seed of disaster sprouts, haunting cliffhanger & tail fade
+
+Mixkit Source URLs (verified 2027-01-01):
+- Mixkit #21: 'Indian Meditations' by Ahjay Stelino — https://mixkit.co/free-stock-music/indian/
+- Mixkit #127: 'Valley Sunset' by Alejandro Magaña (A. M.) — https://mixkit.co/free-stock-music/meditation/
+- Mixkit #587: 'Discover' by Eugenio Mininni — https://mixkit.co/free-stock-music/orchestral/
+- Mixkit #614: 'Silent Descent' by Eugenio Mininni — https://mixkit.co/free-stock-music/cinematic/
+
+Sparse CC0 One-Shot SFX (bundled sound-effects skill; placed strictly in measured breath pauses):
+- [ding/fs-349504-triangle-open-04.ogg] (CC0 1.0) cabled_mess via Freesound (CC0; credit optional) https://freesound.org/people/cabled_mess/sounds/349504/
+- [impact/kenney-impact-impactsoft-heavy-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [impact/kenney-impact-impactsoft-heavy-001.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [impact/fs-177242-cinematic-impact.ogg] (CC0 1.0) deleted_user_3277771 via Freesound (CC0; credit optional) https://freesound.org/people/deleted_user_3277771/sounds/177242/

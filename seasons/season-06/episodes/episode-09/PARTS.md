@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E09-A` | നാരദന്റെ ജ്ഞാനപ്പഴവും മുരുകന്റെ വേദനയും | `storytelling` | 117 | 52–71s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E09-B` | പാലനിയിലെ ലാളിത്യവും “പഴം നീ” എന്ന വിളിയും | `softly` | 114 | 50–68s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E09-C` | വള്ളിയുടെ കാടും രണ്ടു സഹോദരന്മാരുടെ വഴികളും | `storytelling` | 144 | 63–85s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E09-A` | നാരദന്റെ ജ്ഞാനപ്പഴവും മുരുകന്റെ വേദനയും | `curious` | 154 | 68–93s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E09-B` | പാലനിയിലെ ലാളിത്യവും “പഴം നീ” എന്ന വിളിയും | `curious` | 164 | 72–99s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E09-C` | വള്ളിയുടെ കാടും രണ്ടു സഹോദരന്മാരുടെ വഴികളും | `curious` | 221 | 97–131s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

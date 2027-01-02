@@ -18,17 +18,17 @@ Proposed base title: **കുബേരന്റെ വിരുന്ന് മ�
 
 - Preserved episode ID: `S06E03` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **457 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/README.md), 5.19×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **200–271s total** (3.3–4.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **563 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-03/README.md), 6.40×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **246–336s total** (4.1–5.6 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S06E03-A | [അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന്](parts/part-a.md) | 158 | 69–93s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S06E03-B | [തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും](parts/part-b.md) | 148 | 65–89s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S06E03-C | [ഒരു പിടി അവില് പകർന്ന തൃപ്തി](parts/part-c.md) | 151 | 66–89s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E03-A | [അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന്](parts/part-a.md) | 198 | 87–118s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E03-B | [തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും](parts/part-b.md) | 183 | 80–110s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E03-C | [ഒരു പിടി അവില് പകർന്ന തൃപ്തി](parts/part-c.md) | 182 | 79–108s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

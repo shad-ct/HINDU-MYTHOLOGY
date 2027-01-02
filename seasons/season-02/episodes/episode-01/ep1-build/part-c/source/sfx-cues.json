@@ -1,0 +1,154 @@
+{
+  "cues": [
+    {
+      "id": "C_C01_freeze_drop",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 0.12,
+      "align_mode": "peak",
+      "trim_start": 0.45,
+      "trim_end": 3.85,
+      "gain_db": -14.5,
+      "lowpass_hz": 780,
+      "fade_out_sec": 2.4,
+      "desc": "Sudden cosmic halt as the noose touches the shrine"
+    },
+    {
+      "id": "C_C02_floor_tremor",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 9.25,
+      "align_mode": "onset",
+      "gain_db": -12.5,
+      "lowpass_hz": 220,
+      "fade_out_sec": 1.8,
+      "desc": "Stone floor trembling softly under rising divine power"
+    },
+    {
+      "id": "C_C03_aura_riser",
+      "file": "riser/fs-464250-echo-chromatic-riser-wav.ogg",
+      "anchor_sec": 27.78,
+      "align_mode": "end",
+      "trim_start": 0.6,
+      "trim_end": 5.5,
+      "gain_db": -14.2,
+      "lowpass_hz": 1800,
+      "fade_out_sec": 0.45,
+      "desc": "Expanding radiance swelling from forest darkness into flame flare"
+    },
+    {
+      "id": "C_C04_lamp_flare",
+      "file": "whoosh/fs-169867-swoosh.ogg",
+      "anchor_sec": 23.25,
+      "align_mode": "peak",
+      "gain_db": -14.5,
+      "lowpass_hz": 1450,
+      "desc": "Oil lamp flaring golden bright"
+    },
+    {
+      "id": "C_C05_kalantaka_hit",
+      "file": "impact/fs-347561-micheal-bay-hit.ogg",
+      "anchor_sec": 27.88,
+      "align_mode": "peak",
+      "trim_start": 0.42,
+      "trim_end": 3.95,
+      "gain_db": -11.5,
+      "lowpass_hz": 1180,
+      "fade_out_sec": 2.8,
+      "desc": "Monumental serene manifestation of Kalantaka"
+    },
+    {
+      "id": "C_C06_kalantaka_bell",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 28.1,
+      "align_mode": "onset",
+      "gain_db": -14.5,
+      "lowpass_hz": 2400,
+      "pitch_rate": 0.56,
+      "fade_out_sec": 3.5,
+      "desc": "Deep sacred temple bronze resonance announcing Shiva"
+    },
+    {
+      "id": "C_C07_majesty_sweep",
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "anchor_sec": 53.15,
+      "align_mode": "peak",
+      "trim_start": 1.0,
+      "trim_end": 3.6,
+      "gain_db": -17.5,
+      "lowpass_hz": 1150,
+      "desc": "Calm sweeping transition to divine standoff"
+    },
+    {
+      "id": "C_C08_yama_awe",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 70.65,
+      "align_mode": "onset",
+      "gain_db": -17.5,
+      "lowpass_hz": 290,
+      "desc": "Quiet surrender as Yama lowers the noose"
+    },
+    {
+      "id": "C_C09_blessing_bell",
+      "file": "ding/fs-571513-soft-notifications-bell-ding-d.ogg",
+      "anchor_sec": 84.45,
+      "align_mode": "onset",
+      "gain_db": -16.8,
+      "lowpass_hz": 2000,
+      "pitch_rate": 0.7,
+      "fade_out_sec": 1.8,
+      "desc": "Warm compassionate chime as Shiva blesses Markandeya"
+    },
+    {
+      "id": "C_C10_dawn_sweep",
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "anchor_sec": 102.38,
+      "align_mode": "peak",
+      "trim_start": 1.1,
+      "trim_end": 3.7,
+      "gain_db": -17.0,
+      "lowpass_hz": 1450,
+      "desc": "Luminous dawn breeze dissolving into joyful reunion"
+    },
+    {
+      "id": "C_C11_reunion_chime",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 102.85,
+      "align_mode": "onset",
+      "gain_db": -17.5,
+      "lowpass_hz": 2100,
+      "pitch_rate": 0.78,
+      "fade_out_sec": 3.0,
+      "desc": "Golden morning chime over parents embracing their son"
+    },
+    {
+      "id": "C_C12_epilogue_drop",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 131.82,
+      "align_mode": "onset",
+      "gain_db": -15.0,
+      "lowpass_hz": 840,
+      "fade_out_sec": 2.6,
+      "desc": "Closing reflection transitioning out of black to dark teaser"
+    },
+    {
+      "id": "C_C13_vrikasura_pulse",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 138.05,
+      "align_mode": "onset",
+      "gain_db": -15.5,
+      "lowpass_hz": 260,
+      "desc": "Ominous heartbeat introducing Vrikasura's story"
+    },
+    {
+      "id": "C_C14_vrikasura_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 147.8,
+      "align_mode": "end",
+      "trim_start": 0.0,
+      "trim_end": 2.0,
+      "gain_db": -13.0,
+      "lowpass_hz": 1400,
+      "fade_out_sec": 0.9,
+      "desc": "Rising ominous cliffhanger teaser into S02E02 Vrikasura"
+    }
+  ]
+}

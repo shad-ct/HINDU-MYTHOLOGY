@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E06-A` | പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും | `storytelling` | 137 | 60–81s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E06-B` | വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും | `tense` | 143 | 62–85s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E06-C` | സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും | `softly` | 153 | 66–89s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E06-A` | പുഷ്പകവിമാനം നിന്ന വഴിത്തിരിവും നന്ദിയുടെ ശാപവും | `tense` | 187 | 81–110s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E06-B` | വിറച്ച കൈലാസവും ഒരു കാൽവിരലിന്റെ ഭാരവും | `curious` | 174 | 76–102s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E06-C` | സ്തോത്രത്തിൽ അലിഞ്ഞ പശ്ചാത്താപവും ചന്ദ്രഹാസവും | `solemn` | 195 | 84–113s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

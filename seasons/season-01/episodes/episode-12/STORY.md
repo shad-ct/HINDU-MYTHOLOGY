@@ -1,4 +1,6 @@
-# S01E12 — story, world and continuity
+# S01E12 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 A labelled Khatu Shyam devotional retelling asks whether unconditional support for the weaker side can destabilise the entire battle. Do not present this as the core Mahabharata text.
 
@@ -16,7 +18,7 @@ Camera language: portrait 9:16, eye-level human/deity encounters, restrained war
 
 ### 1. S01E12-SH01
 
-മൂന്ന് അമ്പുകളുമായി യുദ്ധത്തിന്റെ ഫലം മാറ്റാനാകുന്ന വീരൻ. ഇത് ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണ്. മുഖ്യ മഹാഭാരതകഥയുമായി അതിനെ കലർത്തേണ്ടതില്ല.
+വെറും മൂന്ന് അമ്പുകൾകൊണ്ട് ഇരുസൈന്യങ്ങളെയും തകർക്കാനാകുന്ന ഒരു വീരൻ. ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണിത്; മുഖ്യ മഹാഭാരതത്തിൽനിന്ന് വേറിട്ടുനിൽക്കുന്ന ഒന്ന്.
 
 Staging: Barbarika beside exactly three arrows on a cloth; tradition label is added in edit.
 
@@ -46,7 +48,7 @@ Staging: Distant battlefield seen from hill; warm light on a devotional cloth, n
 
 ### 6. S01E12-SH06
 
-ശക്തിയേക്കാൾ കഠിനമായത് അതെങ്ങനെ ഉപയോഗിക്കണമെന്ന തീരുമാനമാണ്. ആദ്യ സീസൺ ഇവിടെ അവസാനിക്കുന്നു. അടുത്ത സീസണിൽ, മരണത്തെ നേരിട്ട മാർക്കണ്ഡേയനോടൊപ്പം ശിവകഥകളിലേക്ക്.
+ശക്തിയേക്കാൾ കഠിനമായത് അതെങ്ങനെ ഉപയോഗിക്കണമെന്ന തീരുമാനമാണ്. ആദ്യ സീസൺ ഇവിടെ അവസാനിക്കുകയാണ്... പക്ഷേ അടുത്ത സീസൺ തുടങ്ങുന്നത് യുദ്ധക്കളത്തിലല്ല! പതിനാറാം വയസ്സിൽ മരിക്കാൻ വിധിക്കപ്പെട്ട ഒരു ബാലനുനേരേ യമൻ പാശമെറിയുമ്പോൾ, കാലത്തെത്തന്നെ തടയാൻ ആരാണ് പ്രത്യക്ഷപ്പെടുക?
 
 Staging: Three arrows at rest under a quiet sky; dissolve to a lamp beside a Shiva linga.
 
@@ -54,8 +56,4 @@ Staging: Three arrows at rest under a quiet sky; dissolve to a lamp beside a Shi
 
 Say the tradition aloud. Do not claim Morvi parentage as settled. No decapitation image, no worshipful recreation of self-harm. Hilltop witness ending is an inherited devotional motif pending local-tradition review.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

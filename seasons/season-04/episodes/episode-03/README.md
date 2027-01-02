@@ -18,18 +18,18 @@ Proposed base title: **രണ്ട് വരങ്ങൾ അയോധ്യയ�
 
 - Preserved episode ID: `S04E03` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **680 words** (up from **89 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-03/README.md), 7.64×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **294–398s total** (4.9–6.6 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **852 words** (up from **89 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-03/README.md), 9.57×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **369–496s total** (6.2–8.3 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E03-A | [ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം](parts/part-a.md) | 192 | 83–112s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E03-B | [തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും](parts/part-b.md) | 167 | 72–97s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E03-C | [ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും](parts/part-c.md) | 164 | 71–96s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S04E03-D | [ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും](parts/part-d.md) | 157 | 68–93s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S04E03-A | [ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം](parts/part-a.md) | 234 | 101–136s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E03-B | [തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും](parts/part-b.md) | 209 | 91–122s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E03-C | [ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും](parts/part-c.md) | 202 | 87–117s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E03-D | [ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും](parts/part-d.md) | 207 | 90–121s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

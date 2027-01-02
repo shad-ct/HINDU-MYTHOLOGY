@@ -18,17 +18,17 @@ Proposed base title: **ചാമുണ്ഡ എന്ന പേരിന് പ
 
 - Preserved episode ID: `S05E06` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **567 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-06/README.md), 6.44×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **246–333s total** (4.1–5.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **683 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-06/README.md), 7.76×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **296–400s total** (4.9–6.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S05E06-A | [സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും](parts/part-a.md) | 192 | 83–113s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S05E06-B | [ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം](parts/part-b.md) | 189 | 82–111s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S05E06-C | [യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക്](parts/part-c.md) | 186 | 81–109s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S05E06-A | [സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും](parts/part-a.md) | 224 | 97–131s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S05E06-B | [ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം](parts/part-b.md) | 237 | 103–139s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S05E06-C | [യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക്](parts/part-c.md) | 222 | 96–130s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

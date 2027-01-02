@@ -1,13 +1,13 @@
 # Season 07 — work log and backlog (v0.3 deep storytelling multipart)
 
-Updated at 2026-12-31T18:58:43+05:30.
+Updated at 2027-01-01T11:06:39+05:30.
 
 ## Version history
 
 | Version | Episodes | Parts | Spoken words | Status | Archive |
 | --- | --- | --- | --- | --- | --- |
 | v0.1 | 10 | 10 (6-beat shorts) | 861 | Superseded, preserved | [archive/pre-detail-rewrite](../../archive/pre-detail-rewrite/seasons/season-07/README.md) |
-| **v0.3** | **10** | **36 named parts** | **5389** (6.26× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season07.txt)) |
+| **v0.3** | **10** | **36 named parts** | **6801** (7.90× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season07.txt)) |
 
 ## Open gates
 

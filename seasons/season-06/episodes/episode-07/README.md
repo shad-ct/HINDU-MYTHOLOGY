@@ -18,17 +18,17 @@ Proposed base title: **താരകനെ നേരിട്ട യുവസേ�
 
 - Preserved episode ID: `S06E07` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **341 words** (up from **81 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/README.md), 4.21×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **149–204s total** (2.5–3.4 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **426 words** (up from **81 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-07/README.md), 5.26×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **188–256s total** (3.1–4.3 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S06E07-A | [താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും](parts/part-a.md) | 122 | 53–73s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S06E07-B | [സേനകളേറ്റുമുട്ടിയ മഹാസമരം](parts/part-b.md) | 108 | 47–65s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S06E07-C | [വേലിന്റെ പ്രകാശവും പുതിയ പ്രഭാതവും](parts/part-c.md) | 111 | 49–66s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E07-A | [താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും](parts/part-a.md) | 162 | 71–97s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E07-B | [സേനകളേറ്റുമുട്ടിയ മഹാസമരം](parts/part-b.md) | 139 | 62–84s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E07-C | [വേലിന്റെ പ്രകാശവും പുതിയ പ്രഭാതവും](parts/part-c.md) | 125 | 55–75s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

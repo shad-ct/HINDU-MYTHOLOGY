@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S08E06-A` | കദ്രുവിന്റെ ശാപവും ആസ്തീകന്റെ ജനനവും | `storytelling` | 173 | 75–102s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S08E06-B` | പരീക്ഷിത്തിന്റെ ശാപവും തക്ഷകനും | `storytelling` | 163 | 71–96s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S08E06-C` | ജനമേജയന്റെ സർപ്പസത്രവും ഇന്ദ്രസഭയും | `tense` | 147 | 64–87s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S08E06-D` | നിർത്താൻ പറഞ്ഞ വരവും ഇതിഹാസത്തിന്റെ തുടക്കവും | `warm` | 156 | 68–92s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S08E06-A` | കദ്രുവിന്റെ ശാപവും ആസ്തീകന്റെ ജനനവും | `tense` | 221 | 96–130s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S08E06-B` | പരീക്ഷിത്തിന്റെ ശാപവും തക്ഷകനും | `solemn` | 192 | 84–114s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S08E06-C` | ജനമേജയന്റെ സർപ്പസത്രവും ഇന്ദ്രസഭയും | `tense` | 179 | 78–106s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S08E06-D` | നിർത്താൻ പറഞ്ഞ വരവും ഇതിഹാസത്തിന്റെ തുടക്കവും | `curious` | 191 | 83–113s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

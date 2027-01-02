@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S08E04-A` | ചിതലുറുമ്പിൻപുറ്റും ശര്യാതിയുടെ സൈന്യവും | `storytelling` | 174 | 76–102s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S08E04-B` | സുകന്യയുടെ ഉത്തരവാദിത്തവും ആശ്രമജീവിതവും | `solemn` | 177 | 77–104s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S08E04-C` | അശ്വിനികളുടെ പരീക്ഷയും തടാകത്തിലെ തിരിച്ചറിവും | `storytelling` | 163 | 71–96s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S08E04-D` | അശ്വിനികളുടെ സോമഭാഗവും ഇന്ദ്രന്റെ തടസ്സവും | `storytelling` | 170 | 74–100s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S08E04-A` | ചിതലുറുമ്പിൻപുറ്റും ശര്യാതിയുടെ സൈന്യവും | `curious` | 208 | 91–123s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S08E04-B` | സുകന്യയുടെ ഉത്തരവാദിത്തവും ആശ്രമജീവിതവും | `thoughtful` | 216 | 94–127s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S08E04-C` | അശ്വിനികളുടെ പരീക്ഷയും തടാകത്തിലെ തിരിച്ചറിവും | `whispering` | 208 | 91–123s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S08E04-D` | അശ്വിനികളുടെ സോമഭാഗവും ഇന്ദ്രന്റെ തടസ്സവും | `tense` | 201 | 88–119s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

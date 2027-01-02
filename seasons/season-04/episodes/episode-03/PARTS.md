@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E03-A` | ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം | `storytelling` | 192 | 83–112s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E03-B` | തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും | `solemn` | 167 | 72–97s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E03-C` | ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും | `storytelling` | 164 | 71–96s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S04E03-D` | ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും | `solemn` | 157 | 68–93s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S04E03-A` | ആഘോഷത്തിനിടയിൽ മന്ഥരയുടെ ഭയം | `tense` | 234 | 101–136s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E03-B` | തകർന്ന പിതാവും സീതയുടെ ഉറച്ച തീരുമാനവും | `solemn` | 209 | 91–122s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E03-C` | ഗംഗാതീരത്ത് ഗുഹനും ചിത്രകൂടവും | `softly` | 202 | 87–117s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E03-D` | ദശരഥന്റെ പഴയ പാപവും അന്ത്യയാത്രയും | `whispering` | 207 | 90–121s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

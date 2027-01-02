@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E07-A` | ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും | `storytelling` | 146 | 64–86s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E07-B` | രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും | `storytelling` | 135 | 59–80s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E07-C` | യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും | `tense` | 120 | 52–71s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E07-A` | ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും | `thoughtful` | 175 | 76–103s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E07-B` | രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും | `tense` | 167 | 73–98s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E07-C` | യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും | `tense` | 148 | 64–87s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

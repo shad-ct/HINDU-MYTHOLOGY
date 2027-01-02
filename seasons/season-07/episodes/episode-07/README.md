@@ -18,17 +18,17 @@ Proposed base title: **അമൃതത്തിന്റെ വിതരണം �
 
 - Preserved episode ID: `S07E07` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **401 words** (up from **79 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/README.md), 5.08×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **175–237s total** (2.9–4.0 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **490 words** (up from **79 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-07/README.md), 6.20×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **213–288s total** (3.5–4.8 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E07-A | [ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും](parts/part-a.md) | 146 | 64–86s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E07-B | [രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും](parts/part-b.md) | 135 | 59–80s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E07-C | [യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും](parts/part-c.md) | 120 | 52–71s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E07-A | [ധന്വന്തരിയുടെ കലശവും അസുരരുടെ തർക്കവും](parts/part-a.md) | 175 | 76–103s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E07-B | [രണ്ട് നിരകളും സ്വർഭാനുവിന്റെ വേഷമാറ്റവും](parts/part-b.md) | 167 | 73–98s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E07-C | [യുദ്ധത്തിന്റെ തുടർച്ചയും ശാസ്താപാരമ്പര്യത്തിന്റെ അതിരും](parts/part-c.md) | 148 | 64–87s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

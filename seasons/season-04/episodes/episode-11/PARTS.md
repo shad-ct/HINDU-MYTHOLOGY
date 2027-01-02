@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E11-A` | ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും | `tense` | 191 | 83–112s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E11-B` | വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും | `tense` | 194 | 84–114s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E11-C` | അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും | `tense` | 200 | 87–117s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E11-A` | ജംബുമാലിയും അക്ഷകുമാരനും ഇന്ദ്രജിത്തിന്റെ ബ്രഹ്മാസ്ത്രവും | `tense` | 232 | 101–137s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E11-B` | വിഭീഷണന്റെ ഇടപെടലും നഗരത്തെ വിഴുങ്ങിയ തീയും | `tense` | 237 | 103–139s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E11-C` | അശോകവനത്തിലെ ആശങ്കയും ചൂഡാമണിയുടെ വരവും | `tense` | 238 | 103–140s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

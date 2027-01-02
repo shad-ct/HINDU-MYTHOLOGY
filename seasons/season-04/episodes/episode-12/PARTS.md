@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E12-A` | രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം | `tense` | 191 | 83–112s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E12-B` | തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും | `tense` | 190 | 82–112s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E12-C` | ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും | `warm` | 183 | 79–108s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E12-A` | രാവണന്റെ സഭയിൽ കേൾക്കാത്ത ഉപദേശം | `tense` | 231 | 100–136s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E12-B` | തീരത്തെ സംശയവും രാമന്റെ ശരണാഗതിവാക്കുകളും | `curious` | 232 | 100–136s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E12-C` | ഭാവിയിലെ കിരീടവും സഹോദരവിയോഗത്തിന്റെ ഭാരവും | `solemn` | 229 | 99–134s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

@@ -1,0 +1,130 @@
+{
+  "B-SH01": {
+    "description": "Vrikasura studies his open palm; Shiva turns with concern beside mountain shrine",
+    "characters": {
+      "vrikasura": {
+        "head": [0.68, 0.175],
+        "chest": [0.65, 0.275],
+        "hands": [0.68, 0.285],
+        "cloth": [0.73, 0.56],
+        "hair": [0.62, 0.195]
+      },
+      "shiva": {
+        "head": [0.21, 0.18],
+        "chest": [0.21, 0.275],
+        "hands": [0.315, 0.335],
+        "cloth": [0.22, 0.45],
+        "hair": [0.16, 0.25]
+      }
+    },
+    "bells": [
+      {"u": 0.42, "v": 0.115, "anchor_u": 0.42, "anchor_v": 0.055, "radius": 0.024},
+      {"u": 0.47, "v": 0.105, "anchor_u": 0.47, "anchor_v": 0.045, "radius": 0.026},
+      {"u": 0.275, "v": 0.155, "anchor_u": 0.275, "anchor_v": 0.095, "radius": 0.018}
+    ],
+    "props": {
+      "cobra": [0.18, 0.245],
+      "trident_cloth": [0.055, 0.275],
+      "foliage_zones": [
+        [0.32, 0.05, 0.17],
+        [0.56, 0.06, 0.14],
+        [0.365, 0.09, 0.07],
+        [0.555, 0.09, 0.07]
+      ]
+    },
+    "crescent": {"u": 0.155, "v": 0.152},
+    "palm_glow": {"u": 0.68, "v": 0.282, "rx": 0.068, "ry": 0.052},
+    "lamps": [
+      {"u": 0.428, "v": 0.344, "radius": 0.012, "glow_radius": 0.062, "intensity": 0.85, "role": "primary"},
+      {"u": 0.404, "v": 0.344, "radius": 0.010, "glow_radius": 0.050, "intensity": 0.65, "role": "background"}
+    ]
+  },
+  "B-SH02": {
+    "description": "Epic pursuit across sunlit Himalayan ridges; wind lifts Shiva's dreadlocks and cloth; 4 birds take flight",
+    "characters": {
+      "shiva": {
+        "head": [0.76, 0.22],
+        "chest": [0.74, 0.34],
+        "hair": [0.57, 0.26],
+        "cloth_tail": [0.48, 0.50],
+        "cloth": [0.69, 0.49]
+      },
+      "vrikasura": {
+        "head": [0.19, 0.41],
+        "chest": [0.185, 0.465],
+        "hair": [0.14, 0.42],
+        "cloth": [0.125, 0.545]
+      }
+    },
+    "bells": [],
+    "props": {
+      "cobra": [0.675, 0.285],
+      "birds": [0.365, 0.155],
+      "foliage_zones": []
+    },
+    "crescent": {"u": 0.672, "v": 0.175},
+    "aura": {"u": 0.72, "v": 0.25, "rx": 0.19, "ry": 0.16},
+    "lamps": []
+  },
+  "B-SH03": {
+    "description": "Sun-warmed lower forest path; panting Vrikasura meets young adult brahmachari (Vishnu) under banyan",
+    "characters": {
+      "vrikasura": {
+        "head": [0.275, 0.25],
+        "chest": [0.22, 0.36],
+        "hair": [0.145, 0.265],
+        "cloth": [0.15, 0.54]
+      },
+      "vishnu": {
+        "head": [0.76, 0.185],
+        "chest": [0.79, 0.31],
+        "hands": [0.535, 0.335],
+        "hair": [0.84, 0.18],
+        "bag": [0.68, 0.44],
+        "cloth": [0.81, 0.56]
+      }
+    },
+    "bells": [],
+    "props": {
+      "foliage_zones": [
+        [0.22, 0.07, 0.20],
+        [0.54, 0.16, 0.14],
+        [0.42, 0.06, 0.13]
+      ]
+    },
+    "aura": {"u": 0.76, "v": 0.19, "rx": 0.15, "ry": 0.15},
+    "lamps": []
+  },
+  "B-SH04": {
+    "description": "Rest and conversation seated on mossy boulders under banyan; earthen water cup between them",
+    "characters": {
+      "vrikasura": {
+        "head": [0.26, 0.245],
+        "chest": [0.22, 0.36],
+        "hands": [0.53, 0.335],
+        "hair": [0.15, 0.255],
+        "cloth": [0.24, 0.54]
+      },
+      "vishnu": {
+        "head": [0.825, 0.26],
+        "chest": [0.84, 0.37],
+        "hair": [0.885, 0.26],
+        "cloth": [0.81, 0.54]
+      }
+    },
+    "bells": [],
+    "props": {
+      "foliage_zones": [
+        [0.84, 0.08, 0.19],
+        [0.56, 0.10, 0.12]
+      ]
+    },
+    "water_cup": {"u": 0.578, "v": 0.557},
+    "eye_glint": [
+      {"u": 0.793, "v": 0.264},
+      {"u": 0.824, "v": 0.266}
+    ],
+    "aura": {"u": 0.82, "v": 0.26, "rx": 0.14, "ry": 0.14},
+    "lamps": []
+  }
+}

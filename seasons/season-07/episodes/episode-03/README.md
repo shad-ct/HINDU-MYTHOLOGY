@@ -18,18 +18,18 @@ Proposed base title: **ആഴത്തിൽനിന്ന് ഭൂമിയ�
 
 - Preserved episode ID: `S07E03` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **691 words** (up from **81 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-03/README.md), 8.53×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **301–406s total** (5.0–6.8 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **837 words** (up from **81 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-03/README.md), 10.33×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **363–490s total** (6.0–8.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E03-A | [വൈകുണ്ഠകവാടത്തിലെ ശാപവും മൂന്നു ജന്മങ്ങളും](parts/part-a.md) | 184 | 80–108s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E03-B | [ഹിരണ്യാക്ഷന്റെ അഹങ്കാരവും മുങ്ങിയ ഭൂമിയും](parts/part-b.md) | 172 | 75–101s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E03-C | [നാസികയിൽനിന്ന് പർവതത്തോളം വളർന്ന വരാഹം](parts/part-c.md) | 167 | 73–98s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S07E03-D | [ഭൂമിയുടെ രക്ഷയും സന്ധ്യയിലെ പോരാട്ടവും](parts/part-d.md) | 168 | 73–99s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S07E03-A | [വൈകുണ്ഠകവാടത്തിലെ ശാപവും മൂന്നു ജന്മങ്ങളും](parts/part-a.md) | 221 | 96–129s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E03-B | [ഹിരണ്യാക്ഷന്റെ അഹങ്കാരവും മുങ്ങിയ ഭൂമിയും](parts/part-b.md) | 206 | 89–121s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E03-C | [നാസികയിൽനിന്ന് പർവതത്തോളം വളർന്ന വരാഹം](parts/part-c.md) | 202 | 88–118s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E03-D | [ഭൂമിയുടെ രക്ഷയും സന്ധ്യയിലെ പോരാട്ടവും](parts/part-d.md) | 208 | 90–122s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

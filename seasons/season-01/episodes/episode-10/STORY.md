@@ -1,4 +1,6 @@
-# S01E10 — story, world and continuity
+# S01E10 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Amba’s denied choices echo into Shikhandi’s role in Bhishma’s fall. Preserve male identity in war scenes and avoid treating gender as a shocking reveal.
 
@@ -16,7 +18,7 @@ Camera language: portrait 9:16, eye-level human/deity encounters, restrained war
 
 ### 1. S01E10-SH01
 
-ഭീഷ്മരുടെ മുന്നിൽ ശിഖണ്ഡി നിന്നപ്പോൾ, അവിടെ ഒരു യോദ്ധാവിന്റെ കഥ മാത്രമുണ്ടായിരുന്നില്ല. അംബയ്ക്ക് നിഷേധിക്കപ്പെട്ട ജീവിതത്തിന്റെ ഓർമ്മയും ഉണ്ടായിരുന്നു.
+ആരെയും ഭയക്കാത്ത ഭീഷ്മർ ശിഖണ്ഡിക്കു മുന്നിൽ വില്ല് താഴ്ത്തി. കാരണം അവിടെ ഒരു യോദ്ധാവ് മാത്രമായിരുന്നില്ല; അംബയ്ക്ക് നിഷേധിക്കപ്പെട്ട ജീവിതത്തിന്റെ ഓർമ്മയും ഉണ്ടായിരുന്നു.
 
 Staging: Shikhandi stands in front of Arjuna; Bhishma lowers his gaze across the battlefield.
 
@@ -46,7 +48,7 @@ Staging: Shikhandi upright in male warrior presentation; Arjuna releases from be
 
 ### 6. S01E10-SH06
 
-ഒരു പഴയ അനീതിയുടെ ഫലം യുദ്ധഭൂമിയിലേക്കെത്തി. പക്ഷേ വീണ ഭീഷ്മർ ഉടൻ മരിച്ചില്ല. സ്വന്തം മരണസമയം തിരഞ്ഞെടുക്കാനുള്ള വരത്തിന്റെ കഥയാണ് അടുത്തത്.
+ഒരു പഴയ അനീതിയുടെ ഫലം യുദ്ധഭൂമിയിലേക്കെത്തി. ഭീഷ്മർ അമ്പേറ്റുവീണു... പക്ഷേ അന്നു മരിച്ചില്ല! മരണത്തെപ്പോലും ദിവസങ്ങളോളം കാത്തുനിർത്തിയ ആ വരം എന്തായിരുന്നു?
 
 Staging: Bhishma on a symbolic arrow bed seen in silhouette; Shikhandi remains upright, no triumphant sneer.
 
@@ -54,8 +56,4 @@ Staging: Bhishma on a symbolic arrow bed seen in silhouette; Shikhandi remains u
 
 Self-immolation is not depicted. Shikhandi is a man in the war period. Do not suggest his body or identity is a moral failing. Parashurama and Sthuna subplots stay outside this short’s on-screen scope.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

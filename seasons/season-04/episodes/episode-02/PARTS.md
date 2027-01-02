@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E02-A` | ഭൂമിപുത്രിയായ സീതയും ശിവധനുസ്സും | `storytelling` | 184 | 80–108s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E02-B` | വില്ല് ഒടിഞ്ഞ നിമിഷവും മിഥിലയിലെ ദൂതന്മാരും | `tense` | 174 | 76–102s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E02-C` | നാല് വിവാഹങ്ങളും പരശുരാമന്റെ വെല്ലുവിളിയും | `warm` | 185 | 80–108s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E02-A` | ഭൂമിപുത്രിയായ സീതയും ശിവധനുസ്സും | `tense` | 229 | 99–134s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E02-B` | വില്ല് ഒടിഞ്ഞ നിമിഷവും മിഥിലയിലെ ദൂതന്മാരും | `curious` | 217 | 94–127s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E02-C` | നാല് വിവാഹങ്ങളും പരശുരാമന്റെ വെല്ലുവിളിയും | `tense` | 223 | 96–129s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

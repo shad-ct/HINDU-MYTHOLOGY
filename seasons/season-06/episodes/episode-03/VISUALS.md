@@ -9,17 +9,17 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S06E03-A — അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന് (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E03-A (ഗണേശനും കുബേരനും — അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന്). World: Kubera’s ornate Alaka dining hall contrasted with a modest household offering; food styled respectfully without waste spectacle. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E03-A (ഗണേശനും കുബേരനും — അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന്). World: Kubera’s ornate Alaka dining hall contrasted with a modest household offering; food styled respectfully without waste spectacle. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S06E03-B — തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E03-B (ഗണേശനും കുബേരനും — തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും). World: Kubera’s ornate Alaka dining hall contrasted with a modest household offering; food styled respectfully without waste spectacle. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E03-B (ഗണേശനും കുബേരനും — തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും). World: Kubera’s ornate Alaka dining hall contrasted with a modest household offering; food styled respectfully without waste spectacle. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S06E03-C — ഒരു പിടി അവില് പകർന്ന തൃപ്തി (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E03-C (ഗണേശനും കുബേരനും — ഒരു പിടി അവില് പകർന്ന തൃപ്തി). World: Kubera’s ornate Alaka dining hall contrasted with a modest household offering; food styled respectfully without waste spectacle. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E03-C (ഗണേശനും കുബേരനും — ഒരു പിടി അവില് പകർന്ന തൃപ്തി). World: Kubera’s ornate Alaka dining hall contrasted with a modest household offering; food styled respectfully without waste spectacle. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

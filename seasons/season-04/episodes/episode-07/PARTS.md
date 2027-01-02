@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E07-A` | ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും | `storytelling` | 153 | 66–89s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E07-B` | ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും | `warm` | 148 | 64–87s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E07-C` | മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും | `storytelling` | 150 | 65–88s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E07-A` | ഋഷ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും | `tense` | 190 | 82–111s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E07-B` | ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും | `softly` | 182 | 78–106s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E07-C` | മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും | `tense` | 184 | 79–107s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

@@ -20,7 +20,7 @@ Do not moralise poverty or promise financial reward for prayer. No caste disgust
 
 ## Expanded v0.3 subplot check checklist
 
-- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–D.
+- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–L.
 - Confirm each spoken tradition qualifier matches the chosen primary edition before locking audio.
 - Review all newly foregrounded characters in [CAST.md](CAST.md) before visual generation.
 - Complete native Malayalam read-aloud check.

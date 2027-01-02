@@ -1,4 +1,6 @@
-# S01E06 — story, world and continuity
+# S01E06 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Tell the camp massacre and consequence without reproducing sleeping victims’ deaths; distinguish a long curse from popular claims of provable present-day immortality.
 
@@ -16,7 +18,7 @@ Camera language: portrait 9:16, eye-level human/deity encounters, restrained war
 
 ### 1. S01E06-SH01
 
-യുദ്ധം അവസാനിക്കുമ്പോഴും ഒരാളുടെ പ്രതികാരം അവസാനിച്ചില്ല. ദ്രോണരുടെ മകൻ അശ്വത്ഥാമാവ്, ഉറങ്ങിക്കിടന്ന പാളയത്തിലേക്കാണ് രാത്രിയിൽ കടന്നത്.
+യുദ്ധം കഴിഞ്ഞെന്ന് കരുതിയ ആ രാത്രിയിലായിരുന്നു ഏറ്റവും ക്രൂരമായ പ്രതികാരം. ഉറങ്ങിക്കിടന്ന പാളയത്തിന്റെ വാതിൽക്കൽ ഒരാൾ നിന്നു — ദ്രോണരുടെ മകൻ അശ്വത്ഥാമാവ്.
 
 Staging: Ashwatthama pauses at a dim camp entrance; jewel still present.
 
@@ -46,7 +48,7 @@ Staging: Jewel rests on cloth; Ashwatthama walks away without it, battlefield co
 
 ### 6. S01E06-SH06
 
-അവന്റെ കഥ ഭയത്തിനപ്പുറം ഉത്തരവാദിത്തത്തിന്റെ ചോദ്യമാണ്. ഇനി യുദ്ധത്തിൽനിന്ന് വനത്തിലേക്ക് പോകാം. നാലു സഹോദരങ്ങൾ വീണ തടാകത്തിൽ യുധിഷ്ഠിരനെ കാത്തിരുന്നത് ആരായിരുന്നു?
+പ്രതികാരം പിതാവിനെ തിരികെ കൊണ്ടുവന്നില്ല; കൂടുതൽ ജീവിതങ്ങളെ തകർത്തു. ഇനി യുദ്ധത്തിൽനിന്ന് നിശ്ശബ്ദമായ ഒരു വനതടാകത്തിലേക്ക് — നാലു സഹോദരങ്ങൾ അനക്കമില്ലാതെ വീണുകിടക്കുന്ന കരയിൽ, ഒറ്റയ്ക്കായ യുധിഷ്ഠിരനോട് ആ അദൃശ്യശബ്ദം ചോദിച്ചത് എന്തായിരുന്നു?
 
 Staging: Lone retreating figure dissolves to a still forest lake; next story is an earlier exile event.
 
@@ -54,8 +56,4 @@ Staging: Lone retreating figure dissolves to a still forest lake; next story is 
 
 The threatened unborn Parikshit is mentioned in narration but not depicted: he and Uttara are not in the current registry. Add their briefs only if a later shot requires them. Do not claim Ashwatthama has been seen alive today.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

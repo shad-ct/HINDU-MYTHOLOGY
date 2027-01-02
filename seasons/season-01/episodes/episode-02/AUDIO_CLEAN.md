@@ -1,4 +1,6 @@
-# S01E02 — narration only
+# S01E02 — narration only (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
@@ -13,5 +15,5 @@ Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
 പകരമായി ഇന്ദ്രൻ വാസവീശക്തി നൽകി. അതിശക്തമായ ആയുധം. പക്ഷേ ഒരേയൊരു പ്രയോഗം മാത്രം. അർജുനനെതിരേ ഉപയോഗിക്കാനാണ് കർണ്ണൻ അത് കരുതിവച്ചത്.
 
-സംരക്ഷണം പോയി. പകരം കിട്ടിയത് ഒരൊറ്റ അവസരം. അത് അർജുനനിലേക്കെത്തുമോ? അതിന് മുമ്പ്, ചക്രവ്യൂഹത്തിലേക്ക് കടന്ന അഭിമന്യുവിന്റെ കഥ.
+സംരക്ഷണം പോയി. പകരം കിട്ടിയത് ഒരൊറ്റ അവസരം. ആ ഒരൊറ്റ ആയുധം അർജുനന്റെ ജീവനെടുക്കുമോ? പക്ഷേ അതിന് മുമ്പ്, തിരിച്ചിറങ്ങാൻ വഴിയില്ലാത്തൊരു മരണക്കെണിയിലേക്ക് ഒറ്റയ്ക്ക് പാഞ്ഞുകയറുകയാണ് ഒരു യുവവീരൻ — അഭിമന്യു!
 ```

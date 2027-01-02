@@ -18,18 +18,18 @@ Proposed base title: **മരണത്തോട് ചോദ്യംചെയ�
 
 - Preserved episode ID: `S08E01` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **780 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/README.md), 8.97×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **339–457s total** (5.7–7.6 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **924 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-01/README.md), 10.62×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **402–544s total** (6.7–9.1 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E01-A | [വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും](parts/part-a.md) | 192 | 83–113s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E01-B | [മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും](parts/part-b.md) | 209 | 91–122s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E01-C | [മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും](parts/part-c.md) | 200 | 87–117s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S08E01-D | [രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും](parts/part-d.md) | 179 | 78–105s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S08E01-A | [വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും](parts/part-a.md) | 231 | 100–136s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E01-B | [മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും](parts/part-b.md) | 249 | 108–146s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E01-C | [മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും](parts/part-c.md) | 236 | 103–139s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E01-D | [രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും](parts/part-d.md) | 208 | 91–123s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

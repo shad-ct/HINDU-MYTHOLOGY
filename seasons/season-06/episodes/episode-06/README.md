@@ -18,17 +18,17 @@ Proposed base title: **ആറു മാതാക്കളുടെ കരുത�
 
 - Preserved episode ID: `S06E06` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **399 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-06/README.md), 4.75×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **174–237s total** (2.9–4.0 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **473 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-06/README.md), 5.63×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **208–283s total** (3.5–4.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S06E06-A | [ശരവണപ്പൊയ്കയിലെ തേജസ്സ്](parts/part-a.md) | 138 | 60–82s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S06E06-B | [കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും](parts/part-b.md) | 132 | 58–78s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S06E06-C | [ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക്](parts/part-c.md) | 129 | 56–77s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E06-A | [ശരവണപ്പൊയ്കയിലെ തേജസ്സ്](parts/part-a.md) | 163 | 71–97s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E06-B | [കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും](parts/part-b.md) | 159 | 70–95s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E06-C | [ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക്](parts/part-c.md) | 151 | 67–91s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

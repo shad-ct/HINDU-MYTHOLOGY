@@ -1,0 +1,259 @@
+{
+  "episode": "S02E01",
+  "part": "A",
+  "code_label": "S02 / E01A",
+  "footer_title": "മൃകണ്ഡുവിന്റെ പ്രാർത്ഥന",
+  "cover_title": "മാർക്കണ്ഡേയൻ",
+  "cover_subtitle": "ഒരു അച്ഛന്റെയും അമ്മയുടെയും കഠിനമായ തിരഞ്ഞെടുപ്പ്",
+  "cover_meta_ml": "ഭാഗം A  /  ",
+  "cover_meta_lat": "S02E01-A",
+  "cover_base_image": "../../production/assets/S02E01-A-SH02-v01.png",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "audio_duration": 162.85,
+  "duration": 164.5,
+  "total_frames": 3948,
+  "audio": "audio/recordings/S02E01-A-narration-original.wav",
+  "scenes": [
+    {
+      "id": "A01",
+      "asset": "A-SH01",
+      "mode": "wide",
+      "start": 0.0,
+      "end": 15.08,
+      "lut_a": "dusk_ashram",
+      "lut_b": "dusk_ashram",
+      "lut_mix": "const0",
+      "transition_in": "none",
+      "tr_dur": 0.0,
+      "desc": "Wide forest ashram at dusk, Mrikandu & Marudvati praying beside stone linga",
+      "duration": 15.083333333333334,
+      "start_frame": 0,
+      "end_frame": 362
+    },
+    {
+      "id": "A02",
+      "asset": "A-SH01",
+      "mode": "lamp_cu",
+      "start": 15.083333333333334,
+      "end": 23.12,
+      "lut_a": "dusk_ashram",
+      "lut_b": "warm_birth",
+      "lut_mix": "ease",
+      "transition_in": "soft_dissolve",
+      "tr_dur": 0.65,
+      "desc": "Intimate push on clay oil lamp & stone linga lit every evening",
+      "duration": 8.041666666666666,
+      "start_frame": 362,
+      "end_frame": 555
+    },
+    {
+      "id": "A03",
+      "asset": "A-SH01",
+      "mode": "couple_cu",
+      "start": 23.125,
+      "end": 35.25,
+      "lut_a": "dusk_ashram",
+      "lut_b": "longing_shadow",
+      "lut_mix": "ease",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.7,
+      "desc": "Couple close-up, trembling flame mirroring longing hearts",
+      "duration": 12.125,
+      "start_frame": 555,
+      "end_frame": 846
+    },
+    {
+      "id": "A04",
+      "asset": "A-SH01",
+      "mode": "mother_cu",
+      "start": 35.25,
+      "end": 53.6,
+      "lut_a": "longing_shadow",
+      "lut_b": "longing_shadow",
+      "lut_mix": "const0",
+      "transition_in": "exhale_dissolve",
+      "tr_dur": 0.75,
+      "desc": "Marudvati tearful eyes & quiet comfort from Mrikandu",
+      "duration": 18.333333333333332,
+      "start_frame": 846,
+      "end_frame": 1286
+    },
+    {
+      "id": "A05",
+      "asset": "A-SH02",
+      "mode": "wide_reveal",
+      "start": 53.583333333333336,
+      "end": 73.32,
+      "lut_a": "divine_dawn",
+      "lut_b": "divine_gold",
+      "lut_mix": "ease",
+      "transition_in": "divine_flash",
+      "tr_dur": 0.9,
+      "desc": "Shiva appears in radiant morning forest light before the couple",
+      "duration": 19.75,
+      "start_frame": 1286,
+      "end_frame": 1760
+    },
+    {
+      "id": "A06",
+      "asset": "A-SH02",
+      "mode": "shiva_med",
+      "start": 73.33333333333333,
+      "end": 92.5,
+      "lut_a": "divine_dawn",
+      "lut_b": "divine_gold",
+      "lut_mix": "ease",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.6,
+      "desc": "Shiva poses the impossible boon choice with calm outstretched hand",
+      "duration": 19.166666666666668,
+      "start_frame": 1760,
+      "end_frame": 2220
+    },
+    {
+      "id": "A07",
+      "asset": "A-SH02",
+      "mode": "couple_choice",
+      "start": 92.5,
+      "end": 113.55,
+      "lut_a": "divine_dawn",
+      "lut_b": "amber_worry",
+      "lut_mix": "ease",
+      "transition_in": "shadow_dip",
+      "tr_dur": 0.65,
+      "desc": "Time slows as Mrikandu and Marudvati silently accept the shorter bright life",
+      "duration": 21.041666666666668,
+      "start_frame": 2220,
+      "end_frame": 2725
+    },
+    {
+      "id": "A08",
+      "asset": "A-SH03",
+      "mode": "wide_birth",
+      "start": 113.54166666666667,
+      "end": 123.0,
+      "lut_a": "warm_birth",
+      "lut_b": "warm_birth",
+      "lut_mix": "const0",
+      "transition_in": "light_dissolve",
+      "tr_dur": 0.85,
+      "desc": "Newborn Markandeya cradled warmly in morning light",
+      "duration": 9.458333333333334,
+      "start_frame": 2725,
+      "end_frame": 2952
+    },
+    {
+      "id": "A09",
+      "asset": "A-SH04",
+      "mode": "wide_learn",
+      "start": 123.0,
+      "end": 134.0,
+      "lut_a": "warm_birth",
+      "lut_b": "amber_worry",
+      "lut_mix": "ease",
+      "transition_in": "wind_sweep",
+      "tr_dur": 0.6,
+      "desc": "Young Markandeya mastering palm-leaf Vedas as mother watches from shadow",
+      "duration": 11.0,
+      "start_frame": 2952,
+      "end_frame": 3216
+    },
+    {
+      "id": "A10",
+      "asset": "A-SH04",
+      "mode": "door_mother",
+      "start": 134.0,
+      "end": 145.0,
+      "lut_a": "amber_worry",
+      "lut_b": "longing_shadow",
+      "lut_mix": "ease",
+      "transition_in": "shadow_dip",
+      "tr_dur": 0.65,
+      "desc": "Marudvati in shadowed doorway carrying the unspoken sixteenth-year dread",
+      "duration": 11.0,
+      "start_frame": 3216,
+      "end_frame": 3480
+    },
+    {
+      "id": "A11",
+      "asset": "A-SH03",
+      "mode": "worry_callback",
+      "start": 145.0,
+      "end": 164.5,
+      "lut_a": "amber_worry",
+      "lut_b": "longing_shadow",
+      "lut_mix": "ease",
+      "transition_in": "exhale_dissolve",
+      "tr_dur": 0.85,
+      "desc": "Bittersweet portrait of parents loving their bright child under looming fear",
+      "duration": 19.5,
+      "start_frame": 3480,
+      "end_frame": 3948
+    }
+  ],
+  "ambience_env": [
+    [
+      0.0,
+      0.4
+    ],
+    [
+      1.2,
+      0.82
+    ],
+    [
+      23.0,
+      0.9
+    ],
+    [
+      35.2,
+      0.68
+    ],
+    [
+      52.6,
+      0.3
+    ],
+    [
+      54.2,
+      0.72
+    ],
+    [
+      73.0,
+      0.55
+    ],
+    [
+      93.1,
+      0.16
+    ],
+    [
+      112.0,
+      0.25
+    ],
+    [
+      114.2,
+      0.88
+    ],
+    [
+      123.2,
+      0.85
+    ],
+    [
+      134.5,
+      0.48
+    ],
+    [
+      150.0,
+      0.36
+    ],
+    [
+      162.5,
+      0.2
+    ],
+    [
+      164.5,
+      0.0
+    ]
+  ],
+  "timing_method": "Recorded pre-hook v0.2 script aligned to exact 10ms RMS breath pauses of original 24kHz WAV (anchored via full listening pass). Listening review recommended."
+}

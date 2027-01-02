@@ -1,13 +1,13 @@
 # Season 08 — work log and backlog (v0.3 deep storytelling multipart)
 
-Updated at 2026-12-31T18:58:43+05:30.
+Updated at 2027-01-01T11:06:39+05:30.
 
 ## Version history
 
 | Version | Episodes | Parts | Spoken words | Status | Archive |
 | --- | --- | --- | --- | --- | --- |
 | v0.1 | 8 | 8 (6-beat shorts) | 730 | Superseded, preserved | [archive/pre-detail-rewrite](../../archive/pre-detail-rewrite/seasons/season-08/README.md) |
-| **v0.3** | **8** | **28 named parts** | **4726** (6.47× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season08.txt)) |
+| **v0.3** | **8** | **28 named parts** | **5790** (7.93× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season08.txt)) |
 
 ## Open gates
 

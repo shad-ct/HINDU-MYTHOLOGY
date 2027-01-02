@@ -1,13 +1,16 @@
-# S01E10 — Malayalam caption draft
+# S01E10 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E10-SH01
 
-- ഭീഷ്മരുടെ മുന്നിൽ ശിഖണ്ഡി നിന്നപ്പോൾ,
-- അവിടെ ഒരു യോദ്ധാവിന്റെ കഥ
-- മാത്രമുണ്ടായിരുന്നില്ല. അംബയ്ക്ക് നിഷേധിക്കപ്പെട്ട ജീവിതത്തിന്റെ
-- ഓർമ്മയും ഉണ്ടായിരുന്നു.
+- ആരെയും ഭയക്കാത്ത ഭീഷ്മർ ശിഖണ്ഡിക്കു
+- മുന്നിൽ വില്ല് താഴ്ത്തി. കാരണം
+- അവിടെ ഒരു യോദ്ധാവ് മാത്രമായിരുന്നില്ല;
+- അംബയ്ക്ക് നിഷേധിക്കപ്പെട്ട ജീവിതത്തിന്റെ ഓർമ്മയും
+- ഉണ്ടായിരുന്നു.
 
 ## S01E10-SH02
 
@@ -40,8 +43,8 @@ These are text chunks in reading order, not timed subtitle files. After approved
 ## S01E10-SH06
 
 - ഒരു പഴയ അനീതിയുടെ ഫലം
-- യുദ്ധഭൂമിയിലേക്കെത്തി. പക്ഷേ വീണ ഭീഷ്മർ
-- ഉടൻ മരിച്ചില്ല. സ്വന്തം മരണസമയം
-- തിരഞ്ഞെടുക്കാനുള്ള വരത്തിന്റെ കഥയാണ് അടുത്തത്.
+- യുദ്ധഭൂമിയിലേക്കെത്തി. ഭീഷ്മർ അമ്പേറ്റുവീണു... പക്ഷേ
+- അന്നു മരിച്ചില്ല! മരണത്തെപ്പോലും ദിവസങ്ങളോളം
+- കാത്തുനിർത്തിയ ആ വരം എന്തായിരുന്നു?
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

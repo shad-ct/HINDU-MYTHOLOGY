@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E06-A` | ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ | `storytelling` | 161 | 69–94s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E06-B` | ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും | `storytelling` | 151 | 66–89s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E06-C` | ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും | `reverent` | 131 | 57–77s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E06-A` | ഇന്ദ്രദ്യുമ്നനും ഹൂഹുവും: തടാകത്തിനു മുമ്പുള്ള ശാപങ്ങൾ | `solemn` | 206 | 89–120s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E06-B` | ആയിരം വർഷത്തെ പോരാട്ടവും താമരപ്രാർത്ഥനയും | `tense` | 194 | 84–114s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E06-C` | ഗരുഡനിലെ വരവും ഇരട്ടമോചനവും | `reverent` | 160 | 69–93s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

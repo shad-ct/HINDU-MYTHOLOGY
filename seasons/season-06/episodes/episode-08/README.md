@@ -18,17 +18,17 @@ Proposed base title: **സൂരപദ്മന്റെ അവസാനവു�
 
 - Preserved episode ID: `S06E08` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **351 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-08/README.md), 4.18×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **152–209s total** (2.5–3.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **454 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-08/README.md), 5.40×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **199–272s total** (3.3–4.5 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S06E08-A | [മായാപത്മന്മാരുടെ അസുരസാമ്രാജ്യവും തിരുച്ചെന്തൂരും](parts/part-a.md) | 115 | 50–69s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S06E08-B | [വീരബാഹുവിന്റെ ദൂത്യവും മായായുദ്ധവും](parts/part-b.md) | 115 | 50–69s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S06E08-C | [മാമരവും മയിലും പൂവൻകോഴിയും](parts/part-c.md) | 121 | 52–71s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E08-A | [മായയുടെ മക്കളുടെ അസുരസാമ്രാജ്യവും തിരുച്ചെന്തൂരും](parts/part-a.md) | 159 | 70–95s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E08-B | [വീരബാഹുവിന്റെ ദൂത്യവും മായായുദ്ധവും](parts/part-b.md) | 148 | 65–89s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E08-C | [മാമരവും മയിലും പൂവൻകോഴിയും](parts/part-c.md) | 147 | 64–88s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

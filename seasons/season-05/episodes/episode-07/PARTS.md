@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E07-A` | ദക്ഷന്റെ പ്രൗഢിയും കൈലാസത്തിലെ ലാളിത്യവും | `storytelling` | 196 | 85–115s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E07-B` | ആകാശത്തിലൂടെ പോയ രഥങ്ങളും ശിവന്റെ മുന്നറിയിപ്പും | `softly` | 188 | 82–110s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E07-C` | ശൂന്യമായ ഇരിപ്പിടവും നിശ്ശബ്ദമായ വേർപാടും | `solemn` | 188 | 81–109s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S05E07-D` | വീരഭദ്രന്റെ കോപവും ശക്തിപീഠങ്ങളുടെ ഓർമ്മയും | `tense` | 183 | 79–108s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S05E07-A` | ദക്ഷന്റെ പ്രൗഢിയും കൈലാസത്തിലെ ലാളിത്യവും | `curious` | 234 | 101–137s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E07-B` | ആകാശത്തിലൂടെ പോയ രഥങ്ങളും ശിവന്റെ മുന്നറിയിപ്പും | `solemn` | 233 | 101–136s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E07-C` | ശൂന്യമായ ഇരിപ്പിടവും നിശ്ശബ്ദമായ വേർപാടും | `solemn` | 225 | 97–131s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E07-D` | വീരഭദ്രന്റെ കോപവും ശക്തിപീഠങ്ങളുടെ ഓർമ്മയും | `tense` | 221 | 96–129s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

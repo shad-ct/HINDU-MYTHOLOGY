@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E01-A` | അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും | `storytelling` | 189 | 82–111s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E01-B` | വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും | `storytelling` | 189 | 81–110s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E01-C` | ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും | `softly` | 186 | 80–108s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S04E01-D` | മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും | `storytelling` | 174 | 76–102s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S04E01-A` | അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും | `tense` | 228 | 99–134s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E01-B` | വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും | `tense` | 224 | 96–130s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E01-C` | ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും | `whispering` | 229 | 99–133s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E01-D` | മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും | `curious` | 216 | 94–126s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

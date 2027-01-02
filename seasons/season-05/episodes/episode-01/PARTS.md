@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E01-A` | കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും | `storytelling` | 210 | 91–123s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E01-B` | ദേവതേജസ്സുകൾ ഒത്തുചേർന്ന ആ നിമിഷം | `tense` | 187 | 81–110s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E01-C` | ചിക്ഷുരനും ചാമരനും വീണ പോരാട്ടഭൂമി | `tense` | 202 | 88–118s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S05E01-D` | രൂപങ്ങൾ മാറിയ മഹിഷനും ദേവന്മാരുടെ സ്തുതിയും | `tense` | 183 | 79–108s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S05E01-A` | കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും | `curious` | 252 | 109–148s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E01-B` | ദേവതേജസ്സുകൾ ഒത്തുചേർന്ന ആ നിമിഷം | `tense` | 233 | 101–137s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E01-C` | ചിക്ഷുരനും ചാമരനും വീണ പോരാട്ടഭൂമി | `tense` | 228 | 99–133s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E01-D` | രൂപങ്ങൾ മാറിയ മഹിഷനും ദേവന്മാരുടെ സ്തുതിയും | `tense` | 226 | 98–133s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

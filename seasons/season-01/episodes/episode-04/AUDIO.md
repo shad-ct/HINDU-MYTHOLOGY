@@ -1,6 +1,8 @@
-# S01E04 — AI Studio audio copy sheet
+# S01E04 — AI Studio audio copy sheet (v0.2 hooks & cliffhangers)
 
-**Written audio plan only. No audio generated or auditioned.** Section 2 is the primary copy-ready Malayalam script with inline English <expression> tags. Tags are performance instructions, not spoken words. [Plain tagged copy](AUDIO_TAGGED.txt) · [Project format standard](../../../../planning/AUDIO_EXPRESSION_STANDARD.md). AUDIO_CLEAN.md is the untagged companion; tag handling depends on the selected voice tool.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+**Written audio plan only for v0.2.** Use section 2 as the primary copy-ready script: Malayalam narration with inline English `<expression>` tags. Tags are performance cues and must not be spoken. See `planning/AUDIO_EXPRESSION_STANDARD.md`.
 
 ## 1. Copy into the voice direction/instruction field
 
@@ -11,23 +13,23 @@
 ## 2. Complete Malayalam narration with expression cues
 
 ```text
-<grave> അർജുനനുവേണ്ടി കരുതിയ ആയുധം, ഒടുവിൽ മറ്റൊരാളെ വീഴ്ത്തി. <pause> ആ മരണം കുരുക്ഷേത്രയുദ്ധത്തിന്റെ കണക്കുകൾ തന്നെ മാറ്റി.
+<thoughtful> അർജുനനുവേണ്ടി കരുതിയ ആയുധം, ഒടുവിൽ മറ്റൊരാളെ വീഴ്ത്തി. <pause> ആ മരണം കുരുക്ഷേത്രയുദ്ധത്തിന്റെ കണക്കുകൾ തന്നെ മാറ്റി.
 
-<tense> അഭിമന്യുവിന്റെ മരണത്തിനുശേഷമുള്ള മറ്റൊരു രാത്രിയുദ്ധം. <pause> ഭീമന്റെയും ഹിഡിംബിയുടെയും മകനായ ഘടോൽക്കചൻ കൗരവസൈന്യത്തെ വിറപ്പിച്ചു. <pause> രാത്രിയിൽ അവന്റെ മായാശക്തി അതിശക്തമായിരുന്നു.
+<thoughtful> അഭിമന്യുവിന്റെ മരണത്തിനുശേഷമുള്ള മറ്റൊരു രാത്രിയുദ്ധം. <pause> ഭീമന്റെയും ഹിഡിംബിയുടെയും മകനായ ഘടോൽക്കചൻ കൗരവസൈന്യത്തെ വിറപ്പിച്ചു. <pause> രാത്രിയിൽ അവന്റെ മായാശക്തി അതിശക്തമായിരുന്നു.
 
-<urgent> സൈന്യം തകരുമെന്ന ഭയത്തിൽ കൗരവവീരന്മാർ കർണ്ണനോട് സഹായം തേടി. <pause> ഘടോൽക്കചനെ ഉടൻ തടയണം. <pause> പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
+<thoughtful> സൈന്യം തകരുമെന്ന ഭയത്തിൽ ദുര്യോധനൻ കർണ്ണനോട് സഹായം തേടി. <pause> ഘടോൽക്കചനെ ഉടൻ തടയണം. <pause> പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
 
 <tense> ഇന്ദ്രൻ നൽകിയ വാസവീശക്തി ഒരിക്കൽ മാത്രമേ ഉപയോഗിക്കാനാകൂ. <pause> അർജുനനുവേണ്ടി സൂക്ഷിച്ച അത്, കർണ്ണൻ ഘടോൽക്കചനുനേരേ പ്രയോഗിച്ചു.
 
 <solemn> ഘടോൽക്കചൻ വീണു. <pause> പാണ്ഡവരുടെ പക്ഷത്ത് വലിയൊരു ദുഃഖം. <pause> കൃഷ്ണൻ മറ്റൊരു ഫലവും കണ്ടു: അർജുനനെ കൊല്ലാൻ കരുതിയ ശക്തി ഇനി ഇല്ല.
 
-<softly> ഒരാളുടെ നഷ്ടം മറ്റൊരാളുടെ രക്ഷയായി. <pause> പക്ഷേ അതുകൊണ്ട് ആ ദുഃഖം ചെറുതാകുന്നില്ല. <pause> അടുത്തത്, ദ്രോണരെ ആയുധം താഴെയിടാൻ പ്രേരിപ്പിച്ച വാർത്ത.
+<tense> ഒരാളുടെ നഷ്ടം മറ്റൊരാളുടെ രക്ഷയായി. <pause> പക്ഷേ ആ ദുഃഖം തോരാത്ത യുദ്ധക്കളത്തിൽ ഇനി വരുന്നത് അമ്പല്ല — ഒരു അർധസത്യം! ദ്രോണർക്ക് ആയുധം താഴെയിടാൻ കാരണമാകുന്ന ആ രണ്ടു വാക്കുകൾ എന്തായിരുന്നു?
 
 ```
 
 ## 3. Clean copy and segment workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Keep a 0.3–0.6 second pause before the cliffhanger turn.
 
 ## Pronunciation audition list
 
@@ -39,17 +41,17 @@
 
 ## Scene sound and delivery plan
 
-| Shot | Narration delivery | Planned ambience/effects |
+| Shot | Narration delivery | Planned music / sparse SFX (no white-noise beds) |
 | --- | --- | --- |
-| S01E04-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S01E04-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S01E04-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S01E04-SH04 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S01E04-SH05 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S01E04-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
+| S01E04-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
+| S01E04-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
+| S01E04-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
+| S01E04-SH04 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
+| S01E04-SH05 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
+| S01E04-SH06 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+For any new re-render or future edit, score each scene using the approved 4-track epic Mixkit library (`#21`, `#127`, `#587`, `#614` — 12 labeled cues in `planning/MUSIC_LIBRARY.md`, `2.0–2.5 s` crossfades, `-35.0 LUFS` pre-duck, presence-carved EQ, strongly sidechain-ducked under narration — **no synthetic white/pink/brown-noise beds, wind hiss, or rejected tracks `#184`/`#205`/`#525`**) plus sparse CC0 one-shot SFX in breath pauses per `planning/POST_PRODUCTION_STANDARD.md`.
 
-Word count: 84 (whitespace heuristic). Planning speech range: 36–48 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Word count: 92 (whitespace heuristic). Planning speech range: 40–53 seconds before expressive pauses. Existing recording matches [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt).

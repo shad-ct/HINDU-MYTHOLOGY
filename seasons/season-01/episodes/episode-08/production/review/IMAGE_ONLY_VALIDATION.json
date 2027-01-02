@@ -1,0 +1,68 @@
+[
+  {
+    "id": "S01E08-SH01",
+    "asset": "production/assets/S01E08-SH01-v01.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2510584,
+    "sha256": "e3c003878ced18833437325dbcd91874666a5c4d1249d14de02ab96f2db5114a",
+    "visual_review": "basic composition reviewed; final edit review remains"
+  },
+  {
+    "id": "S01E08-SH02",
+    "asset": "production/assets/S01E08-SH02-v01.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2458405,
+    "sha256": "f0057f0a58f1946af0e97bbda96020d4732ac805ecce79e6a4174e9c4fa1a05a",
+    "visual_review": "basic composition reviewed; final edit review remains"
+  },
+  {
+    "id": "S01E08-SH03",
+    "asset": "production/assets/S01E08-SH03-v01.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2571496,
+    "sha256": "ac4de14f4a34743f21a2cdf9edae27e9c7de0a1255985bde75b896762b677d66",
+    "visual_review": "basic composition reviewed; final edit review remains"
+  },
+  {
+    "id": "S01E08-SH04",
+    "asset": "production/assets/S01E08-SH04-v01.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2649463,
+    "sha256": "66bec7541a8d7994dc1bc8e2af8f12a95b59c166da2d75f17528388ff1d74a50",
+    "visual_review": "basic composition reviewed; final edit review remains"
+  },
+  {
+    "id": "S01E08-SH05",
+    "asset": "production/assets/S01E08-SH05-v01.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2593411,
+    "sha256": "ecb2370778cc380566538ac25bc23b0797a544a44dc23d09172fa1d77ba4a04c",
+    "visual_review": "basic composition reviewed; final edit review remains"
+  },
+  {
+    "id": "S01E08-SH06",
+    "asset": "production/assets/S01E08-SH06-v01.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2653781,
+    "sha256": "eccce7f70aeab5c6026711251100a9a8efff63c7fb79d8422d9877b64e4895d5",
+    "visual_review": "basic composition reviewed; final edit review remains"
+  }
+]

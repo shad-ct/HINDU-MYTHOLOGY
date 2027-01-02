@@ -18,17 +18,17 @@ Proposed base title: **രാവണൻ വീണപ്പോൾ യുദ്ധ�
 
 - Preserved episode ID: `S04E15` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **527 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-15/README.md), 6.06×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **229–310s total** (3.8–5.2 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **636 words** (up from **87 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-15/README.md), 7.31×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **276–375s total** (4.6–6.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E15-A | [മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും](parts/part-a.md) | 172 | 75–101s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E15-B | [അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും](parts/part-b.md) | 176 | 76–104s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E15-C | [മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും](parts/part-c.md) | 179 | 78–105s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E15-A | [മണ്ഡോദരിയുടെ വിലാപവും മാതലിയുടെ രഥവും](parts/part-a.md) | 197 | 85–116s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E15-B | [അന്തിമദ്വന്ദ്വവും ബ്രഹ്മാസ്ത്രവും](parts/part-b.md) | 225 | 98–133s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E15-C | [മണ്ഡോദരിയുടെ വേദനയും അന്ത്യകർമവും സീതയുടെ കരുണയും](parts/part-c.md) | 214 | 93–126s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

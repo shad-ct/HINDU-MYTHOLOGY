@@ -1,0 +1,364 @@
+[
+  {
+    "id": "S02E02-A-SH01",
+    "episode": "S02E02",
+    "part": "S02E02-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH01-v01.png",
+    "story_use": "Narada advises Vrikasura",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: On a misty high Himalayan mountain footpath, formidable adult Vrikasura in weathered smoke-brown and red drape asks the wise travelling sage Narada a question. Narada smiles gently, holds his wooden veena close and gestures toward a distant snowy Kedara ridge. Two figures, rock and pine, cool dawn; no temple or other gods.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/narada/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "narada"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "2ba1055ce0c53c904b35b580b45ac63259e6c702a9a6cf19a9375ffd888d48fc",
+    "generated_from": "built-in image_gen; Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2911730,
+    "sha256": "edec64ac98cda5e2ed5d804633a5c7a966215b458e670e8b92d82473f20f817c",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-A-SH02",
+    "episode": "S02E02",
+    "part": "S02E02-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH02-v01.png",
+    "story_use": "Austere Kedara penance",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Wide low-angle view in the remote rocky snowy grove at Kedara. Vrikasura sits cross-legged near a small contained ritual flame, weary but determined, rust-red cloth moving in cold wind, pale fog, dark snow-dusted boulders. No bodily injury, no blade, no burning person and no detailed ritual sacrifice; only contemplative austerity.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "2ba1055ce0c53c904b35b580b45ac63259e6c702a9a6cf19a9375ffd888d48fc",
+    "generated_from": "built-in image_gen; Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2498123,
+    "sha256": "fd91e4d9b64da20dd4828cae10a54b3d0f282bc0d38495c7d3208b04c7d9a542",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-A-SH03",
+    "episode": "S02E02",
+    "part": "S02E02-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH03-v01.png",
+    "story_use": "Shiva answers with compassion",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Same cold Kedara grove: compassionate Shiva stands beside the small contained ritual fire, crescent, matted hair, serpent, beads, animal-pattern ochre wrap and single upright trident. He extends an open reassuring hand toward exhausted but unharmed Vrikasura crouching beside the fire. TWO people, gentle ivory-gold radiance through cold mist. Do not depict any harm or blade.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "2ba1055ce0c53c904b35b580b45ac63259e6c702a9a6cf19a9375ffd888d48fc",
+    "generated_from": "built-in image_gen; Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2576906,
+    "sha256": "032d8ec4b564805b544ff07c0ffe9d29d2248fbd349b5b89f97f93c2ea0b7b11",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-A-SH04",
+    "episode": "S02E02",
+    "part": "S02E02-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH04-v01.png",
+    "story_use": "The dangerous boon is requested",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Same Kedara rocks and flame, tighter medium shot, adult Vrikasura looks up at Shiva with ambitious eyes and hands joined. Shiva makes the calm open-palm blessing gesture, other hand near upright trident. Distinct faces, no magical attack, just a promise made with a grave expression.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "2ba1055ce0c53c904b35b580b45ac63259e6c702a9a6cf19a9375ffd888d48fc",
+    "generated_from": "built-in image_gen; Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2798671,
+    "sha256": "8b6b428477cf2fd16b24f77f404e8b9271e747087e14dd531cf78cdc50042b10",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-B-SH01",
+    "episode": "S02E02",
+    "part": "S02E02-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH01-v01.png",
+    "story_use": "Vrikasura's ambition becomes a threat",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: On the rocky path leaving the Kedara grove, Vrikasura studies his own open palm at chest height with ominous ambitious expression. Shiva stands a few steps away, turning to face him with sudden concern. Exactly two figures, ritual grove in background, subdued cold daylight. No hand-to-head contact, no graphic violence.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "c8500ae7201d4bde42fdeb1b1492a654d20bc57a786093b82c955aa117a2d1a9",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2983412,
+    "sha256": "4a50676ef41d075cd30df351cf4ba45968d77bfa333bc71442d2d157832fe07b",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-B-SH02",
+    "episode": "S02E02",
+    "part": "S02E02-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH02-v01.png",
+    "story_use": "The pursuit across mountains",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Cinematic wide action frame on sloping Himalayan mountain trail, Shiva ahead crossing over uneven rocks with urgency, Vrikasura following at a distance, wind lifting muted fabric, birds taking flight, layered rocky ridges and cloud streaks. TWO figures, no contact, no attack, no exaggerated lightning or modern structures.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "c8500ae7201d4bde42fdeb1b1492a654d20bc57a786093b82c955aa117a2d1a9",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2650012,
+    "sha256": "c1ba3c0d042f3fa97cfb9e222cf25e5443e753a1a783eeeaae018fcaae0497b6",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-B-SH03",
+    "episode": "S02E02",
+    "part": "S02E02-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH03-v01.png",
+    "story_use": "A brahmachari emerges under the banyan",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: A sun-warmed lower forest path beneath a massive banyan with spreading roots. Vrikasura, breathless, pauses as a serene YOUNG ADULT brahmachari appears, matching Vishnu's student-disguise sheet: natural brown skin, soft dark curls, simple ochre cotton drape and cream shoulder cloth, staff, beads, exactly two arms, no crown or divine weapons. Warm dappled light, clear faces.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "c8500ae7201d4bde42fdeb1b1492a654d20bc57a786093b82c955aa117a2d1a9",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2816154,
+    "sha256": "b7ea50167e084e226948c2abf52255ccc3fd0d327650f975a952d6f413dc4ca8",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-B-SH04",
+    "episode": "S02E02",
+    "part": "S02E02-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH04-v01.png",
+    "story_use": "Rest and conversation",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Same banyan roots and forest path. Vrikasura sits on a broad stone, speaking boastfully with animated eyes and an open hand, while the young adult brahmachari calmly listens holding his wooden staff. A small earthen water cup rests nearby. Natural relaxed composition, only two characters. Student disguise unchanged, no crown or aura.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "c8500ae7201d4bde42fdeb1b1492a654d20bc57a786093b82c955aa117a2d1a9",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2969566,
+    "sha256": "b36d6b9596dc4d51d1d82f919b4a78b5274e7cb86922fbde221023e77e963614",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-C-SH01",
+    "episode": "S02E02",
+    "part": "S02E02-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH01-v01.png",
+    "story_use": "The quiet question plants doubt",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Closer over-the-shoulder two-shot beneath the same banyan. The disguised young adult Vishnu gently asks a question, subtle kind intelligent smile; Vrikasura faces him, the confident expression giving way to doubt. Staff and ochre cloth consistent. Natural leaf-filtered afternoon sun, no weapons, no contact.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura",
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "3ffe10291e0082c6ff55a0c38979c03585db87f414fa8c88cb2af76e2a790b26",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2567726,
+    "sha256": "a646547e04d2830dfe3cff6c70cbe4911f4aca7cafa2a1d67795d35b00a8deba",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-C-SH02",
+    "episode": "S02E02",
+    "part": "S02E02-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH02-v01.png",
+    "story_use": "Doubt overtakes ambition",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Tight portrait of adult Vrikasura alone at the banyan path, anxious brow and suddenly uncertain eyes, looking at his own open palm held LOW at chest level. Keep both hands away from head and neck. A gust stirs leaves, shifting cool shade; no physical self-test, no injury or contact.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrikasura/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrikasura"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "3ffe10291e0082c6ff55a0c38979c03585db87f414fa8c88cb2af76e2a790b26",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2646880,
+    "sha256": "4b6158ffb48c8de8e6b19b84f8fc0222755b3e1975080038c4509cac6407dec4",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-C-SH03",
+    "episode": "S02E02",
+    "part": "S02E02-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH03-v01.png",
+    "story_use": "The threat ends offscreen",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: Empty forest path under the same great banyan tree; no people, no body, no violence. A little golden dust drifts through sunbeams and dry leaves blow over the quiet ground, suggesting the supernatural threat ended offscreen. Peaceful but solemn. Cinematic wide portrait composition with caption-safe empty lower path.",
+    "references": [],
+    "cast_slugs": [],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "3ffe10291e0082c6ff55a0c38979c03585db87f414fa8c88cb2af76e2a790b26",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2885626,
+    "sha256": "3823df5e90f3f28745ae47ac582526d4079b6eb69ea5abc2cff2f6c5c81c0c22",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E02-C-SH04",
+    "episode": "S02E02",
+    "part": "S02E02-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-02",
+    "asset": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH04-v01.png",
+    "story_use": "Vishnu revealed; Shiva relieved",
+    "prompt": "Create ONE original cinematic realistic 9:16 tall portrait frame for the Malayalam Kathaneram mythology series. Match the supplied reference faces and their true costume and iconographic states, never replicate the sheet layout or labels. Believable South Asian mythic setting, natural cloth, textured skin and stone, cinematic light, expressive phone-readable faces, restrained gold. Leave lower 18% and top corners clear for later captions/branding. No baked-in text, borders, watermarks, actors, collage or gore. Distinct accurate hands and anatomy. This is the Bhagavata 10.88 Vrikasura account, NOT Bhasmasura/Mohini; no graphic self-injury or death. Exact moment: On a tranquil rocky woodland verge with distant Himalayan hills, two deities face each other in mutual gratitude: Vishnu's same serene young adult face and dark curls now divine natural muted blue-grey complexion, restrained gold crown and yellow silk, respectful four-arm iconographic state holding distinct conch, discus, mace, lotus; Shiva in established crescent, serpent, beads, ochre tiger wrap, exactly two arms, single trident. Both calm, warm sunset light, no extra figures or text. The divine state is a proposed variant, not a new character. STRICT image dimensions 941×1672 px, true narrow 9:16 aspect, not 5:7 or 2:3. Frame both gods naturally in layered diagonal depth, slightly offset in foreground/background, between tall trees. Medium two-shot from thigh height, not a wide symmetrical full-length portrait; leave atmospheric empty ground below. Maintain all iconography and their serene, grateful faces.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vishnu",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "3ffe10291e0082c6ff55a0c38979c03585db87f414fa8c88cb2af76e2a790b26",
+    "generated_from": "built-in image_gen; second candidate selected for exact 9:16 framing",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3003848,
+    "sha256": "84e684b3ec0b489516ffd3d073cb56a13cf88a7ba754d49dc7c082480fc8545a",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  }
+]

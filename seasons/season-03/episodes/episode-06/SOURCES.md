@@ -20,7 +20,7 @@ Do not mix the regional Satyabhama-kills-Naraka version into this selected versi
 
 ## Expanded v0.3 subplot check checklist
 
-- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–D.
+- Verify every newly introduced backstory, family link, and name pronunciation across Parts A–I.
 - Confirm each spoken tradition qualifier matches the chosen primary edition before locking audio.
 - Review all newly foregrounded characters in [CAST.md](CAST.md) before visual generation.
 - Complete native Malayalam read-aloud check.

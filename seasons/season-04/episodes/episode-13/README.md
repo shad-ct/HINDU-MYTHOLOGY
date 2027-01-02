@@ -18,17 +18,17 @@ Proposed base title: **ലങ്കയിലേക്കൊരു വഴി പ�
 
 - Preserved episode ID: `S04E13` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **537 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-13/README.md), 6.10×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **234–315s total** (3.9–5.2 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **649 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-13/README.md), 7.38×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **281–380s total** (4.7–6.3 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E13-A | [മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും](parts/part-a.md) | 182 | 79–107s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E13-B | [നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും](parts/part-b.md) | 181 | 79–106s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E13-C | [അങ്കദന്റെ അവസാന സമാധാനദൂത്](parts/part-c.md) | 174 | 76–102s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E13-A | [മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും](parts/part-a.md) | 222 | 96–130s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E13-B | [നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും](parts/part-b.md) | 215 | 93–126s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E13-C | [അംഗദന്റെ അവസാന സമാധാനദൂത്](parts/part-c.md) | 212 | 92–124s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

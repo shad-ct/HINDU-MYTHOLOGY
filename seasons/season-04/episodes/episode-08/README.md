@@ -18,18 +18,18 @@ Proposed base title: **വാലിയുടെ അവസാന ചോദ്യ�
 
 - Preserved episode ID: `S04E08` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **596 words** (up from **94 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-08/README.md), 6.34×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **256–348s total** (4.3–5.8 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **764 words** (up from **94 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-08/README.md), 8.13×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **329–445s total** (5.5–7.4 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E08-A | [ശക്തിപരീക്ഷണവും ആദ്യ ദ്വന്ദ്വയുദ്ധവും](parts/part-a.md) | 168 | 72–98s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E08-B | [മറവിൽനിന്ന അമ്പും വാലിയുടെ ചോദ്യവും](parts/part-b.md) | 147 | 63–86s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E08-C | [മഴക്കാലത്തെ കാത്തിരിപ്പും താരയുടെ നയതന്ത്രവും](parts/part-c.md) | 142 | 61–83s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S04E08-D | [നാലു ദിക്കുകളിലേക്കുള്ള തിരച്ചിലും മുദ്രമോതിരവും](parts/part-d.md) | 139 | 60–81s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S04E08-A | [ശക്തിപരീക്ഷണവും ആദ്യ ദ്വന്ദ്വയുദ്ധവും](parts/part-a.md) | 209 | 90–121s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E08-B | [മറവിൽനിന്ന അമ്പും വാലിയുടെ ചോദ്യവും](parts/part-b.md) | 190 | 82–111s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E08-C | [മഴക്കാലത്തെ കാത്തിരിപ്പും താരയുടെ നയതന്ത്രവും](parts/part-c.md) | 182 | 78–106s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E08-D | [നാലു ദിക്കുകളിലേക്കുള്ള തിരച്ചിലും മുദ്രമോതിരവും](parts/part-d.md) | 183 | 79–107s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

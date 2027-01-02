@@ -1,0 +1,426 @@
+[
+  {
+    "id": "S03E01-A-SH01",
+    "episode": "S03E01",
+    "part": "S03E01-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-A-SH01-v01.png",
+    "story_use": "Wedding procession and the warning",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: At Mathura's golden-stone wedding street, flower petals drift as Kamsa grips chariot reins, suddenly looking up in startled alarm at a mysterious cloud, his royal plum drape and compact crown. Devaki and Vasudeva in modest ceremonial dress, seated behind, apprehensive yet unharmed. No sword, no violent pose. Architectural stone arches, ivory parasols, small distant crowd. Show three central adult characters at layered depth.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kamsa/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devaki/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasudeva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "kamsa",
+      "devaki",
+      "vasudeva"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "df5383ba9443fa191b904d71ec8a1c54ad1ea02adf2c68e24843f7c1592a7e13",
+    "generated_from": "built-in image_gen; recovered from Library, safe center-trim to portrait production format; original preserved",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2425834,
+    "sha256": "5ad648ee1307bfdbdeec83ee488c58cabda3f98272cd1fcbd97995647c52d407",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-01/production/source/recovered-originals/S03E01-A-SH01-v01.png",
+    "raw_original_sha256": "c68d51d87997c3656f65e919cf155158a3d9aa8864061db01d7dc7003a7050c7",
+    "raw_library_file_id": "libfile_603b2e8801f88191a46b7449c4e760d4"
+  },
+  {
+    "id": "S03E01-A-SH02",
+    "episode": "S03E01",
+    "part": "S03E01-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-A-SH02-v01.png",
+    "story_use": "The prison opens at Krishna's birth",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Stormy midnight in a small dark stone prison room by flickering oil lamp. Devaki sits safely clothed in indigo-ivory sari, holding a newborn Krishna snug in cream swaddle with yellow cotton, tiny black curls and gently muted blue-brown skin, entirely supported in her arms. Vasudeva kneels nearby, a freed wrist shackle lying on the stone floor, open heavy door and sleeping guard seen indistinctly far behind. Their expressions of sorrow turning to hope. No injured child.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devaki/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasudeva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "devaki",
+      "vasudeva",
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "df5383ba9443fa191b904d71ec8a1c54ad1ea02adf2c68e24843f7c1592a7e13",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2390923,
+    "sha256": "080ba8059a9111f14d55adf9441eded36af2042a3b03d2114933666f0862f783",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-01/production/source/recovered-originals/S03E01-A-SH02-v01.png",
+    "raw_original_sha256": "080ba8059a9111f14d55adf9441eded36af2042a3b03d2114933666f0862f783",
+    "raw_dimensions": [
+      941,
+      1672
+    ]
+  },
+  {
+    "id": "S03E01-A-SH03",
+    "episode": "S03E01",
+    "part": "S03E01-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-A-SH03-v01.png",
+    "story_use": "Vasudeva crosses the Yamuna",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Ancient Yamuna river at midnight rain; divine river waters part into a dry, firm central path lined with mist and soft reflections, while Vasudeva safely walks across that path holding a sturdy woven baby basket close to his chest in both arms, the fully swaddled newborn securely nestled. Blue storm atmosphere, wide vertically layered depth, divine protection suggested through a soft sky opening; no unsafe positioning, no drowning, no infant exposed to water.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasudeva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vasudeva",
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "df5383ba9443fa191b904d71ec8a1c54ad1ea02adf2c68e24843f7c1592a7e13",
+    "generated_from": "built-in image_gen; recovered from Library, safe center-trim to portrait production format; original preserved",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2285428,
+    "sha256": "6816d260ed90d1b7e31fd3c7a46ca1567ba40abdd15c95d81b1bf21abd3ba052",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-01/production/source/recovered-originals/S03E01-A-SH03-v01.png",
+    "raw_original_sha256": "c26d250452a75a92d98bc20485daea40cfd40e85906982dc401fd3c5afabd057",
+    "raw_library_file_id": "libfile_1e3b3180729c81919c6d54daba38d417"
+  },
+  {
+    "id": "S03E01-A-SH04",
+    "episode": "S03E01",
+    "part": "S03E01-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-A-SH04-v01.png",
+    "story_use": "Krishna reaches Yashoda's home",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Dim quiet Gokula mud-plaster home, low timber beam and woven reed cradle beside an oil lamp. Vasudeva kneels beside the stable low cradle, gently settling the swaddled sleeping newborn onto a flat supportive surface, while Yashoda sleeps peacefully on a mat several steps behind, modest indigo and ochre sari, restful face. Rain has cleared outside; stillness before dawn. Slightly high viewpoint, layered portrait.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasudeva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vasudeva",
+      "krishna",
+      "yashoda"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "df5383ba9443fa191b904d71ec8a1c54ad1ea02adf2c68e24843f7c1592a7e13",
+    "generated_from": "built-in image_gen; recovered from Library, safe center-trim to portrait production format; original preserved",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2140261,
+    "sha256": "f5b1f8a186147340371a10456876c7edb3bc6e9049e94a4964b76b3ba7eaa66f",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-01/production/source/recovered-originals/S03E01-A-SH04-v01.png",
+    "raw_original_sha256": "81b1f0ed545ec3b4f95f352bf89acb27779d8cc863dcd77bf14415190b8222a7",
+    "raw_library_file_id": "libfile_4375fbc5b0d08191a9d6f2dd2632e8f6"
+  },
+  {
+    "id": "S03E01-B-SH01",
+    "episode": "S03E01",
+    "part": "S03E01-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-B-SH01-v01.png",
+    "story_use": "Putana arrives in ordinary Gokula",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Warm ordinary Gokula village dawn, earthen courtyard, low timber houses, reed fences, tall trees and cattle grazing. Putana in beautiful visitor disguise from the reference: modest rose and ivory drape, dark hair with flowers, quietly watchful almond eyes; walking along the sunlit dusty lane toward a humble open wooden doorway. Her composed smile conceals intention, no menacing or gothic costume.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/putana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "putana"
+    ],
+    "status": "generated",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "cd4826ba17ab751c0837f04850b6696aaa01ee8ad0475eee2a53a1d8f7a5dd4d",
+    "generated_from": "built-in image_gen; safe center-trim to portrait production format; original preserved",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2484076,
+    "sha256": "b50db0b3b142578b743c0b22f76e495da052289cd64def693d5aaf3ee44c63b2",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-01/production/source/recovered-originals/S03E01-B-SH01-v01.png",
+    "raw_original_sha256": "b358a8331661cd54a3ff94cdb3a31b4b2945464a99cf0df59ba4d9ffcf82ccd9",
+    "raw_dimensions": [
+      981,
+      1602
+    ]
+  },
+  {
+    "id": "S03E01-B-SH02",
+    "episode": "S03E01",
+    "part": "S03E01-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-B-SH02-v01.png",
+    "story_use": "The household welcomes the visitor",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Inside the shaded Gokula courtyard threshold, the visiting Putana smiles gently, presenting empty open hands in greeting. Yashoda in indigo and ochre and Rohini in olive and ivory welcome her warmly, three distinct adult women in layered depth, household clay pots and reed cradle in soft focus far away. No baby shown close to visitor in this shot. Natural morning sun from doorway.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/putana/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rohini/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "putana",
+      "yashoda",
+      "rohini"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "cd4826ba17ab751c0837f04850b6696aaa01ee8ad0475eee2a53a1d8f7a5dd4d"
+  },
+  {
+    "id": "S03E01-B-SH03",
+    "episode": "S03E01",
+    "part": "S03E01-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-B-SH03-v01.png",
+    "story_use": "Putana's disguise begins to falter",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: At the courtyard cradle Putana sits in a modest fully covered rose-ivory sari. She holds the completely clothed and cream-swaddled, healthy sleeping infant Krishna securely across her lap with both arms under head and body; keep baby away from her face and chest, no breast contact or feeding. Putana's beautiful face suddenly shows supernatural bewilderment and fear, subtle shift to cool shadow. No action of harm, no poison, no transformation of body.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/putana/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "putana",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "cd4826ba17ab751c0837f04850b6696aaa01ee8ad0475eee2a53a1d8f7a5dd4d"
+  },
+  {
+    "id": "S03E01-B-SH04",
+    "episode": "S03E01",
+    "part": "S03E01-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-B-SH04-v01.png",
+    "story_use": "Relief after the danger has passed",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Outside the Gokula home in morning sun, Yashoda safely holds healthy smiling, fully swaddled infant Krishna securely in her arms; her eyes bright with relieved tears; villagers in blurred distance. On the far field behind them only a huge indistinct shadow and wind-stirred leaves hint at the end of the disguised visitor's threat, no deceased figure, no fallen body, no child in danger. Focus sharply on mother and safely supported newborn.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/putana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "yashoda",
+      "krishna",
+      "putana"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "cd4826ba17ab751c0837f04850b6696aaa01ee8ad0475eee2a53a1d8f7a5dd4d"
+  },
+  {
+    "id": "S03E01-C-SH01",
+    "episode": "S03E01",
+    "part": "S03E01-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-C-SH01-v01.png",
+    "story_use": "Vasudeva's secret warning to Nanda",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Mathura's sandstone courtyard in afternoon shade, two old friends: Vasudeva in slate blue and ivory holds Nanda’s forearm gently and whispers an urgent warning; Nanda in cream, earthy red cotton and cloth headwrap turns with deep concern. Empty distant pillars, quiet hush, respectful adult faces. No children, no monarch.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasudeva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vasudeva",
+      "nanda"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "e1881abcb52f538a95f7e7468944aa19c135c8d637ba7cebac8edc79f66da0e0"
+  },
+  {
+    "id": "S03E01-C-SH02",
+    "episode": "S03E01",
+    "part": "S03E01-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-C-SH02-v01.png",
+    "story_use": "The broken wooden cart",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Sunlit Gokula courtyard in the aftermath of the Shakata cart episode, aged wooden cart tipped safely on its side away from people, intact round wooden wheel and overturned empty clay vessels on the far ground. Yashoda kneels at safe distance, securely cradling a fully clothed healthy, unharmed infant Krishna in her arms, startled but recovering. No cart falling onto any person, no dangerous pose, no impact.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "yashoda",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "e1881abcb52f538a95f7e7468944aa19c135c8d637ba7cebac8edc79f66da0e0"
+  },
+  {
+    "id": "S03E01-C-SH03",
+    "episode": "S03E01",
+    "part": "S03E01-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-C-SH03-v01.png",
+    "story_use": "The dust storm passes over Gokula",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Wide vertically layered portrait landscape of ancient Gokula seen from an open empty doorway: a towering swirl of ochre dust rolls across a distant open pasture, loose dried leaves and grasses carried by wind, the village in unsettled light. Empty foreground and no people, no child in storm, no figure being thrown; represent Trinavarta symbolically as weather only, no destructive impact. Pastoral earthen huts and clay pots within safe shelter.",
+    "references": [],
+    "cast_slugs": [],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "e1881abcb52f538a95f7e7468944aa19c135c8d637ba7cebac8edc79f66da0e0"
+  },
+  {
+    "id": "S03E01-C-SH04",
+    "episode": "S03E01",
+    "part": "S03E01-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-C-SH04-v01.png",
+    "story_use": "Secret naming ceremony in the cowshed",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Quiet cowshed with hay, a resting cow in distant soft focus and golden oil lamp. Yashoda in indigo and ochre holds fully swaddled baby Krishna in lap, Rohini in olive and ivory holds slightly older fully clothed baby Balarama in safe supported position. A generic elderly sage shown ONLY from behind (unregistered Gargamuni; no invented identifiable face) performs a blessing with one raised open palm. Peaceful sacred hush and two small clay lamps; infants safely supported.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rohini/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "balarama",
+      "yashoda",
+      "rohini"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "e1881abcb52f538a95f7e7468944aa19c135c8d637ba7cebac8edc79f66da0e0"
+  },
+  {
+    "id": "S03E01-D-SH01",
+    "episode": "S03E01",
+    "part": "S03E01-D",
+    "order": 13,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-D-SH01-v01.png",
+    "story_use": "The friends tell Yashoda about the mud",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: In familiar sunlit Gokula mud-plaster courtyard, age-appropriate toddler Krishna in a modest yellow cotton wrap with short curly black hair and large innocent eyes stands on firm ground beside Yashoda; her warm but mildly reproving expression as she bends to speak at his height. Two generic village toddlers behind with dusty little hands, palms open in harmless complaint. No child eating dirt shown and no mouth forced open.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "yashoda",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "93ad8b1d87ca1834f61875629bb9899b41c7f0dcc45246a5b264d7a4c7c9f833"
+  },
+  {
+    "id": "S03E01-D-SH02",
+    "episode": "S03E01",
+    "part": "S03E01-D",
+    "order": 14,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-D-SH02-v01.png",
+    "story_use": "The universe revealed to Yashoda",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Symbolic supernatural vision as Yashoda crouches at eye level with a healthy fully clothed toddler Krishna in a safe spacious courtyard; her astonished face in profile and child's face naturally turned toward her, mouth closed or barely open, no oral closeup. Across the sunlit space between them a luminous floating cosmic vision contains miniature mountains, stars, rivers, ocean, sun and crescent moon, richly detailed but translucent, a symbolic narrative representation rather than anatomy. One coherent cinematic image.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "yashoda",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "93ad8b1d87ca1834f61875629bb9899b41c7f0dcc45246a5b264d7a4c7c9f833"
+  },
+  {
+    "id": "S03E01-D-SH03",
+    "episode": "S03E01",
+    "part": "S03E01-D",
+    "order": 15,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-D-SH03-v01.png",
+    "story_use": "Damodara and the liberated twin trees",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: After the twin arjuna tree miracle, safe age-appropriate toddler Krishna in modest yellow cotton stands beside a low wooden mortar and harmless untied loose rope that rests entirely on the ground, his hands free. Two huge fallen tree trunks lie in the far midground, clearly far away, soft luminous rays from broken branches suggesting release of Nalakuvara and Manigriva without inventing their faces. No restraint or threatening impact, no supernatural body closeup; calm pastoral sunlight.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "93ad8b1d87ca1834f61875629bb9899b41c7f0dcc45246a5b264d7a4c7c9f833"
+  },
+  {
+    "id": "S03E01-D-SH04",
+    "episode": "S03E01",
+    "part": "S03E01-D",
+    "order": 16,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-01",
+    "asset": "seasons/season-03/episodes/episode-01/production/assets/S03E01-D-SH04-v01.png",
+    "story_use": "Families journey toward Vrindavan",
+    "prompt": "One original cinematic photorealistic narrative still in exact narrow portrait 9:16, width 941 height 1672 pixels, for the Malayalam Kathaneram Hindu mythology anthology. Ancient Mathura and Gokula, South Asian pastoral materials, natural textured brown skin, woven cotton, modest drapes, expressive phone-readable faces, subtle restrained gold, cinematic natural light and tangible geography. Character sheets are design/identity references only, not the composition: no labels or sheet layout. No collage, text, borders, watermarks, modern objects, celebrity likenesses, gore, blood, graphic harm, weapons aimed at people, frightening closeups of injured children, medicine or poison preparation, breastfeeding, exposed breast or nudity. Children remain fully clothed and visibly safe and supported. Lower 18% clear with background and upper corners open for future title/captions. For Krishna, adult review sheet is ONLY complexion, oval family resemblance, curls and eyes; NEVER reproduce adult face/body or adult jewelry on child. Infant Krishna throughout A/B/C: round infant face, small soft black curls, gently muted blue-brown complexion, light yellow cotton with cream swaddle; full head/neck and body supported. In Part D Krishna is age-appropriate two-year-old toddler in modest yellow wrap and same curly dark hair/large dark eyes. Balarama infant is slightly older, milk-white cotton with small blue trim and age-appropriate proportions; no adult accessories. Exact moment: Dawn over long dusty road bending toward the green Yamuna and wooded Vrindavan in the distance. Nanda in cream and earthy red headwrap walks beside a traditional slow ox cart carrying rolled mats and clay jars; Yashoda seated safely on the low cart, holding her modestly clothed toddler Krishna securely. Other pastoral families and cows form a softly focused caravan behind along the narrow trail, golden haze and hopeful transition. No modern machinery.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "nanda",
+      "yashoda",
+      "krishna"
+    ],
+    "status": "queued",
+    "narration_basis": "current tagged Malayalam script; provisional until recording",
+    "narration_sha256": "93ad8b1d87ca1834f61875629bb9899b41c7f0dcc45246a5b264d7a4c7c9f833"
+  }
+]

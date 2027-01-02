@@ -18,17 +18,17 @@ Proposed base title: **സിംഹാസനത്തിൽ രാമന്റ�
 
 - Preserved episode ID: `S04E04` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **509 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/README.md), 5.66×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **221–299s total** (3.7–5.0 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **635 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-04/README.md), 7.06×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **274–371s total** (4.6–6.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E04-A | [ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും](parts/part-a.md) | 178 | 77–104s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E04-B | [മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും](parts/part-b.md) | 178 | 77–105s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E04-C | [പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും](parts/part-c.md) | 153 | 67–90s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E04-A | [ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും](parts/part-a.md) | 217 | 93–126s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E04-B | [മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമവാദവും](parts/part-b.md) | 217 | 94–127s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E04-C | [പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും](parts/part-c.md) | 201 | 87–118s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

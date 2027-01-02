@@ -1,0 +1,226 @@
+{
+  "placed_log": [
+    {
+      "id": "B_SFX01_palm_realize",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 11.85,
+      "align_mode": "peak",
+      "pitch_rate": 0.78,
+      "lowpass_hz": 360,
+      "gain_db": -16.0,
+      "fade_out_sec": 0.35,
+      "pause_window": [
+        11.5,
+        12.2
+      ],
+      "description": "Muted low thud as Vrikasura stares at his newly empowered palm",
+      "start_sec": 11.83,
+      "end_sec": 12.505,
+      "peak_sec": 11.85,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX02_approach_pulse",
+      "file": "kit/impact.ogg",
+      "anchor_sec": 29.9,
+      "align_mode": "peak",
+      "pitch_rate": 0.68,
+      "lowpass_hz": 320,
+      "gain_db": -16.5,
+      "fade_out_sec": 0.35,
+      "pause_window": [
+        29.48,
+        30.32
+      ],
+      "description": "Soft ominous pulse before the unbelievable moment approaching Shiva",
+      "start_sec": 29.815,
+      "end_sec": 30.213,
+      "peak_sec": 29.9,
+      "license": "CC0 1.0",
+      "manifest_section": "default_kit"
+    },
+    {
+      "id": "B_SFX03_pursuit_onset",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "trim_start": 0.85,
+      "trim_end": 2.45,
+      "anchor_sec": 55.51,
+      "align_mode": "peak",
+      "pitch_rate": 0.92,
+      "lowpass_hz": 440,
+      "gain_db": -15.5,
+      "fade_out_sec": 0.95,
+      "pause_window": [
+        55.06,
+        55.96
+      ],
+      "description": "Muted cinematic low drum marking the start of the Himalayan chase",
+      "start_sec": 54.667,
+      "end_sec": 56.406,
+      "peak_sec": 55.51,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX04_vishnu_chime",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 102.27,
+      "align_mode": "onset",
+      "pitch_rate": 0.8,
+      "lowpass_hz": 4200,
+      "gain_db": -19.5,
+      "fade_out_sec": 2.2,
+      "pause_window": [
+        101.7,
+        102.84
+      ],
+      "description": "Distant delicate sacred chime on Vishnu's serene reveal in disguise",
+      "start_sec": 102.267,
+      "end_sec": 106.698,
+      "peak_sec": 102.29,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX05_cliffhanger_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 140.25,
+      "align_mode": "end",
+      "lowpass_hz": 1650,
+      "gain_db": -19.5,
+      "fade_out_sec": 0.25,
+      "pause_window": [
+        139.04,
+        140.6
+      ],
+      "description": "Hushed soft suspense riser into the knowing glint in the brahmachari's eye",
+      "start_sec": 138.236,
+      "end_sec": 140.25,
+      "peak_sec": 139.968,
+      "license": "CC0 1.0",
+      "manifest_section": "default_kit"
+    }
+  ],
+  "music_info": {
+    "plan_file": "source/music-plan.json",
+    "eq": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+    "target_pre_duck_lufs": -35.0,
+    "measured_pre_duck": {
+      "integrated_lufs": -35.0,
+      "lra_lu": 4.6,
+      "true_peak_dbfs": -19.3
+    },
+    "calibration_gain_db": -17.3,
+    "segments": [
+      {
+        "id": "M01_turning_palm",
+        "cue_id": "solemn_piano_dilemma",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 0.0,
+        "timeline_end": 38.09,
+        "cue_offset_sec": 0.0,
+        "used_dur_sec": 39.19,
+        "raw_rms_dbfs": -27.87,
+        "level_gain_db": 7.87
+      },
+      {
+        "id": "M02_shiva_burden",
+        "cue_id": "emotional_strings_weight",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 38.09,
+        "timeline_end": 55.51,
+        "cue_offset_sec": 4.0,
+        "used_dur_sec": 19.62,
+        "raw_rms_dbfs": -19.12,
+        "level_gain_db": -0.88
+      },
+      {
+        "id": "M03_mountain_chase",
+        "cue_id": "epic_orchestral_climax",
+        "mixkit_id": 587,
+        "title": "Discover",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 55.51,
+        "timeline_end": 80.95,
+        "cue_offset_sec": 2.0,
+        "used_dur_sec": 27.64,
+        "raw_rms_dbfs": -16.02,
+        "level_gain_db": -3.98
+      },
+      {
+        "id": "M04_forest_descent",
+        "cue_id": "mist_sunset_intro",
+        "mixkit_id": 127,
+        "title": "Valley Sunset",
+        "artist": "Alejandro Magaña (A. M.)",
+        "timeline_start": 80.95,
+        "timeline_end": 102.27,
+        "cue_offset_sec": 1.5,
+        "used_dur_sec": 23.52,
+        "raw_rms_dbfs": -20.09,
+        "level_gain_db": 0.09
+      },
+      {
+        "id": "M05_vishnu_banyan",
+        "cue_id": "indian_flute_sitar_warm",
+        "mixkit_id": 21,
+        "title": "Indian Meditations",
+        "artist": "Ahjay Stelino",
+        "timeline_start": 102.27,
+        "timeline_end": 139.82,
+        "cue_offset_sec": 1.2,
+        "used_dur_sec": 39.75,
+        "raw_rms_dbfs": -14.6,
+        "level_gain_db": -5.4
+      },
+      {
+        "id": "M06_eye_glint_cliffhanger",
+        "cue_id": "hushed_piano_epilogue",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 139.82,
+        "timeline_end": 158.208333,
+        "cue_offset_sec": 1.5,
+        "used_dur_sec": 19.49,
+        "raw_rms_dbfs": -28.25,
+        "level_gain_db": 8.25
+      }
+    ]
+  },
+  "anti_noise": {
+    "active_music_frames": 14255,
+    "total_stft_frames": 14692,
+    "music_median_spectral_flatness": 2.1e-05,
+    "music_p90_spectral_flatness": 0.000158,
+    "music_passband_60_10500_median_flatness": 0.000724,
+    "music_passband_60_10500_p90_flatness": 0.007086,
+    "flatness_pass_lt_0_03": true,
+    "music_hf_gt_4500hz_ratio": 0.013141,
+    "music_hf_gt_4500hz_pct": 1.314,
+    "music_full_rms_dbfs": -38.39,
+    "active_speech_voice_rms_dbfs_pre_duck": -18.45,
+    "active_speech_music_rms_dbfs_pre_duck": -38.57,
+    "voice_over_music_sep_db_pre_duck": 20.11,
+    "separation_pass_ge_16db": true,
+    "synthetic_noise_generators_used": false,
+    "wind_ambience_loops_used": false
+  },
+  "gain_adj": 5.100000000000001,
+  "true_dur": 156.7,
+  "mix_stereo": {
+    "integrated_lufs": -16.0,
+    "lra_lu": 3.9,
+    "true_peak_dbfs": -3.5
+  },
+  "mix_mono": {
+    "integrated_lufs": -16.0,
+    "lra_lu": 3.9,
+    "true_peak_dbfs": -3.5
+  }
+}

@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E06-A` | സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും | `storytelling` | 192 | 83–113s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E06-B` | ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം | `tense` | 189 | 82–111s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E06-C` | യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക് | `softly` | 186 | 81–109s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E06-A` | സിംഹനാദവും രണ്ടു സേനാനായകരുടെ വാശിയും | `tense` | 224 | 97–131s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E06-B` | ചാമുണ്ഡ എന്ന പേര് ജനിച്ച നിമിഷം | `firm` | 237 | 103–139s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E06-C` | യുദ്ധഭൂമിയിൽനിന്ന് കൈലാസത്തിന്റെ നിശ്ശബ്ദതയിലേക്ക് | `solemn` | 222 | 96–130s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

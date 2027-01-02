@@ -1,4 +1,6 @@
-# S01E09 — story, world and continuity
+# S01E09 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Savitri’s patient reasoning and chosen commitment turn a prophecy into a confrontation with Yama. Do not frame the restoration as a general rule that bereaved families can reverse death.
 
@@ -46,7 +48,7 @@ Staging: Two figures face each other at the path’s threshold; light returns to
 
 ### 6. S01E09-SH06
 
-സത്യവാന്റെ ജീവൻ തിരികെ ലഭിച്ചു. സാവിത്രി അവന്റെ അടുത്തെത്തി. വാക്കുകൾ മാറ്റിയ വിധിയുടെ കഥ ഇവിടെ പൂർത്തിയാകുന്നു. അടുത്തത്, അംബയുടെ തീരാത്ത നീതിയന്വേഷണം.
+സത്യവാന്റെ ജീവൻ തിരികെ ലഭിച്ചു; വാക്കുകൾ മരണത്തിന്റെ വിധി തിരുത്തി. പക്ഷേ ചില പ്രാർത്ഥനകൾ സ്നേഹത്തിനല്ല, നീതിക്കുവേണ്ടിയാണ്... ആരെയും ഭയക്കാത്ത ഭീഷ്മർ ഒരൊറ്റ യോദ്ധാവിനു മുന്നിൽ വില്ല് താഴ്ത്തിയതിനു പിന്നിലെ ഭീകരരഹസ്യം എന്തായിരുന്നു?
 
 Staging: Return to original tree; Satyavan sits up and Savitri holds his hand.
 
@@ -54,8 +56,4 @@ Staging: Return to original tree; Satyavan sits up and Savitri holds his hand.
 
 Dialogue is adapted, not a verbatim verse. Omit exact boon counts. Yama’s change responds to her dharma and reasoning, not a slapstick trick or universal promise about bereavement.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

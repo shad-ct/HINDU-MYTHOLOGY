@@ -1,4 +1,6 @@
-# S01E03 — narration only
+# S01E03 — narration only (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
@@ -13,5 +15,5 @@ Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
 അവന്റെ വില്ലും രഥവും തകർന്നു. ആയുധങ്ങൾ നഷ്ടപ്പെട്ടിട്ടും അവൻ ചെറുത്തുനിന്നു. ഒടുവിൽ കൂട്ടമായ ആക്രമണത്തിൽ ആ യുവവീരൻ കൊല്ലപ്പെട്ടു.
 
-അവന്റെ ധൈര്യത്തിനൊപ്പം, എത്താതെ പോയ സഹായവും ഓർക്കണം. യുദ്ധം പിന്നെയും ഇരുണ്ടു. അടുത്ത കഥയിൽ, കർണ്ണന്റെ ഒരേയൊരു ശക്തിയെ നേരിടുന്നത് ഘടോൽക്കചൻ.
+അവന്റെ ധൈര്യത്തിനൊപ്പം, എത്താതെ പോയ സഹായവും ഓർക്കണം. യുദ്ധം പിന്നെയും ഇരുണ്ടു. വരാനിരിക്കുന്ന രാത്രിയിൽ കൗരവസൈന്യത്തെ വിറപ്പിക്കാൻ ഒരാൾ ഉയരുകയാണ് — അർജുനനുവേണ്ടി കർണ്ണൻ കാത്തുവച്ച ആ ഒരൊറ്റ വാസവീശക്തി അന്നു രാത്രി ആരുടെ മേലാണ് പതിക്കുക?
 ```

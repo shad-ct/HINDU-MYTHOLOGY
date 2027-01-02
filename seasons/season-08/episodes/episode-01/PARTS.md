@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S08E01-A` | വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും | `storytelling` | 192 | 83–113s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S08E01-B` | മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും | `solemn` | 209 | 91–122s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S08E01-C` | മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും | `thoughtful` | 200 | 87–117s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S08E01-D` | രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും | `reverent` | 179 | 78–105s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S08E01-A` | വാജശ്രവസ്സിന്റെ യാഗവും അച്ഛനോടുള്ള ചോദ്യവും | `curious` | 231 | 100–136s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S08E01-B` | മൂന്ന് രാത്രികളുടെ കാത്തിരിപ്പും ആദ്യരണ്ടു വരങ്ങളും | `solemn` | 249 | 108–146s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S08E01-C` | മൂന്നാമത്തെ വരവും യമന്റെ പരീക്ഷകളും | `whispering` | 236 | 103–139s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S08E01-D` | രഥത്തിന്റെ ഉപമയും തുടരുന്ന അന്വേഷണവും | `thoughtful` | 208 | 91–123s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

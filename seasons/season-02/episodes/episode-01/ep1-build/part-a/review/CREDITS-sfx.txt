@@ -1,0 +1,20 @@
+S02E01 Part A (S02 / E01A) Sound Credits & Licence Log
+================================================================
+Narration: User-supplied S02E01-A-narration-original.wav (preserved unmodified; decoded via raw PCM frames to true 162.85s at 48 kHz).
+Forest-Ashram Ambience Bed: Original procedural stereo 48 kHz breeze, filtered leaf rustle & subtle shrine air (no music melody, birds, battlefield, or storm).
+
+Bundled CC0 SFX used (via sound-effects skill; CC0 1.0 requires no attribution, logged for provenance):
+- [ding/fs-349504-triangle-open-04.ogg] (CC0 1.0) cabled_mess via Freesound (CC0; credit optional) https://freesound.org/people/cabled_mess/sounds/349504/
+- [impact/kenney-impact-impactsoft-heavy-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [whoosh/fs-264777-swoosh.ogg] (CC0 1.0) Shinplaster via Freesound (CC0; credit optional) https://freesound.org/people/Shinplaster/sounds/264777/
+- [impact/kenney-sci-lowfrequency-explosion-001.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/sci-fi-sounds
+- [riser/fs-685256-riser-sound-effect-short-wav.ogg] (CC0 1.0) syntheffects via Freesound (CC0; credit optional) https://freesound.org/people/syntheffects/sounds/685256/
+- [impact/fs-177242-cinematic-impact.ogg] (CC0 1.0) deleted_user_3277771 via Freesound (CC0; credit optional) https://freesound.org/people/deleted_user_3277771/sounds/177242/
+- [transition/fs-683096-woosh.ogg] (CC0 1.0) florianreichelt via Freesound (CC0; credit optional) https://freesound.org/people/florianreichelt/sounds/683096/
+- [impact/kenney-impact-impactsoft-heavy-001.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [impact/kenney-sci-lowfrequency-explosion-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/sci-fi-sounds
+- [whoosh/fs-169867-swoosh.ogg] (CC0 1.0) Halgrimm via Freesound (CC0; credit optional) https://freesound.org/people/Halgrimm/sounds/169867/
+- [ding/fs-571513-soft-notifications-bell-ding-d.ogg] (CC0 1.0) LegitCheese via Freesound (CC0; credit optional) https://freesound.org/people/LegitCheese/sounds/571513/
+- [impact/fs-222517-dramatic-hit.ogg] (CC0 1.0) qubodup via Freesound (CC0; credit optional) https://freesound.org/people/qubodup/sounds/222517/
+- [impact/kenney-impact-impactpunch-heavy-000.ogg] (CC0 1.0) Kenney (kenney.nl), CC0; credit optional https://kenney.nl/assets/impact-sounds
+- [kit/riser.ogg] (CC0 1.0) title='Cinematic Riser #3 subtle' creator=BeaconStudio "Cinematic Riser #3 subtle" by BeaconStudio (https://freesound.org/people/BeaconStudio/sounds/859482/), CC0 https://freesound.org/people/BeaconStudio/sounds/859482/

@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E01-A` | പാർവതി തീർത്ത കാവൽക്കാരൻ | `storytelling` | 199 | 87–118s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E01-B` | വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും | `storytelling` | 200 | 87–118s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E01-C` | ആനത്തലയും പ്രഥമപൂജ്യസ്ഥാനവും | `solemn` | 186 | 81–109s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E01-A` | പാർവതി തീർത്ത കാവൽക്കാരൻ | `curious` | 260 | 113–154s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E01-B` | വാതിൽക്കൽ ഉയർന്ന പോരാട്ടവും ദുരന്തവും | `curious` | 248 | 109–148s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E01-C` | ആനത്തലയും പ്രഥമപൂജ്യസ്ഥാനവും | `solemn` | 209 | 91–123s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

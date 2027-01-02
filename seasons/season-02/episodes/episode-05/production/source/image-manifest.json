@@ -1,0 +1,511 @@
+[
+  {
+    "id": "S02E05-A-SH01",
+    "episode": "S02E05",
+    "part": "S02E05-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-A-SH01-v01.png",
+    "story_use": "Forest exile, fear of the coming war",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. In the dark forest exile camp at dusk, Arjuna and Yudhishthira in humble unarmoured woven indigo and ivory respectively, seated by little campfire, quiet concerned brothers discussing the daunting future. Only two visible characters. Others context only.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "yudhishthira"
+    ],
+    "status": "generated",
+    "narration_sha256": "2d8e0bdb30cb0f435525f506a9e3c3d161f600100505d99403c96256e2ba7157",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2406037,
+    "sha256": "a1f11321666a2493f691366931eb0bb420d0de2b90f55359d8f208cbc7dcc124",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-A-SH02",
+    "episode": "S02E05",
+    "part": "S02E05-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-A-SH02-v01.png",
+    "story_use": "Yudhishthira entrusts Arjuna with the quest",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. At a humble forest hut by dawn Yudhishthira puts hand gently upon Arjuna’s shoulder, granting permission for the northern journey; Arjuna holds traditional Gandiva bow unstrung at side, bowed head and determined eyes.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "yudhishthira"
+    ],
+    "status": "generated",
+    "narration_sha256": "2d8e0bdb30cb0f435525f506a9e3c3d161f600100505d99403c96256e2ba7157",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2987009,
+    "sha256": "56360de45230c88521621ee71034f01bea23bdec1bbc88aff1ce8c0fad844825",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-A-SH03",
+    "episode": "S02E05",
+    "part": "S02E05-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-A-SH03-v01.png",
+    "story_use": "Journey to Indrakila",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna walks alone up majestic misty Himalayan pine forest rocky mountain trail beside distant cascading stream and snowy peaks, simple unarmoured indigo drape, pale sash, bow and quiver.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna"
+    ],
+    "status": "generated",
+    "narration_sha256": "2d8e0bdb30cb0f435525f506a9e3c3d161f600100505d99403c96256e2ba7157",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2870076,
+    "sha256": "3df9f1d1b839a9eaf4d527647aee7715db64d48813f74e4c5acfd85a41f93f8a",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-A-SH04",
+    "episode": "S02E05",
+    "part": "S02E05-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-A-SH04-v01.png",
+    "story_use": "Arjuna's penance",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna kneeling devoutly before small handmade clay Shiva lingam on flat wet rock under tall pines, hands joined, bow set aside, cold mountain rain and soft mist. No other people.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna"
+    ],
+    "status": "generated",
+    "narration_sha256": "2d8e0bdb30cb0f435525f506a9e3c3d161f600100505d99403c96256e2ba7157",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2809392,
+    "sha256": "cb8407999191306225f0b0816316578319163689bc8ec8d1ef53abfecdc92bac",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-B-SH01",
+    "episode": "S02E05",
+    "part": "S02E05-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH01-v01.png",
+    "story_use": "Muka's boar form charges",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Massive realistic dark bristled wild boar running through the Indrakila mountain clearing with dust and broken twigs; Arjuna in foreground turning in alarm, bow ready but not firing. No gore.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/muka/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "muka"
+    ],
+    "status": "generated",
+    "narration_sha256": "014ed4d5b2e17f0cb606bbaabb4acfd38402970bfaa909780bc24dca42787dd1",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      940,
+      1672
+    ],
+    "bytes": 3015063,
+    "sha256": "9b155f7a2584a80f794d9e74ef7d907a3c9db48dff07418f52636e16a1738e8e",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-B-SH02",
+    "episode": "S02E05",
+    "part": "S02E05-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH02-v01.png",
+    "story_use": "Two archers release arrows",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Wide cinematic frame showing Arjuna with indigo cloth and Shiva disguised as dignified natural brown-skinned forest hunter wearing practical ochre brown cloth, hair tied loosely, NO crescent, serpent, trident or third eye; both bows released toward distant offscreen boar. No arrow impacts or wounds. Parvati hunter companion nearby in moss/red natural cotton, minimal adornment.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "014ed4d5b2e17f0cb606bbaabb4acfd38402970bfaa909780bc24dca42787dd1",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3165948,
+    "sha256": "27bb8f4a721e5090550d21c9afff6623355ac9b2360087824fb0803d0f867d87",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-B-SH03",
+    "episode": "S02E05",
+    "part": "S02E05-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH03-v01.png",
+    "story_use": "The hunter couple emerges",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Dignified disguised Kirata hunter and female companion emerge from pine shade holding simple wooden bows lowered, warm brown skin, practical ochre-brown cloth and moss-red companion, no deity signs or crowns. Arjuna facing them in foreground. No animal visible.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "014ed4d5b2e17f0cb606bbaabb4acfd38402970bfaa909780bc24dca42787dd1",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3127152,
+    "sha256": "49d9dd06e55c1b746a659ba61dfe0859c0aba92b8176743f0cdccdb9bf989c4f",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-B-SH04",
+    "episode": "S02E05",
+    "part": "S02E05-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH04-v01.png",
+    "story_use": "Dispute over the hunt",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna and Kirata hunter face each other in a tense verbal dispute in pine clearing. Arjuna visibly agitated and hunter calm with soft smile. Hunter companion watches composed. Offscreen fallen boar, no injuries shown.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "014ed4d5b2e17f0cb606bbaabb4acfd38402970bfaa909780bc24dca42787dd1",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3014258,
+    "sha256": "b558a99e667ac31dda2af94773fecbf30ea4668582ad80b9356e405a44081beb",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna and Kirata hunter face each other in a tense verbal dispute in pine clearing. Arjuna visibly agitated and hunter calm with soft smile. Hunter companion watches composed. Offscreen fallen boar, no injuries shown. The supplied scene of the hunter couple is strictly the human disguise continuity guide: Kirata is a plain forest hunter, not divine Shiva yet. Absolutely NO serpent, crescent, third eye, sacred forehead stripes, tiger skin clothing, trident, crown or elaborate gold adornment on either hunter. No reveal in this frame. Arjuna retains the indigo drape. Use first reference for Arjuna identity, second for disguised hunter costume and visual continuity; if shrine reference is present use its clay lingam design only.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH03-v01.png"
+    ]
+  },
+  {
+    "id": "S02E05-C-SH01",
+    "episode": "S02E05",
+    "part": "S02E05-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-C-SH01-v01.png",
+    "story_use": "Arjuna's arrows fail",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna draws traditional bow, Kirata in dignified brown hunter clothing several meters away, faint dissolving luminous arrow-like wisps harmlessly fading in air before hunter; no impact on body. Both adult warriors, no deity signs on hunter. Mountain clearing.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_sha256": "899c54d4908e430e126f243c0df0292ceffa057f6f22bef930b3853a9df0085c",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2883759,
+    "sha256": "dbb8ff66239952c24315a92c4f0089a699f9ed9bd8fbb34576c50b8d0d368b0a",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna draws traditional bow, Kirata in dignified brown hunter clothing several meters away, faint dissolving luminous arrow-like wisps harmlessly fading in air before hunter; no impact on body. Both adult warriors, no deity signs on hunter. Mountain clearing. The supplied scene of the hunter couple is strictly the human disguise continuity guide: Kirata is a plain forest hunter, not divine Shiva yet. Absolutely NO serpent, crescent, third eye, sacred forehead stripes, tiger skin clothing, trident, crown or elaborate gold adornment on either hunter. No reveal in this frame. Arjuna retains the indigo drape. Use first reference for Arjuna identity, second for disguised hunter costume and visual continuity; if shrine reference is present use its clay lingam design only.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH03-v01.png"
+    ]
+  },
+  {
+    "id": "S02E05-C-SH02",
+    "episode": "S02E05",
+    "part": "S02E05-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-C-SH02-v01.png",
+    "story_use": "Broken sword",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna stunned as he looks down at broken sword fragments resting on wet rock, empty quiver and bow lying nearby, Kirata standing calmly unharmed opposite. Avoid active impact, no injury or gore.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_sha256": "899c54d4908e430e126f243c0df0292ceffa057f6f22bef930b3853a9df0085c",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2818241,
+    "sha256": "b71f57af23b63ef9fe2fbcfeb81be267bf025b87a8ed99356fd2646a695e2a9b",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna stunned as he looks down at broken sword fragments resting on wet rock, empty quiver and bow lying nearby, Kirata standing calmly unharmed opposite. Avoid active impact, no injury or gore. The supplied scene of the hunter couple is strictly the human disguise continuity guide: Kirata is a plain forest hunter, not divine Shiva yet. Absolutely NO serpent, crescent, third eye, sacred forehead stripes, tiger skin clothing, trident, crown or elaborate gold adornment on either hunter. No reveal in this frame. Arjuna retains the indigo drape. Use first reference for Arjuna identity, second for disguised hunter costume and visual continuity; if shrine reference is present use its clay lingam design only.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH03-v01.png"
+    ]
+  },
+  {
+    "id": "S02E05-C-SH03",
+    "episode": "S02E05",
+    "part": "S02E05-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-C-SH03-v01.png",
+    "story_use": "Exhausted warrior",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna on his knees breathing heavily on wet grass and rocky mountain forest floor, Kirata stands steadily nearby, no active wrestling or fighting. The scene expresses realization rather than triumph.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_sha256": "899c54d4908e430e126f243c0df0292ceffa057f6f22bef930b3853a9df0085c",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2849953,
+    "sha256": "35a11f0d07ba2ba168217fc5c51e6d61132eda3e18069ede5269e4239757041d",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna on his knees breathing heavily on wet grass and rocky mountain forest floor, Kirata stands steadily nearby, no active wrestling or fighting. The scene expresses realization rather than triumph. The supplied scene of the hunter couple is strictly the human disguise continuity guide: Kirata is a plain forest hunter, not divine Shiva yet. Absolutely NO serpent, crescent, third eye, sacred forehead stripes, tiger skin clothing, trident, crown or elaborate gold adornment on either hunter. No reveal in this frame. Arjuna retains the indigo drape. Use first reference for Arjuna identity, second for disguised hunter costume and visual continuity; if shrine reference is present use its clay lingam design only.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH03-v01.png"
+    ]
+  },
+  {
+    "id": "S02E05-C-SH04",
+    "episode": "S02E05",
+    "part": "S02E05-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-C-SH04-v01.png",
+    "story_use": "Humility beside the clay shrine",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna turns to his handmade clay lingam on wet stone and looks humbled with joined hands; behind him warm dawn light begins to spread through pines. Kirata indistinct silhouette far behind, no overt deity signs yet.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva"
+    ],
+    "status": "generated",
+    "narration_sha256": "899c54d4908e430e126f243c0df0292ceffa057f6f22bef930b3853a9df0085c",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2778079,
+    "sha256": "864447035219bfdcade369ce8765e709a6dccdce7c9d68519de01bedc0b6038d",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna turns to his handmade clay lingam on wet stone and looks humbled with joined hands; behind him warm dawn light begins to spread through pines. Kirata indistinct silhouette far behind, no overt deity signs yet. The supplied scene of the hunter couple is strictly the human disguise continuity guide: Kirata is a plain forest hunter, not divine Shiva yet. Absolutely NO serpent, crescent, third eye, sacred forehead stripes, tiger skin clothing, trident, crown or elaborate gold adornment on either hunter. No reveal in this frame. Arjuna retains the indigo drape. Use first reference for Arjuna identity, second for disguised hunter costume and visual continuity; if shrine reference is present use its clay lingam design only.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-02/episodes/episode-05/production/assets/S02E05-B-SH03-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-02/episodes/episode-05/production/assets/S02E05-A-SH04-v01.png"
+    ]
+  },
+  {
+    "id": "S02E05-D-SH01",
+    "episode": "S02E05",
+    "part": "S02E05-D",
+    "order": 13,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-D-SH01-v01.png",
+    "story_use": "Shiva and Parvati reveal their divine forms",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Arjuna kneels in awe before Shiva and Parvati revealed in divine forms as reference, crescent, third eye serpent trident for Shiva, deep red moss drapery and modest gold for Parvati. Pine clearing filled with warm golden mist, no theatrical explosion.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "e07cf6e7c27c4d197f594744f93dcd7c01bbb2d2ff57e5581b656562735d2542",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2776225,
+    "sha256": "545edebdba563430b25989df2cf17ac37cb37b300b2b235b1e904034436a51e7",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-D-SH02",
+    "episode": "S02E05",
+    "part": "S02E05-D",
+    "order": 14,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-D-SH02-v01.png",
+    "story_use": "Shiva lifts the humbled Arjuna",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Shiva gently places hand on Arjuna shoulder, raising him from reverent kneeling; Parvati stands beside them with compassionate expression. Distinct identities, divine Shiva as reference, no violence.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "e07cf6e7c27c4d197f594744f93dcd7c01bbb2d2ff57e5581b656562735d2542",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2966829,
+    "sha256": "0b42b4b64a91fe261aaf1f1c1f624aeacd7829f8a1e624ff361576ddf8471247",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E05-D-SH03",
+    "episode": "S02E05",
+    "part": "S02E05-D",
+    "order": 15,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-D-SH03-v01.png",
+    "story_use": "The gift of Pashupata with responsibility",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Divine Shiva and Parvati before kneeling Arjuna, Shiva offers a symbolic small golden light held between palms to represent the gift of Pashupata, not a functional weapon. Arjuna hands joined, solemn expression and respectful attentive posture. No textual marks.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna",
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "narration_sha256": "e07cf6e7c27c4d197f594744f93dcd7c01bbb2d2ff57e5581b656562735d2542",
+    "sha256": "4bd6c5a27c4224fd152500d0e92a29517a88d17d234e1b3b4d03c4d75046d904",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2975500,
+    "generated_at": "2027-01-01T13:24:16.589337+00:00",
+    "generated_prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Divine Shiva and Parvati before kneeling Arjuna, Shiva offers a symbolic small golden light held between palms to represent the gift of Pashupata, not a functional weapon. Arjuna hands joined, solemn expression and respectful attentive posture. No textual marks. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E05-D-SH04",
+    "episode": "S02E05",
+    "part": "S02E05-D",
+    "order": 16,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-05",
+    "asset": "seasons/season-02/episodes/episode-05/production/assets/S02E05-D-SH04-v01.png",
+    "story_use": "A changed man continues his journey",
+    "prompt": "Create ONE 9:16 portrait photoreal cinematic still for Malayalam Hindu mythology anthology Kathaneram. Ancient South Asian mythic natural lighting, realistic skin/woven cotton, expressive readable faces, no text or reference sheet layout, no watermarks, no gore, no actor likeness, no modern objects. Keep lower 18% clear for captions. Use character references only for identity and appropriate wardrobe. Maintain consistent mountain pine-forest geography and Arjuna’s warm brown skin, long concentrated face, high tied black hair, plain indigo unarmoured drape and pale sash. Long vertical view of Arjuna walking alone onward into high Himalayan pine mountains, carrying his bow at rest and looking toward dawn. Simple indigo and pale sash, natural warm light on misty snowy ridges, quiet humility and hope.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "arjuna"
+    ],
+    "status": "generated",
+    "narration_sha256": "e07cf6e7c27c4d197f594744f93dcd7c01bbb2d2ff57e5581b656562735d2542",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      940,
+      1672
+    ],
+    "bytes": 2927155,
+    "sha256": "b46898d5c3b4af54abad4720e6b1333d42bd1bb233970505d84fc2758d5297e2",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  }
+]

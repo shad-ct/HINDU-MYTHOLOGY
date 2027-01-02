@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E03-A` | അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന് | `storytelling` | 158 | 69–93s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E03-B` | തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും | `storytelling` | 148 | 65–89s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E03-C` | ഒരു പിടി അവില് പകർന്ന തൃപ്തി | `softly` | 151 | 66–89s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E03-A` | അളകാപുരിയിലെ സ്വർണ്ണവിരുന്ന് | `curious` | 198 | 87–118s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E03-B` | തീരാത്ത വിശപ്പും തളർന്ന ആതിഥേയനും | `tense` | 183 | 80–110s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E03-C` | ഒരു പിടി അവില് പകർന്ന തൃപ്തി | `curious` | 182 | 79–108s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

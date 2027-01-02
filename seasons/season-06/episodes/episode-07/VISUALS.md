@@ -9,7 +9,7 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S06E07-A — താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E07-A (താരകാസുരവധം — താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും). World: Deva encampment and open mythic battlefield; vel/spear silhouette consistent, no modern military kit. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E07-A (താരകാസുരവധം — താരകാസുരന്റെ തപസ്സും വരത്തിന്റെ ഗർവ്വും). World: Deva encampment and open mythic battlefield; vel/spear silhouette consistent, no modern military kit. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S06E07-B — സേനകളേറ്റുമുട്ടിയ മഹാസമരം (primary keyframe brief)

@@ -1,13 +1,13 @@
 # Season 06 — work log and backlog (v0.3 deep storytelling multipart)
 
-Updated at 2026-12-31T18:58:43+05:30.
+Updated at 2027-01-01T11:06:39+05:30.
 
 ## Version history
 
 | Version | Episodes | Parts | Spoken words | Status | Archive |
 | --- | --- | --- | --- | --- | --- |
 | v0.1 | 9 | 9 (6-beat shorts) | 766 | Superseded, preserved | [archive/pre-detail-rewrite](../../archive/pre-detail-rewrite/seasons/season-06/README.md) |
-| **v0.3** | **9** | **28 named parts** | **4031** (5.26× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season06.txt)) |
+| **v0.3** | **9** | **28 named parts** | **5123** (6.69× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season06.txt)) |
 
 ## Open gates
 

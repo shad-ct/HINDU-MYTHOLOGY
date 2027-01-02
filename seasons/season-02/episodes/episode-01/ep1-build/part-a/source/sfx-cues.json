@@ -1,0 +1,166 @@
+{
+  "cues": [
+    {
+      "id": "A_C01_open_bell",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 0.25,
+      "align_mode": "onset",
+      "gain_db": -18.5,
+      "lowpass_hz": 1800,
+      "pitch_rate": 0.62,
+      "fade_out_sec": 3.0,
+      "desc": "Distant sacred ashram bell opening twilight"
+    },
+    {
+      "id": "A_C02_lamp_warm",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 15.1,
+      "align_mode": "onset",
+      "gain_db": -20.0,
+      "lowpass_hz": 300,
+      "desc": "Soft grounding pulse entering evening lamp lighting"
+    },
+    {
+      "id": "A_C03_breeze_sweep",
+      "file": "whoosh/fs-264777-swoosh.ogg",
+      "anchor_sec": 23.12,
+      "align_mode": "peak",
+      "trim_start": 1.0,
+      "trim_end": 3.7,
+      "gain_db": -18.0,
+      "lowpass_hz": 1200,
+      "desc": "Gentle forest wind stirring the lamp flame"
+    },
+    {
+      "id": "A_C04_tear_drop",
+      "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
+      "anchor_sec": 35.3,
+      "align_mode": "onset",
+      "gain_db": -21.0,
+      "lowpass_hz": 240,
+      "desc": "Muted heartache weight on Marudvati's longing"
+    },
+    {
+      "id": "A_C05_shiva_riser",
+      "file": "riser/fs-685256-riser-sound-effect-short-wav.ogg",
+      "anchor_sec": 53.65,
+      "align_mode": "end",
+      "trim_start": 0.2,
+      "trim_end": 2.42,
+      "gain_db": -15.5,
+      "lowpass_hz": 1700,
+      "fade_out_sec": 0.35,
+      "desc": "Luminous build before Shiva manifests"
+    },
+    {
+      "id": "A_C06_shiva_impact",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 53.8,
+      "align_mode": "peak",
+      "trim_start": 0.4,
+      "trim_end": 3.85,
+      "gain_db": -14.0,
+      "lowpass_hz": 1150,
+      "fade_out_sec": 2.6,
+      "desc": "Majestic serene presence as Shiva appears"
+    },
+    {
+      "id": "A_C07_shiva_bell",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 54.05,
+      "align_mode": "onset",
+      "gain_db": -16.5,
+      "lowpass_hz": 2100,
+      "pitch_rate": 0.72,
+      "fade_out_sec": 3.2,
+      "desc": "Sacred golden shimmer harmonic on darshan"
+    },
+    {
+      "id": "A_C08_choice_shift",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 73.32,
+      "align_mode": "peak",
+      "gain_db": -19.0,
+      "lowpass_hz": 1150,
+      "desc": "Subtle airy shift to the two-path boon"
+    },
+    {
+      "id": "A_C09_wind_stops",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 92.6,
+      "align_mode": "onset",
+      "gain_db": -18.5,
+      "lowpass_hz": 280,
+      "desc": "Stillness settling as even the ashram wind halts"
+    },
+    {
+      "id": "A_C10_choice_pulse",
+      "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
+      "anchor_sec": 111.0,
+      "align_mode": "onset",
+      "gain_db": -17.5,
+      "lowpass_hz": 260,
+      "desc": "Solemn weight as they choose the radiant brief life"
+    },
+    {
+      "id": "A_C11_birth_sweep",
+      "file": "whoosh/fs-169867-swoosh.ogg",
+      "anchor_sec": 113.58,
+      "align_mode": "peak",
+      "gain_db": -19.0,
+      "lowpass_hz": 1250,
+      "desc": "Warm morning transition into Markandeya's birth"
+    },
+    {
+      "id": "A_C12_birth_chime",
+      "file": "ding/fs-571513-soft-notifications-bell-ding-d.ogg",
+      "anchor_sec": 114.15,
+      "align_mode": "onset",
+      "gain_db": -19.5,
+      "lowpass_hz": 1950,
+      "pitch_rate": 0.78,
+      "fade_out_sec": 1.6,
+      "desc": "Soft hopeful morning chime greeting the infant"
+    },
+    {
+      "id": "A_C13_learn_whip",
+      "file": "transition/fs-683096-woosh.ogg",
+      "anchor_sec": 123.02,
+      "align_mode": "peak",
+      "gain_db": -18.0,
+      "lowpass_hz": 1300,
+      "desc": "Gentle time-skip sweep to boy studying Vedas"
+    },
+    {
+      "id": "A_C14_shadow_dip",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 134.1,
+      "align_mode": "onset",
+      "gain_db": -16.5,
+      "lowpass_hz": 680,
+      "fade_out_sec": 2.4,
+      "desc": "Unspoken dread returning on Marudvati at the doorway"
+    },
+    {
+      "id": "A_C15_age16_pulse",
+      "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
+      "anchor_sec": 144.88,
+      "align_mode": "onset",
+      "gain_db": -17.5,
+      "lowpass_hz": 300,
+      "desc": "Quiet heartbeat pulse marking the sixteenth-year boundary"
+    },
+    {
+      "id": "A_C16_outro_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 163.4,
+      "align_mode": "end",
+      "trim_start": 0.0,
+      "trim_end": 2.0,
+      "gain_db": -17.0,
+      "lowpass_hz": 1150,
+      "fade_out_sec": 0.85,
+      "desc": "Subtle somber bridge leading into Part B"
+    }
+  ]
+}

@@ -18,17 +18,17 @@ Proposed base title: **കൽക്കി: പുരാണം ഭാവിയെ
 
 - Preserved episode ID: `S07E10` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **327 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-10/README.md), 3.59×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **142–193s total** (2.4–3.2 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **476 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-10/README.md), 5.23×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **206–278s total** (3.4–4.6 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E10-A | [യുഗചക്രവും കലിയുഗത്തിന്റെ പുരാണചിത്രവും](parts/part-a.md) | 109 | 47–64s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E10-B | [ശംഭലഗ്രാമവും വിഷ്ണുയശസ്സും](parts/part-b.md) | 96 | 42–57s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E10-C | [പുനഃസ്ഥാപനവും നമ്മുടെ ഉത്തരവാദിത്തവും](parts/part-c.md) | 122 | 53–72s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E10-A | [യുഗചക്രവും കലിയുഗത്തിന്റെ പുരാണചിത്രവും](parts/part-a.md) | 151 | 65–88s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E10-B | [ശംഭലഗ്രാമവും വിഷ്ണുയശസ്സും](parts/part-b.md) | 139 | 60–81s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E10-C | [പുനഃസ്ഥാപനവും നമ്മുടെ ഉത്തരവാദിത്തവും](parts/part-c.md) | 186 | 81–109s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

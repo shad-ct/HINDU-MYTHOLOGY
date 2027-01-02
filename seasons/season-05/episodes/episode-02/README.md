@@ -18,17 +18,17 @@ Proposed base title: **യോഗനിദ്രയിൽനിന്ന് വ�
 
 - Preserved episode ID: `S05E02` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **571 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-02/README.md), 6.34×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **248–335s total** (4.1–5.6 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **695 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-05/episodes/episode-02/README.md), 7.72×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **301–406s total** (5.0–6.8 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S05E02-A | [പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും](parts/part-a.md) | 192 | 83–113s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S05E02-B | [അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും](parts/part-b.md) | 188 | 82–110s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S05E02-C | [ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും](parts/part-c.md) | 191 | 83–112s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S05E02-A | [പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും](parts/part-a.md) | 239 | 103–140s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S05E02-B | [അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും](parts/part-b.md) | 233 | 101–136s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S05E02-C | [ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും](parts/part-c.md) | 223 | 97–130s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

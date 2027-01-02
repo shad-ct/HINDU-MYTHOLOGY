@@ -18,18 +18,18 @@ Proposed base title: **കാളിയനെ കൊന്നില്ല; യമ
 
 - Preserved episode ID: `S03E02` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **712 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-02/README.md), 7.91×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **308–418s total** (5.1–7.0 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **898 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-02/README.md), 9.98×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **389–528s total** (6.5–8.8 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S03E02-A | [യമുനയിലെ കയവും കാളിയന്റെ പഴയ ഭയവും](parts/part-a.md) | 192 | 83–113s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S03E02-B | [കദംബച്ചോട്ടിൽനിന്ന് ആഴങ്ങളിലേക്ക്](parts/part-b.md) | 180 | 78–106s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S03E02-C | [ഫണങ്ങളിലെ നൃത്തവും നാഗപത്നികളുടെ അപേക്ഷയും](parts/part-c.md) | 169 | 73–99s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S03E02-D | [കൊല്ലാതെ അവസാനിച്ച പോരാട്ടം](parts/part-d.md) | 171 | 74–100s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S03E02-A | [യമുനയിലെ കയവും കാളിയന്റെ പഴയ ഭയവും](parts/part-a.md) | 248 | 108–146s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S03E02-B | [കദംബച്ചോട്ടിൽനിന്ന് ആഴങ്ങളിലേക്ക്](parts/part-b.md) | 224 | 97–132s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S03E02-C | [ഫണങ്ങളിലെ നൃത്തവും നാഗപത്നികളുടെ അപേക്ഷയും](parts/part-c.md) | 211 | 91–124s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S03E02-D | [കൊല്ലാതെ അവസാനിച്ച പോരാട്ടം](parts/part-d.md) | 215 | 93–126s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 
@@ -38,3 +38,11 @@ No child viewer imitation staging, no drowning realism. Do not kill Kaliya in th
 ## Next action
 
 Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.
+
+<!-- still-delivery:start -->
+## Provisional still-image delivery
+
+**7/16 selected stills verified** (A: 4/4, B: 3/4, C: 0/4, D: 0/4). The user authorized stills before narration; timing is provisional. No audio/video changed. [Exact prompts and references](production/source/image-manifest.json).
+
+[Shot order](SHOT_LIST.md).
+<!-- still-delivery:end -->

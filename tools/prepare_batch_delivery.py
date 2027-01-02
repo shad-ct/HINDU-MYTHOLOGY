@@ -43,6 +43,8 @@ def prepare5():
  cfg=json.loads((P/'source/sfx-cues.json').read_text());rate=48000;D=T['duration'];total=round(D*rate)
  def read(path):
   b=subprocess.check_output(['ffmpeg','-v','error','-i',str(path),'-f','f32le','-ac','1','-ar',str(rate),'-']);return np.frombuffer(b,dtype='<f4').copy()
+ # DEPRECATED AUDIO BED (2027-01-01): Historical S01E03 wind-only ambience bed.
+ # Do NOT reuse for S02E02+ — use quiet melodic background music per planning/POST_PRODUCTION_STANDARD.md.
  wind=read(R/'demos/S01E03/audio/effects/music-61.8s-89e5a9534e38.wav')
  seg=[wind[round(a*rate):round(b*rate)] for a,b in cfg['ambience']['segments_used_sec']]
  bed=seg[0];cross=round(.7*rate)

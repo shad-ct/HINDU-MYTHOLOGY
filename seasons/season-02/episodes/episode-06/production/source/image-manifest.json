@@ -1,0 +1,354 @@
+[
+  {
+    "id": "S02E06-A-SH01",
+    "episode": "S02E06",
+    "part": "S02E06-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-A-SH01-v01.png",
+    "story_use": "Ravana crosses the clouds on Pushpaka",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Wide low-angle image, Ravana aboard an ornate ancient golden flying vimana resembling a palatial chariot among clouds. Wine-red drapery whipping, snow-covered Himalaya approaching. No modern aircraft.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen; Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2734613,
+    "sha256": "2df5b76c23d1d1fc962e2225d480001fc4cc12d7a59186251ddb1f4ce5cacd66",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-A-SH02",
+    "episode": "S02E06",
+    "part": "S02E06-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-A-SH02-v01.png",
+    "story_use": "The aircraft halts at Kailasa",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Medium shot Ravana at its railing gesturing in frustrated command, hovering golden vimana absolutely still before a towering distinct snow-covered mountain peak with clouds streaming past. Mountain scale contrasts with king.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen; Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2752447,
+    "sha256": "8c4a12587a0dd517458200babc17cf46f788777ebaeaf9d38a36855ca1f19ee7",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-A-SH03",
+    "episode": "S02E06",
+    "part": "S02E06-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-A-SH03-v01.png",
+    "story_use": "Nandi blocks the sacred path",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. At rocky mountain approach, dignified white-grey sacred zebu Nandi with naturally curved horns and bronze bell stands calmly blocking proud Ravana. Use bull form accurately, narrative speech conveyed by posture rather than humanoid mimicry. Golden vimana in distant background.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nandi/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana",
+      "nandi"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen; Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3306557,
+    "sha256": "5df2ad657c9585b494d1574ceed105fc5bb21899ee6bcec50af7b69cd23e864c",
+    "review": "visually inspected for cast continuity, portrait framing and no text; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-A-SH04",
+    "episode": "S02E06",
+    "part": "S02E06-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-A-SH04-v01.png",
+    "story_use": "Ravana dismisses the warning",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Three-quarter ground level two-shot, contemptuous Ravana dismissively gestures toward Nandi, Nandi remains composed and alert at the snowy pass. A rocky slope rises beyond, foreshadowing his pride.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nandi/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana",
+      "nandi"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3332896,
+    "sha256": "68ccb22c2c0c6600e29848a8d14db99f4e3b033e127b51a57db4019964fa9d51",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-B-SH01",
+    "episode": "S02E06",
+    "part": "S02E06-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-B-SH01-v01.png",
+    "story_use": "Ravana attempts to lift Kailasa",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Wide low angle, Ravana braces beneath a massive overhanging rock slab of Kailasa, exerting strength. Mythic twenty arms suggested by partially obscured symmetrical divine arms reaching beneath mountain, preserve one recognizable face and coherent anatomy, no impossible visible count, rocks and snow disturbed.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3141094,
+    "sha256": "4bc82df58c7940f2f3b9e851ed9b8b1a64d6048220851cfc778c26be27c22c18",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-B-SH02",
+    "episode": "S02E06",
+    "part": "S02E06-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-B-SH02-v01.png",
+    "story_use": "The summit shakes",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Medium wide scene on the snow-dusted summit rocky ledge, Shiva seated in calm meditation beside Parvati, she holds his shoulder in alarm at the tremor; snow and pebbles drifting from ledge, trident stands untouched, not a fight.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2814415,
+    "sha256": "bf60b7d28dfa11dbb675a536243ac9c64c1158f59c1a00402e3ec0a2b160b87d",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-B-SH03",
+    "episode": "S02E06",
+    "part": "S02E06-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-B-SH03-v01.png",
+    "story_use": "Shiva presses one toe",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Close shot of seated Shiva calm, one bare foot's big toe lightly presses the summit stone, Parvati nearby reassured, no exaggerated stomp, keep faces visible in depth, slight subtle compression of stone.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/parvati/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "parvati"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2723540,
+    "sha256": "f6ca8abe749c3e78dbaa82d8f972cd8d51035ade3be986cbb908b3a85bcf7fd6",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "4bd7125fda208773abf19220d9ee4603d2e8c6929d4453939b7a7c6078292ae8",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S02E06-B-SH04",
+    "episode": "S02E06",
+    "part": "S02E06-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-B-SH04-v01.png",
+    "story_use": "Mountain settles and Ravana is humbled",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Ground level Ravana kneeling awkwardly beneath a huge settled rock shelf, hands obscured and pinned beyond edge but no gore, his recognizable face expresses shock and helplessness, dust falling around. No graphic injury.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2885207,
+    "sha256": "f2f20ac4f1ea60b93cd33bd9e1bcdab1b52d47f783706f9b5e768f1f4a00d316",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "c71d3f584d248de7543fdafeb97f7276666fb27b191cba8cad1b128e09b4a6cb",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S02E06-C-SH01",
+    "episode": "S02E06",
+    "part": "S02E06-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-C-SH01-v01.png",
+    "story_use": "Ministers counsel surrender",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Medium low angle at rocky foothill. Ravana still pinned non-graphically beside rock overhang, two modest distinct adult ministers kneel nearby counsel prayer, weapons absent, concerned expressions. Keep arms mostly obscured behind rock.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2886315,
+    "sha256": "28f4b3da3ed8a0225c12c3aec12b2834f1fa9526df04ad849380992f30195e2a",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen",
+    "source_dimensions": [
+      981,
+      1602
+    ],
+    "source_sha256": "0b5092bbfc6905d1ab0e580d1d28c7bc8658e7f2a8fc6b1fc4148ef115e2a167",
+    "formatting": "center-cropped and resized to portrait 9:16"
+  },
+  {
+    "id": "S02E06-C-SH02",
+    "episode": "S02E06",
+    "part": "S02E06-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-C-SH02-v01.png",
+    "story_use": "Ravana prays with humility",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Close emotional view of humbled Ravana under stone with eyes lowered and face reformed through devotion, crowns and burgundy cloth unchanged, warm light begins on face through snow clouds, no musical text or instrument.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      940,
+      1672
+    ],
+    "bytes": 2856125,
+    "sha256": "5859bc3c096d766b06a0d315bfc69c7324a89f92470a09c463ea96eb4f09a29f",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-C-SH03",
+    "episode": "S02E06",
+    "part": "S02E06-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-C-SH03-v01.png",
+    "story_use": "Shiva frees and blesses Ravana",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. At the foot of Kailasa, Ravana free and kneeling with bowed head, Shiva standing before him compassionately presenting a single curved ceremonial divine sword Chandrahāsa, trident separately upright. No battle, no blood, deep reverence.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2958010,
+    "sha256": "91d837c7c8f6d42eb60b860118d497ee6e5265e1b94ebe867a56ed35f497c7ab",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S02E06-C-SH04",
+    "episode": "S02E06",
+    "part": "S02E06-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-06",
+    "asset": "seasons/season-02/episodes/episode-06/production/assets/S02E06-C-SH04-v01.png",
+    "story_use": "Ravana reflects beneath Kailasa",
+    "prompt": "One original 9:16 cinematic photoreal South Asian mythic still, natural materials, realistic expressive anatomy and restrained gold. Reference sheets establish face/wardrobe only; no lettering or collage. Snow-dusted rocky Himalayan Kailasa, chariot gold, muted ochre and wine red. Keep lower 18% and corners clear for later captions. No blood, injury, modern objects, actor likeness, baked-in text. Wide portrait shot Ravana at foothills after release, sword sheathed against his side, looking back solemnly at the magnificent mountain, golden vimana in distance; humility not triumphant, dusk light, reflective closing shot.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/ravana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "ravana"
+    ],
+    "status": "generated",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2859271,
+    "sha256": "f38ed77a00a027df3cede6bae6cf9ac51d4aaea34e6bff05b555d4c5aaf77a94",
+    "review": "visually inspected; editorial approval pending",
+    "tool": "built-in image_gen"
+  }
+]

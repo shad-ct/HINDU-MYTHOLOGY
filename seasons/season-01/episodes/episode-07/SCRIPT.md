@@ -1,8 +1,10 @@
-# S01E07 — complete Malayalam voice-over
+# S01E07 — complete Malayalam voice-over (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 **One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
 
-Provisional board length: 55s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+Provisional board length: 60s (102 words). Native-language polish, pronunciation audition and measured TTS timing remain open.
 
 ## S01E07-SH01 · 00–08s (estimate)
 
@@ -44,10 +46,10 @@ Performance: clear logical progression.
 
 യുധിഷ്ഠിരൻ നകുലനെ തിരഞ്ഞെടുത്തു. കുന്തിയുടെ മകനായി താൻ ജീവിച്ചിരിക്കുന്നു. മാദ്രിയുടെ മകനും ജീവിക്കണം. രണ്ട് അമ്മമാർക്കും നീതി വേണമെന്നായിരുന്നു കാരണം.
 
-## S01E07-SH06 · 45–55s (estimate)
+## S01E07-SH06 · 45–60s (estimate)
 
-Performance: release into warmth, then new hook.
+Performance: release into warmth, then intriguing cliffhanger.
 
 മലയാളം ഭാവനിർദേശം: സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.
 
-ആ നീതിബോധത്തിൽ പ്രസന്നനായ യക്ഷൻ നാലുപേരെയും തിരികെ നൽകി. അദ്ദേഹം ധർമ്മദേവനായിരുന്നു. അടുത്തത്, എല്ലാം നഷ്ടപ്പെട്ട നളനെ കണ്ടെത്താൻ ദമയന്തി ഒരുക്കിയ പദ്ധതി.
+ആ നീതിബോധത്തിൽ പ്രസന്നനായ ധർമ്മദേവൻ നാലുപേരെയും തിരികെ നൽകി. പക്ഷേ വിധിയോട് യുദ്ധം ചെയ്യേണ്ടി വന്നത് യുധിഷ്ഠിരൻ മാത്രമല്ല... രൂപം മാറിപ്പോയ നളനെ കണ്ടുപിടിക്കാൻ, സ്വന്തം വിവാഹത്തിന്റെ വാർത്ത പരത്തിയ ദമയന്തിയുടെ രഹസ്യതന്ത്രം എത്ര വലിയ പരീക്ഷയായിരുന്നു?

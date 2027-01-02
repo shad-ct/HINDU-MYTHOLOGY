@@ -1,10 +1,24 @@
+# Background music standard — replace white-noise ambient beds — 2027-01-01
+
+Explicit user feedback after S02E01 ("the background sound which is so annoying... like the white noise kind of sound... add background music itself... and also lower the sound a little bit for the background music so that we can actually hear the narration"):
+
+- **No white/pink/brown-noise or wind-hiss beds (S02E02 onward):** Never synthesize filtered noise beds (such as S02E01's `synthesize_forest_ambience()` at `-26.0 dBFS`) or reuse continuous wind-only ambience loops (such as S01E03's wind WAV) underneath narration.
+- **Approved epic 4-track Mixkit library (user auditioned & approved 2027-01-01):** Use **`#21` *Indian Meditations*** (Ahjay Stelino), **`#127` *Valley Sunset*** (Alejandro Magaña), **`#587` *Discover*** (Eugenio Mininni), and **`#614` *Silent Descent*** (Eugenio Mininni), pre-cut into **12 labeled situational cues** in [MUSIC_LIBRARY.md](MUSIC_LIBRARY.md) / [music_library.json](music_library.json) (gitignored audio in `audio-library/music/`). Crossfade cues smoothly (`2.0–2.5 s` equal-power cosine) to match each scene's emotion for a soothing, epic storytelling experience. Rejected/excluded tracks: `#184` (modern beat), `#205` (noisy percussion), `#525` (excluded by user).
+- **Quiet, melodic, story-matched background music (mandatory default for S02E02+):** Normalized to **`-35.0 LUFS`** (`-34.0` to `-36.0 LUFS` pre-duck), shaped with HPF `60 Hz`, `-3.5 dB` presence dip at `2.4 kHz` (`Q=1.0`), LPF `10.5 kHz`, and strongly sidechain-ducked beneath narration (`threshold=0.025:ratio=6:attack=15:release=380`), keeping ≥ `16 dB` voice-over-music separation during active speech.
+- **Sparse CC0 one-shot SFX only:** Optional brief, realistic one-shot SFX placed in measured breath pauses (never continuous hiss/noise beds).
+- **Existing exports preserved:** Keep S01E01–S02E01 and the existing trailer unchanged unless separately requested.
+
+Full spec: [POST_PRODUCTION_STANDARD.md](POST_PRODUCTION_STANDARD.md).
+
+---
+
 # Post-production v2, branding & `finish/` catalog standard — 2026-12-31
 
 Reconfirmed and expanded during S01E05 v2 (`ep5-v2/` using `2_47PM` WAV; earlier `production/` build preserved separately):
 
 - **Signature Ep 3/4 branding overlay:** All branded `clean` and `captioned` exports reuse the `കഥാനേരം` / `S01 / EXX` / gold-hairline / footer-title layout, rendering Latin codes in **`DejaVuSans.ttf`** (never `NotoSansMalayalam`, preventing tofu boxes `□`), with stronger daytime top scrim + soft Gaussian drop shadow and smooth fade-in/fade-out.
 - **Character animation, VFX, grading & transitions:** Localized C¹ `cv2.remap` character/cloth/flag/creature animation, volumetric sun shafts, rolling mist/dust, 3-layer parallax particles, progressive story-arc LUTs, and story-motivated visual transitions (dust-sweep, wind whip, shadow dip, sharp emotional cut, soft exhale dissolve, cool mist dissolve, fade-through-black).
-- **Audio & SFX mastering:** Stereo `48 kHz` sidechain-ducked mix combining the untouched narration WAV, dynamically act-shaped outdoor ambience (bow snap excluded), and real CC0 SFX cues placed in measured breath pauses — calibrated to **`-16.0 LUFS` integrated, true peak `≤ -2.0 dBFS`**, with `CREDITS-sfx.txt` and 5 waveform proof PNGs.
+- **Audio & SFX mastering *(superseded for S02E02+ by the 2027-01-01 background music decision above)*:** Historical S01E05/S02E01 builds used stereo `48 kHz` sidechain-ducked outdoor/forest noise ambience + CC0 SFX calibrated to **`-16.0 LUFS` integrated, true peak `≤ -2.0 dBFS`**. From **S02E02 onward**, replace ambient noise beds with quiet, melodic background music (`-34` to `-36 LUFS` pre-duck) + sparse CC0 one-shot SFX, keeping the `-16.0 LUFS` / `≤ -2.0 dBFS` master spec and 5 waveform proof PNGs.
 - **Consolidated finished folder:** Root [finish/](../finish/) holds copied final narrated videos and thumbnails named `s01ep01`…`s01ep05` (plus the series trailer) alongside a single catalog [finish/README.md](../finish/README.md) with all file specs, titles, descriptions, and hashtags. Silent previews (`S01E06`–`S01E12`) stay out of `finish/` until narrated and completed.
 
 Full spec: [POST_PRODUCTION_STANDARD.md](POST_PRODUCTION_STANDARD.md).

@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E04-A` | വിവാഹനിർദേശവും ദേവിയുടെ ഉറച്ച പ്രതിജ്ഞയും | `storytelling` | 196 | 84–114s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E04-B` | നിശുംഭന്റെ അന്ത്യവും ഹൃദയത്തിൽനിന്നുയർന്ന യോദ്ധാവും | `tense` | 196 | 85–115s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E04-C` | ഇവയെല്ലാം എന്റെ രൂപങ്ങൾ തന്നെ | `reverent` | 182 | 79–107s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S05E04-D` | നാരായണീസ്തുതിയും രണ്ടു വ്യത്യസ്ത വരങ്ങളും | `reverent` | 193 | 83–112s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S05E04-A` | വിവാഹനിർദേശവും ദേവിയുടെ ഉറച്ച പ്രതിജ്ഞയും | `curious` | 233 | 100–135s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E04-B` | നിശുംഭന്റെ അന്ത്യവും ഹൃദയത്തിൽനിന്നുയർന്ന യോദ്ധാവും | `tense` | 227 | 98–133s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E04-C` | ഇവയെല്ലാം എന്റെ രൂപങ്ങൾ തന്നെ | `firm` | 228 | 99–133s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E04-D` | നാരായണീസ്തുതിയും രണ്ടു വ്യത്യസ്ത വരങ്ങളും | `curious` | 223 | 97–130s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

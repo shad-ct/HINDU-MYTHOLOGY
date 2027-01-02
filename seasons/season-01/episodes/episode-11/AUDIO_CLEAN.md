@@ -1,4 +1,6 @@
-# S01E11 — narration only
+# S01E11 — narration only (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
@@ -13,5 +15,5 @@ Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
 ഉത്തരായണം വരെ അദ്ദേഹം കാത്തിരുന്നു. ആ ഇടവേളയിൽ യുധിഷ്ഠിരന് രാജധർമ്മവും ജീവിതപാഠങ്ങളും ഉപദേശിച്ചു. യുദ്ധത്തിന് ശേഷവും ആ ശബ്ദം തുടർന്നു.
 
-ഒടുവിൽ തിരഞ്ഞെടുത്ത സമയത്ത് ഭീഷ്മർ ജീവൻ വെടിഞ്ഞു. അടുത്ത കഥ മുഖ്യ ഇതിഹാസത്തിൽനിന്നല്ല, ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിൽനിന്നാണ്: മൂന്ന് അമ്പുകളുള്ള ബർബരീകൻ.
+ഒടുവിൽ തിരഞ്ഞെടുത്ത സമയത്ത് ഭീഷ്മർ ജീവൻ വെടിഞ്ഞു. പക്ഷേ കുരുക്ഷേത്രത്തിൽ ഒരിക്കൽപോലും അമ്പെയ്യാത്ത ഒരു വീരനെ അറിയാമോ? വെറും മൂന്ന് അമ്പുകൾകൊണ്ട് യുദ്ധത്തിന്റെ ഗതി മാറ്റാൻ കഴിയുമായിരുന്ന ബർബരീകനോട് കൃഷ്ണൻ ചോദിച്ചത് എന്തായിരുന്നു?
 ```

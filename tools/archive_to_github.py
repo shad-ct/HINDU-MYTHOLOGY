@@ -169,10 +169,27 @@ def resolve_unit_spec(tag: str, title: str | None = None, dirs: list[str] | None
     raise SystemExit(f"Unknown tag '{tag}'. Pass --dirs <path...> or use sXXepYY / built-in tag.")
 
 
+def is_non_redistributable_music(rel_posix: str) -> bool:
+    """Exclude standalone Mixkit music files from public GitHub Releases.
+
+    Mixkit Stock Music Free License allows music inside completed videos,
+    but forbids standalone redistribution of raw music tracks or stems.
+    """
+    low = rel_posix.lower()
+    if low.startswith("audio-library/music/"):
+        return True
+    if "/music-cache/" in low or "/audio-samples/" in low:
+        return True
+    if low.endswith("-music-bed.wav"):
+        return True
+    return False
+
+
 def collect_unit_files(spec: dict) -> tuple[list[Path], list[Path]]:
     """Return (tar_files, finish_files), deduplicated and sorted."""
     tar_set: set[Path] = set()
     finish_set: set[Path] = set()
+    skipped_music = 0
 
     for rel_dir in spec["dirs"]:
         base = ROOT / rel_dir
@@ -184,6 +201,9 @@ def collect_unit_files(spec: dict) -> tuple[list[Path], list[Path]]:
                 p = Path(dp) / name
                 rel = p.relative_to(ROOT).as_posix()
                 if is_heavy_media(rel):
+                    if is_non_redistributable_music(rel):
+                        skipped_music += 1
+                        continue
                     tar_set.add(p)
 
     finish_dir = ROOT / "finish"
@@ -192,8 +212,11 @@ def collect_unit_files(spec: dict) -> tuple[list[Path], list[Path]]:
             for p in finish_dir.glob(pattern):
                 if p.is_file():
                     rel = p.relative_to(ROOT).as_posix()
-                    if is_heavy_media(rel):
+                    if is_heavy_media(rel) and not is_non_redistributable_music(rel):
                         finish_set.add(p)
+
+    if skipped_music:
+        print(f"  [license-guard] Excluded {skipped_music} standalone Mixkit music file(s) from public Release tar.")
 
     key_fn = lambda p: p.relative_to(ROOT).as_posix()
     return sorted(tar_set, key=key_fn), sorted(finish_set, key=key_fn)

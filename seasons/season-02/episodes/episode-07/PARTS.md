@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E07-A` | ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും | `storytelling` | 143 | 62–84s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E07-B` | അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും | `storytelling` | 136 | 59–81s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E07-C` | തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും | `tense` | 151 | 66–89s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E07-A` | ഇരുട്ടിലെ ജനനവും ഹിരണ്യാക്ഷന്റെ വളർത്തലും | `whispering` | 180 | 78–105s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E07-B` | അറിവില്ലാത്ത മോഹവും കൈലാസയുദ്ധവും | `solemn` | 157 | 68–93s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E07-C` | തിരിച്ചറിവിൽ വിരിഞ്ഞ പശ്ചാത്താപവും ഗണസ്ഥാനവും | `softly` | 186 | 81–109s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

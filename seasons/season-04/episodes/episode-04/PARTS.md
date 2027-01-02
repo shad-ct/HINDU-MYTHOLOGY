@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E04-A` | ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും | `storytelling` | 178 | 77–104s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E04-B` | മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമ്മവാദവും | `softly` | 178 | 77–105s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E04-C` | പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും | `reverent` | 153 | 67–90s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E04-A` | ഞെട്ടലോടെ മടങ്ങിയ ഭരതനും സംശയത്തിന്റെ നിഴലും | `tense` | 217 | 93–126s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E04-B` | മരണവാർത്തയും സഹോദരന്മാരുടെ ധർമവാദവും | `solemn` | 217 | 94–127s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E04-C` | പാദുകഭരണവും അത്രിയുടെ ആശ്രമത്തിലേക്കുള്ള യാത്രയും | `firm` | 201 | 87–118s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

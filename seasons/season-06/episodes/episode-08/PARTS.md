@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S06E08-A` | മായാപത്മന്മാരുടെ അസുരസാമ്രാജ്യവും തിരുച്ചെന്തൂരും | `storytelling` | 115 | 50–69s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S06E08-B` | വീരബാഹുവിന്റെ ദൂത്യവും മായായുദ്ധവും | `firm` | 115 | 50–69s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S06E08-C` | മാമരവും മയിലും പൂവൻകോഴിയും | `solemn` | 121 | 52–71s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S06E08-A` | മായയുടെ മക്കളുടെ അസുരസാമ്രാജ്യവും തിരുച്ചെന്തൂരും | `curious` | 159 | 70–95s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S06E08-B` | വീരബാഹുവിന്റെ ദൂത്യവും മായായുദ്ധവും | `firm` | 148 | 65–89s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S06E08-C` | മാമരവും മയിലും പൂവൻകോഴിയും | `curious` | 147 | 64–88s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

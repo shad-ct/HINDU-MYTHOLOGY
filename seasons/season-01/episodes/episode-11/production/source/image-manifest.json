@@ -11,24 +11,26 @@
     "episode_number": 11,
     "order": 1,
     "asset": "production/assets/S01E11-SH01-v02.png",
-    "prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH01. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Elder Bhishma on a covered arrow bed, breathing visible, no wounds in close view. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "prompt": "Use case: illustration-story. Create exactly ONE portrait 9:16 cinematic realistic still for S01E11-SH01, mythic Kurukshetra after battle. Input reference is ONLY Bhishma identity, silver hair and beard and ivory attire. Main subject: ONLY elderly Bhishma, matching this reference face, reclining alive on his traditional bed of arrows on a quiet winter battlefield. Medium close view from a slightly raised angle. Silver long hair, white beard, medium brown lined face, aquiline nose, deep eyes, looking upward in solemn acceptance. A clean ivory cloth covers torso and all wounds; a cluster of arrow shafts under and around the cloth establishes the arrow bed without visible injury or blood. No other people in this frame, especially no young Devavrata flashback, no duplicate figure or inset. Soft cold dawn light, restrained warm rim, realistic cloth and metal, dignified non-graphic treatment. Lower 20 percent uncluttered for captions to be added later. No text, lettering, watermark, logos, decorative collage, no cinematic black bars. Single coherent scene, not a character sheet.",
     "references": [
       "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhishma/previews/review-sheet-v1.png"
     ],
-    "status": "correction in progress",
-    "generated_from": "/home/mrrobot/.codex/generated_images/01a2ca6c-90ee-7c40-8d13-812482603a5a/exec-1831f962-f09a-41eb-9c7a-0bce8ae52813.png",
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-a7eadfec-b2d2-4238-be33-f79b1aa0fc5c.png",
     "dimensions": [
       941,
       1672
     ],
-    "size_bytes": 2651852,
-    "review_state": "awaiting visual QA",
+    "size_bytes": 2826468,
+    "review_state": "basic visual QA completed; final recording/edit review remains",
     "previous_versions": [
       {
         "asset": "production/assets/S01E11-SH01-v01.png",
         "reason": "Remove young flashback figure from arrow-bed moment"
       }
-    ]
+    ],
+    "planned_prompt": "Create one original portrait 9:16 cinematic still for S01E11, shot S01E11-SH01. World: Riverbank memory of the vow; Kurukshetra tenth-day fall; winter-toned arrow bed after battle. Use captions to distinguish the fall from the later death. Exact moment: Elder Bhishma on a covered arrow bed, breathing visible, no wounds in close view. Identity/state anchors: Bhishma: Elderly tall warrior; medium brown lined skin, aquiline nose, deep-set eyes, long silver hair and white beard. White and muted silver, longbow. Young Devavrata has matching facial bone structure with black hair. Command, affection and solemn acceptance; arrow-bed is a later scene asset, not the base reference. Episode state: young Devavrata in memory; elderly commander; arrow-bed state with covered wounds. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "generation_tool": "built-in image_gen"
   },
   {
     "id": "S01E11-SH02",
@@ -55,7 +57,7 @@
       1672
     ],
     "size_bytes": 2885938,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E11-SH03",
@@ -82,7 +84,7 @@
       1672
     ],
     "size_bytes": 2964190,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E11-SH04",
@@ -111,7 +113,7 @@
       1672
     ],
     "size_bytes": 2695789,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E11-SH05",
@@ -138,7 +140,7 @@
       1672
     ],
     "size_bytes": 2637983,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E11-SH06",
@@ -163,6 +165,6 @@
       1672
     ],
     "size_bytes": 2707364,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   }
 ]

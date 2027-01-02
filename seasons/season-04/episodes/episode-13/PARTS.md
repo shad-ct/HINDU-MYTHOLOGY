@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E13-A` | മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും | `storytelling` | 182 | 79–107s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E13-B` | നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും | `storytelling` | 181 | 79–106s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E13-C` | അങ്കദന്റെ അവസാന സമാധാനദൂത് | `warm` | 174 | 76–102s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E13-A` | മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും | `tense` | 222 | 96–130s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E13-B` | നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും | `thoughtful` | 215 | 93–126s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E13-C` | അംഗദന്റെ അവസാന സമാധാനദൂത് | `solemn` | 212 | 92–124s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

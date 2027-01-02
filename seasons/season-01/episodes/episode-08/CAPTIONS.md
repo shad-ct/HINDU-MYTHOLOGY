@@ -1,11 +1,14 @@
-# S01E08 — Malayalam caption draft
+# S01E08 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E08-SH01
 
-- മറ്റൊരു സ്വയംവരത്തിന്റെ വാർത്ത കേട്ട്
-- ഒരാൾ രഥമോടിച്ചെത്തി. രാജാവായിട്ടല്ല, സാരഥിയായി.
+- സ്വന്തം വിവാഹം വീണ്ടുമെന്ന് അവൾ
+- വാർത്ത പരത്തി. അതു കേട്ട്
+- രഥമോടിച്ചെത്തിയത് രാജാവല്ല, ഒരു സാരഥിയായിരുന്നു!
 - പക്ഷേ ദമയന്തി അന്വേഷിച്ചിരുന്ന നളൻ
 - അയാളായിരുന്നു.
 
@@ -40,10 +43,12 @@ These are text chunks in reading order, not timed subtitle files. After approved
 
 ## S01E08-SH06
 
-- നളൻ തിരിച്ചറിയപ്പെട്ടു. ഇരുവരും വീണ്ടും
-- ഒന്നിച്ചു; പിന്നീട് രാജ്യം വീണ്ടെടുത്തു.
-- സ്നേഹത്തിനൊപ്പം ദമയന്തിയുടെ ബുദ്ധിയും കഥയെ
-- മാറ്റി. അടുത്തത്, യമനെ പിന്തുടർന്ന
-- സാവിത്രി.
+- നളൻ തിരിച്ചറിയപ്പെട്ടു; ഇരുവരും ഒന്നിച്ചു,
+- രാജ്യവും വീണ്ടെടുത്തു. എന്നാൽ പ്രിയപ്പെട്ടവനെ
+- തേടി കാട്ടിൽ നിന്നത് ദമയന്തി
+- മാത്രമല്ല... മരണദേവൻ ജീവൻ കൊണ്ടുപോകുമ്പോൾ
+- തിരികെ പോകാൻ പറഞ്ഞിട്ടും പിന്നാലെ
+- നടന്ന ഒരു സ്ത്രീ —
+- വാക്കുകൾകൊണ്ട് യമനെത്തന്നെ കുടുക്കിയ സാവിത്രി!
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

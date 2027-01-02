@@ -18,17 +18,17 @@ Proposed base title: **ഹനുമാന്റെ വാക്കുകളി�
 
 - Preserved episode ID: `S04E07` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **451 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/README.md), 5.01×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **195–264s total** (3.2–4.4 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **556 words** (up from **90 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/README.md), 6.18×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **239–324s total** (4.0–5.4 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E07-A | [ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും](parts/part-a.md) | 153 | 66–89s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E07-B | [ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും](parts/part-b.md) | 148 | 64–87s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E07-C | [മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും](parts/part-c.md) | 150 | 65–88s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E07-A | [ഋഷ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും](parts/part-a.md) | 190 | 82–111s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E07-B | [ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും](parts/part-b.md) | 182 | 78–106s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E07-C | [മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും](parts/part-c.md) | 184 | 79–107s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

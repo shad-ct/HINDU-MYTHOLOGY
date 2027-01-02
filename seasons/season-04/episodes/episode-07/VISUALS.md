@@ -6,20 +6,20 @@ World anchor: Rishyamuka/Pampa landscape; two unknown armed travellers seen from
 
 Preserved v0.1 six-scene image prompts for continuity reference: [../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/VISUALS.md](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-07/VISUALS.md).
 
-## S04E07-A — ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും (primary keyframe brief)
+## S04E07-A — ഋഷ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E07-A (ഹനുമാനും രാമനും — ഋശ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും). World: Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E07-A (ഹനുമാനും രാമനും — ഋഷ്യമൂകത്തിലെ കൂടിക്കാഴ്ചയും ഹനുമാന്റെ വാക്കുകളും). World: Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E07-B — ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E07-B (ഹനുമാനും രാമനും — ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും). World: Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E07-B (ഹനുമാനും രാമനും — ആഭരണപ്പൊതിയും അഗ്നിസാക്ഷിയായ സഖ്യവും). World: Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E07-C — മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E07-C (ഹനുമാനും രാമനും — മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും). World: Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E07-C (ഹനുമാനും രാമനും — മായാവിയുടെ ഗുഹയും പിളർന്ന സഹോദരബന്ധവും). World: Rishyamuka/Pampa landscape; two unknown armed travellers seen from a high refuge, then eye-level conversation and movement toward Sugriva. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

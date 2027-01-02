@@ -1,0 +1,161 @@
+{
+  "SH01": {
+    "description": "Narada advises Vrikasura on misty snowy mountain path",
+    "characters": {
+      "vrikasura": {
+        "head": [0.25, 0.22],
+        "chest": [0.22, 0.34],
+        "hands": [0.35, 0.35],
+        "cloth": [0.22, 0.58],
+        "hair": [0.11, 0.30]
+      },
+      "narada": {
+        "head": [0.56, 0.23],
+        "chest": [0.63, 0.34],
+        "hands": [0.64, 0.38],
+        "cloth": [0.61, 0.52]
+      }
+    },
+    "flames": [],
+    "props": {
+      "sash_right": [0.75, 0.44],
+      "sash_left": [0.51, 0.48],
+      "foliage_zones": [
+        [0.24, 0.06, 0.14],
+        [0.06, 0.10, 0.10],
+        [0.92, 0.58, 0.09]
+      ]
+    }
+  },
+  "SH02": {
+    "description": "Austere Kedara penance — Vrikasura beside small contained ritual flame, billowing red shawl",
+    "characters": {
+      "vrikasura": {
+        "head": [0.38, 0.27],
+        "chest": [0.34, 0.42],
+        "hands": [0.84, 0.56],
+        "cloth": [0.78, 0.43],
+        "hair": [0.20, 0.30]
+      }
+    },
+    "flames": [
+      {
+        "u": 0.725,
+        "v": 0.665,
+        "radius": 0.042,
+        "glow_radius": 0.18,
+        "intensity": 0.95,
+        "role": "primary",
+        "smoke_top": [0.70, 0.48]
+      }
+    ],
+    "props": {
+      "billow_cloth": [0.82, 0.43],
+      "foliage_zones": [
+        [0.09, 0.22, 0.10],
+        [0.77, 0.32, 0.07]
+      ]
+    }
+  },
+  "SH03": {
+    "description": "Shiva answers with compassion beside ritual fire in cold Kedara mist",
+    "characters": {
+      "vrikasura": {
+        "head": [0.25, 0.42],
+        "chest": [0.24, 0.53],
+        "hands": [0.38, 0.57],
+        "cloth": [0.23, 0.64],
+        "hair": [0.11, 0.48]
+      },
+      "shiva": {
+        "head": [0.71, 0.19],
+        "chest": [0.76, 0.30],
+        "hands": [0.525, 0.415],
+        "cloth": [0.77, 0.48],
+        "hair": [0.79, 0.19]
+      }
+    },
+    "aura": {
+      "u": 0.74,
+      "v": 0.19,
+      "rx": 0.26,
+      "ry": 0.21
+    },
+    "crescent": {
+      "u": 0.635,
+      "v": 0.148
+    },
+    "flames": [
+      {
+        "u": 0.58,
+        "v": 0.67,
+        "radius": 0.044,
+        "glow_radius": 0.18,
+        "intensity": 0.90,
+        "role": "primary",
+        "smoke_top": [0.56, 0.47]
+      }
+    ],
+    "props": {
+      "cobra": [0.67, 0.235],
+      "trident_sash": [0.955, 0.29],
+      "trident_tip": [0.915, 0.175],
+      "foliage_zones": [
+        [0.42, 0.06, 0.13],
+        [0.32, 0.14, 0.09]
+      ]
+    }
+  },
+  "SH04": {
+    "description": "Tighter two-shot — Vrikasura requests dangerous boon; Shiva grave blessing palm, temple flame distant",
+    "characters": {
+      "shiva": {
+        "head": [0.30, 0.16],
+        "chest": [0.27, 0.30],
+        "hands": [0.305, 0.315],
+        "cloth": [0.26, 0.56],
+        "hair": [0.10, 0.32]
+      },
+      "vrikasura": {
+        "head": [0.78, 0.38],
+        "chest": [0.85, 0.52],
+        "hands": [0.66, 0.495],
+        "cloth": [0.83, 0.68]
+      }
+    },
+    "aura": {
+      "u": 0.31,
+      "v": 0.16,
+      "rx": 0.22,
+      "ry": 0.19
+    },
+    "crescent": {
+      "u": 0.245,
+      "v": 0.093
+    },
+    "flames": [
+      {
+        "u": 0.485,
+        "v": 0.635,
+        "radius": 0.042,
+        "glow_radius": 0.17,
+        "intensity": 0.92,
+        "role": "primary"
+      },
+      {
+        "u": 0.635,
+        "v": 0.43,
+        "radius": 0.014,
+        "glow_radius": 0.055,
+        "intensity": 0.72,
+        "role": "background"
+      }
+    ],
+    "props": {
+      "cobra": [0.20, 0.215],
+      "trident_sash": [0.545, 0.31],
+      "trident_tip": [0.505, 0.165],
+      "foliage_zones": []
+    }
+  }
+}

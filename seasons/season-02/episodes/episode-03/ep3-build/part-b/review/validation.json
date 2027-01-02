@@ -1,0 +1,286 @@
+{
+  "episode": "S02E03",
+  "part": "B",
+  "code_label": "S02 / E03B",
+  "footer_title": "ഹാലാഹലത്തിന്റെ കാർമേഘം",
+  "recording_source": "audio/recordings/S02E03-B-narration-original.wav",
+  "recording_sha256": "67f79de3137cdf660990426402d813e54e6435be420a079eee929310143cebcf",
+  "recording_true_duration_sec": 151.47,
+  "video_duration_seconds": 153.0,
+  "tail_padding_sec": 1.53,
+  "file_size_bytes": 118790070,
+  "file_size_mb": 113.29,
+  "video_codec": "h264",
+  "video_frames": 3672,
+  "resolution": "1080x1920",
+  "fps": "24/1",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "audio_sample_rate": 48000,
+  "loudness_calibration_gain_db": 5.3,
+  "loudness_stereo": {
+    "integrated_lufs": -16.1,
+    "lra_lu": 4.0,
+    "true_peak_dbfs": -3.5
+  },
+  "loudness_mono_fold": {
+    "integrated_lufs": -16.1,
+    "lra_lu": 4.0,
+    "true_peak_dbfs": -3.5
+  },
+  "music_score": {
+    "plan_file": "source/music-plan.json",
+    "eq": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+    "target_pre_duck_lufs": -35.0,
+    "measured_pre_duck": {
+      "integrated_lufs": -35.0,
+      "lra_lu": 6.3,
+      "true_peak_dbfs": -19.1
+    },
+    "calibration_gain_db": -17.2,
+    "segments": [
+      {
+        "id": "M01_halahala_eruption",
+        "cue_id": "deep_penance_horizon",
+        "mixkit_id": 127,
+        "title": "Valley Sunset",
+        "artist": "Alejandro Magaña (A. M.)",
+        "timeline_start": 0.0,
+        "timeline_end": 43.89,
+        "cue_offset_sec": 0.0,
+        "used_dur_sec": 44.99,
+        "raw_rms_dbfs": -18.78,
+        "level_gain_db": -1.22
+      },
+      {
+        "id": "M02_kailasa_appeal",
+        "cue_id": "emotional_strings_weight",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 43.89,
+        "timeline_end": 70.47,
+        "cue_offset_sec": 4.0,
+        "used_dur_sec": 28.78,
+        "raw_rms_dbfs": -17.12,
+        "level_gain_db": -2.88
+      },
+      {
+        "id": "M03_parvati_consent",
+        "cue_id": "solemn_piano_dilemma",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 70.47,
+        "timeline_end": 103.5,
+        "cue_offset_sec": 1.0,
+        "used_dur_sec": 35.23,
+        "raw_rms_dbfs": -27.9,
+        "level_gain_db": 7.9
+      },
+      {
+        "id": "M04_sacred_absorption",
+        "cue_id": "sacred_flute_opening",
+        "mixkit_id": 21,
+        "title": "Indian Meditations",
+        "artist": "Ahjay Stelino",
+        "timeline_start": 103.5,
+        "timeline_end": 123.77,
+        "cue_offset_sec": 0.0,
+        "used_dur_sec": 22.47,
+        "raw_rms_dbfs": -15.61,
+        "level_gain_db": -4.39
+      },
+      {
+        "id": "M05_neelakantha_grace",
+        "cue_id": "indian_flute_resolution",
+        "mixkit_id": 21,
+        "title": "Indian Meditations",
+        "artist": "Ahjay Stelino",
+        "timeline_start": 123.77,
+        "timeline_end": 138.4,
+        "cue_offset_sec": 2.0,
+        "used_dur_sec": 16.83,
+        "raw_rms_dbfs": -18.91,
+        "level_gain_db": -1.09
+      },
+      {
+        "id": "M06_greed_cliffhanger",
+        "cue_id": "hushed_piano_epilogue",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 138.4,
+        "timeline_end": 153.0,
+        "cue_offset_sec": 2.0,
+        "used_dur_sec": 15.7,
+        "raw_rms_dbfs": -28.28,
+        "level_gain_db": 8.28
+      }
+    ]
+  },
+  "anti_white_noise_qa": {
+    "active_music_frames": 13898,
+    "total_stft_frames": 14202,
+    "music_median_spectral_flatness": 3.8e-05,
+    "music_p90_spectral_flatness": 0.000225,
+    "music_passband_60_10500_median_flatness": 0.001415,
+    "music_passband_60_10500_p90_flatness": 0.011183,
+    "flatness_pass_lt_0_03": true,
+    "music_hf_gt_4500hz_ratio": 0.002655,
+    "music_hf_gt_4500hz_pct": 0.265,
+    "music_full_rms_dbfs": -38.6,
+    "active_speech_voice_rms_dbfs_pre_duck": -19.6,
+    "active_speech_music_rms_dbfs_pre_duck": -38.53,
+    "voice_over_music_sep_db_pre_duck": 18.93,
+    "separation_pass_ge_16db": true,
+    "synthetic_noise_generators_used": false,
+    "wind_ambience_loops_used": false
+  },
+  "captions": {
+    "verbatim_match": true,
+    "source_script": "parts/PART_B_TAGGED.txt",
+    "cue_count": 44,
+    "max_line_px": 827.1,
+    "max_allowed_px": 840,
+    "max_lines": 3,
+    "min_font_size": 36,
+    "stepdown_cues": 12,
+    "overflow_lines": 0,
+    "timing_method": "20 ms RMS silence/pause map cross-checked with segmented ASR transcript of S02E03-B-narration-48k.wav; human listening check recommended."
+  },
+  "sfx_cue_count": 5,
+  "placed_sfx": [
+    {
+      "id": "B_SFX01_halahala_eruption",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "trim_start": 0.8,
+      "trim_end": 2.4,
+      "anchor_sec": 8.42,
+      "align_mode": "peak",
+      "pitch_rate": 0.84,
+      "lowpass_hz": 380,
+      "gain_db": -16.0,
+      "fade_out_sec": 0.95,
+      "pause_window": [
+        7.98,
+        8.86
+      ],
+      "description": "Muted low ocean-eruption rumble right after the first burst of fiery poison smoke",
+      "start_sec": 7.828,
+      "end_sec": 9.733,
+      "peak_sec": 8.42,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX02_halahala_doom",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 27.59,
+      "align_mode": "peak",
+      "pitch_rate": 0.7,
+      "lowpass_hz": 300,
+      "gain_db": -16.5,
+      "fade_out_sec": 0.38,
+      "pause_window": [
+        27.0,
+        28.18
+      ],
+      "description": "Deep muted ominous pulse as the Halahala poison name lands and creatures scatter",
+      "start_sec": 27.568,
+      "end_sec": 28.321,
+      "peak_sec": 27.59,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX03_kailasa_sanctuary",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 51.38,
+      "align_mode": "onset",
+      "pitch_rate": 0.72,
+      "lowpass_hz": 3200,
+      "gain_db": -19.0,
+      "fade_out_sec": 2.4,
+      "pause_window": [
+        50.62,
+        52.14
+      ],
+      "description": "Soft sacred bronze chime entering Shiva & Parvati's quiet sanctuary at Kailasa",
+      "start_sec": 51.377,
+      "end_sec": 56.3,
+      "peak_sec": 51.402,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX04_cosmic_acceptance",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 103.5,
+      "align_mode": "onset",
+      "pitch_rate": 0.82,
+      "lowpass_hz": 3800,
+      "gain_db": -19.5,
+      "fade_out_sec": 2.3,
+      "pause_window": [
+        103.16,
+        103.86
+      ],
+      "description": "Delicate luminous chime as Shiva calmly gathers the cosmic cloud above his palm",
+      "start_sec": 103.497,
+      "end_sec": 107.82,
+      "peak_sec": 103.519,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX05_cliffhanger_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 146.5,
+      "align_mode": "end",
+      "lowpass_hz": 1550,
+      "gain_db": -19.5,
+      "fade_out_sec": 0.22,
+      "pause_window": [
+        144.94,
+        146.94
+      ],
+      "description": "Hushed soft suspense riser inside the 2.0s breath before the storm-of-greed finale",
+      "start_sec": 144.486,
+      "end_sec": 146.5,
+      "peak_sec": 146.218,
+      "license": "CC0 1.0",
+      "manifest_section": "default_kit"
+    }
+  ],
+  "waveform_proofs": [
+    {
+      "label": "01_B_SFX01_halahala_eruption",
+      "timestamp_sec": 8.42,
+      "window_peak_dbfs": -1.61
+    },
+    {
+      "label": "02_B_SFX02_halahala_doom",
+      "timestamp_sec": 27.59,
+      "window_peak_dbfs": -1.0
+    },
+    {
+      "label": "03_B_SFX03_kailasa_sanctuary",
+      "timestamp_sec": 51.38,
+      "window_peak_dbfs": -0.87
+    },
+    {
+      "label": "04_B_SFX04_cosmic_acceptance",
+      "timestamp_sec": 103.5,
+      "window_peak_dbfs": -0.87
+    },
+    {
+      "label": "05_B_SFX05_cliffhanger_riser",
+      "timestamp_sec": 146.5,
+      "window_peak_dbfs": -1.76
+    }
+  ],
+  "branding": "Ep 3/4/5 signature കഥാനേരം header/footer (DejaVuSans S02 / E03B, ഹാലാഹലത്തിന്റെ കാർമേഘം)",
+  "full_decode_errors": 0,
+  "visual_review_note": "Visually inspected contact-sheet.jpg (all 13 shots B01-B13), exports/S02E03-B-cover.jpg, review/qa-01_B01.png, review/qa-10_B10.png, and review/sfx-proof/01_B_SFX01_halahala_eruption.png. Header (കഥാനേരം / S02 / E03B in DejaVuSans), gold hairline, footer (ഹാലാഹലത്തിന്റെ കാർമേഘം), cover title (നീലകണ്ഠൻ), balanced Malayalam captions, SH04 floating violet orb glow, and SFX pause alignment all verified clean with zero clipped heads or warping. qa-10_B10.png happened to sample mid 140 ms caption fade-in."
+}

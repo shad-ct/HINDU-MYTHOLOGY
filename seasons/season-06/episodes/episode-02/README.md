@@ -18,17 +18,17 @@ Proposed base title: **ഗണേശൻ കണ്ട ലോകം എവിടെ
 
 - Preserved episode ID: `S06E02` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **496 words** (up from **80 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-02/README.md), 6.20×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **216–292s total** (3.6–4.9 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **634 words** (up from **80 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-06/episodes/episode-02/README.md), 7.92×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **277–375s total** (4.6–6.2 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S06E02-A | [സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും](parts/part-a.md) | 170 | 74–100s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S06E02-B | [മാതാപിതാക്കൾതന്നെയാണ് ലോകം](parts/part-b.md) | 182 | 79–107s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S06E02-C | [രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി](parts/part-c.md) | 144 | 63–85s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S06E02-A | [സഹോദരന്മാരുടെ സ്നേഹവും പ്രദക്ഷിണവെല്ലുവിളിയും](parts/part-a.md) | 219 | 95–129s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S06E02-B | [മാതാപിതാക്കൾതന്നെയാണ് ലോകം](parts/part-b.md) | 223 | 98–132s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S06E02-C | [രണ്ടു വേറിട്ട പാരമ്പര്യങ്ങളുടെ അതിർത്തി](parts/part-c.md) | 192 | 84–114s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

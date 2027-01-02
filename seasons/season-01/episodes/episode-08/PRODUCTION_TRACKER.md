@@ -1,9 +1,11 @@
 # S01E08 — production tracker
 
-- Images generated: 6/6
-- Render: complete; technical verification pending
-- Visual QA: contact sheet awaiting review
-- Recording: awaiting user WAV. This video is a silent picture preview.
-- [Image sequence](IMAGE_SEQUENCE.md)
-- [Video and timing notes](VIDEO_USAGE.md)
-- [Asset manifest](production/source/image-manifest.json)
+- Images: 6/6 selected PNGs available; dimensions and file integrity checked.
+- Basic visual check: character state, composition and non-graphic staging reviewed.
+- Latest user instruction: images only; video production is deferred.
+- New video/audio generation in this continuation: none.
+- Existing local WAV files: 1; preserved unchanged.
+- Earlier image versions and existing video exports: preserved unchanged.
+- Final edit, captions and recording alignment: separate future work.
+
+[Image order](IMAGE_SEQUENCE.md) · [Contact sheet](production/review/image-only-contact-sheet.jpg)

@@ -1,0 +1,64 @@
+{
+  "episode": "S02E02",
+  "part": "C",
+  "note": "Sparse CC0 1.0 one-shot SFX placed strictly inside measured acoustic breath pauses. No broadband whooshes over speech; no synthetic noise beds.",
+  "cues": [
+    {
+      "id": "C_C01_seed_drop",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 53.32,
+      "align_mode": "peak",
+      "gain_db": -22.5,
+      "lowpass_hz": 380,
+      "fade_out_sec": 0.25,
+      "purpose": "Quiet muffled pulse in pause (52.97-53.94s) as spark of doubt enters Vrikasura's mind"
+    },
+    {
+      "id": "C_C02_brink_silence_drop",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 90.05,
+      "align_mode": "onset",
+      "trim_start": 0.0,
+      "trim_end": 2.4,
+      "gain_db": -23.0,
+      "lowpass_hz": 240,
+      "fade_out_sec": 0.90,
+      "purpose": "Subtle deep muffled drop in pause (89.72-90.56s) dissolving into offscreen stillness"
+    },
+    {
+      "id": "C_C03_vishnu_reveal_chime",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 110.20,
+      "align_mode": "onset",
+      "pitch_rate": 0.78,
+      "gain_db": -22.0,
+      "lowpass_hz": 4200,
+      "fade_out_sec": 1.60,
+      "purpose": "Gentle sacred bell/chime in 1.64s pause (109.39-111.03s) on Vishnu's divine reveal"
+    },
+    {
+      "id": "C_C04_halahala_teaser_hit",
+      "file": "impact/fs-222517-dramatic-hit.ogg",
+      "anchor_sec": 143.00,
+      "align_mode": "onset",
+      "trim_start": 0.0,
+      "trim_end": 2.6,
+      "gain_db": -22.0,
+      "lowpass_hz": 320,
+      "fade_out_sec": 1.00,
+      "purpose": "Low ominous teaser pulse in pause (142.53-144.49s) bridging to Halahala S02E03"
+    },
+    {
+      "id": "C_C05_whisper_cliff_rise",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 161.55,
+      "align_mode": "end",
+      "trim_start": 0.6,
+      "trim_end": 2.6,
+      "gain_db": -26.0,
+      "lowpass_hz": 980,
+      "fade_out_sec": 0.28,
+      "purpose": "Hushed low breath swell ending inside pause (160.35-161.68s) before whispered cliffhanger"
+    }
+  ]
+}

@@ -1,4 +1,6 @@
-# S01E01 — story, world and continuity
+# S01E01 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 A self-trained Nishada archer gains extraordinary skill, then faces a demand that exposes the cost of exclusion. End on the moral question rather than praising the injury.
 
@@ -46,7 +48,7 @@ Staging: Cut from Drona reaction to bow laid on earth, then Ekalavya with a clea
 
 ### 6. S01E01-SH06
 
-ഭക്തിയുടെ പേരിൽ നൽകിയ ത്യാഗമോ, അവസരം നിഷേധിക്കപ്പെട്ട കഴിവിന്റെ വിലയോ? ആ ചോദ്യം ശേഷിക്കുന്നു. അടുത്തത്, സ്വന്തം കവചം ദാനം ചെയ്ത കർണ്ണൻ.
+ഭക്തിയുടെ പേരിൽ നൽകിയ ത്യാഗമോ, അവസരം നിഷേധിക്കപ്പെട്ട കഴിവിന്റെ വിലയോ? ആ ചോദ്യം ഇന്നും ബാക്കിയാണ്. പക്ഷേ അടുത്തവൻ കഴിവിനെയല്ല, സ്വന്തം ജീവന്റെ കവചത്തെയാണ് മുറിച്ചുനൽകാൻ പോകുന്നത് — അതും തന്നെ തോൽപ്പിക്കാൻ വേഷം മാറിയെത്തിയ ശത്രുവിന്റെ അച്ഛന്!
 
 Staging: Ekalavya faces the target again with bandaged right hand lowered; final match cut to an unoccupied gold armour detail.
 
@@ -54,8 +56,4 @@ Staging: Ekalavya faces the target again with bandaged right hand lowered; final
 
 Do not repeat the original claim that the arrow-filled dog was unharmed. Omit that image entirely. Check the political/social circumstances of the refusal without inventing a speech. The right thumb remains absent after the sacrifice.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

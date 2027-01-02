@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S02E05-A` | വനവാസത്തിലെ ആശങ്കയും ഇന്ദ്രകീലത്തിലെ തപസ്സും | `storytelling` | 141 | 61–83s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S02E05-B` | മൂകന്റെ ആക്രമണവും ഒരുപോലെ പതിച്ച രണ്ട് അമ്പുകളും | `tense` | 155 | 67–92s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S02E05-C` | വില്ലൊടിഞ്ഞ പോരാട്ടവും തകർന്ന അഹങ്കാരവും | `tense` | 139 | 61–82s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S02E05-D` | കൈവന്ന പാശുപതവും നിയന്ത്രണത്തിന്റെ മുന്നറിയിപ്പും | `reverent` | 140 | 60–82s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S02E05-A` | വനവാസത്തിലെ ആശങ്കയും ഇന്ദ്രകീലത്തിലെ തപസ്സും | `solemn` | 185 | 80–108s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S02E05-B` | മൂകന്റെ ആക്രമണവും ഒരുപോലെ പതിച്ച രണ്ട് അമ്പുകളും | `tense` | 196 | 85–115s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S02E05-C` | വില്ലൊടിഞ്ഞ പോരാട്ടവും തകർന്ന അഹങ്കാരവും | `tense` | 170 | 74–100s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S02E05-D` | കൈവന്ന പാശുപതവും നിയന്ത്രണത്തിന്റെ മുന്നറിയിപ്പും | `reverent` | 165 | 71–96s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

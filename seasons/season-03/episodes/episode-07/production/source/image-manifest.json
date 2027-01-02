@@ -1,0 +1,345 @@
+[
+  {
+    "id": "S03E07-A-SH01",
+    "episode": "S03E07",
+    "part": "S03E07-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-A-SH01-v01.png",
+    "story_use": "Free the captive sovereigns",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Morning beyond an ancient Magadha stone prison gateway, Krishna and Bhima and Arjuna in plain travelling garments stand together as freed kings walk into warm sunlight, quiet dignity, no weapons raised.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/bhima/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/arjuna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "bhima",
+      "arjuna"
+    ],
+    "status": "generated",
+    "narration_sha256": "d2ec5a49187c85af4e98f33e4bd714f68517bc182599dc0687594e83c02e7bfb",
+    "sha256": "a8994fbf940508182a30fde55da1db6bd4a559c6b2318185896d743fcb7ac799",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2897427,
+    "generated_at": "2027-01-02T06:43:56.994015+00:00",
+    "recovered_from_library": "libfile_6967a86477ac8191a7cb1afc612dba77"
+  },
+  {
+    "id": "S03E07-A-SH02",
+    "episode": "S03E07",
+    "part": "S03E07-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-A-SH02-v01.png",
+    "story_use": "The Rajasuya assembly",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Wide view of Indraprastha's luminous marble-pillared ritual court, honoured guest adult Krishna in yellow silk among diverse kings and sages, host Yudhishthira calmly presides.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "yudhishthira"
+    ],
+    "status": "generated",
+    "narration_sha256": "d2ec5a49187c85af4e98f33e4bd714f68517bc182599dc0687594e83c02e7bfb",
+    "sha256": "d740d928b0e8a5212d719ccdbd70be24780c65a56ed7b0924464b4f96f530b60",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2417010,
+    "generated_at": "2027-01-02T06:43:57.178105+00:00",
+    "recovered_from_library": "libfile_bf166780082481918a4ad29eec15c014"
+  },
+  {
+    "id": "S03E07-A-SH03",
+    "episode": "S03E07",
+    "part": "S03E07-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-A-SH03-v01.png",
+    "story_use": "Sahadeva proposes the first honour",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Sahadeva standing at front of marble hall, respectfully open hand toward seated Krishna while Yudhishthira listens; Shishupala rises angrily in dark violet on opposite side, distinct figures.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sahadeva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shishupala/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "sahadeva",
+      "krishna",
+      "yudhishthira",
+      "shishupala"
+    ],
+    "status": "generated",
+    "narration_sha256": "d2ec5a49187c85af4e98f33e4bd714f68517bc182599dc0687594e83c02e7bfb",
+    "sha256": "199847ea70b8b1ab30d2343b2eca4b2c11532e5cda795de9bdd8807128c801a5",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2442287,
+    "generated_at": "2027-01-02T06:43:57.318450+00:00",
+    "recovered_from_library": "libfile_7b7e4cf686a88191aeddfc47e1c5e924"
+  },
+  {
+    "id": "S03E07-A-SH04",
+    "episode": "S03E07",
+    "part": "S03E07-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-A-SH04-v01.png",
+    "story_use": "The mother's fearful memory",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Quiet royal nursery, Shrutashrava watching adult Krishna cradle a healthy fully swaddled infant; extra anatomy not depicted, maternal anxiety, warm lamp light.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shrutashrava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shrutashrava",
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "d2ec5a49187c85af4e98f33e4bd714f68517bc182599dc0687594e83c02e7bfb",
+    "sha256": "1794959a3020fc7ba345967a9ec2ba9577c91b4ac1ab80ad6ba51c1abc116c31",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2525553,
+    "generated_at": "2027-01-01T13:46:28.018399+00:00"
+  },
+  {
+    "id": "S03E07-B-SH01",
+    "episode": "S03E07",
+    "part": "S03E07-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-B-SH01-v01.png",
+    "story_use": "Promise of forgiveness",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Shrutashrava pleads with Krishna in quiet royal chamber, respectful distance, Krishna gently reassures with open palm, compassion rather than spectacle.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shrutashrava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shrutashrava",
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "d0543a1a49b55a5afffa287d96aa1a169295636dc3e058c09fa92a212561c615",
+    "sha256": "9adfde4d1b61d95a7a3f3d11c615fba1be029259a75e828655bf18e695d74975",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2304017,
+    "generated_at": "2027-01-02T06:49:33.563492+00:00"
+  },
+  {
+    "id": "S03E07-B-SH02",
+    "episode": "S03E07",
+    "part": "S03E07-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-B-SH02-v01.png",
+    "story_use": "Rukmini chooses Krishna",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Flashback, adult Rukmini in crimson gold silk beside Krishna at a temple courtyard, her expression resolved, show her agency without pursuit or conflict.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/rukmini/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "rukmini",
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "d0543a1a49b55a5afffa287d96aa1a169295636dc3e058c09fa92a212561c615",
+    "sha256": "beee82c97b32355bd54233d7a37382c73fba69a68a00aeac39054af11e30875d",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2473109,
+    "generated_at": "2027-01-02T06:50:28.956806+00:00"
+  },
+  {
+    "id": "S03E07-B-SH03",
+    "episode": "S03E07",
+    "part": "S03E07-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-B-SH03-v01.png",
+    "story_use": "Shishupala denounces the honoured guest",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Same white marble Rajasuya court, adult Shishupala in dark violet and gold gesticulates with contempt; Krishna remains calmly seated, listening nobles frustrated and tense.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shishupala/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shishupala",
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "d0543a1a49b55a5afffa287d96aa1a169295636dc3e058c09fa92a212561c615",
+    "sha256": "dcd5244f6ed5fb7711087dfce8ce098d3bc523feb92355a8b5eab918d8abad73",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2499549,
+    "generated_at": "2027-01-02T06:51:28.154868+00:00"
+  },
+  {
+    "id": "S03E07-B-SH04",
+    "episode": "S03E07",
+    "part": "S03E07-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-B-SH04-v01.png",
+    "story_use": "The limit of the promise",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Krishna stays composed, a single luminous symbolic disc suspended above his open hand, Shishupala looks stunned at a respectful distance; neither graphic injury nor actual strike, gathered rulers in shock.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shishupala/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "shishupala"
+    ],
+    "status": "generated",
+    "narration_sha256": "d0543a1a49b55a5afffa287d96aa1a169295636dc3e058c09fa92a212561c615",
+    "sha256": "081a2c91770df3b483119146067edc3d4567fde6f299c5d62b3699fcb7277125",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2384230,
+    "generated_at": "2027-01-02T06:48:37.105345+00:00"
+  },
+  {
+    "id": "S03E07-C-SH01",
+    "episode": "S03E07",
+    "part": "S03E07-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-C-SH01-v01.png",
+    "story_use": "A luminous return",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. After the confrontation, a small soft ray of golden light rises from behind a distant ornate empty seat toward Krishna's heart; witnesses silent in marble hall, no body or injury shown.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna"
+    ],
+    "status": "generated",
+    "narration_sha256": "70f57c349bab95906357708fa187c8ab42405aca42142512749c63595e19f082",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2244014,
+    "sha256": "987a6d7b7582c95bdb930abd79761902ab69348805c3e22d6bcb5edfbb5bffce",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-07/production/source/recovered-library/S03E07-C-SH01-v01.png",
+    "raw_original_sha256": "987a6d7b7582c95bdb930abd79761902ab69348805c3e22d6bcb5edfbb5bffce",
+    "raw_library_file_id": "libfile_15140ca73d248191adffbcb4e19a5f42"
+  },
+  {
+    "id": "S03E07-C-SH02",
+    "episode": "S03E07",
+    "part": "S03E07-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-C-SH02-v01.png",
+    "story_use": "A successor honoured",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Yudhishthira and Krishna offer condolences to a dignified young adult Chedi prince and elders, ritual garland in his hands, solemn compassionate court, no invented named face.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yudhishthira/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "yudhishthira"
+    ],
+    "status": "generated",
+    "narration_sha256": "70f57c349bab95906357708fa187c8ab42405aca42142512749c63595e19f082",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2571818,
+    "sha256": "9c8c632014f5d0dcd0fb132c12731d4a130af5683dc7ca114b4713605a541f02",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-07/production/source/recovered-library/S03E07-C-SH02-v01.png",
+    "raw_original_sha256": "9c8c632014f5d0dcd0fb132c12731d4a130af5683dc7ca114b4713605a541f02",
+    "raw_library_file_id": "libfile_b8fddd90270881918ff1333867c025b6"
+  },
+  {
+    "id": "S03E07-C-SH03",
+    "episode": "S03E07",
+    "part": "S03E07-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-C-SH03-v01.png",
+    "story_use": "Duryodhana's humiliation",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Maya's illusory palace pool reflects brilliant marble columns; Duryodhana in dark regal clothing has stepped into shallow water, embarrassed and irritated, a few courtiers react discreetly, not slapstick.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/duryodhana/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "duryodhana"
+    ],
+    "status": "generated",
+    "narration_sha256": "70f57c349bab95906357708fa187c8ab42405aca42142512749c63595e19f082",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2547980,
+    "sha256": "7de92f722cedb442822573d4c53dc0654bbde90a5bc67c0af0118f38af78d68f",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-07/production/source/recovered-library/S03E07-C-SH03-v01.png",
+    "raw_original_sha256": "7de92f722cedb442822573d4c53dc0654bbde90a5bc67c0af0118f38af78d68f",
+    "raw_library_file_id": "libfile_ce49528fddfc819193eeb92c5c60d428"
+  },
+  {
+    "id": "S03E07-C-SH04",
+    "episode": "S03E07",
+    "part": "S03E07-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-07",
+    "asset": "seasons/season-03/episodes/episode-07/production/assets/S03E07-C-SH04-v01.png",
+    "story_use": "The transition to friendship",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal still for Kathaneram, a Malayalam Hindu mythology anthology. One coherent frame, natural textured skin and realistic woven cotton, stone/wood, restrained gold; ancient South Asian setting, readable faces at phone size. Character reference sheets are identity and costume guidance only, never replicate their layouts or lettering. Preserve consistent faces and distinct character states; Krishna's natural muted deep blue-brown skin, curly black hair, yellow silk, no flute unless specifically called for, adult or youthful age appropriate to story. Use muted natural color and cinematic light. No baked-in text, captions, letters, logo, watermark, collage, modern objects, actor likeness, gore or visible injury; no duplicated people or limbs. Leave lower 18% and top corners clear for later captions and branding. Output MUST be a tall portrait phone frame (9:16), ignore landscape reference sheet aspect. Bare dusty country road descending toward distant Dwaraka golden coastal gates, adult Sudama walking with modest clean cream cloth and small folded rice bundle, quietly hopeful.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sudama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "sudama"
+    ],
+    "status": "generated",
+    "narration_sha256": "70f57c349bab95906357708fa187c8ab42405aca42142512749c63595e19f082",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2666856,
+    "sha256": "89615700356a741a6b50c2ec166460aa3b1505459ea087137553a28526a0995c",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-07/production/source/recovered-library/S03E07-C-SH04-v01.png",
+    "raw_original_sha256": "89615700356a741a6b50c2ec166460aa3b1505459ea087137553a28526a0995c",
+    "raw_library_file_id": "libfile_644bb192dc3c819191fc4314ecc25feb"
+  }
+]

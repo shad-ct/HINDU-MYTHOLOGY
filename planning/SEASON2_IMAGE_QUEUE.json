@@ -1,0 +1,307 @@
+{
+  "scope": "Season 2 expanded multipart still-image preparation, explicitly requested before recording; no video/audio creation",
+  "episode": "S02E01",
+  "parts": 3,
+  "narration_source": "planning/writing/expanded/season02.txt",
+  "jobs": [
+    {
+      "id": "S02E01-A-SH01",
+      "episode": "S02E01",
+      "part": "S02E01-A",
+      "order": 1,
+      "within_part": 1,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH01-v01.png",
+      "story_use": "Parents pray for a child",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Exactly two adults, Mrikandu and Marudvati, kneel side by side with palms joined beside a modest dark stone Shiva linga and one clay lamp outside their forest hut at dusk. No child yet. Mrikandu is greying with a topknot, ivory dhoti and ochre shawl; Marudvati wears ivory with a rust-red wrap, tied dark hair. Warm lamp light and forest-green shadows. Wide establishing frame showing the inhabited hermitage, quiet longing rather than melodrama.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sage-mrikandu/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/marudvati/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "sage-mrikandu",
+        "marudvati"
+      ],
+      "narration_sha256": "7a5dfaa5385f48f9f3ce56ae62587983a5ddc25ce2a6236c9c49635defa8bb60",
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-217e7c42-69d9-497a-b3ed-75ea2ebbd7bc.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "bytes": 2566784,
+      "sha256": "6d67113e06b130cd546660562e1b34ce1d2597b39c8b3b19ff062a5590d25141",
+      "review": "pending visual review",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "S02E01-A-SH02",
+      "episode": "S02E01",
+      "part": "S02E01-A",
+      "order": 2,
+      "within_part": 2,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH02-v01.png",
+      "story_use": "The difficult boon",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Shiva stands calmly to the right of the same stone shrine, facing kneeling Mrikandu and Marudvati at left. His blessing hand offers a difficult choice; both parents exchange a serious glance, not celebrating. Exactly three adults. Shiva has two arms, matted locks and crescent, neck serpent, rudraksha, tiger-pattern waist wrap, trident upright beside him; match his reference face. Restrained soft ivory-gold divine presence, not a blast or explosion.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sage-mrikandu/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/marudvati/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "sage-mrikandu",
+        "marudvati",
+        "shiva"
+      ],
+      "narration_sha256": "7a5dfaa5385f48f9f3ce56ae62587983a5ddc25ce2a6236c9c49635defa8bb60",
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-b8807e04-34fe-4f50-ab75-cfa2e0f4c362.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "bytes": 2699872,
+      "sha256": "ac649dcff01881e32fc3121b495ec1e54d259ea24d380c2fd271416fb14c44ee",
+      "review": "pending visual review",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "S02E01-A-SH03",
+      "episode": "S02E01",
+      "part": "S02E01-A",
+      "order": 3,
+      "within_part": 3,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH03-v01.png",
+      "story_use": "Markandeya is born",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Inside the same humble forest dwelling in soft morning light, Marudvati sits holding a fully swaddled newborn infant against her chest; Mrikandu sits close at her side looking tenderly at the bundle. Baby mostly wrapped in plain ivory cloth, no adult face copied onto the baby. Exactly two adult parents and one infant. A single clay lamp remains lit by the doorway; plain natural materials, reed mat, no royal palace, no child in an adult warrior outfit.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sage-mrikandu/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/marudvati/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "sage-mrikandu",
+        "marudvati"
+      ],
+      "narration_sha256": "7a5dfaa5385f48f9f3ce56ae62587983a5ddc25ce2a6236c9c49635defa8bb60",
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-fb09e0b3-f66a-4f6e-8192-d202facaaca1.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "bytes": 2723493,
+      "sha256": "e4843249af4d7786cabeca33dcde1ebd6cb18ecdfdbb4c903429fd1d2c4411f1",
+      "review": "pending visual review",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "S02E01-A-SH04",
+      "episode": "S02E01",
+      "part": "S02E01-A",
+      "order": 4,
+      "within_part": 4,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH04-v01.png",
+      "story_use": "Learning under a shadow of worry",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Markandeya as the youthful boy of his reference, around the tradition’s sixteen-year threshold, sits at the hut veranda learning beside Mrikandu, with a CLOSED unlettered palm-leaf bundle nearby. Marudvati in the midground watches with quiet worry while her son is absorbed in his learning. Exactly three people. Same ivory drape, saffron waist tie, rudraksha, wavy hair tied in small topknot. Respectful family intimacy, no modern books or legible writing.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sage-mrikandu/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/marudvati/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "sage-mrikandu",
+        "marudvati"
+      ],
+      "narration_sha256": "7a5dfaa5385f48f9f3ce56ae62587983a5ddc25ce2a6236c9c49635defa8bb60",
+      "status": "generated",
+      "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-bf69df1c-6c35-4b10-88ff-403cb12f8438.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "bytes": 2767226,
+      "sha256": "24ffd60f68ce3c29fe558545baa731a07de82541fa490083916ec6430310604c",
+      "review": "pending visual review",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "S02E01-B-SH01",
+      "episode": "S02E01",
+      "part": "S02E01-B",
+      "order": 5,
+      "within_part": 1,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH01-v01.png",
+      "story_use": "The parents explain the shortened lifespan",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Intimate three-person family conversation on the veranda at late afternoon. Marudvati sits with damp eyes; Markandeya sits beside her holding her hand gently; Mrikandu faces the boy and explains a painful truth. A few bilva leaves and flowers lie on the reed mat. Same costumes and faces; boy still the same youthful Markandeya, not an adult with a beard. Emotion through eyes and posture, no theatrical screaming.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sage-mrikandu/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/marudvati/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "sage-mrikandu",
+        "marudvati"
+      ],
+      "narration_sha256": "17f6c3b218a327c99d6c4d2319b51e98fdbaf9b48e67377bce518435a7e7a724",
+      "status": "queued"
+    },
+    {
+      "id": "S02E01-B-SH02",
+      "episode": "S02E01",
+      "part": "S02E01-B",
+      "order": 6,
+      "within_part": 2,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH02-v01.png",
+      "story_use": "Prayer before the deadline",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Markandeya alone kneels before the SAME waist-high polished dark stone linga in its round yoni base on low stone plinth, beside a single small oil lamp. Forest shrine has rough stone threshold and timber doorway, open greenery outside. Young devotee clasps his palms, fear held within resolve. Close profile, warm lamp against cool late-afternoon shade, bilva leaves at base. No other people or deity yet.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya"
+      ],
+      "narration_sha256": "17f6c3b218a327c99d6c4d2319b51e98fdbaf9b48e67377bce518435a7e7a724",
+      "status": "queued"
+    },
+    {
+      "id": "S02E01-B-SH03",
+      "episode": "S02E01",
+      "part": "S02E01-B",
+      "order": 7,
+      "within_part": 3,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH03-v01.png",
+      "story_use": "Yama arrives to perform his duty",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Yama stands upright at the doorway on the RIGHT, dignified judge with moustache, restrained gold crown, crimson drape, mace held vertically and symbolic rope loop kept LOW. LEFT foreground Markandeya kneels beside the same dark linga and lamp, turns to notice him. Exactly two figures. No buffalo required, no horns, no demonic monstrous features. Cold doorway light and steady amber lamp, tense but respectful encounter.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "yama"
+      ],
+      "narration_sha256": "17f6c3b218a327c99d6c4d2319b51e98fdbaf9b48e67377bce518435a7e7a724",
+      "status": "queued"
+    },
+    {
+      "id": "S02E01-B-SH04",
+      "episode": "S02E01",
+      "part": "S02E01-B",
+      "order": 8,
+      "within_part": 4,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH04-v01.png",
+      "story_use": "The linga becomes his refuge",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Young Markandeya kneels to the LEFT of the same linga, both arms holding its round stone pedestal, face frightened yet resolute. Yama remains several steps away at the RIGHT doorway. A broad slack symbolic rope loop curves on the STONE FLOOR around the plinth, without touching the boy’s neck, wrists or body. The linga, oil lamp and doorway positions stay consistent. Non-graphic mythic tension, no binding or strangulation, exactly two people.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "yama"
+      ],
+      "narration_sha256": "17f6c3b218a327c99d6c4d2319b51e98fdbaf9b48e67377bce518435a7e7a724",
+      "status": "queued"
+    },
+    {
+      "id": "S02E01-C-SH01",
+      "episode": "S02E01",
+      "part": "S02E01-C",
+      "order": 9,
+      "within_part": 1,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH01-v01.png",
+      "story_use": "Kalantaka manifests",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Shiva manifests upright immediately BEHIND the same linga in a restrained ivory-gold radiance, Markandeya kneeling safely at the LEFT pedestal, Yama at the RIGHT doorway pausing in awe. Exactly three figures. Shiva has exactly two arms, crescent and matted hair, neck serpent, rudraksha and tiger wrap as reference, one trident kept upright. Boy is unharmed, rope remains slack on the floor. Divine protection, not an attacking blow or violent contact.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "shiva",
+        "yama"
+      ],
+      "narration_sha256": "ebb816749c78ef09cdc0cf111a0f6930667f56118ed6017d14d805a4e60bde57",
+      "status": "queued"
+    },
+    {
+      "id": "S02E01-C-SH02",
+      "episode": "S02E01",
+      "part": "S02E01-C",
+      "order": 10,
+      "within_part": 2,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH02-v01.png",
+      "story_use": "The rope is lowered",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Three-quarter view inside the shrine: Shiva stands calmly BETWEEN the youthful devotee at left and Yama at right; his open hand signals protection. Yama lowers the symbolic rope respectfully, mace upright, composed face acknowledging the intervention. Same linga and lamp visible. Exactly three figures, distinct stable faces, no fighting or wounds, no additional limbs. The image’s action is a lowered hand and a moment of recognition.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yama/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "shiva",
+        "yama"
+      ],
+      "narration_sha256": "ebb816749c78ef09cdc0cf111a0f6930667f56118ed6017d14d805a4e60bde57",
+      "status": "queued"
+    },
+    {
+      "id": "S02E01-C-SH03",
+      "episode": "S02E01",
+      "part": "S02E01-C",
+      "order": 11,
+      "within_part": 3,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH03-v01.png",
+      "story_use": "Markandeya receives protection",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: Medium close two-shot: Shiva gently rests one hand on the youthful Markandeya’s shoulder beside the same stone linga; the boy looks up in relief with palms loosely joined. Yama is NOT in this shot. Shiva’s other hand is relaxed, trident stands separately, two arms only. Soft warm dawn beginning through the open timber door, oil lamp still alight. Preserve distinctive child face, ivory drape, saffron sash and topknot.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "shiva"
+      ],
+      "narration_sha256": "ebb816749c78ef09cdc0cf111a0f6930667f56118ed6017d14d805a4e60bde57",
+      "status": "queued"
+    },
+    {
+      "id": "S02E01-C-SH04",
+      "episode": "S02E01",
+      "part": "S02E01-C",
+      "order": 12,
+      "within_part": 4,
+      "folder": "seasons/season-02/episodes/episode-01",
+      "asset": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH04-v01.png",
+      "story_use": "The family reunites",
+      "prompt": "Use case: illustration-story. Create ONE original cinematic realistic still for a Malayalam mythology episode, a SINGLE coherent tall portrait 9:16 PHONE frame (width:height 9:16). References are identity and wardrobe guides only; never reproduce their character-sheet layout or letters. South Asian mythic setting, natural skin texture, modest worn cotton and believable stone/wood, restrained gold, expressive eyes readable at phone size. Keep lower 18 percent and top corners free for captions/branding to be added later. No baked-in text, captions, writing, logos, borders, watermark, collage, actor likeness, modern objects, gore or duplicate characters. Preserve correct hands and anatomy. Geography: modest forest hut and shrine, one dark stone linga on round pedestal, one clay lamp, one timber doorway. This is creative staging of a labelled Shaiva devotional account. Exact moment: At dawn outside the same forest shrine, Marudvati embraces her living son Markandeya, Mrikandu beside them with a relieved hand on his son’s back. Exactly three family members, no Shiva or Yama in this closing family frame. Boy is the same young devotee in ivory/saffron, parents ivory/ochre/rust-red. Through the doorway the single lamp and same stone linga remain visible. Warm dawn, wet grass, a complete family resolution, not a montage.",
+      "references": [
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/markandeya/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/sage-mrikandu/previews/review-sheet-v1.png",
+        "/home/mrrobot/D/HINDU MYTHOLOGY/characters/marudvati/previews/review-sheet-v1.png"
+      ],
+      "cast_slugs": [
+        "markandeya",
+        "sage-mrikandu",
+        "marudvati"
+      ],
+      "narration_sha256": "ebb816749c78ef09cdc0cf111a0f6930667f56118ed6017d14d805a4e60bde57",
+      "status": "queued"
+    }
+  ],
+  "other_season2_parts": "24 parts remain to storyboard; no generated assets are claimed for them."
+}

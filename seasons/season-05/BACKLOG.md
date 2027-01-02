@@ -1,13 +1,13 @@
 # Season 05 — work log and backlog (v0.3 deep storytelling multipart)
 
-Updated at 2026-12-31T18:58:43+05:30.
+Updated at 2027-01-01T11:06:39+05:30.
 
 ## Version history
 
 | Version | Episodes | Parts | Spoken words | Status | Archive |
 | --- | --- | --- | --- | --- | --- |
 | v0.1 | 8 | 8 (6-beat shorts) | 691 | Superseded, preserved | [archive/pre-detail-rewrite](../../archive/pre-detail-rewrite/seasons/season-05/README.md) |
-| **v0.3** | **8** | **28 named parts** | **5360** (7.76× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season05.txt)) |
+| **v0.3** | **8** | **28 named parts** | **6464** (9.35× vs v0.1) | **Active draft** | Current folder ([v0.2 backup](../../archive/pre-v03-deep-rewrite/season05.txt)) |
 
 ## Open gates
 

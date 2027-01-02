@@ -1,0 +1,373 @@
+[
+  {
+    "id": "S03E05-A-SH01",
+    "episode": "S03E05",
+    "part": "S03E05-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-A-SH01-v01.png",
+    "story_use": "Krishna entrusts a message to Uddhava",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Separate Mathura scene, sandstone palace veranda looking onto city, a quiet private exchange. Young adult royal Krishna in restrained yellow silk and teal shawl with subtle peacock feather, naturally brown-blue toned skin, speaks earnestly and gestures toward Uddhava in pale cream-gold wrapped travel attire and teal mantle; messenger listens thoughtfully, receives a rolled palm-leaf packet without visible writing. Distinct faces despite similar court colours.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "uddhava"
+    ],
+    "status": "generated",
+    "narration_sha256": "f328427c66861a4c113192089805b71c9c4613e426710cf3e00cbed2a4c2017b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2790761,
+    "sha256": "3c90a47a0870179674cd9411a8e872032a38ae8f85fba4efe53e15b6f33513f9",
+    "review": "Visually inspected; story, continuity and portrait checks passed. Exact original restored from the Library; final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-A-SH02",
+    "episode": "S03E05",
+    "part": "S03E05-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-A-SH02-v01.png",
+    "story_use": "The golden chariot arrives at dusty Vrindavan",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Dusk at a dusty road in Vrindavan, a modest gold-work wooden two-horse chariot arrives amid cows returning to rustic ochre clay homes, Uddhava visibly dressed pale gold and teal, excited villagers gather from distance; two adult women G-01 (cream/indigo) and G-02 (ochre/madder) look hopeful. Krishna is absent. Warm golden light, dust, vertical cinematic wide frame.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "uddhava",
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "f328427c66861a4c113192089805b71c9c4613e426710cf3e00cbed2a4c2017b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3152385,
+    "sha256": "963c0a2437caf86cb9ce28da75a038c215c847d53dc0cb18b685a1033e0c6a18",
+    "review": "Visually inspected; story, continuity and portrait checks passed. Exact original restored from the Library; final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-A-SH03",
+    "episode": "S03E05",
+    "part": "S03E05-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-A-SH03-v01.png",
+    "story_use": "Nanda and Yashoda remember their absent son",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. At their humble lamplit earthen home courtyard, older Nanda in cream and red and Yashoda in indigo and warm ochre show Uddhava Krishna's old small butter pot and wooden mortar, Yashoda cradles one small empty sandal tenderly; mature expressive tears, Uddhava sits respectfully, empathy, simple woven mats and stone floor, no actual Krishna.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "nanda",
+      "yashoda",
+      "uddhava"
+    ],
+    "status": "generated",
+    "narration_sha256": "f328427c66861a4c113192089805b71c9c4613e426710cf3e00cbed2a4c2017b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2593519,
+    "sha256": "25e962d004e88f83812d338ac3df7727b700a105cddd6c0b9d64f620932c5c09",
+    "review": "Visually inspected; story, continuity and portrait checks passed. Exact original restored from the Library; final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-A-SH04",
+    "episode": "S03E05",
+    "part": "S03E05-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-A-SH04-v01.png",
+    "story_use": "Uddhava offers wisdom while the parents grieve",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Closer eye-level intimate late evening conversation in the same lamplit Vrindavan courtyard, Nanda and Yashoda seated together, Yashoda's eyes wet, Uddhava speaks quietly with an open palm, listening as much as explaining. Their expressions clearly show grief not immediately healed. Mud plaster wall, single oil lamp, cool blue night beyond doorway; no Krishna or supernatural vision.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "nanda",
+      "yashoda",
+      "uddhava"
+    ],
+    "status": "generated",
+    "narration_sha256": "f328427c66861a4c113192089805b71c9c4613e426710cf3e00cbed2a4c2017b",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      940,
+      1672
+    ],
+    "bytes": 2451106,
+    "sha256": "8e0d6bf28470bb20f94bf0276d7741d688a334adea38079a61d18afb37fb8ace",
+    "review": "Visually inspected; story, continuity and portrait checks passed. Exact original restored from the Library; final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-B-SH01",
+    "episode": "S03E05",
+    "part": "S03E05-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-B-SH01-v01.png",
+    "story_use": "Hope turns to disappointment at dawn",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Dewy morning beside tulsi and flowering Vrindavan grove, Uddhava stands by same restrained ornate golden chariot and explains he is Krishna's messenger. Three adult gopis foreground G-01 cream/indigo, G-02 ochre/madder, G-04 navy and cream, distinct faces with mixed hope and disappointment. The chariot behind, no Krishna anywhere.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "uddhava",
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "a8ab0047b5bdf7a531bed058b20d0deb138515f5ce289250de8b0c03d315ba7c",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3164328,
+    "sha256": "5499d0a52b4e3d3f787d8ac84ffc6843815b56f8c99e53b487e985df9cd4a14e",
+    "review": "Visually inspected; story, continuity, portrait and no-text checks passed. Final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-B-SH02",
+    "episode": "S03E05",
+    "part": "S03E05-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-B-SH02-v01.png",
+    "story_use": "A black bee circles a gopi near flowering tulsi",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Intimate close foreground of one small natural black bee (realistic size, actual insect, not humanoid) hovering just above a dew-covered flowering tulsi plant beside the sandals/bare foot of G-01, who kneels fully modestly clothed in cream and indigo, gazing toward the bee. Her face readable high in frame, subtle gopi G-02 out of focus behind, early morning light, no Krishna.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "a8ab0047b5bdf7a531bed058b20d0deb138515f5ce289250de8b0c03d315ba7c",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2655895,
+    "sha256": "18b991532d698382b4349430b43328842e3431379a72c37b4739955a3b52fece",
+    "review": "Visually inspected; story, continuity, portrait and no-text checks passed. Final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-B-SH03",
+    "episode": "S03E05",
+    "part": "S03E05-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-B-SH03-v01.png",
+    "story_use": "The unnamed gopi sings the Bhramara Gita",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. At the same tulsi grove, medium close composition centered on unnamed adult gopi G-01 from the reference (cream dress, indigo shawl, long braided hair and jasmine), kneeling beside flowering tulsi, speaking toward a tiny black bee hovering near blooms, one open hand, complex hurt, wit, devotional longing with glistening eyes. G-02 ochre/madder and G-04 navy/cream listen with different restrained emotions. Not Radha by name; no text or Krishna.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "a8ab0047b5bdf7a531bed058b20d0deb138515f5ce289250de8b0c03d315ba7c",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2797441,
+    "sha256": "ff2aea8712bf05b610c11bbcd113e8cdd311acde0d456910219a5be39abe68b0",
+    "review": "Visually inspected; story, continuity, portrait and no-text checks passed. Final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-B-SH04",
+    "episode": "S03E05",
+    "part": "S03E05-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-B-SH04-v01.png",
+    "story_use": "The envoy's certainty gives way to humility",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Eye-level shot of Uddhava in pale gold and teal, sitting modestly at the edge of the listening circle beside tulsi in the same morning grove, rolled message resting unused in lap, face moved with humbled and compassionate concentration. G-01 foreground turned in profile, G-02 and G-04 slightly behind. No Krishna or magical apparition; natural light, quiet empathy.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "uddhava",
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "a8ab0047b5bdf7a531bed058b20d0deb138515f5ce289250de8b0c03d315ba7c",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2725885,
+    "sha256": "e179304c5042b8f36384be246b231b544dcbb1820d6dba45d5b3ff88a28aadab",
+    "review": "Visually inspected; story, continuity, portrait and no-text checks passed. Final editorial approval pending.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-C-SH01",
+    "episode": "S03E05",
+    "part": "S03E05-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-C-SH01-v01.png",
+    "story_use": "Uddhava wishes to be a blade of Vrindavan grass",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Quiet dawn in a dew-covered Vrindavan meadow beside that tulsi grove, Uddhava crouches and touches the soil beside small grass blades, his face humbly moved, no theatrical transformation. Farther up the dusty path, distinct adult gopis G-01 and G-02 walk away in plain cream/indigo and ochre/madder garments. Symbolic grounded image, no Krishna.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "uddhava",
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "64ce0490a6180dcedb83a6db6fde38f6a723e3a3b2893c70d2e6580c2deecd5c",
+    "generated_from": "built-in image_gen",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2820517,
+    "sha256": "ad4a68f65e1a5bfc5ab6f9ef270e08745cfb134176fdf3ff9f6b5c0ef3fd3b8f",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E05-C-SH02",
+    "episode": "S03E05",
+    "part": "S03E05-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-C-SH02-v01.png",
+    "story_use": "The message is spoken but longing remains",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Gentle morning light at familiar Vrindavan grove, Uddhava addresses seated adult women in an intimate circle, conveying Krishna's spiritual message; the distinct women G-01, G-02, G-04 remain quietly tearful and thoughtful, with gestures of sincere listening rather than sudden celebration. No Krishna, no inserted vision, no supernatural imagery.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "uddhava",
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "64ce0490a6180dcedb83a6db6fde38f6a723e3a3b2893c70d2e6580c2deecd5c",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2831512,
+    "sha256": "1f47d7883348eef994b6f984b86c61460e635770707ebb16590b1e05fa452261",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-05/production/source/recovered-library/S03E05-C-SH02-v01.png",
+    "raw_original_sha256": "1f47d7883348eef994b6f984b86c61460e635770707ebb16590b1e05fa452261",
+    "raw_library_file_id": "libfile_4374978b062c8191970f37557e9872a1"
+  },
+  {
+    "id": "S03E05-C-SH03",
+    "episode": "S03E05",
+    "part": "S03E05-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-C-SH03-v01.png",
+    "story_use": "Nanda, Yashoda and the gopis offer farewells",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. At the village lane near same modest gold-work wooden chariot, Nanda in cream and red and Yashoda in indigo/ochre exchange quiet blessings with Uddhava, while two distinct adult gopis G-01 cream/indigo and G-02 ochre/madder hold a small cloth-wrapped gift and flower basket. Awake to separation, no excessive celebration or Krishna. Golden sunrise, natural modest attire.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "uddhava",
+      "nanda",
+      "yashoda",
+      "gopis-of-vrindavan"
+    ],
+    "status": "generated",
+    "narration_sha256": "64ce0490a6180dcedb83a6db6fde38f6a723e3a3b2893c70d2e6580c2deecd5c",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3200427,
+    "sha256": "a88bfa24730fb987b53f1c45a714b8a94e511c528f0b83193ebbae163596398f",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-05/production/source/recovered-library/S03E05-C-SH03-v01.png",
+    "raw_original_sha256": "a88bfa24730fb987b53f1c45a714b8a94e511c528f0b83193ebbae163596398f",
+    "raw_library_file_id": "libfile_82c8b82c16dc8191b30a0a677b3fcff5"
+  },
+  {
+    "id": "S03E05-C-SH04",
+    "episode": "S03E05",
+    "part": "S03E05-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-05",
+    "asset": "seasons/season-03/episodes/episode-05/production/assets/S03E05-C-SH04-v01.png",
+    "story_use": "Uddhava leaves Vrindavan changed",
+    "prompt": "Use case: illustration-story. Create ONE coherent 9:16 portrait phone frame cinematic photoreal South Asian mythic still for Malayalam anthology Kathaneram S03E05; match character references for identity and costume only, never reproduce their layout, labels or lettering. Natural skin, modest woven cotton and historically plausible clay/stone/wood, realistic hands and distinct anatomies, readable faces at phone size; lower 18% unobstructed for captions and top corners free for branding. No baked text, borders, watermarks, collage, actor likeness, modern objects, graphic imagery or sexualized framing. Bhagavata 10.46–47 creative dramatization; Krishna only physically in Mathura, no named Radha, grief does not disappear instantly. Poignant cinematic vertical wide frame on dusty Vrindavan morning lane, Uddhava sits aboard the same gold-work wooden two-horse chariot traveling toward Mathura, facing back thoughtfully with the village's humble clay houses, distant cows and tulsi grove far behind. A small cloth-wrapped gift alongside him. No Krishna, no royal crowd or military teaser; atmospheric morning distance, warm soft light, reflective closing beat.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/uddhava/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "uddhava"
+    ],
+    "status": "generated",
+    "narration_sha256": "64ce0490a6180dcedb83a6db6fde38f6a723e3a3b2893c70d2e6580c2deecd5c",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2878669,
+    "sha256": "ead3bc214c768739f8bf8f6e61c24435e1f867fab9b58afe117eae2f8d3911c9",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-05/production/source/recovered-library/S03E05-C-SH04-v01.png",
+    "raw_original_sha256": "ead3bc214c768739f8bf8f6e61c24435e1f867fab9b58afe117eae2f8d3911c9",
+    "raw_library_file_id": "libfile_f537b87ca85c8191b54eea6e07a609b5"
+  }
+]

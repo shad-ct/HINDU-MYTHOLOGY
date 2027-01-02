@@ -22,7 +22,7 @@
       1672
     ],
     "size_bytes": 2213975,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E06-SH02",
@@ -51,7 +51,7 @@
       1672
     ],
     "size_bytes": 2281059,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E06-SH03",
@@ -76,7 +76,7 @@
       1672
     ],
     "size_bytes": 2228337,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E06-SH04",
@@ -105,7 +105,7 @@
       1672
     ],
     "size_bytes": 2318311,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E06-SH05",
@@ -130,7 +130,7 @@
       1672
     ],
     "size_bytes": 1995883,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E06-SH06",
@@ -155,7 +155,7 @@
       1672
     ],
     "size_bytes": 2043057,
-    "review_state": "awaiting visual QA",
+    "review_state": "basic visual QA completed; final recording/edit review remains",
     "previous_versions": [
       {
         "asset": "production/assets/S01E06-SH06-v01.png",

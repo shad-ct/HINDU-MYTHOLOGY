@@ -1,0 +1,285 @@
+{
+  "episode": "S02E02",
+  "part": "B",
+  "code_label": "S02 / E02B",
+  "footer_title": "വരദാതാവിനെ പിന്തുടർന്ന്",
+  "recording_source": "audio/recordings/S02E02-B-narration-original.wav",
+  "recording_sha256": "eba046d4336ebca8ad6e40b7f6bacced14f6dff759d87de5dcde76c730d03234",
+  "recording_true_duration_sec": 156.7,
+  "video_duration_seconds": 158.208,
+  "tail_padding_sec": 1.508,
+  "file_size_bytes": 113858768,
+  "file_size_mb": 108.58,
+  "video_codec": "h264",
+  "video_frames": 3797,
+  "resolution": "1080x1920",
+  "fps": "24/1",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "audio_sample_rate": 48000,
+  "loudness_calibration_gain_db": 5.1,
+  "loudness_stereo": {
+    "integrated_lufs": -16.0,
+    "lra_lu": 3.9,
+    "true_peak_dbfs": -3.4
+  },
+  "loudness_mono_fold": {
+    "integrated_lufs": -16.0,
+    "lra_lu": 3.9,
+    "true_peak_dbfs": -3.4
+  },
+  "music_score": {
+    "plan_file": "source/music-plan.json",
+    "eq": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+    "target_pre_duck_lufs": -35.0,
+    "measured_pre_duck": {
+      "integrated_lufs": -35.0,
+      "lra_lu": 4.6,
+      "true_peak_dbfs": -19.3
+    },
+    "calibration_gain_db": -17.3,
+    "segments": [
+      {
+        "id": "M01_turning_palm",
+        "cue_id": "solemn_piano_dilemma",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 0.0,
+        "timeline_end": 38.09,
+        "cue_offset_sec": 0.0,
+        "used_dur_sec": 39.19,
+        "raw_rms_dbfs": -27.87,
+        "level_gain_db": 7.87
+      },
+      {
+        "id": "M02_shiva_burden",
+        "cue_id": "emotional_strings_weight",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 38.09,
+        "timeline_end": 55.51,
+        "cue_offset_sec": 4.0,
+        "used_dur_sec": 19.62,
+        "raw_rms_dbfs": -19.12,
+        "level_gain_db": -0.88
+      },
+      {
+        "id": "M03_mountain_chase",
+        "cue_id": "epic_orchestral_climax",
+        "mixkit_id": 587,
+        "title": "Discover",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 55.51,
+        "timeline_end": 80.95,
+        "cue_offset_sec": 2.0,
+        "used_dur_sec": 27.64,
+        "raw_rms_dbfs": -16.02,
+        "level_gain_db": -3.98
+      },
+      {
+        "id": "M04_forest_descent",
+        "cue_id": "mist_sunset_intro",
+        "mixkit_id": 127,
+        "title": "Valley Sunset",
+        "artist": "Alejandro Magaña (A. M.)",
+        "timeline_start": 80.95,
+        "timeline_end": 102.27,
+        "cue_offset_sec": 1.5,
+        "used_dur_sec": 23.52,
+        "raw_rms_dbfs": -20.09,
+        "level_gain_db": 0.09
+      },
+      {
+        "id": "M05_vishnu_banyan",
+        "cue_id": "indian_flute_sitar_warm",
+        "mixkit_id": 21,
+        "title": "Indian Meditations",
+        "artist": "Ahjay Stelino",
+        "timeline_start": 102.27,
+        "timeline_end": 139.82,
+        "cue_offset_sec": 1.2,
+        "used_dur_sec": 39.75,
+        "raw_rms_dbfs": -14.6,
+        "level_gain_db": -5.4
+      },
+      {
+        "id": "M06_eye_glint_cliffhanger",
+        "cue_id": "hushed_piano_epilogue",
+        "mixkit_id": 614,
+        "title": "Silent Descent",
+        "artist": "Eugenio Mininni",
+        "timeline_start": 139.82,
+        "timeline_end": 158.208333,
+        "cue_offset_sec": 1.5,
+        "used_dur_sec": 19.49,
+        "raw_rms_dbfs": -28.25,
+        "level_gain_db": 8.25
+      }
+    ]
+  },
+  "anti_white_noise_qa": {
+    "active_music_frames": 14255,
+    "total_stft_frames": 14692,
+    "music_median_spectral_flatness": 2.1e-05,
+    "music_p90_spectral_flatness": 0.000158,
+    "music_passband_60_10500_median_flatness": 0.000724,
+    "music_passband_60_10500_p90_flatness": 0.007086,
+    "flatness_pass_lt_0_03": true,
+    "music_hf_gt_4500hz_ratio": 0.013141,
+    "music_hf_gt_4500hz_pct": 1.314,
+    "music_full_rms_dbfs": -38.39,
+    "active_speech_voice_rms_dbfs_pre_duck": -18.45,
+    "active_speech_music_rms_dbfs_pre_duck": -38.57,
+    "voice_over_music_sep_db_pre_duck": 20.11,
+    "separation_pass_ge_16db": true,
+    "synthetic_noise_generators_used": false,
+    "wind_ambience_loops_used": false
+  },
+  "captions": {
+    "verbatim_match": true,
+    "source_script": "parts/PART_B_TAGGED.txt",
+    "cue_count": 45,
+    "max_line_px": 835.0,
+    "max_allowed_px": 840,
+    "max_lines": 4,
+    "min_font_size": 36,
+    "stepdown_cues": 10,
+    "overflow_lines": 0,
+    "timing_method": "Acoustic pause detection (20 ms RMS frames) verified against direct listening of S02E02-B-narration-48k.wav; human listening check recommended."
+  },
+  "sfx_cue_count": 5,
+  "placed_sfx": [
+    {
+      "id": "B_SFX01_palm_realize",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 11.85,
+      "align_mode": "peak",
+      "pitch_rate": 0.78,
+      "lowpass_hz": 360,
+      "gain_db": -16.0,
+      "fade_out_sec": 0.35,
+      "pause_window": [
+        11.5,
+        12.2
+      ],
+      "description": "Muted low thud as Vrikasura stares at his newly empowered palm",
+      "start_sec": 11.83,
+      "end_sec": 12.505,
+      "peak_sec": 11.85,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX02_approach_pulse",
+      "file": "kit/impact.ogg",
+      "anchor_sec": 29.9,
+      "align_mode": "peak",
+      "pitch_rate": 0.68,
+      "lowpass_hz": 320,
+      "gain_db": -16.5,
+      "fade_out_sec": 0.35,
+      "pause_window": [
+        29.48,
+        30.32
+      ],
+      "description": "Soft ominous pulse before the unbelievable moment approaching Shiva",
+      "start_sec": 29.815,
+      "end_sec": 30.213,
+      "peak_sec": 29.9,
+      "license": "CC0 1.0",
+      "manifest_section": "default_kit"
+    },
+    {
+      "id": "B_SFX03_pursuit_onset",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "trim_start": 0.85,
+      "trim_end": 2.45,
+      "anchor_sec": 55.51,
+      "align_mode": "peak",
+      "pitch_rate": 0.92,
+      "lowpass_hz": 440,
+      "gain_db": -15.5,
+      "fade_out_sec": 0.95,
+      "pause_window": [
+        55.06,
+        55.96
+      ],
+      "description": "Muted cinematic low drum marking the start of the Himalayan chase",
+      "start_sec": 54.667,
+      "end_sec": 56.406,
+      "peak_sec": 55.51,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX04_vishnu_chime",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 102.27,
+      "align_mode": "onset",
+      "pitch_rate": 0.8,
+      "lowpass_hz": 4200,
+      "gain_db": -19.5,
+      "fade_out_sec": 2.2,
+      "pause_window": [
+        101.7,
+        102.84
+      ],
+      "description": "Distant delicate sacred chime on Vishnu's serene reveal in disguise",
+      "start_sec": 102.267,
+      "end_sec": 106.698,
+      "peak_sec": 102.29,
+      "license": "CC0 1.0",
+      "manifest_section": "bundled"
+    },
+    {
+      "id": "B_SFX05_cliffhanger_riser",
+      "file": "kit/riser.ogg",
+      "anchor_sec": 140.25,
+      "align_mode": "end",
+      "lowpass_hz": 1650,
+      "gain_db": -19.5,
+      "fade_out_sec": 0.25,
+      "pause_window": [
+        139.04,
+        140.6
+      ],
+      "description": "Hushed soft suspense riser into the knowing glint in the brahmachari's eye",
+      "start_sec": 138.236,
+      "end_sec": 140.25,
+      "peak_sec": 139.968,
+      "license": "CC0 1.0",
+      "manifest_section": "default_kit"
+    }
+  ],
+  "waveform_proofs": [
+    {
+      "label": "01_B_SFX01_palm_realize",
+      "timestamp_sec": 11.85,
+      "window_peak_dbfs": -1.43
+    },
+    {
+      "label": "02_B_SFX02_approach_pulse",
+      "timestamp_sec": 29.9,
+      "window_peak_dbfs": -0.87
+    },
+    {
+      "label": "03_B_SFX03_pursuit_onset",
+      "timestamp_sec": 55.51,
+      "window_peak_dbfs": -1.02
+    },
+    {
+      "label": "04_B_SFX04_vishnu_chime",
+      "timestamp_sec": 102.27,
+      "window_peak_dbfs": -1.1
+    },
+    {
+      "label": "05_B_SFX05_cliffhanger_riser",
+      "timestamp_sec": 140.25,
+      "window_peak_dbfs": -0.87
+    }
+  ],
+  "branding": "Ep 3/4/5 signature കഥാനേരം header/footer (DejaVuSans S02 / E02B, വരദാതാവിനെ പിന്തുടർന്ന്)",
+  "full_decode_errors": 0
+}

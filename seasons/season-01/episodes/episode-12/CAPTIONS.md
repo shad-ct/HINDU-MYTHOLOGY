@@ -1,13 +1,15 @@
-# S01E12 — Malayalam caption draft
+# S01E12 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E12-SH01
 
-- മൂന്ന് അമ്പുകളുമായി യുദ്ധത്തിന്റെ ഫലം
-- മാറ്റാനാകുന്ന വീരൻ. ഇത് ഖാട്ടുശ്യാം
-- ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണ്. മുഖ്യ
-- മഹാഭാരതകഥയുമായി അതിനെ കലർത്തേണ്ടതില്ല.
+- വെറും മൂന്ന് അമ്പുകൾകൊണ്ട് ഇരുസൈന്യങ്ങളെയും
+- തകർക്കാനാകുന്ന ഒരു വീരൻ. ഖാട്ടുശ്യാം
+- ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണിത്; മുഖ്യ
+- മഹാഭാരതത്തിൽനിന്ന് വേറിട്ടുനിൽക്കുന്ന ഒന്ന്.
 
 ## S01E12-SH02
 
@@ -44,7 +46,10 @@ These are text chunks in reading order, not timed subtitle files. After approved
 
 - ശക്തിയേക്കാൾ കഠിനമായത് അതെങ്ങനെ ഉപയോഗിക്കണമെന്ന
 - തീരുമാനമാണ്. ആദ്യ സീസൺ ഇവിടെ
-- അവസാനിക്കുന്നു. അടുത്ത സീസണിൽ, മരണത്തെ
-- നേരിട്ട മാർക്കണ്ഡേയനോടൊപ്പം ശിവകഥകളിലേക്ക്.
+- അവസാനിക്കുകയാണ്... പക്ഷേ അടുത്ത സീസൺ
+- തുടങ്ങുന്നത് യുദ്ധക്കളത്തിലല്ല! പതിനാറാം വയസ്സിൽ
+- മരിക്കാൻ വിധിക്കപ്പെട്ട ഒരു ബാലനുനേരേ
+- യമൻ പാശമെറിയുമ്പോൾ, കാലത്തെത്തന്നെ തടയാൻ
+- ആരാണ് പ്രത്യക്ഷപ്പെടുക?
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E02-A` | ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും | `storytelling` | 176 | 76–104s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E02-B` | മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം | `storytelling` | 173 | 75–101s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E02-C` | കടലാഴത്തിൽ പർവതത്തെ താങ്ങിയ കൂർമ്മം | `tense` | 184 | 80–108s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S07E02-D` | കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും | `warm` | 168 | 73–99s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S07E02-A` | ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും | `tense` | 207 | 90–121s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E02-B` | മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം | `tense` | 210 | 90–122s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E02-C` | കടലാഴത്തിൽ പർവതത്തെ താങ്ങിയ കൂർമ്മം | `tense` | 224 | 97–131s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E02-D` | കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും | `tense` | 205 | 89–120s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

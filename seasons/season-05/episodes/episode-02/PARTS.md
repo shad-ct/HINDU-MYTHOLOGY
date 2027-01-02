@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S05E02-A` | പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും | `storytelling` | 192 | 83–113s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S05E02-B` | അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും | `softly` | 188 | 82–110s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S05E02-C` | ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും | `reflective` | 191 | 83–112s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S05E02-A` | പ്രളയജലത്തിന്റെ ഇരുട്ടും നാഭികമലത്തിലെ ഭീഷണിയും | `whispering` | 239 | 103–140s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S05E02-B` | അയ്യായിരം വർഷത്തെ യുദ്ധവും അഹങ്കാരത്തിന്റെ വരവും | `curious` | 233 | 101–136s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S05E02-C` | ഉണങ്ങിയ ഇടവും ഒരേ ശക്തിയുടെ മൂന്ന് ഭാവങ്ങളും | `reflective` | 223 | 97–130s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

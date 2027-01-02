@@ -9,17 +9,17 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S06E06-A — ശരവണപ്പൊയ്കയിലെ തേജസ്സ് (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E06-A (കാർത്തികേയന്റെ ജനനം — ശരവണപ്പൊയ്കയിലെ തേജസ്സ്). World: Mythic fire, Ganga-linked reeds and a nurturing grove; six caregivers rather than six identical infant faces in a confused composite. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E06-A (കാർത്തികേയന്റെ ജനനം — ശരവണപ്പൊയ്കയിലെ തേജസ്സ്). World: Mythic fire, Ganga-linked reeds and a nurturing grove; six caregivers rather than six identical infant faces in a confused composite. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S06E06-B — കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E06-B (കാർത്തികേയന്റെ ജനനം — കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും). World: Mythic fire, Ganga-linked reeds and a nurturing grove; six caregivers rather than six identical infant faces in a confused composite. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E06-B (കാർത്തികേയന്റെ ജനനം — കൃത്തികമാരുടെ വാത്സല്യവും ആറു മുഖങ്ങളും). World: Mythic fire, Ganga-linked reeds and a nurturing grove; six caregivers rather than six identical infant faces in a confused composite. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S06E06-C — ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക് (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S06E06-C (കാർത്തികേയന്റെ ജനനം — ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക്). World: Mythic fire, Ganga-linked reeds and a nurturing grove; six caregivers rather than six identical infant faces in a confused composite. Tone: firm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S06E06-C (കാർത്തികേയന്റെ ജനനം — ബാലനിൽനിന്ന് ദേവസേനാപതിയിലേക്ക്). World: Mythic fire, Ganga-linked reeds and a nurturing grove; six caregivers rather than six identical infant faces in a confused composite. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

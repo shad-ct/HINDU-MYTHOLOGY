@@ -1,6 +1,8 @@
-# S01E02 — Malayalam caption draft
+# S01E02 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E02-SH01
 
@@ -39,8 +41,10 @@ These are text chunks in reading order, not timed subtitle files. After approved
 ## S01E02-SH06
 
 - സംരക്ഷണം പോയി. പകരം കിട്ടിയത്
-- ഒരൊറ്റ അവസരം. അത് അർജുനനിലേക്കെത്തുമോ?
-- അതിന് മുമ്പ്, ചക്രവ്യൂഹത്തിലേക്ക് കടന്ന
-- അഭിമന്യുവിന്റെ കഥ.
+- ഒരൊറ്റ അവസരം. ആ ഒരൊറ്റ
+- ആയുധം അർജുനന്റെ ജീവനെടുക്കുമോ? പക്ഷേ
+- അതിന് മുമ്പ്, തിരിച്ചിറങ്ങാൻ വഴിയില്ലാത്തൊരു
+- മരണക്കെണിയിലേക്ക് ഒറ്റയ്ക്ക് പാഞ്ഞുകയറുകയാണ് ഒരു
+- യുവവീരൻ — അഭിമന്യു!
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E10-A` | ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും | `solemn` | 231 | 100–136s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E10-B` | മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും | `warm` | 225 | 97–132s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E10-C` | സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും | `warm` | 202 | 88–118s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E10-A` | ത്രിജടയുടെ സ്വപ്നവും മരക്കൊമ്പിലെ രാമകഥയും | `firm` | 267 | 116–157s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E10-B` | മുദ്രമോതിരവും കാകാസുരന്റെ ഓർമയും | `thoughtful` | 272 | 118–158s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E10-C` | സീതയുടെ ഉറച്ച മറുപടിയും സമയപരിധിയും | `firm` | 236 | 102–138s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

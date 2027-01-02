@@ -1,16 +1,18 @@
-# S01E12 — complete Malayalam voice-over
+# S01E12 — complete Malayalam voice-over (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 **One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
 
-Provisional board length: 57s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+Provisional board length: 62s (108 words). Native-language polish, pronunciation audition and measured TTS timing remain open.
 
 ## S01E12-SH01 · 00–09s (estimate)
 
-Performance: engaging, clear source framing.
+Performance: engaging hook, clear source framing.
 
 മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
 
-മൂന്ന് അമ്പുകളുമായി യുദ്ധത്തിന്റെ ഫലം മാറ്റാനാകുന്ന വീരൻ. ഇത് ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണ്. മുഖ്യ മഹാഭാരതകഥയുമായി അതിനെ കലർത്തേണ്ടതില്ല.
+വെറും മൂന്ന് അമ്പുകൾകൊണ്ട് ഇരുസൈന്യങ്ങളെയും തകർക്കാനാകുന്ന ഒരു വീരൻ. ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണിത്; മുഖ്യ മഹാഭാരതത്തിൽനിന്ന് വേറിട്ടുനിൽക്കുന്ന ഒന്ന്.
 
 ## S01E12-SH02 · 09–19s (estimate)
 
@@ -44,10 +46,10 @@ Performance: quiet devotional framing.
 
 യുദ്ധം കാണാനുള്ള ആഗ്രഹം കൃഷ്ണൻ അനുവദിച്ചുവെന്നും പറയുന്നു. വിജയത്തിനുപിന്നിൽ കൃഷ്ണന്റെ ശക്തിയെയാണ് അവൻ കണ്ടതെന്ന വിശ്വാസത്തോടെയാണ് ഈ പാരമ്പര്യം കഥ പൂർത്തിയാക്കുന്നത്.
 
-## S01E12-SH06 · 48–57s (estimate)
+## S01E12-SH06 · 48–62s (estimate)
 
-Performance: season close, warm invitation.
+Performance: season close, electric cliffhanger invitation.
 
-മലയാളം ഭാവനിർദേശം: സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.
+മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
 
-ശക്തിയേക്കാൾ കഠിനമായത് അതെങ്ങനെ ഉപയോഗിക്കണമെന്ന തീരുമാനമാണ്. ആദ്യ സീസൺ ഇവിടെ അവസാനിക്കുന്നു. അടുത്ത സീസണിൽ, മരണത്തെ നേരിട്ട മാർക്കണ്ഡേയനോടൊപ്പം ശിവകഥകളിലേക്ക്.
+ശക്തിയേക്കാൾ കഠിനമായത് അതെങ്ങനെ ഉപയോഗിക്കണമെന്ന തീരുമാനമാണ്. ആദ്യ സീസൺ ഇവിടെ അവസാനിക്കുകയാണ്... പക്ഷേ അടുത്ത സീസൺ തുടങ്ങുന്നത് യുദ്ധക്കളത്തിലല്ല! പതിനാറാം വയസ്സിൽ മരിക്കാൻ വിധിക്കപ്പെട്ട ഒരു ബാലനുനേരേ യമൻ പാശമെറിയുമ്പോൾ, കാലത്തെത്തന്നെ തടയാൻ ആരാണ് പ്രത്യക്ഷപ്പെടുക?

@@ -9,17 +9,17 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S04E13-A — മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E13-A (രാമസേതു — മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും). World: Mainland shore to Lanka, work gangs hauling timber and rocks, marked construction front; mythic geography without modern engineering claims. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E13-A (രാമസേതു — മൂന്നുനാൾ കാത്തിരിപ്പും സമുദ്രദേവന്റെ വരവും). World: Mainland shore to Lanka, work gangs hauling timber and rocks, marked construction front; mythic geography without modern engineering claims. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E13-B — നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E13-B (രാമസേതു — നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും). World: Mainland shore to Lanka, work gangs hauling timber and rocks, marked construction front; mythic geography without modern engineering claims. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E13-B (രാമസേതു — നളന്റെ ശില്പവും ശുകസാരണന്മാരുടെ നിരീക്ഷണവും). World: Mainland shore to Lanka, work gangs hauling timber and rocks, marked construction front; mythic geography without modern engineering claims. Tone: thoughtful. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
-## S04E13-C — അങ്കദന്റെ അവസാന സമാധാനദൂത് (primary keyframe brief)
+## S04E13-C — അംഗദന്റെ അവസാന സമാധാനദൂത് (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E13-C (രാമസേതു — അങ്കദന്റെ അവസാന സമാധാനദൂത്). World: Mainland shore to Lanka, work gangs hauling timber and rocks, marked construction front; mythic geography without modern engineering claims. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E13-C (രാമസേതു — അംഗദന്റെ അവസാന സമാധാനദൂത്). World: Mainland shore to Lanka, work gangs hauling timber and rocks, marked construction front; mythic geography without modern engineering claims. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

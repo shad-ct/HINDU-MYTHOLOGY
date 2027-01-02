@@ -24,7 +24,7 @@
       1672
     ],
     "size_bytes": 2510584,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E08-SH02",
@@ -53,7 +53,7 @@
       1672
     ],
     "size_bytes": 2458405,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E08-SH03",
@@ -78,7 +78,7 @@
       1672
     ],
     "size_bytes": 2571496,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E08-SH04",
@@ -105,7 +105,7 @@
       1672
     ],
     "size_bytes": 2649463,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E08-SH05",
@@ -132,7 +132,7 @@
       1672
     ],
     "size_bytes": 2593411,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E08-SH06",
@@ -159,6 +159,6 @@
       1672
     ],
     "size_bytes": 2653781,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   }
 ]

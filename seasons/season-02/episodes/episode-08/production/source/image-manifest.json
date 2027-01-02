@@ -1,0 +1,409 @@
+[
+  {
+    "id": "S02E08-A-SH01",
+    "episode": "S02E08",
+    "part": "S02E08-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-A-SH01-v01.png",
+    "story_use": "Flame enters the ocean",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. At a turbulent sea-river confluence a single divine orange ember descending into silver foam, midnight thunderclouds, luminous reflections, no people; awe and cosmic scale.",
+    "references": [],
+    "cast_slugs": [],
+    "status": "generated",
+    "narration_sha256": "6aac8868e7c43c6e03ef51f42bebbf48ce1ba57db332f6fcdf9114dc896b284c",
+    "sha256": "0aa160267a9ff9ea7c4bdbab7125f53b7e24199aca5d4a40416f083c33f41233",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2384581,
+    "generated_at": "2027-01-01T05:44:24.284073+00:00"
+  },
+  {
+    "id": "S02E08-A-SH02",
+    "episode": "S02E08",
+    "part": "S02E08-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-A-SH02-v01.png",
+    "story_use": "The ocean deity receives the child",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Samudra Deva, matching teal drapery and pearls, kneels on a calm shore holding a fully wrapped newborn safely, Brahma on a pink lotus blessing and naming the child, respectful ancient mythic atmosphere.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/samudra-deva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/brahma/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "samudra-deva",
+      "brahma"
+    ],
+    "status": "generated",
+    "narration_sha256": "6aac8868e7c43c6e03ef51f42bebbf48ce1ba57db332f6fcdf9114dc896b284c",
+    "sha256": "54b6eb84a29258b547bebbd82e5b682fd900d7399429561c6949287e36d5ebf6",
+    "width": 941,
+    "height": 1672,
+    "bytes": 3105030,
+    "generated_at": "2027-01-01T05:47:57.069702+00:00"
+  },
+  {
+    "id": "S02E08-A-SH03",
+    "episode": "S02E08",
+    "part": "S02E08-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-A-SH03-v01.png",
+    "story_use": "The king and his devoted queen",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Adult Jalandhara and queen Vrinda seated at a modest stone court overlooking ocean, green and bronze wave-worked clothing on king, Vrinda in leaf-green and cream, equal dignity and genuine warmth, attendants indistinct.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/jalandhara/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "jalandhara",
+      "vrinda"
+    ],
+    "status": "generated",
+    "narration_sha256": "6aac8868e7c43c6e03ef51f42bebbf48ce1ba57db332f6fcdf9114dc896b284c",
+    "sha256": "017d3a6edc56cd15576cd6ebc00450e31f697efff99d2306e9e6038dbf14ee89",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2807175,
+    "generated_at": "2027-01-01T05:48:38.562457+00:00"
+  },
+  {
+    "id": "S02E08-A-SH04",
+    "episode": "S02E08",
+    "part": "S02E08-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-A-SH04-v01.png",
+    "story_use": "The dispute over ocean treasures",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Jalandhara addresses gathered ministers and messengers in sea fortress court, open view of rough ocean and bronze vessels, his concerned then assertive expression, restrained architecture and military standards, no literal other gods.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/jalandhara/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "jalandhara"
+    ],
+    "status": "generated",
+    "narration_sha256": "6aac8868e7c43c6e03ef51f42bebbf48ce1ba57db332f6fcdf9114dc896b284c",
+    "sha256": "e2f876b4e911f243ccf2fd0ef244a5a9b81f0624589b9265666c0baa089459ea",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2711774,
+    "generated_at": "2027-01-01T05:49:16.952602+00:00"
+  },
+  {
+    "id": "S02E08-B-SH01",
+    "episode": "S02E08",
+    "part": "S02E08-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-B-SH01-v01.png",
+    "story_use": "Heaven's armies retreat",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Jalandhara leading disciplined oceanic host of distinct-looking warriors through an ornate sandstone palace gateway under dusty sky; opposing deva soldiers retreat in distance, no bodies or blows, wide low-angle epic composition.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/jalandhara/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "jalandhara"
+    ],
+    "status": "generated",
+    "narration_sha256": "594ae0251067b60213e59db61d830c7d22c325bc2f4371eda8b630c8de46d3f7",
+    "sha256": "1e96e2a74bf0b233dd285763d9778aab016e412c564ea0bfd5f271301b9e51e8",
+    "width": 941,
+    "height": 1672,
+    "bytes": 3004560,
+    "generated_at": "2027-01-01T05:53:37.678858+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Jalandhara leading disciplined oceanic host of distinct-looking warriors through an ornate sandstone palace gateway under dusty sky; opposing deva soldiers retreat in distance, no bodies or blows, wide low-angle epic composition. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-B-SH02",
+    "episode": "S02E08",
+    "part": "S02E08-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-B-SH02-v01.png",
+    "story_use": "The challenge to Kailasa",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Shiva stands at Himalayan mountain foothills opposite Jalandhara across a stony battlefield where both restrained opposing armies stand at a distance, dramatic wind, flags, distinct faces and trident shapes, no injury or direct contact.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/jalandhara/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "jalandhara"
+    ],
+    "status": "generated",
+    "narration_sha256": "594ae0251067b60213e59db61d830c7d22c325bc2f4371eda8b630c8de46d3f7",
+    "sha256": "0245d2daebe16a75f4ae0842deaacbe5e1d307ffeea9925a83f1016d387bee61",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2940269,
+    "generated_at": "2027-01-01T05:54:32.971364+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Shiva stands at Himalayan mountain foothills opposite Jalandhara across a stony battlefield where both restrained opposing armies stand at a distance, dramatic wind, flags, distinct faces and trident shapes, no injury or direct contact. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-B-SH03",
+    "episode": "S02E08",
+    "part": "S02E08-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-B-SH03-v01.png",
+    "story_use": "Vrinda's lamp of devotion",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda kneels praying in private courtyard in seaside fortress, humble amber oil lamp before her, carved sandstone pillars and lotus pool, moonlit sea haze, peaceful devotional glow. Queen has agency and composure.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrinda"
+    ],
+    "status": "generated",
+    "narration_sha256": "594ae0251067b60213e59db61d830c7d22c325bc2f4371eda8b630c8de46d3f7",
+    "sha256": "78f2ba0a4744573b9d7e65e6833e8e78c661f758281a5d4e1cdd37f86ebc82f1",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2570488,
+    "generated_at": "2027-01-01T05:55:06.996250+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda kneels praying in private courtyard in seaside fortress, humble amber oil lamp before her, carved sandstone pillars and lotus pool, moonlit sea haze, peaceful devotional glow. Queen has agency and composure. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-B-SH04",
+    "episode": "S02E08",
+    "part": "S02E08-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-B-SH04-v01.png",
+    "story_use": "Vishnu weighs the cost",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vishnu in divine base form: preserve reference face and dark curls but muted blue-grey skin, yellow silk, restrained gold crown, exactly four arms and distinct conch discus mace and lotus; seated thoughtfully, choice causing solemn ethical concern, cold twilight and no triumphant grin.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_sha256": "594ae0251067b60213e59db61d830c7d22c325bc2f4371eda8b630c8de46d3f7",
+    "sha256": "12ee1bd4109fe32a03bbe22b2f14028f7b1fd9357adbd411f91abcae407bdfbf",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2569074,
+    "generated_at": "2027-01-01T05:52:57.907506+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vishnu in divine base form: preserve reference face and dark curls but muted blue-grey skin, yellow silk, restrained gold crown, exactly four arms and distinct conch discus mace and lotus; seated thoughtfully, choice causing solemn ethical concern, cold twilight and no triumphant grin. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-C-SH01",
+    "episode": "S02E08",
+    "part": "S02E08-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-C-SH01-v01.png",
+    "story_use": "A private courtyard in wartime",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda in the same seaside sandstone courtyard, seated beside amber clay oil lamp, tall open doorway and distant storm clouds above mountains, expression full of quiet hope, no other figures.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrinda"
+    ],
+    "status": "generated",
+    "narration_sha256": "c986e4cdb25b21960861f089f5eff78debb80b053d1c69eeada078933971ee4e",
+    "sha256": "0ec08bf49197b2b762e99c1a858378c2150ffd32aea76cebce4d92ededf31a80",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2693209,
+    "generated_at": "2027-01-01T05:59:28.836186+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda in the same seaside sandstone courtyard, seated beside amber clay oil lamp, tall open doorway and distant storm clouds above mountains, expression full of quiet hope, no other figures. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-C-SH02",
+    "episode": "S02E08",
+    "part": "S02E08-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-C-SH02-v01.png",
+    "story_use": "The deceptive arrival",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda sees a seemingly returning Jalandhara at the doorway, his actual likeness and sea-green bronze costume match sheet exactly (Vishnu in disguise, not a second man), fully clothed and several feet apart, hopeful look, no intimacy, portrait storytelling.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/jalandhara/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrinda",
+      "jalandhara"
+    ],
+    "status": "generated",
+    "narration_sha256": "c986e4cdb25b21960861f089f5eff78debb80b053d1c69eeada078933971ee4e",
+    "sha256": "8bb49beefb3367d7ca1d9aa99ff7d53765a76f4bef82de54da64520b6f888943",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2513834,
+    "generated_at": "2027-01-01T06:00:11.516015+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda sees a seemingly returning Jalandhara at the doorway, his actual likeness and sea-green bronze costume match sheet exactly (Vishnu in disguise, not a second man), fully clothed and several feet apart, hopeful look, no intimacy, portrait storytelling. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-C-SH03",
+    "episode": "S02E08",
+    "part": "S02E08-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-C-SH03-v01.png",
+    "story_use": "A moment of recognition",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda stands back in shock as the disguise is gone and Vishnu stands before her in divine base form, reference face with muted blue-grey skin, gold crown, yellow silk, four arms holding conch, discus, mace, lotus. Separate figures, no touch, private courtyard with oil lamp and no romance.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrinda",
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_sha256": "c986e4cdb25b21960861f089f5eff78debb80b053d1c69eeada078933971ee4e",
+    "sha256": "22d0d5caead22327d69b8b6f1e0db251331220d01dae221b00309f654f8dd061",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2819875,
+    "generated_at": "2027-01-01T06:00:54.399478+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda stands back in shock as the disguise is gone and Vishnu stands before her in divine base form, reference face with muted blue-grey skin, gold crown, yellow silk, four arms holding conch, discus, mace, lotus. Separate figures, no touch, private courtyard with oil lamp and no romance. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-C-SH04",
+    "episode": "S02E08",
+    "part": "S02E08-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-C-SH04-v01.png",
+    "story_use": "Betrayed trust",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda foreground close portrait, grief turning into dignified anger, hand held up to ask for distance, Vishnu distant soft-focus divine form with muted blue-grey skin and yellow silk, upright stone doorway and shadow, no physical contact.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrinda",
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_sha256": "c986e4cdb25b21960861f089f5eff78debb80b053d1c69eeada078933971ee4e",
+    "sha256": "c33c0752fbe939d19b41d6aa3977a2abccec453c2f1ac7427d023ab8dd2b5715",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2681001,
+    "generated_at": "2027-01-01T05:58:52.223957+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda foreground close portrait, grief turning into dignified anger, hand held up to ask for distance, Vishnu distant soft-focus divine form with muted blue-grey skin and yellow silk, upright stone doorway and shadow, no physical contact. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-D-SH01",
+    "episode": "S02E08",
+    "part": "S02E08-D",
+    "order": 13,
+    "within_part": 1,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-D-SH01-v01.png",
+    "story_use": "Vrinda gives her curse",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda with dignified outrage and extended finger, addressing Vishnu who listens in solemn stillness at respectful distance, no supernatural attack, Vishnu divine base muted blue-grey skin and yellow silk, leaf-green fabric and lamp, moral gravity.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrinda",
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_sha256": "3b1996c53f57b818f06ce417095b1e1730fd0e3f8a14d48a6940654967fa1714",
+    "sha256": "7dfb1aa6088a0131d62f188739799afce5953c642d6348a1be8950704481b54f",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2774897,
+    "generated_at": "2027-01-01T06:04:23.291851+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda with dignified outrage and extended finger, addressing Vishnu who listens in solemn stillness at respectful distance, no supernatural attack, Vishnu divine base muted blue-grey skin and yellow silk, leaf-green fabric and lamp, moral gravity. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-D-SH02",
+    "episode": "S02E08",
+    "part": "S02E08-D",
+    "order": 14,
+    "within_part": 2,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-D-SH02-v01.png",
+    "story_use": "The divine wheel appears",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Shiva in his usual brown ash-marked ascetic form with crescent and serpent, holds aloft a single luminous wheel of divine fire over distant rocky battlefield, Jalandhara in sea green and bronze watches from afar, no impact or injury, dramatic cloudy light.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/shiva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/jalandhara/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "shiva",
+      "jalandhara"
+    ],
+    "status": "generated",
+    "narration_sha256": "3b1996c53f57b818f06ce417095b1e1730fd0e3f8a14d48a6940654967fa1714",
+    "sha256": "91216287608d718aa3e28e4f6366beb902b23b03b17221b29cf3d18559abc2d9",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2806129,
+    "generated_at": "2027-01-01T06:05:04.317998+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Shiva in his usual brown ash-marked ascetic form with crescent and serpent, holds aloft a single luminous wheel of divine fire over distant rocky battlefield, Jalandhara in sea green and bronze watches from afar, no impact or injury, dramatic cloudy light. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  },
+  {
+    "id": "S02E08-D-SH03",
+    "episode": "S02E08",
+    "part": "S02E08-D",
+    "order": 15,
+    "within_part": 3,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-D-SH03-v02.png",
+    "story_use": "After the battle",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Empty sea-green war standard and Jalandhara's bronze crown on dusty ground of Himalayan foothills, deva soldiers far in distance under clearing sky, conch raised in victory but no bodies or graphic depiction, sombre landscape.",
+    "references": [],
+    "cast_slugs": [],
+    "status": "generated",
+    "narration_sha256": "3b1996c53f57b818f06ce417095b1e1730fd0e3f8a14d48a6940654967fa1714",
+    "sha256": "1ea3ecef66506560b3b04baad9f9030d394584bdd77f4d6005c101c65b009617",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2465117,
+    "generated_at": "2027-01-01T13:27:02.772514+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Empty sea-green war standard and Jalandhara's bronze crown on dusty ground of Himalayan foothills, deva soldiers far in distance under clearing sky, conch raised in victory but no bodies or graphic depiction, sombre landscape. Strict composition: absolutely NO people in the foreground or midground, NO woman, NO central human figure, no portrait subject. Only an abandoned sea-green standard fluttering on a post and a fallen bronze crown and dust in the foreground. Tiny distant soldiers on an far ridge only. Make this an object-focused symbolic landscape of aftermath, NOT a character portrait. Tall vertical 9:16 aspect. No text.",
+    "alternate_asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-D-SH03-v01.png",
+    "alternate_sha256": "51483c943e2503ad2abf8272bf277e186c969eeedcfed0c17610954e6e109fd3",
+    "selection_note": "v02 selected after visual QA: no extraneous foreground figure; v01 preserved as alternate."
+  },
+  {
+    "id": "S02E08-D-SH04",
+    "episode": "S02E08",
+    "part": "S02E08-D",
+    "order": 16,
+    "within_part": 4,
+    "folder": "seasons/season-02/episodes/episode-08",
+    "asset": "seasons/season-02/episodes/episode-08/production/assets/S02E08-D-SH04-v01.png",
+    "story_use": "The cost of victory",
+    "prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda alone in empty sandstone courtyard by the small clay oil lamp, tears and dignified expression, distant sun returning beyond columns and waves; intimate melancholic portrait, her hardship not a triumphant spectacle.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vrinda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "vrinda"
+    ],
+    "status": "generated",
+    "narration_sha256": "3b1996c53f57b818f06ce417095b1e1730fd0e3f8a14d48a6940654967fa1714",
+    "sha256": "3b0949f35ad3001e0adba519b43d6be7059c00abac23a133cc08d2a13c246b3f",
+    "width": 941,
+    "height": 1672,
+    "bytes": 2509681,
+    "generated_at": "2027-01-01T06:03:31.782496+00:00",
+    "generated_prompt": "Create ONE portrait 9:16 cinematic realistic still for Malayalam mythic anthology S02E08. Rich natural light, richly textured physically plausible cotton, jewellery, sandstone, ocean-atmosphere; consistent South Asian mythic art direction, no celebrity likeness, readable expression, lower 18% and top corners clear for captions, no text or labels, no borders, no collage, no gore, no sexual staging. Reference sheets only for exact identity and attire, not layout. Respect the narrative's distinct identities and Vrinda's agency. Vrinda alone in empty sandstone courtyard by the small clay oil lamp, tears and dignified expression, distant sun returning beyond columns and waves; intimate melancholic portrait, her hardship not a triumphant spectacle. Output MUST be a tall 9:16 portrait phone frame; ignore landscape aspect of character sheets."
+  }
+]

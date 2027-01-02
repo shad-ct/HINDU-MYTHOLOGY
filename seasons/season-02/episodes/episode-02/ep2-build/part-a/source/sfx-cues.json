@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "id": "A_C01_hook_bell",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 7.12,
+      "align_mode": "onset",
+      "gain_db": -20.5,
+      "lowpass_hz": 1700,
+      "pitch_rate": 0.58,
+      "fade_out_sec": 2.6,
+      "desc": "Soft distant bronze temple bell in post-hook breath pause (6.76-7.92s)"
+    },
+    {
+      "id": "A_C02_kedara_step",
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "anchor_sec": 66.54,
+      "align_mode": "onset",
+      "gain_db": -21.0,
+      "lowpass_hz": 260,
+      "pitch_rate": 0.82,
+      "fade_out_sec": 0.35,
+      "desc": "Subtle low grounding pulse entering austere Kedara (66.28-66.78s pause)"
+    },
+    {
+      "id": "A_C03_shiva_bell",
+      "file": "ding/fs-349504-triangle-open-04.ogg",
+      "anchor_sec": 102.15,
+      "align_mode": "onset",
+      "gain_db": -18.5,
+      "lowpass_hz": 1900,
+      "pitch_rate": 0.54,
+      "fade_out_sec": 3.2,
+      "desc": "Sacred resonant bell as light pierces mist for Shiva darshan (101.98-102.32s pause)"
+    },
+    {
+      "id": "A_C04_boon_pause",
+      "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
+      "anchor_sec": 124.02,
+      "align_mode": "onset",
+      "gain_db": -20.0,
+      "lowpass_hz": 220,
+      "pitch_rate": 0.72,
+      "fade_out_sec": 0.45,
+      "desc": "Hushed deep dramatic weight inside the 1.96s pause before cunning boon (123.04-125.00s)"
+    },
+    {
+      "id": "A_C05_promise_seal",
+      "file": "impact/fs-177242-cinematic-impact.ogg",
+      "anchor_sec": 142.36,
+      "align_mode": "peak",
+      "trim_start": 0.6,
+      "trim_end": 3.6,
+      "gain_db": -21.5,
+      "lowpass_hz": 260,
+      "fade_out_sec": 1.8,
+      "desc": "Solemn low muted resonance sealing the irrevocable boon (141.58-143.14s pause)"
+    }
+  ]
+}

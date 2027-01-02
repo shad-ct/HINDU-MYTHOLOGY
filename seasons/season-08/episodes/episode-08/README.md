@@ -18,18 +18,18 @@ Proposed base title: **കണ്ണപ്പന്റെ ഭക്തിയി�
 
 - Preserved episode ID: `S08E08` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **581 words** (up from **106 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/README.md), 5.48×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **253–344s total** (4.2–5.7 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **742 words** (up from **106 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-08/README.md), 7.00×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **325–442s total** (5.4–7.4 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E08-A | [വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും](parts/part-a.md) | 147 | 64–87s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E08-B | [ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും](parts/part-b.md) | 146 | 64–86s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E08-C | [പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും](parts/part-c.md) | 147 | 64–87s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S08E08-D | [എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും](parts/part-d.md) | 141 | 61–84s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S08E08-A | [വേട്ടക്കാരനായ തിണ്ണനും കാട്ടിലെ ശിവലിംഗവും](parts/part-a.md) | 192 | 84–114s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E08-B | [ശിവഗോചാര്യരുടെ സംശയവും സ്വപ്നവും](parts/part-b.md) | 177 | 77–105s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E08-C | [പരീക്ഷയുടെ നിമിഷവും കണ്ണപ്പൻ എന്ന പേരും](parts/part-c.md) | 187 | 82–111s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E08-D | [എട്ട് സീസണുകളുടെ സംഗമവും യാത്രയുടെ തുടക്കവും](parts/part-d.md) | 186 | 82–112s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

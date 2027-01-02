@@ -9,7 +9,7 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S05E03-A — രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S05E03-A (രക്തബീജൻ — രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം). World: Mythic battlefield in the Shumbha cycle; stable goddess grouping and repeated enemy silhouettes as symbolic proliferation. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S05E03-A (രക്തബീജൻ — രക്തബീജൻ ഇറങ്ങുന്നതിന് മുമ്പുള്ള യുദ്ധരംഗം). World: Mythic battlefield in the Shumbha cycle; stable goddess grouping and repeated enemy silhouettes as symbolic proliferation. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S05E03-B — ഓരോ തുള്ളിയിലും മുളയ്ക്കുന്ന പ്രതികൾ (primary keyframe brief)
@@ -21,5 +21,5 @@ Create portrait 9:16 cinematic stills for S05E03-B (രക്തബീജൻ —
 ## S05E03-C — തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S05E03-C (രക്തബീജൻ — തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും). World: Mythic battlefield in the Shumbha cycle; stable goddess grouping and repeated enemy silhouettes as symbolic proliferation. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S05E03-C (രക്തബീജൻ — തന്ത്രം മാറ്റിയ കാളിയും ശേഷിക്കുന്ന രാജാക്കന്മാരും). World: Mythic battlefield in the Shumbha cycle; stable goddess grouping and repeated enemy silhouettes as symbolic proliferation. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

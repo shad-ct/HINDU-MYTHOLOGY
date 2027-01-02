@@ -18,18 +18,18 @@ Proposed base title: **പൂതനയുടെ കൈകളിലെ കുഞ�
 
 - Preserved episode ID: `S03E01` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **768 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-01/README.md), 8.73×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **332–449s total** (5.5–7.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **971 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-03/episodes/episode-01/README.md), 11.03×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **421–569s total** (7.0–9.5 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S03E01-A | [മഥുരയിലെ തടവിൽനിന്ന് ഗോകുലത്തിലേക്ക്](parts/part-a.md) | 192 | 83–113s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S03E01-B | [പൂതനയ്ക്ക് തുറന്ന വീടിന്റെ വാതിൽ](parts/part-b.md) | 185 | 80–108s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S03E01-C | [ഭയത്തിനുള്ളിൽ വളർന്ന ബാല്യം](parts/part-c.md) | 200 | 86–116s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S03E01-D | [മണ്ണുതിന്ന പ്രപഞ്ചവും വൃന്ദാവനയാത്രയും](parts/part-d.md) | 191 | 83–112s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S03E01-A | [മഥുരയിലെ തടവിൽനിന്ന് ഗോകുലത്തിലേക്ക്](parts/part-a.md) | 238 | 103–140s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S03E01-B | [പൂതനയ്ക്ക് തുറന്ന വീടിന്റെ വാതിൽ](parts/part-b.md) | 236 | 102–138s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S03E01-C | [ഭയത്തിനുള്ളിൽ വളർന്ന ബാല്യം](parts/part-c.md) | 254 | 110–148s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S03E01-D | [മണ്ണുതിന്ന പ്രപഞ്ചവും വൃന്ദാവനയാത്രയും](parts/part-d.md) | 243 | 106–143s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 
@@ -38,3 +38,11 @@ No sexualised feeding image or poison preparation. Body collapse occurs beyond f
 ## Next action
 
 Review each part aloud and verify the expanded subplot claims in [SOURCES.md](SOURCES.md). When ready to record, copy from [PARTS.md](PARTS.md), [AUDIO.md](AUDIO.md), or individual `parts/PART_X_TAGGED.txt` files into Google AI Studio. Previous short draft remains safely preserved in `archive/pre-detail-rewrite/`.
+
+<!-- still-delivery:start -->
+## Provisional still-image delivery
+
+**5/16 selected stills verified** (A: 4/4, B: 1/4, C: 0/4, D: 0/4). The user authorized stills before narration; timing is provisional. No audio/video changed. [Exact prompts and references](production/source/image-manifest.json).
+
+[Shot order](SHOT_LIST.md).
+<!-- still-delivery:end -->

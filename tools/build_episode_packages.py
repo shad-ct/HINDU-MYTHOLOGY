@@ -115,11 +115,11 @@ def source_rows(e):
 
 def sound(visual):
  v=visual.lower()
- if any(x in v for x in ['water','river','lake','ocean','sea','pool','shore']):return 'Quiet water movement and open-air wind; reduce under every spoken name.'
- if any(x in v for x in ['chariot','battle','army','warrior','bow','spear']):return 'Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech.'
- if any(x in v for x in ['palace','court','assembly','throne']):return 'Subtle indoor room tone, distant cloth and footfalls; no loud crowd walla.'
- if any(x in v for x in ['forest','tree','grove','hermitage','hill']):return 'Soft wind through leaves, sparse distant birds; a short near-silence at the decision.'
- return 'Restrained room/open-air tone matching the location, with clean space around the narration.'
+ if any(x in v for x in ['water','river','lake','ocean','sea','pool','shore']):return 'Quiet melodic music (flowing woodwind/pad, ducked under speech; no continuous wind/hiss bed) + optional soft water accent in pause.'
+ if any(x in v for x in ['chariot','battle','army','warrior','bow','spear']):return 'Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause.'
+ if any(x in v for x in ['palace','court','assembly','throne']):return 'Lowered warm orchestral/string bed (ducked under speech; no noise bed) + optional subtle footfall/bell in pause.'
+ if any(x in v for x in ['forest','tree','grove','hermitage','hill']):return 'Quiet serene melodic music (soft flute/tanpura pad, ducked under speech; no filtered-noise breeze/leaf bed) + near-silence at the decision.'
+ return 'Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses.'
 
 def motion(visual):
  v=visual.lower()
@@ -176,9 +176,9 @@ def episode_package(e,chars,stamp):
  for b in beats:audio += [expressive_line(b['delivery'], b['vo']),'']
  audio += ['```','', '## 3. Clean copy and segment workflow','', '[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.','', '## Pronunciation audition list','']
  for slug in e['cast']:audio += [f'- {chars[slug]["ml"]} — {chars[slug]["name"]}; test the name in the actual sentence, not in isolation.']
- audio += ['', '## Scene sound and delivery plan','', '| Shot | Narration delivery | Planned ambience/effects |','| --- | --- | --- |']
+ audio += ['', '## Scene sound and delivery plan','', '| Shot | Narration delivery | Planned music / sparse SFX (no white-noise beds) |','| --- | --- | --- |']
  for b in beats:audio += [f'| {b["id"]} | {cue(b["delivery"])} | {sound(b["visual"])} |']
- audio += ['', '## Mix and validation','', 'Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.', '', f'Word count: {words} (whitespace heuristic). Planning speech range: {math.ceil(words/140*60)}–{math.ceil(words/105*60)} seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.']
+ audio += ['', '## Mix and validation','', 'Narration stays intelligible on a phone speaker; score each scene using the approved 4-track epic Mixkit library (`#21`, `#127`, `#587`, `#614` — labeled cues in `planning/MUSIC_LIBRARY.md`, `-35.0 LUFS` pre-duck, presence-carved EQ, strongly sidechain-ducked under speech — **no synthetic white/pink/brown-noise ambient beds, wind hiss, or rejected tracks `#184`/`#205`/`#525`**) plus sparse CC0 one-shot SFX in breath pauses per `planning/POST_PRODUCTION_STANDARD.md`. Never copy recognisable film, devotional-song or other protected melodies. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.', '', f'Word count: {words} (whitespace heuristic). Planning speech range: {math.ceil(words/140*60)}–{math.ceil(words/105*60)} seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.']
  write(folder/'AUDIO.md','\n'.join(audio))
  write(folder/'AUDIO_TAGGED.txt','\n\n'.join(expressive_line(b['delivery'], b['vo']) for b in beats))
  write(folder/'AUDIO_CLEAN.md',f'# {code} — narration only\n\nCopy only the block below into the spoken-text field. Direction is in AUDIO.md.\n\n```text\n{text}\n```')
@@ -274,7 +274,7 @@ def main():
   write(sf/'CAST.md','\n'.join(seasoncast))
   bible=[f'# Season {s:02} — narrative and production bible','',ARCS[s],'', '## Episode-by-episode purpose and continuity','']
   for e in selected:bible += [f'### [{e["code"]} — {e["topic"]}](episodes/episode-{e["n"]:02}/STORY.md)','',e['premise'],'',f'World: {e["world"]}','',f'Research/continuity issue: {e["risk"]}','']
-  bible += ['## Production identity','', 'One warm Malayalam narrator; English staging instructions; realistic cinematic portrait imagery; optional quiet ambience-only mix. Resolve each scene’s faces, age, form and props before motion. All narration and scene imagery in this bible are proposals until reviewed.','', '## Source method','', 'Episode SOURCES.md files carry actual retrieval states. Opening an index is not verification of every chapter. Newly authored scenes, camera positions and original paraphrases must remain distinguishable from textual assertions.']
+  bible += ['## Production identity','', 'One warm Malayalam narrator; English staging instructions; realistic cinematic portrait imagery; quiet ducked melodic background music (no white-noise ambient beds) + sparse CC0 one-shot SFX per `planning/POST_PRODUCTION_STANDARD.md`. Resolve each scene’s faces, age, form and props before motion. All narration and scene imagery in this bible are proposals until reviewed.','', '## Source method','', 'Episode SOURCES.md files carry actual retrieval states. Opening an index is not verification of every chapter. Newly authored scenes, camera positions and original paraphrases must remain distinguishable from textual assertions.']
   write(sf/'STORY_BIBLE.md','\n'.join(bible))
   previous=sf/'BACKLOG.md'
   if s<=4 and previous.exists() and not (sf/'BACKLOG_PRE_WRITING.md').exists():write(sf/'BACKLOG_PRE_WRITING.md',previous.read_text())

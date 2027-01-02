@@ -18,18 +18,18 @@ Proposed base title: **അപമാനത്തിൽനിന്ന് ധ്�
 
 - Preserved episode ID: `S07E08` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **473 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-08/README.md), 5.56×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **204–278s total** (3.4–4.6 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **645 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-08/README.md), 7.59×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **279–377s total** (4.7–6.3 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E08-A | [ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും](parts/part-a.md) | 130 | 56–76s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E08-B | [മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും](parts/part-b.md) | 123 | 53–72s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E08-C | [വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും](parts/part-c.md) | 114 | 49–67s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S07E08-D | [യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും](parts/part-d.md) | 106 | 46–63s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S07E08-A | [ഉത്താനപാദന്റെ കൊട്ടാരവും സുരുചിയുടെ വാക്കുകളും](parts/part-a.md) | 179 | 77–104s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E08-B | [മധുവനത്തിലെ നാരദനും ഉറച്ച മനസ്സും](parts/part-b.md) | 157 | 68–92s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E08-C | [വിഷ്ണുദർശനവും കൊട്ടാരത്തിലെ പുനഃസംഗമവും](parts/part-c.md) | 152 | 66–89s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E08-D | [യക്ഷസംഘർഷവും ധ്രുവനക്ഷത്രത്തിന്റെ പ്രകാശവും](parts/part-d.md) | 157 | 68–92s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

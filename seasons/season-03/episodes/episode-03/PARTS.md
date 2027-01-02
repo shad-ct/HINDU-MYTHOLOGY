@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S03E03-A` | ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും | `storytelling` | 178 | 77–104s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S03E03-B` | സംവർത്തകമേഘങ്ങളും ഏഴുദിവസത്തെ അഭയവും | `tense` | 170 | 74–100s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S03E03-C` | അഹങ്കാരം താഴ്ന്ന ഇന്ദ്രനും ഗോവിന്ദാഭിഷേകവും | `reflective` | 154 | 66–90s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S03E03-D` | വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും | `softly` | 161 | 69–94s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S03E03-A` | ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും | `curious` | 231 | 100–135s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S03E03-B` | സംവർത്തകമേഘങ്ങളും ഏഴുദിവസത്തെ അഭയവും | `tense` | 210 | 91–124s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S03E03-C` | അഹങ്കാരം താഴ്ന്ന ഇന്ദ്രനും ഗോവിന്ദാഭിഷേകവും | `reflective` | 197 | 85–116s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S03E03-D` | വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും | `whispering` | 210 | 91–123s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

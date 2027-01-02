@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E03-A` | വൈകുണ്ഠകവാടത്തിലെ ശാപവും മൂന്നു ജന്മങ്ങളും | `storytelling` | 184 | 80–108s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E03-B` | ഹിരണ്യാക്ഷന്റെ അഹങ്കാരവും മുങ്ങിയ ഭൂമിയും | `storytelling` | 172 | 75–101s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E03-C` | നാസികയിൽനിന്ന് പർവതത്തോളം വളർന്ന വരാഹം | `storytelling` | 167 | 73–98s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S07E03-D` | ഭൂമിയുടെ രക്ഷയും സന്ധ്യയിലെ പോരാട്ടവും | `storytelling` | 168 | 73–99s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S07E03-A` | വൈകുണ്ഠകവാടത്തിലെ ശാപവും മൂന്നു ജന്മങ്ങളും | `solemn` | 221 | 96–129s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E03-B` | ഹിരണ്യാക്ഷന്റെ അഹങ്കാരവും മുങ്ങിയ ഭൂമിയും | `tense` | 206 | 89–121s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E03-C` | നാസികയിൽനിന്ന് പർവതത്തോളം വളർന്ന വരാഹം | `curious` | 202 | 88–118s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E03-D` | ഭൂമിയുടെ രക്ഷയും സന്ധ്യയിലെ പോരാട്ടവും | `tense` | 208 | 90–122s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

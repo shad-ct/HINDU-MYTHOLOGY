@@ -9,13 +9,13 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S07E02-A — ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S07E02-A (കൂർമ്മാവതാരം — ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും). World: Cosmic ocean churning apparatus: one Mandara, one Vasuki, devas and asuras, submerged Kurma below. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S07E02-A (കൂർമ്മാവതാരം — ദുർവാസാവിന്റെ മാലയും ഐശ്വര്യം നഷ്ടപ്പെട്ട സ്വർഗവും). World: Cosmic ocean churning apparatus: one Mandara, one Vasuki, devas and asuras, submerged Kurma below. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S07E02-B — മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S07E02-B (കൂർമ്മാവതാരം — മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം). World: Cosmic ocean churning apparatus: one Mandara, one Vasuki, devas and asuras, submerged Kurma below. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S07E02-B (കൂർമ്മാവതാരം — മന്ദരപർവതവും വാസുകിയും തിരിയുന്ന സമുദ്രം). World: Cosmic ocean churning apparatus: one Mandara, one Vasuki, devas and asuras, submerged Kurma below. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S07E02-C — കടലാഴത്തിൽ പർവതത്തെ താങ്ങിയ കൂർമ്മം (primary keyframe brief)
@@ -27,5 +27,5 @@ Create portrait 9:16 cinematic stills for S07E02-C (കൂർമ്മാവത�
 ## S07E02-D — കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S07E02-D (കൂർമ്മാവതാരം — കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും). World: Cosmic ocean churning apparatus: one Mandara, one Vasuki, devas and asuras, submerged Kurma below. Tone: warm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S07E02-D (കൂർമ്മാവതാരം — കലശവുമായെത്തിയ ധന്വന്തരിയും കാണാത്ത അടിത്തറയും). World: Cosmic ocean churning apparatus: one Mandara, one Vasuki, devas and asuras, submerged Kurma below. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

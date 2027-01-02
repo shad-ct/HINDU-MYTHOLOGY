@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S03E02-A` | യമുനയിലെ കയവും കാളിയന്റെ പഴയ ഭയവും | `storytelling` | 192 | 83–113s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S03E02-B` | കദംബച്ചോട്ടിൽനിന്ന് ആഴങ്ങളിലേക്ക് | `storytelling` | 180 | 78–106s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S03E02-C` | ഫണങ്ങളിലെ നൃത്തവും നാഗപത്നികളുടെ അപേക്ഷയും | `storytelling` | 169 | 73–99s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S03E02-D` | കൊല്ലാതെ അവസാനിച്ച പോരാട്ടം | `warm` | 171 | 74–100s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S03E02-A` | യമുനയിലെ കയവും കാളിയന്റെ പഴയ ഭയവും | `tense` | 248 | 108–146s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S03E02-B` | കദംബച്ചോട്ടിൽനിന്ന് ആഴങ്ങളിലേക്ക് | `tense` | 224 | 97–132s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S03E02-C` | ഫണങ്ങളിലെ നൃത്തവും നാഗപത്നികളുടെ അപേക്ഷയും | `reverent` | 211 | 91–124s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S03E02-D` | കൊല്ലാതെ അവസാനിച്ച പോരാട്ടം | `thoughtful` | 215 | 93–126s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

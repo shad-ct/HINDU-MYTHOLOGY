@@ -18,17 +18,17 @@ Proposed base title: **രുരുവിന്റെ ദുഃഖം എല്�
 
 - Preserved episode ID: `S08E05` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **3 parts** (`Part A`–`Part C`)
-- Spoken Malayalam words: **498 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/README.md), 5.47×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **217–293s total** (3.6–4.9 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **600 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-08/episodes/episode-05/README.md), 6.59×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **262–355s total** (4.4–5.9 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S08E05-A | [സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും](parts/part-a.md) | 159 | 69–94s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S08E05-B | [പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും](parts/part-b.md) | 165 | 72–97s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S08E05-C | [ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും](parts/part-c.md) | 174 | 76–102s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S08E05-A | [സ്ഥൂലകേശന്റെ മകളും ച്യവനന്റെ പൗത്രനും](parts/part-a.md) | 193 | 84–114s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S08E05-B | [പകുതി ആയുസ്സിന്റെ വാഗ്ദാനവും വ്യാപിച്ച കോപവും](parts/part-b.md) | 199 | 87–118s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S08E05-C | [ദുന്ദുഭന്റെ പഴയ ശാപവും കേൾക്കാനുള്ള തിരഞ്ഞെടുപ്പും](parts/part-c.md) | 208 | 91–123s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

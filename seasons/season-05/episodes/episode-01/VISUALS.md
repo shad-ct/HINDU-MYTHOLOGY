@@ -9,7 +9,7 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S05E01-A — കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S05E01-A (മഹിഷാസുരമർദ്ദിനി — കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും). World: Celestial assembly emptied by defeat; open mythic battlefield with a lion-mounted goddess and shifting buffalo/warrior opponent. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S05E01-A (മഹിഷാസുരമർദ്ദിനി — കാട്ടിലെ ആശ്രമവും അണയാത്ത ചോദ്യവും). World: Celestial assembly emptied by defeat; open mythic battlefield with a lion-mounted goddess and shifting buffalo/warrior opponent. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S05E01-B — ദേവതേജസ്സുകൾ ഒത്തുചേർന്ന ആ നിമിഷം (primary keyframe brief)

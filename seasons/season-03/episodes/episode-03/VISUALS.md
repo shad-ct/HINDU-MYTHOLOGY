@@ -9,7 +9,7 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S03E03-A — ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S03E03-A (ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും). World: Vrindavan grazing land, Govardhana foothill and a cavern-like shelter beneath the raised hill; one clear mountain and consistent support hand. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S03E03-A (ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — ഇന്ദ്രയാഗവും കൃഷ്ണന്റെ ചോദ്യവും). World: Vrindavan grazing land, Govardhana foothill and a cavern-like shelter beneath the raised hill; one clear mountain and consistent support hand. Tone: curious. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S03E03-B — സംവർത്തകമേഘങ്ങളും ഏഴുദിവസത്തെ അഭയവും (primary keyframe brief)
@@ -27,5 +27,13 @@ Create portrait 9:16 cinematic stills for S03E03-C (ഗോവർദ്ധനമ�
 ## S03E03-D — വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S03E03-D (ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും). World: Vrindavan grazing land, Govardhana foothill and a cavern-like shelter beneath the raised hill; one clear mountain and consistent support hand. Tone: softly. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S03E03-D (ഗോവർദ്ധനമുയർത്തിയ കൃഷ്ണൻ — വേണുഗാനവും രാസലീലയിലെ ഭക്തിയും). World: Vrindavan grazing land, Govardhana foothill and a cavern-like shelter beneath the raised hill; one clear mountain and consistent support hand. Tone: whispering. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
+
+<!-- still-delivery:start -->
+## Provisional still-image delivery
+
+**12/16 selected stills verified** (A: 4/4, B: 4/4, C: 4/4, D: 0/4). The user authorized stills before narration; timing is provisional. No audio/video changed. [Exact prompts and references](production/source/image-manifest.json).
+
+[Shot order](SHOT_LIST.md).
+<!-- still-delivery:end -->

@@ -1,6 +1,8 @@
-# S01E11 — Malayalam caption draft
+# S01E11 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E11-SH01
 
@@ -40,8 +42,10 @@ These are text chunks in reading order, not timed subtitle files. After approved
 ## S01E11-SH06
 
 - ഒടുവിൽ തിരഞ്ഞെടുത്ത സമയത്ത് ഭീഷ്മർ
-- ജീവൻ വെടിഞ്ഞു. അടുത്ത കഥ
-- മുഖ്യ ഇതിഹാസത്തിൽനിന്നല്ല, ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിൽനിന്നാണ്:
-- മൂന്ന് അമ്പുകളുള്ള ബർബരീകൻ.
+- ജീവൻ വെടിഞ്ഞു. പക്ഷേ കുരുക്ഷേത്രത്തിൽ
+- ഒരിക്കൽപോലും അമ്പെയ്യാത്ത ഒരു വീരനെ
+- അറിയാമോ? വെറും മൂന്ന് അമ്പുകൾകൊണ്ട്
+- യുദ്ധത്തിന്റെ ഗതി മാറ്റാൻ കഴിയുമായിരുന്ന
+- ബർബരീകനോട് കൃഷ്ണൻ ചോദിച്ചത് എന്തായിരുന്നു?
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

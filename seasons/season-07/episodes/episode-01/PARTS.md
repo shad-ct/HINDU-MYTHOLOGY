@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E01-A` | ഹയഗ്രീവനും പ്രളയത്തിന്റെ നിശ്ശബ്ദമുന്നറിയിപ്പും | `storytelling` | 179 | 78–105s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E01-B` | കൈക്കുമ്പിളിൽനിന്ന് കടലിന്റെ അനന്തതയിലേക്ക് | `warm` | 180 | 78–106s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E01-C` | ഏഴ് ദിനങ്ങളുടെ മുന്നറിയിപ്പും പടകും | `reverent` | 186 | 81–109s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S07E01-D` | കൊടുങ്കാറ്റിലെ ആത്മജ്ഞാനവും വേദങ്ങളുടെ മടക്കവും | `softly` | 173 | 75–102s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S07E01-A` | ഹയഗ്രീവനും പ്രളയത്തിന്റെ നിശ്ശബ്ദമുന്നറിയിപ്പും | `tense` | 216 | 94–126s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E01-B` | കൈക്കുമ്പിളിൽനിന്ന് കടലിന്റെ അനന്തതയിലേക്ക് | `curious` | 217 | 94–127s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E01-C` | ഏഴ് ദിനങ്ങളുടെ മുന്നറിയിപ്പും പടകും | `tense` | 225 | 97–132s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E01-D` | കൊടുങ്കാറ്റിലെ ആത്മജ്ഞാനവും വേദങ്ങളുടെ മടക്കവും | `solemn` | 208 | 90–122s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

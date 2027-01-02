@@ -1,6 +1,8 @@
-# S01E12 — AI Studio audio copy sheet
+# S01E12 — AI Studio audio copy sheet (v0.2 hooks & cliffhangers)
 
-**Written audio plan only. No audio generated or auditioned.** Section 2 is the primary copy-ready Malayalam script with inline English <expression> tags. Tags are performance instructions, not spoken words. [Plain tagged copy](AUDIO_TAGGED.txt) · [Project format standard](../../../../planning/AUDIO_EXPRESSION_STANDARD.md). AUDIO_CLEAN.md is the untagged companion; tag handling depends on the selected voice tool.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+**Written audio plan only for v0.2.** Use section 2 as the primary copy-ready script: Malayalam narration with inline English `<expression>` tags. Tags are performance cues and must not be spoken. See `planning/AUDIO_EXPRESSION_STANDARD.md`.
 
 ## 1. Copy into the voice direction/instruction field
 
@@ -11,7 +13,7 @@
 ## 2. Complete Malayalam narration with expression cues
 
 ```text
-<thoughtful> മൂന്ന് അമ്പുകളുമായി യുദ്ധത്തിന്റെ ഫലം മാറ്റാനാകുന്ന വീരൻ. <pause> ഇത് ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണ്. <pause> മുഖ്യ മഹാഭാരതകഥയുമായി അതിനെ കലർത്തേണ്ടതില്ല.
+<thoughtful> വെറും മൂന്ന് അമ്പുകൾകൊണ്ട് ഇരുസൈന്യങ്ങളെയും തകർക്കാനാകുന്ന ഒരു വീരൻ. <pause> ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിലെ ബർബരീകന്റെ കഥയാണിത്; മുഖ്യ മഹാഭാരതത്തിൽനിന്ന് വേറിട്ടുനിൽക്കുന്ന ഒന്ന്.
 
 <thoughtful> ഈ പാരമ്പര്യത്തിൽ ഘടോൽക്കചന്റെ മകനായ ബർബരീകൻ ഒരു പ്രതിജ്ഞ ചെയ്തു. <pause> യുദ്ധത്തിൽ ദുർബലമായ പക്ഷത്തോടൊപ്പം നിൽക്കും. <pause> കരുണയുള്ള വാക്ക്; പക്ഷേ ഫലം സങ്കീർണ്ണം.
 
@@ -21,13 +23,13 @@
 
 <reverent> യുദ്ധം കാണാനുള്ള ആഗ്രഹം കൃഷ്ണൻ അനുവദിച്ചുവെന്നും പറയുന്നു. <pause> വിജയത്തിനുപിന്നിൽ കൃഷ്ണന്റെ ശക്തിയെയാണ് അവൻ കണ്ടതെന്ന വിശ്വാസത്തോടെയാണ് ഈ പാരമ്പര്യം കഥ പൂർത്തിയാക്കുന്നത്.
 
-<warm> ശക്തിയേക്കാൾ കഠിനമായത് അതെങ്ങനെ ഉപയോഗിക്കണമെന്ന തീരുമാനമാണ്. <pause> ആദ്യ സീസൺ ഇവിടെ അവസാനിക്കുന്നു. <pause> അടുത്ത സീസണിൽ, മരണത്തെ നേരിട്ട മാർക്കണ്ഡേയനോടൊപ്പം ശിവകഥകളിലേക്ക്.
+<thoughtful> ശക്തിയേക്കാൾ കഠിനമായത് അതെങ്ങനെ ഉപയോഗിക്കണമെന്ന തീരുമാനമാണ്. <pause> ആദ്യ സീസൺ ഇവിടെ അവസാനിക്കുകയാണ്... <pause> പക്ഷേ അടുത്ത സീസൺ തുടങ്ങുന്നത് യുദ്ധക്കളത്തിലല്ല! പതിനാറാം വയസ്സിൽ മരിക്കാൻ വിധിക്കപ്പെട്ട ഒരു ബാലനുനേരേ യമൻ പാശമെറിയുമ്പോൾ, കാലത്തെത്തന്നെ തടയാൻ ആരാണ് പ്രത്യക്ഷപ്പെടുക?
 
 ```
 
 ## 3. Clean copy and segment workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Keep a 0.3–0.6 second pause before the cliffhanger turn.
 
 ## Pronunciation audition list
 
@@ -37,17 +39,17 @@
 
 ## Scene sound and delivery plan
 
-| Shot | Narration delivery | Planned ambience/effects |
+| Shot | Narration delivery | Planned music / sparse SFX (no white-noise beds) |
 | --- | --- | --- |
-| S01E12-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S01E12-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S01E12-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S01E12-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S01E12-SH05 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S01E12-SH06 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S01E12-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
+| S01E12-SH02 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
+| S01E12-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
+| S01E12-SH04 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
+| S01E12-SH05 | ആദരവോടെ, അത്ഭുതത്തിന്റെ ഭാവത്തിൽ; അമിത നാടകീയത ഒഴിവാക്കുക. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
+| S01E12-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+For any new re-render or future edit, score each scene using the approved 4-track epic Mixkit library (`#21`, `#127`, `#587`, `#614` — 12 labeled cues in `planning/MUSIC_LIBRARY.md`, `2.0–2.5 s` crossfades, `-35.0 LUFS` pre-duck, presence-carved EQ, strongly sidechain-ducked under narration — **no synthetic white/pink/brown-noise beds, wind hiss, or rejected tracks `#184`/`#205`/`#525`**) plus sparse CC0 one-shot SFX in breath pauses per `planning/POST_PRODUCTION_STANDARD.md`.
 
-Word count: 97 (whitespace heuristic). Planning speech range: 42–56 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Word count: 108 (whitespace heuristic). Planning speech range: 47–62 seconds before expressive pauses. Existing recording matches [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt).

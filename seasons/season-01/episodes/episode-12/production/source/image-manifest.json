@@ -22,7 +22,7 @@
       1672
     ],
     "size_bytes": 2817306,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E12-SH02",
@@ -47,7 +47,7 @@
       1672
     ],
     "size_bytes": 2881677,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E12-SH03",
@@ -72,7 +72,7 @@
       1672
     ],
     "size_bytes": 2487554,
-    "review_state": "awaiting visual QA"
+    "review_state": "basic visual QA completed; final recording/edit review remains"
   },
   {
     "id": "S01E12-SH04",
@@ -87,12 +87,21 @@
     "episode_number": 12,
     "order": 4,
     "asset": "production/assets/S01E12-SH04-v01.png",
-    "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH04. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Visitor Krishna and Barbarika face each other; bow is lowered; fade to an empty cloth, sacrifice never shown. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Krishna: Adult base: muted deep blue-brown skin with natural texture, oval face, large dark eyes, gentle curved smile and curly black hair. Yellow silk, restrained gold, peacock-feather detail only in selected pastoral/ceremonial states. Infant, child, adolescent pastoral, royal adult and charioteer variants mandatory. Flute is not automatically present in a battlefield scene. Episode state: first a Brahmin visitor disguise, then divine identity. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "prompt": "Use case: illustration-story. Asset S01E12-SH04. Create ONE original portrait 9:16 cinematic realistic still, single continuous composition. Roadside hill near mythic Kurukshetra, a distant army horizon at sunset. The TWO reference images are identity references ONLY: Image1 Barbarika, Image2 Krishna. Scene: young adult warrior Barbarika, matching the dark curly hair, brown skin, face, crimson drape, indigo dhoti, gold belt of reference1, stands at frame right with his bow lowered and a respectful thoughtful expression. At frame left is Krishna in his initial BRAHMIN TRAVELLER DISGUISE: preserve the facial bone structure and curly hair from reference2 but wear simple ivory cotton drape and ochre waistcloth, tied hair, bare feet, no crown, no peacock feather, no royal jewels, no flute, no blue magical skin effect. The visitor makes a quiet open-palm request; Barbarika listens solemnly, fully alive and unharmed. Exactly two people, anatomically plausible hands, restrained dignified acting, medium two-shot with enough environment, 50mm feel. Warm sunset haze, realistic fabric and natural face texture, consistent South Asian mythic cinematic look. Keep the lower 20 percent caption-friendly. This is the moment of the difficult request BEFORE any sacrifice; do not show violence, weapons raised toward bodies, blood, severed heads, neck wounds, duplicate characters, montage, text, writing, watermarks or modern objects. No actual dissolving or transition inside a still.",
     "references": [
       "/home/mrrobot/D/HINDU MYTHOLOGY/characters/barbarika/previews/review-sheet-v1.png",
       "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
     ],
-    "status": "queued"
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-4fb55374-31fc-440f-a31a-6208685ad540.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2991169,
+    "review_state": "basic visual QA completed; final recording/edit review remains",
+    "planned_prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH04. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Visitor Krishna and Barbarika face each other; bow is lowered; fade to an empty cloth, sacrifice never shown. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Krishna: Adult base: muted deep blue-brown skin with natural texture, oval face, large dark eyes, gentle curved smile and curly black hair. Yellow silk, restrained gold, peacock-feather detail only in selected pastoral/ceremonial states. Infant, child, adolescent pastoral, royal adult and charioteer variants mandatory. Flute is not automatically present in a battlefield scene. Episode state: first a Brahmin visitor disguise, then divine identity. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "generation_tool": "built-in image_gen"
   },
   {
     "id": "S01E12-SH05",
@@ -106,11 +115,20 @@
     "episode_number": 12,
     "order": 5,
     "asset": "production/assets/S01E12-SH05-v01.png",
-    "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH05. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Distant battlefield seen from hill; warm light on a devotional cloth, no severed head. Identity/state anchors: Krishna: Adult base: muted deep blue-brown skin with natural texture, oval face, large dark eyes, gentle curved smile and curly black hair. Yellow silk, restrained gold, peacock-feather detail only in selected pastoral/ceremonial states. Infant, child, adolescent pastoral, royal adult and charioteer variants mandatory. Flute is not automatically present in a battlefield scene. Episode state: first a Brahmin visitor disguise, then divine identity. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "prompt": "Use case: illustration-story. Create ONE original portrait 9:16 cinematic still S01E12-SH05 for a Malayalam mythology video. Image1 is Krishna FACE and wardrobe reference only. Story moment: after Barbarika's off-screen offering, the perspective from a peaceful hill overlooking the distant Kurukshetra battlefield. Foreground: a plain crimson devotional cloth draped naturally on a low stone near the left bottom of frame, completely EMPTY, no head, no body, no offering bowl, no writing. Midground at far right: adult Krishna alone in restrained royal identity, matching reference facial features, brown-blue natural skin, curly dark hair, muted yellow dhoti and deep teal shoulder drape, modest gold circlet with one subtle peacock feather; calm solemn compassionate expression turned toward the distant battle. Krishna is a secondary figure, not a portrait filling the frame; full figure at right occupies roughly one third of height. Background: far below, two small distinct opposing army formations, faint chariot silhouettes and warm dust in the valley, no graphic violence or suffering visible. Sunset amber with indigo shadows, wide-lens depth, realistic natural textiles, rocky hill and sparse grasses. The empty cloth evokes an absence; keep the depiction symbolic and dignified. No Barbarika in person, no severed head or body parts, no gore, no religious text, no logos or watermark, no montage, no extra foreground people, no flute, no split panels. Keep a quiet lower strip for future captions, no captions baked in. Single coherent cinematic image, 9:16 portrait.",
     "references": [
       "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png"
     ],
-    "status": "queued"
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-4ac187e9-20fc-4630-a03b-f0c7b8ed7107.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2320903,
+    "review_state": "basic visual QA completed; final recording/edit review remains",
+    "planned_prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH05. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Distant battlefield seen from hill; warm light on a devotional cloth, no severed head. Identity/state anchors: Krishna: Adult base: muted deep blue-brown skin with natural texture, oval face, large dark eyes, gentle curved smile and curly black hair. Yellow silk, restrained gold, peacock-feather detail only in selected pastoral/ceremonial states. Infant, child, adolescent pastoral, royal adult and charioteer variants mandatory. Flute is not automatically present in a battlefield scene. Episode state: first a Brahmin visitor disguise, then divine identity. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "generation_tool": "built-in image_gen"
   },
   {
     "id": "S01E12-SH06",
@@ -123,11 +141,26 @@
     "episode": "S01E12",
     "episode_number": 12,
     "order": 6,
-    "asset": "production/assets/S01E12-SH06-v01.png",
-    "prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH06. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Three arrows at rest under a quiet sky; dissolve to a lamp beside a Shiva linga. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "asset": "production/assets/S01E12-SH06-v02.png",
+    "prompt": "Edit the provided image into a tall 9:16 PORTRAIT PHONE FRAME. Required final composition aspect ratio width:height = 9:16, for example 941 by 1672 pixels. Preserve the scene and EXACTLY THREE complete arrows and one bow on crimson cloth, same designs, realistic materials and warm twilight. Extend the canvas with more natural sky above and some stone/grass below; keep all arrowheads and fletching fully inside the central safe area. Keep original perspective and scene lighting. The three arrows should occupy only the middle-lower half of the finished tall image with a broad quiet sky above. Output ONE continuous tall 9:16 still, not a print poster. NO new people, NO extra arrows, NO lettering, NO labels, NO border, NO watermark. This is an outpainting/reframing request; retain all three arrows unchanged in count and elegant shape and retain the bow to the left.",
     "references": [
-      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/barbarika/previews/review-sheet-v1.png"
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-01/episodes/episode-12/production/assets/S01E12-SH06-v01.png"
     ],
-    "status": "queued"
+    "status": "generated",
+    "generated_from": "/home/mrrobot/.codex/generated_images/01a2cb71-f3c1-7cb2-bd2b-b21209f4b0cd/exec-3d784635-7ccf-453d-b0b4-73dae22cd858.png",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "size_bytes": 2304507,
+    "review_state": "basic visual QA completed; final recording/edit review remains",
+    "previous_versions": [
+      {
+        "asset": "production/assets/S01E12-SH06-v01.png",
+        "reason": "Preserved wider portrait alternative; use v02 for vertical 9:16 layout"
+      }
+    ],
+    "planned_prompt": "Create one original portrait 9:16 cinematic still for S01E12, shot S01E12-SH06. World: Road toward Kurukshetra and a quiet hill overlooking a distant battlefield; Rajasthan devotional framing appears in narration/captions, not as false epic archaeology. Exact moment: Three arrows at rest under a quiet sky; dissolve to a lamp beside a Shiva linga. Identity/state anchors: Barbarika: Young adult warrior; deep brown skin, broad cheekbones, wavy dark hair and focused eyes. Deep blue and muted crimson, restrained gold headband, bow and exactly three distinctive arrow props. Courage and serene surrender; later devotional tradition label mandatory. No severed head in base review sheet. Episode state: adult devotional warrior, exactly three arrows; sacrifice off screen. Preserve scene geography and plausible anatomy for the selected mythic forms. Faces readable at phone size, controlled depth of field, physically coherent material and light. Do not add extra named figures, duplicated props, modern objects, text, logos, watermarks, gore or actor likenesses. Leave caption space low in the frame. This is creative staging, not a historical photograph.",
+    "generation_tool": "built-in image_gen"
   }
 ]

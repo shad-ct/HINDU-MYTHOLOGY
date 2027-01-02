@@ -1,8 +1,10 @@
-# S01E05 — complete Malayalam voice-over
+# S01E05 — complete Malayalam voice-over (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 **One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
 
-Provisional board length: 51s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+Provisional board length: 53s (89 words). Native-language polish, pronunciation audition and measured TTS timing remain open.
 
 ## S01E05-SH01 · 00–09s (estimate)
 
@@ -44,10 +46,10 @@ Performance: solemn, never triumphant.
 
 മകൻ പോയെന്ന ദുഃഖത്തിൽ ദ്രോണർ ആയുധം വച്ചു. പിന്നീട് ധൃഷ്ടദ്യുമ്നൻ അദ്ദേഹത്തെ വധിച്ചു. യുദ്ധതന്ത്രം ഫലിച്ചു; അതിന്റെ ധാർമ്മികഭാരം അവശേഷിച്ചു.
 
-## S01E05-SH06 · 42–51s (estimate)
+## S01E05-SH06 · 42–53s (estimate)
 
-Performance: reflective closure, dark transition.
+Performance: reflective closure, dark cliffhanger.
 
 മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
 
-ഒരു സത്യത്തിന്റെ പകുതി, മറ്റൊരാളുടെ മുഴുവൻ വിശ്വാസം തകർത്തു. യഥാർത്ഥ അശ്വത്ഥാമാവ് ജീവനോടെയുണ്ടായിരുന്നു. ഇനി ആ മകന്റെ പ്രതികാരം എന്തായി മാറി?
+ഒരു സത്യത്തിന്റെ പകുതി, മറ്റൊരാളുടെ മുഴുവൻ വിശ്വാസം തകർത്തു. പക്ഷേ യഥാർത്ഥ അശ്വത്ഥാമാവ് അപ്പോഴും ജീവനോടെയുണ്ടായിരുന്നു... ഉറങ്ങിക്കിടന്ന പാളയത്തിലേക്ക് ആ രാത്രിയിൽ അവൻ നിശ്ശബ്ദമായി കടന്നത് എന്തിനായിരുന്നു?

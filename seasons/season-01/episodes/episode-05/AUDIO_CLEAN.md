@@ -1,4 +1,6 @@
-# S01E05 — narration only
+# S01E05 — narration only (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
@@ -13,5 +15,5 @@ Copy only the block below into the spoken-text field. Direction is in AUDIO.md.
 
 മകൻ പോയെന്ന ദുഃഖത്തിൽ ദ്രോണർ ആയുധം വച്ചു. പിന്നീട് ധൃഷ്ടദ്യുമ്നൻ അദ്ദേഹത്തെ വധിച്ചു. യുദ്ധതന്ത്രം ഫലിച്ചു; അതിന്റെ ധാർമ്മികഭാരം അവശേഷിച്ചു.
 
-ഒരു സത്യത്തിന്റെ പകുതി, മറ്റൊരാളുടെ മുഴുവൻ വിശ്വാസം തകർത്തു. യഥാർത്ഥ അശ്വത്ഥാമാവ് ജീവനോടെയുണ്ടായിരുന്നു. ഇനി ആ മകന്റെ പ്രതികാരം എന്തായി മാറി?
+ഒരു സത്യത്തിന്റെ പകുതി, മറ്റൊരാളുടെ മുഴുവൻ വിശ്വാസം തകർത്തു. പക്ഷേ യഥാർത്ഥ അശ്വത്ഥാമാവ് അപ്പോഴും ജീവനോടെയുണ്ടായിരുന്നു... ഉറങ്ങിക്കിടന്ന പാളയത്തിലേക്ക് ആ രാത്രിയിൽ അവൻ നിശ്ശബ്ദമായി കടന്നത് എന്തിനായിരുന്നു?
 ```

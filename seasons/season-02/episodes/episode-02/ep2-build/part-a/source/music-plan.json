@@ -1,0 +1,82 @@
+{
+  "episode": "S02E02",
+  "part": "A",
+  "license": "Mixkit Stock Music Free License (checked 2027-01-01; https://mixkit.co/license/#musicFree)",
+  "total_duration_sec": 167.50,
+  "narration_duration_sec": 165.71,
+  "crossfade_sec": 2.2,
+  "pre_crossfade_cue_rms_dbfs": -20.0,
+  "eq_filter": "highpass=f=60,equalizer=f=2400:width_type=q:width=1.0:g=-3.5,lowpass=f=10500",
+  "target_pre_duck_lufs": -35.0,
+  "sidechain": "threshold=0.025:ratio=6:attack=15:release=380",
+  "fade_in_sec": 1.0,
+  "fade_out_sec": 2.3,
+  "cues": [
+    {
+      "id": "sacred_flute_opening",
+      "file": "audio-library/music/cues/sacred_flute_opening.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "timeline_start_sec": 0.0,
+      "timeline_end_sec": 31.0,
+      "source_offset_sec": 0.0,
+      "story_beat": "Opening hook, Vrikasura intro, snowy Himalayan mystery"
+    },
+    {
+      "id": "indian_flute_sitar_warm",
+      "file": "audio-library/music/cues/indian_flute_sitar_warm.wav",
+      "source_mixkit_id": 21,
+      "source_title": "Indian Meditations",
+      "source_artist": "Ahjay Stelino",
+      "timeline_start_sec": 31.0,
+      "timeline_end_sec": 67.5,
+      "source_offset_sec": 1.5,
+      "story_beat": "Meeting Narada, impatient question, gentle smile & counsel"
+    },
+    {
+      "id": "deep_penance_horizon",
+      "file": "audio-library/music/cues/deep_penance_horizon.wav",
+      "source_mixkit_id": 127,
+      "source_title": "Valley Sunset",
+      "source_artist": "Alejandro Magaña (A. M.)",
+      "timeline_start_sec": 67.5,
+      "timeline_end_sec": 102.2,
+      "source_offset_sec": 6.0,
+      "story_beat": "Austere Kedara snow/fire penance & rising sacrifice stakes"
+    },
+    {
+      "id": "epic_strings_setup",
+      "file": "audio-library/music/cues/epic_strings_setup.wav",
+      "source_mixkit_id": 587,
+      "source_title": "Discover",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start_sec": 102.2,
+      "timeline_end_sec": 124.2,
+      "source_offset_sec": 28.5,
+      "story_beat": "Radiant light tears mist, compassionate Shiva appears & offers boon"
+    },
+    {
+      "id": "solemn_piano_dilemma",
+      "file": "audio-library/music/cues/solemn_piano_dilemma.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start_sec": 124.2,
+      "timeline_end_sec": 150.0,
+      "source_offset_sec": 1.5,
+      "story_beat": "Cunning gleam, terrifying boon requested, promise kept"
+    },
+    {
+      "id": "hushed_piano_epilogue",
+      "file": "audio-library/music/cues/hushed_piano_epilogue.wav",
+      "source_mixkit_id": 614,
+      "source_title": "Silent Descent",
+      "source_artist": "Eugenio Mininni",
+      "timeline_start_sec": 150.0,
+      "timeline_end_sec": 167.5,
+      "source_offset_sec": 1.5,
+      "story_beat": "Seed of disaster sprouts, haunting cliffhanger & tail fade"
+    }
+  ]
+}

@@ -1,4 +1,6 @@
-# S01E07 — story, world and continuity
+# S01E07 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 The questions matter because they culminate in a choice of fairness over military advantage. Restore all four brothers before teasing the next story.
 
@@ -46,7 +48,7 @@ Staging: Yudhishthira gestures to Nakula, not the strongest warrior; Yaksha pres
 
 ### 6. S01E07-SH06
 
-ആ നീതിബോധത്തിൽ പ്രസന്നനായ യക്ഷൻ നാലുപേരെയും തിരികെ നൽകി. അദ്ദേഹം ധർമ്മദേവനായിരുന്നു. അടുത്തത്, എല്ലാം നഷ്ടപ്പെട്ട നളനെ കണ്ടെത്താൻ ദമയന്തി ഒരുക്കിയ പദ്ധതി.
+ആ നീതിബോധത്തിൽ പ്രസന്നനായ ധർമ്മദേവൻ നാലുപേരെയും തിരികെ നൽകി. പക്ഷേ വിധിയോട് യുദ്ധം ചെയ്യേണ്ടി വന്നത് യുധിഷ്ഠിരൻ മാത്രമല്ല... രൂപം മാറിപ്പോയ നളനെ കണ്ടുപിടിക്കാൻ, സ്വന്തം വിവാഹത്തിന്റെ വാർത്ത പരത്തിയ ദമയന്തിയുടെ രഹസ്യതന്ത്രം എത്ര വലിയ പരീക്ഷയായിരുന്നു?
 
 Staging: All four brothers rise and meet Yudhishthira; restrained Dharma reveal behind water.
 
@@ -54,8 +56,4 @@ Staging: All four brothers rise and meet Yudhishthira; restrained Dharma reveal 
 
 Dialogue is an original Malayalam paraphrase, not a Sanskrit quotation. Show brothers as motionless, not visibly decomposed corpses. Madri and Kunti are referred to, not extra visual cameos.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

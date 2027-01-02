@@ -18,18 +18,18 @@ Proposed base title: **തൂണിലും ഉണ്ടോ എന്ന ചോ
 
 - Preserved episode ID: `S07E04` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **665 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-04/README.md), 7.56×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **288–389s total** (4.8–6.5 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **827 words** (up from **88 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-04/README.md), 9.40×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **357–481s total** (6.0–8.0 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E04-A | [പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും](parts/part-a.md) | 176 | 76–103s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E04-B | [ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും](parts/part-b.md) | 172 | 74–100s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E04-C | [സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും](parts/part-c.md) | 158 | 69–93s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S07E04-D | [ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം](parts/part-d.md) | 159 | 69–93s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S07E04-A | [പ്രതികാരശപഥവും ഗർഭത്തിലറിഞ്ഞ ഭക്തിയും](parts/part-a.md) | 221 | 95–128s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E04-B | [ശണ്ഡാമർക്കന്മാരുടെ ഗുരുകുലവും ഉറച്ചുനിന്ന വിശ്വാസവും](parts/part-b.md) | 211 | 91–123s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E04-C | [സന്ധ്യയുടെ വാതിൽപ്പടിയും പിളർന്ന തൂണും](parts/part-c.md) | 193 | 84–113s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E04-D | [ഉഗ്രരൂപത്തെ തണുപ്പിച്ച ഒരു കുട്ടിയുടെ ശബ്ദം](parts/part-d.md) | 202 | 87–117s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

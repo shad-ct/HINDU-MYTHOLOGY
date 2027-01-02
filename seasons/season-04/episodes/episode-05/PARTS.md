@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E05-A` | ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും | `storytelling` | 169 | 73–99s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E05-B` | ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും | `tense` | 157 | 68–92s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E05-C` | മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും | `tense` | 172 | 74–100s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S04E05-D` | ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും | `tense` | 149 | 65–88s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S04E05-A` | ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും | `thoughtful` | 197 | 85–115s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E05-B` | ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും | `solemn` | 193 | 83–112s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E05-C` | മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും | `whispering` | 211 | 91–123s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E05-D` | ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും | `firm` | 194 | 84–114s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

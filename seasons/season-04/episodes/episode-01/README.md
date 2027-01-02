@@ -18,18 +18,18 @@ Proposed base title: **അഹല്യയുടെ കാത്തിരിപ�
 
 - Preserved episode ID: `S04E01` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **738 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/README.md), 8.68×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **319–431s total** (5.3–7.2 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **897 words** (up from **85 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-01/README.md), 10.55×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **388–523s total** (6.5–8.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E01-A | [അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും](parts/part-a.md) | 189 | 82–111s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E01-B | [വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും](parts/part-b.md) | 189 | 81–110s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E01-C | [ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും](parts/part-c.md) | 186 | 80–108s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S04E01-D | [മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും](parts/part-d.md) | 174 | 76–102s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S04E01-A | [അയോധ്യയിലെ പ്രാർത്ഥനയും വിശ്വാമിത്രന്റെ വരവും](parts/part-a.md) | 228 | 99–134s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E01-B | [വനപാതകളും സിദ്ധാശ്രമത്തിലെ യാഗരക്ഷയും](parts/part-b.md) | 224 | 96–130s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E01-C | [ശൂന്യമായ ആശ്രമവും അദൃശ്യയായ അഹല്യയും](parts/part-c.md) | 229 | 99–133s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E01-D | [മിഥിലയിലെ ശതാനന്ദനും വിശ്വാമിത്രന്റെ കഥയും](parts/part-d.md) | 216 | 94–126s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S04E16-A` | പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും | `softly` | 178 | 77–105s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S04E16-B` | അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും | `solemn` | 174 | 76–102s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S04E16-C` | തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും | `reflective` | 164 | 71–97s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S04E16-A` | പൊതുസഭയിലെ മുറിവും സീതയുടെ മറുപടിയും | `solemn` | 220 | 95–129s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S04E16-B` | അഗ്നിസാക്ഷ്യവും പരസ്യദുഃഖവും | `solemn` | 203 | 88–120s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S04E16-C` | തീരാത്ത മുറിവും വീട്ടിലേക്കുള്ള യാത്രയും | `solemn` | 206 | 89–121s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

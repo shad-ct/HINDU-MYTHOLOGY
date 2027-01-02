@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S03E05-A` | സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും | `storytelling` | 170 | 73–99s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S03E05-B` | ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം | `softly` | 155 | 67–91s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S03E05-C` | ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക് | `reflective` | 150 | 65–88s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S03E05-A` | സാന്ദീപനി ആശ്രമവും ഉദ്ധവന്റെ യാത്രയും | `curious` | 230 | 100–134s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S03E05-B` | ഭ്രമരഗീതം — കറുത്ത വണ്ടിനോടുള്ള സംഭാഷണം | `curious` | 207 | 90–121s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S03E05-C` | ജ്ഞാനത്തിൽനിന്ന് ഭക്തിയിലേക്ക് | `reflective` | 189 | 82–111s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

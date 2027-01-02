@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E09-A` | ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും | `storytelling` | 116 | 50–68s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E09-B` | കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും | `tense` | 115 | 50–69s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E09-C` | ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ | `softly` | 115 | 50–68s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E09-A` | ഏകാദശിവ്രതവും ദുർവാസാവിന്റെ കാത്തിരിപ്പും | `tense` | 156 | 67–91s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E09-B` | കൃത്യയും മൂന്നു ലോകങ്ങളിലൂടെയുള്ള ഓട്ടവും | `tense` | 156 | 68–92s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E09-C` | ഒരു വർഷം കാത്തിരുന്ന ആതിഥേയൻ | `warm` | 164 | 71–96s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

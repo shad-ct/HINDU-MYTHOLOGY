@@ -1,8 +1,10 @@
-# S01E04 — complete Malayalam voice-over
+# S01E04 — complete Malayalam voice-over (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 **One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
 
-Provisional board length: 49s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+Provisional board length: 53s (92 words). Native-language polish, pronunciation audition and measured TTS timing remain open.
 
 ## S01E04-SH01 · 00–07s (estimate)
 
@@ -26,7 +28,7 @@ Performance: pressure through clipped clauses.
 
 മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
 
-സൈന്യം തകരുമെന്ന ഭയത്തിൽ കൗരവവീരന്മാർ കർണ്ണനോട് സഹായം തേടി. ഘടോൽക്കചനെ ഉടൻ തടയണം. പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
+സൈന്യം തകരുമെന്ന ഭയത്തിൽ ദുര്യോധനൻ കർണ്ണനോട് സഹായം തേടി. ഘടോൽക്കചനെ ഉടൻ തടയണം. പക്ഷേ കർണ്ണന്റെ മുന്നിലുണ്ടായിരുന്നത് വലിയൊരു നഷ്ടമായിരുന്നു.
 
 ## S01E04-SH04 · 24–31s (estimate)
 
@@ -44,10 +46,10 @@ Performance: grief first, strategic recognition second.
 
 ഘടോൽക്കചൻ വീണു. പാണ്ഡവരുടെ പക്ഷത്ത് വലിയൊരു ദുഃഖം. കൃഷ്ണൻ മറ്റൊരു ഫലവും കണ്ടു: അർജുനനെ കൊല്ലാൻ കരുതിയ ശക്തി ഇനി ഇല്ല.
 
-## S01E04-SH06 · 40–49s (estimate)
+## S01E04-SH06 · 40–53s (estimate)
 
-Performance: quiet ending; pause before teaser.
+Performance: quiet ending; sharp pause before cliffhanger.
 
-മലയാളം ഭാവനിർദേശം: ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള.
+മലയാളം ഭാവനിർദേശം: ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.
 
-ഒരാളുടെ നഷ്ടം മറ്റൊരാളുടെ രക്ഷയായി. പക്ഷേ അതുകൊണ്ട് ആ ദുഃഖം ചെറുതാകുന്നില്ല. അടുത്തത്, ദ്രോണരെ ആയുധം താഴെയിടാൻ പ്രേരിപ്പിച്ച വാർത്ത.
+ഒരാളുടെ നഷ്ടം മറ്റൊരാളുടെ രക്ഷയായി. പക്ഷേ ആ ദുഃഖം തോരാത്ത യുദ്ധക്കളത്തിൽ ഇനി വരുന്നത് അമ്പല്ല — ഒരു അർധസത്യം! ദ്രോണർക്ക് ആയുധം താഴെയിടാൻ കാരണമാകുന്ന ആ രണ്ടു വാക്കുകൾ എന്തായിരുന്നു?

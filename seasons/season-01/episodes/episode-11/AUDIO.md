@@ -1,6 +1,8 @@
-# S01E11 — AI Studio audio copy sheet
+# S01E11 — AI Studio audio copy sheet (v0.2 hooks & cliffhangers)
 
-**Written audio plan only. No audio generated or auditioned.** Section 2 is the primary copy-ready Malayalam script with inline English <expression> tags. Tags are performance instructions, not spoken words. [Plain tagged copy](AUDIO_TAGGED.txt) · [Project format standard](../../../../planning/AUDIO_EXPRESSION_STANDARD.md). AUDIO_CLEAN.md is the untagged companion; tag handling depends on the selected voice tool.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+**Written audio plan only for v0.2.** Use section 2 as the primary copy-ready script: Malayalam narration with inline English `<expression>` tags. Tags are performance cues and must not be spoken. See `planning/AUDIO_EXPRESSION_STANDARD.md`.
 
 ## 1. Copy into the voice direction/instruction field
 
@@ -21,13 +23,13 @@
 
 <reflective> ഉത്തരായണം വരെ അദ്ദേഹം കാത്തിരുന്നു. <pause> ആ ഇടവേളയിൽ യുധിഷ്ഠിരന് രാജധർമ്മവും ജീവിതപാഠങ്ങളും ഉപദേശിച്ചു. <pause> യുദ്ധത്തിന് ശേഷവും ആ ശബ്ദം തുടർന്നു.
 
-<thoughtful> ഒടുവിൽ തിരഞ്ഞെടുത്ത സമയത്ത് ഭീഷ്മർ ജീവൻ വെടിഞ്ഞു. <pause> അടുത്ത കഥ മുഖ്യ ഇതിഹാസത്തിൽനിന്നല്ല, ഖാട്ടുശ്യാം ഭക്തിപാരമ്പര്യത്തിൽനിന്നാണ്: മൂന്ന് അമ്പുകളുള്ള ബർബരീകൻ.
+<thoughtful> ഒടുവിൽ തിരഞ്ഞെടുത്ത സമയത്ത് ഭീഷ്മർ ജീവൻ വെടിഞ്ഞു. <pause> പക്ഷേ കുരുക്ഷേത്രത്തിൽ ഒരിക്കൽപോലും അമ്പെയ്യാത്ത ഒരു വീരനെ അറിയാമോ? <pause> വെറും മൂന്ന് അമ്പുകൾകൊണ്ട് യുദ്ധത്തിന്റെ ഗതി മാറ്റാൻ കഴിയുമായിരുന്ന ബർബരീകനോട് കൃഷ്ണൻ ചോദിച്ചത് എന്തായിരുന്നു?
 
 ```
 
 ## 3. Clean copy and segment workflow
 
-[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Assemble without changing the word order. Keep a 0.3–0.6 second pause at a decision and a short breath before the final invitation. These pause ranges are proposals, not recorded timings.
+[Open AUDIO_CLEAN.md](AUDIO_CLEAN.md) for one narration-only block. For precise expression control, generate each of the six paragraphs separately, applying its cue in the direction field; retain the same selected voice/settings. Keep a 0.3–0.6 second pause before the cliffhanger turn.
 
 ## Pronunciation audition list
 
@@ -39,17 +41,17 @@
 
 ## Scene sound and delivery plan
 
-| Shot | Narration delivery | Planned ambience/effects |
+| Shot | Narration delivery | Planned music / sparse SFX (no white-noise beds) |
 | --- | --- | --- |
-| S01E11-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S01E11-SH02 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Quiet water movement and open-air wind; reduce under every spoken name. |
-| S01E11-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S01E11-SH04 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Low wind, cloth movement and one restrained wood/metal accent; no continuous impacts under speech. |
-| S01E11-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Restrained room/open-air tone matching the location, with clean space around the narration. |
-| S01E11-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Restrained room/open-air tone matching the location, with clean space around the narration. |
+| S01E11-SH01 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
+| S01E11-SH02 | ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള. | Quiet melodic music (flowing woodwind/pad, ducked under speech; no continuous wind/hiss bed) + optional soft water accent in pause. |
+| S01E11-SH03 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
+| S01E11-SH04 | ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്. | Lowered tense melodic music (muted low strings/subtle pulse, ducked under speech; no continuous wind/hiss bed) + one crisp CC0 wood/metal accent in pause. |
+| S01E11-SH05 | സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
+| S01E11-SH06 | ചിന്തയോടെ, വ്യക്തമായി; ആശയം പൂർത്തിയാകുമ്പോൾ ചെറിയ ഇടവേള. | Quiet melodic story-matched background music (ducked under speech; no white-noise ambience bed) + sparse CC0 one-shot SFX in pauses. |
 
 ## Mix and validation
 
-Narration stays intelligible on a phone speaker; duck ambience under speech and leave room at emotional pauses. A quiet ambience-only cut is the default. If music is commissioned later, use a newly original restrained texture with no recognisable film, devotional-song or other protected melody; no music is generated here. Audition at normal volume and check consonants, clipped word endings, unwanted spoken cues and invented filler. Measure exported audio and revise the shot board once; do not claim estimated timecodes are final.
+For any new re-render or future edit, score each scene using the approved 4-track epic Mixkit library (`#21`, `#127`, `#587`, `#614` — 12 labeled cues in `planning/MUSIC_LIBRARY.md`, `2.0–2.5 s` crossfades, `-35.0 LUFS` pre-duck, presence-carved EQ, strongly sidechain-ducked under narration — **no synthetic white/pink/brown-noise beds, wind hiss, or rejected tracks `#184`/`#205`/`#525`**) plus sparse CC0 one-shot SFX in breath pauses per `planning/POST_PRODUCTION_STANDARD.md`.
 
-Word count: 86 (whitespace heuristic). Planning speech range: 37–50 seconds before expressive pauses. Actual voice/model/settings, recording date, measured duration and listening approval: **pending**.
+Word count: 95 (whitespace heuristic). Planning speech range: 41–55 seconds before expressive pauses. Existing recording matches [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt).

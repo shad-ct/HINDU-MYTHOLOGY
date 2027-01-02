@@ -1,8 +1,10 @@
-# S01E03 — complete Malayalam voice-over
+# S01E03 — complete Malayalam voice-over (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 **One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
 
-Provisional board length: 49s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+Provisional board length: 55s (96 words). Native-language polish, pronunciation audition and measured TTS timing remain open.
 
 ## S01E03-SH01 · 00–08s (estimate)
 
@@ -44,10 +46,10 @@ Performance: grief held back; death off screen.
 
 അവന്റെ വില്ലും രഥവും തകർന്നു. ആയുധങ്ങൾ നഷ്ടപ്പെട്ടിട്ടും അവൻ ചെറുത്തുനിന്നു. ഒടുവിൽ കൂട്ടമായ ആക്രമണത്തിൽ ആ യുവവീരൻ കൊല്ലപ്പെട്ടു.
 
-## S01E03-SH06 · 40–49s (estimate)
+## S01E03-SH06 · 40–55s (estimate)
 
-Performance: sober closure; no victory sound.
+Performance: sober closure; urgent cliffhanger.
 
 മലയാളം ഭാവനിർദേശം: ഗൗരവത്തോടെ, ശബ്ദം അല്പം താഴ്ത്തി; വാക്യത്തിനുശേഷം ചെറിയ ഇടവേള.
 
-അവന്റെ ധൈര്യത്തിനൊപ്പം, എത്താതെ പോയ സഹായവും ഓർക്കണം. യുദ്ധം പിന്നെയും ഇരുണ്ടു. അടുത്ത കഥയിൽ, കർണ്ണന്റെ ഒരേയൊരു ശക്തിയെ നേരിടുന്നത് ഘടോൽക്കചൻ.
+അവന്റെ ധൈര്യത്തിനൊപ്പം, എത്താതെ പോയ സഹായവും ഓർക്കണം. യുദ്ധം പിന്നെയും ഇരുണ്ടു. വരാനിരിക്കുന്ന രാത്രിയിൽ കൗരവസൈന്യത്തെ വിറപ്പിക്കാൻ ഒരാൾ ഉയരുകയാണ് — അർജുനനുവേണ്ടി കർണ്ണൻ കാത്തുവച്ച ആ ഒരൊറ്റ വാസവീശക്തി അന്നു രാത്രി ആരുടെ മേലാണ് പതിക്കുക?

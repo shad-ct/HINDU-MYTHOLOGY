@@ -1,0 +1,549 @@
+[
+  {
+    "id": "S03E04-A-SH01",
+    "episode": "S03E04",
+    "part": "S03E04-A",
+    "order": 1,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH01-v01.png",
+    "story_use": "Kamsa entrusts the dangerous embassy to Akrura",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Inside a shadowed gold-and-sandstone Mathura palace audience chamber, anxious tyrant Kamsa on high throne issues a stern summons, mature envoy Akrura respectfully stands before him, worried expression and hand to chest. No other identifiable figures necessary; convey a deadly plan through atmosphere and expressions, no enacted harm.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kamsa/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "kamsa",
+      "akrura"
+    ],
+    "status": "generated",
+    "narration_sha256": "5965f9f421ed9d5094f0ca68b11a20bd8be9dd4098c5106cf4a8e4bea049f331",
+    "generated_from": "built-in image_gen; exact byte transfer and Library recovery",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2569960,
+    "sha256": "f33ca6c29030b4bdd004380462a2c41b1a7463fbf23cb7953a902ba20bd303f1",
+    "review": "Visually inspected for cast continuity, portrait framing and no text; editorial approval pending.",
+    "library_file_id": "libfile_91373d866db48191b7d87d1a8528d5bd",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E04-A-SH02",
+    "episode": "S03E04",
+    "part": "S03E04-A",
+    "order": 2,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH02-v01.png",
+    "story_use": "Akrura journeys toward Vrindavan with conflicting emotions",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Akrura drives the gold-trimmed wooden two-horse chariot alone along a dusty rural road through tamarind and pastoral meadows, nearing distant Vrindavan at dusk, face reflective and troubled. Natural horses, wheels and harness, quiet warm late sunlight, devotional anticipation.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "akrura"
+    ],
+    "status": "generated",
+    "narration_sha256": "5965f9f421ed9d5094f0ca68b11a20bd8be9dd4098c5106cf4a8e4bea049f331",
+    "generated_from": "built-in image_gen; exact byte transfer and Library recovery",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2698710,
+    "sha256": "ca9fb562851ad8b9882898b50f6349a7d51521e10d79d0732ae3e03648b3d6e4",
+    "review": "Visually inspected; chariot image has white and chestnut horses; preserve as provisional for editorial continuity review.",
+    "library_file_id": "libfile_5409167b0adc819192cf80fde77d9a91",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E04-A-SH03",
+    "episode": "S03E04",
+    "part": "S03E04-A",
+    "order": 3,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH03-v01.png",
+    "story_use": "Sacred footprints move Akrura to tears",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. At reddish sunset beside Vrindavan's soft dusty lane, Akrura has descended from the chariot and kneels overcome with reverence; one delicate small footprint in sandy earth near his bowed hands, with understated petal/conch/discus-like natural impressions as symbolic devotional details, no written symbols, no child visibly present. Chariot parked in soft background.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "akrura"
+    ],
+    "status": "generated",
+    "narration_sha256": "5965f9f421ed9d5094f0ca68b11a20bd8be9dd4098c5106cf4a8e4bea049f331",
+    "generated_from": "built-in image_gen; exact byte transfer and Library recovery",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2845708,
+    "sha256": "91494b91e4aee7fdde811a9852168b8a0a60f97af1eccb6913142de333ba0d52",
+    "review": "Visually inspected; Akrura kneels at sacred footprints but the brothers are already visible, slightly compressing story timing. Editorial approval pending.",
+    "library_file_id": "libfile_7ad8043b5a688191bf26444256c40763",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E04-A-SH04",
+    "episode": "S03E04",
+    "part": "S03E04-A",
+    "order": 4,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH04-v01.png",
+    "story_use": "Krishna and Balarama welcome their relative",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. In a humble pastoral Vrindavan mud-brick courtyard at twilight, youthful adolescent Krishna and Balarama joyfully welcome their older relative Akrura, the envoy bending slightly to hug them with relief, oil lamps and evening cattle shadows behind. A tender family reunion; no adult romance.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "akrura",
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "5965f9f421ed9d5094f0ca68b11a20bd8be9dd4098c5106cf4a8e4bea049f331",
+    "generated_from": "built-in image_gen; exact byte transfer and Library recovery",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2719533,
+    "sha256": "0694e651de4e27901cd3f892a80543377f9af5ed9a493d04052a60a7b4cafc1e",
+    "review": "Visually inspected; affectionate family reunion; chariot horse color differs from A2. Editorial approval pending.",
+    "library_file_id": "libfile_0fa7b31b7ed08191b082b9f147e07822",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "S03E04-B-SH01",
+    "episode": "S03E04",
+    "part": "S03E04-B",
+    "order": 5,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-B-SH01-v01.png",
+    "story_use": "Yashoda struggles to release Krishna at dawn",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Dawn on familiar Vrindavan departure lane; mother Yashoda gently holds Krishna’s hand with tearful worried face, Krishna comforts her calmly. Balarama waiting by the familiar gold-trimmed chariot; elder Nanda and practical bullock carts with earthen dairy pots softly visible behind. Familial affection, not romance.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "yashoda",
+      "krishna",
+      "balarama",
+      "nanda"
+    ],
+    "status": "generated",
+    "narration_sha256": "94e074362a5abdf98a10661a662360802a1ba29abec0216469bc44dbcca816a4",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2891779,
+    "sha256": "e93a1d72b0ca2a0d3f19b666438b22a0792d86c35b067d804ba63fe9da49821e",
+    "review": "Visually inspected for cast continuity, portrait framing and no text; editorial approval pending.",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Dawn on familiar Vrindavan departure lane; mother Yashoda gently holds Krishna’s hand with tearful worried face, Krishna comforts her calmly. Balarama waiting by the familiar gold-trimmed chariot; elder Nanda and practical bullock carts with earthen dairy pots softly visible behind. Familial affection, not romance. The reference containing Akrura warmly hugging the brothers is the exact age and face continuity guide for the three of them. The solo traveling chariot reference establishes identical wood/gold decoration and horse colors (one white, one chestnut), vehicles and animals only; no copying pose. Keep the specific action and people described for this frame.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/yashoda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH04-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH02-v01.png"
+    ]
+  },
+  {
+    "id": "S03E04-B-SH02",
+    "episode": "S03E04",
+    "part": "S03E04-B",
+    "order": 6,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-B-SH02-v01.png",
+    "story_use": "Grieving gopis plead at the chariot",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Same departure lane and same gold-trimmed two-horse chariot, several distinct adult pastoral women in modest indigo, ochre, madder and cream cotton stand around wheels and reins, pleading through worried tears. Akrura pauses at the driver's position, Krishna turns from rear seat to reassure them, Balarama seated beside him. No danger to women, no horses running, no melodramatic sexualization.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "gopis-of-vrindavan",
+      "akrura",
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "94e074362a5abdf98a10661a662360802a1ba29abec0216469bc44dbcca816a4",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2826014,
+    "sha256": "6e60be0fffdaa90d4378a0b7bdb648c7e94762e15eef0642abb539c5799980aa",
+    "review": "Visually inspected for cast continuity, portrait framing and no text; editorial approval pending.",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Same departure lane and same gold-trimmed two-horse chariot, several distinct adult pastoral women in modest indigo, ochre, madder and cream cotton stand around wheels and reins, pleading through worried tears. Akrura pauses at the driver's position, Krishna turns from rear seat to reassure them, Balarama seated beside him. No danger to women, no horses running, no melodramatic sexualization. The reference containing Akrura warmly hugging the brothers is the exact age and face continuity guide for the three of them. The solo traveling chariot reference establishes identical wood/gold decoration and horse colors (one white, one chestnut), vehicles and animals only; no copying pose. Keep the specific action and people described for this frame.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/gopis-of-vrindavan/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH04-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH02-v01.png"
+    ]
+  },
+  {
+    "id": "S03E04-B-SH03",
+    "episode": "S03E04",
+    "part": "S03E04-B",
+    "order": 7,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-B-SH03-v01.png",
+    "story_use": "Akrura sees Vishnu in the Yamuna",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Quiet noon Yamuna bathing stop. From near waterline viewpoint, Akrura kneels waist-deep in river with hands joined; in a luminous, translucent deep-water vision below, serene Vishnu with muted blue-grey natural skin, four arms and restrained gold crown appears in cosmic golden light. Show abstract celestial currents rather than any visible serpent; do not depict Vasuki or invent the missing Ananta reference. No fourth physical traveler. No writing.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "akrura",
+      "vishnu"
+    ],
+    "status": "generated",
+    "narration_sha256": "94e074362a5abdf98a10661a662360802a1ba29abec0216469bc44dbcca816a4",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2964476,
+    "sha256": "f20b54727f64805968c6649ed6a2404a6700ed7cacdff6ac4627e09117fdae99",
+    "review": "Visually inspected for cast continuity, portrait framing and no text; editorial approval pending. Stylized waterline vision shows brothers on shore and two white horses rather than the chestnut/white chariot pair; correct if needed after audio timing.",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Quiet noon Yamuna bathing stop. From near waterline viewpoint, Akrura kneels waist-deep in river with hands joined; in a luminous, translucent deep-water vision below, serene Vishnu with muted blue-grey natural skin, four arms and restrained gold crown appears in cosmic golden light. Show abstract celestial currents rather than any visible serpent; do not depict Vasuki or invent the missing Ananta reference. No fourth physical traveler. No writing.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vishnu/previews/review-sheet-v1.png"
+    ]
+  },
+  {
+    "id": "S03E04-B-SH04",
+    "episode": "S03E04",
+    "part": "S03E04-B",
+    "order": 8,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-B-SH04-v01.png",
+    "story_use": "Akrura emerges and sees both brothers still seated",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. From the Yamuna bank beside wet prayerful Akrura looking back in astonished wonder, show Krishna and Balarama seated calmly on the same parked gold-trimmed wooden chariot several meters upslope, two horses at rest; noon water and soft sunlight connect to prior frame. Krishna and Balarama only in earthly youthful forms, no extra Vishnu figure.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/akrura/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "akrura",
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "94e074362a5abdf98a10661a662360802a1ba29abec0216469bc44dbcca816a4",
+    "generated_from": "built-in image_gen; exact byte transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3061286,
+    "sha256": "2bc7ae5c83f31ee0666f512c5d8ddcc15fc81d89cf5a666b665b74285fed555e",
+    "review": "Visually inspected for cast continuity, portrait framing and no text; editorial approval pending.",
+    "tool": "built-in image_gen",
+    "generation_prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. From the Yamuna bank beside wet prayerful Akrura looking back in astonished wonder, show Krishna and Balarama seated calmly on the same parked gold-trimmed wooden chariot several meters upslope, two horses at rest; noon water and soft sunlight connect to prior frame. Krishna and Balarama only in earthly youthful forms, no extra Vishnu figure. The reference containing Akrura warmly hugging the brothers is the exact age and face continuity guide for the three of them. The solo traveling chariot reference establishes identical wood/gold decoration and horse colors (one white, one chestnut), vehicles and animals only; no copying pose. Keep the specific action and people described for this frame.",
+    "generation_references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH04-v01.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/seasons/season-03/episodes/episode-04/production/assets/S03E04-A-SH02-v01.png"
+    ]
+  },
+  {
+    "id": "S03E04-C-SH01",
+    "episode": "S03E04",
+    "part": "S03E04-C",
+    "order": 9,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-C-SH01-v01.png",
+    "story_use": "The brothers arrive at splendid Mathura",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. The two youthful pastoral brothers walk side by side into golden sandstone Mathura beneath tall carved gateway and stone-paved market street. City dwellers of varied ages on balconies welcome them with a few scattered flower petals; foreground brothers confident and curious, no modern infrastructure.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "2ea96ba835dd2ec59d05f810133c7dc7267f01042e97ded7e86b092ac0dc7623",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3172332,
+    "sha256": "3c670c36d47bc066e06160656e11aff5e80de56253bfe736de94590002b96e98",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-C-SH01-v01.png",
+    "raw_original_sha256": "3c670c36d47bc066e06160656e11aff5e80de56253bfe736de94590002b96e98",
+    "raw_library_file_id": "libfile_d3850114acf8819198e5240f4d744b5a"
+  },
+  {
+    "id": "S03E04-C-SH02",
+    "episode": "S03E04",
+    "part": "S03E04-C",
+    "order": 10,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-C-SH02-v01.png",
+    "story_use": "The humble flower seller offers garlands",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. In a fragrant modest flower seller's courtyard, a middle-aged anonymous working florist with ordinary linen clothing warmly offers fresh jasmine and lotus garlands to Krishna and Balarama. No resemblance to Krishna's childhood friend Sudama; this is a distinct unnamed visual depiction of the Mathura florist. Humble hospitality, clay bowls and flowers, kind gracious expressions.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "2ea96ba835dd2ec59d05f810133c7dc7267f01042e97ded7e86b092ac0dc7623",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 3222609,
+    "sha256": "1b6fab1227d2b458d7a2a5222a1f7783cd3c5bfe90369596bb4b47fb9f6ef989",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-C-SH02-v01.png",
+    "raw_original_sha256": "1b6fab1227d2b458d7a2a5222a1f7783cd3c5bfe90369596bb4b47fb9f6ef989",
+    "raw_library_file_id": "libfile_a3c3a0abe4f08191884faf92903d1dd2"
+  },
+  {
+    "id": "S03E04-C-SH03",
+    "episode": "S03E04",
+    "part": "S03E04-C",
+    "order": 11,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-C-SH03-v01.png",
+    "story_use": "Krishna accepts Trivakra's offering with respect",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. On a sunlit Mathura street, anonymous adult woman Trivakra carrying a small terracotta bowl of sandalwood paste offers it kindly; youthful Krishna respectfully accepts with a gentle encouraging gesture. She stands naturally with relaxed dignity, no exaggerated disability or body transformation, no mockery or romance. Balarama watches calmly nearby. Use no other reference identity for Trivakra.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "2ea96ba835dd2ec59d05f810133c7dc7267f01042e97ded7e86b092ac0dc7623",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2913343,
+    "sha256": "1000899e6107fca0b7f8a39f263b3a534df256f666407f836df7131d243bb7ab",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-C-SH03-v01.png",
+    "raw_original_sha256": "1000899e6107fca0b7f8a39f263b3a534df256f666407f836df7131d243bb7ab",
+    "raw_library_file_id": "libfile_ed46ba37929c8191a27347e520e3d1b0"
+  },
+  {
+    "id": "S03E04-C-SH04",
+    "episode": "S03E04",
+    "part": "S03E04-C",
+    "order": 12,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-C-SH04-v01.png",
+    "story_use": "A broken ceremonial bow signals change",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Inside a high sandstone sacrificial hall, a huge ceremonial bow lies broken into two clean pieces on stone platform, Krishna standing calmly beside it with Balarama watching. A few distant guards startled; no active impact, no technical bow detail, no injury. Dramatic dust motes and pillars suggest the sound just shook Mathura.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "2ea96ba835dd2ec59d05f810133c7dc7267f01042e97ded7e86b092ac0dc7623",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2458995,
+    "sha256": "f31474a769ea085c236016d3c1fe28827c6dcdefe45918e047cd5baa44b6fce0",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-C-SH04-v01.png",
+    "raw_original_sha256": "f31474a769ea085c236016d3c1fe28827c6dcdefe45918e047cd5baa44b6fce0",
+    "raw_library_file_id": "libfile_85d32bd71f608191865c544fb3f0cfcb"
+  },
+  {
+    "id": "S03E04-D-SH01",
+    "episode": "S03E04",
+    "part": "S03E04-D",
+    "order": 13,
+    "within_part": 1,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-D-SH01-v01.png",
+    "story_use": "A dangerous elephant stands at the arena gateway",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Mathura arena entrance at dawn, huge realistic adult Indian elephant with natural tusks and simple ceremonial textiles stands several meters away on stone path, Krishna and Balarama calm side by side, viewed from behind/three-quarter wide enough for scale. Elephant has no wounds and is not attacking within frame; no rider identifiable, no contact or violence; tense anticipation in mythic architecture.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "f76aeccbc12c09d55ae7e16457b58d0891e800aa68cbcc4650d6f8c6cea41fce",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2805480,
+    "sha256": "b81c627872148cdc4160fb42f5c27fb140e912c3b3146096a56659fc6a76df81",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-D-SH01-v01.png",
+    "raw_original_sha256": "b81c627872148cdc4160fb42f5c27fb140e912c3b3146096a56659fc6a76df81",
+    "raw_library_file_id": "libfile_226eaa7d53b48191807758e1bc0a0ba0"
+  },
+  {
+    "id": "S03E04-D-SH02",
+    "episode": "S03E04",
+    "part": "S03E04-D",
+    "order": 14,
+    "within_part": 2,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-D-SH02-v01.png",
+    "story_use": "The arena challenge comes to an end",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. Grand Mathura festival arena wide vertical composition, Krishna and Balarama standing together at respectful distance from adult challengers who sit exhausted, uninjured and defeated on arena sand. Anxious Kamsa is recognizable on elevated throne in upper background, flanked by distant court guards. No graphic struggle, no minor harmed, no spectators cheering violence, no depiction of death; emphasize unjust challenge overcome.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/kamsa/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "krishna",
+      "balarama",
+      "kamsa"
+    ],
+    "status": "generated",
+    "narration_sha256": "f76aeccbc12c09d55ae7e16457b58d0891e800aa68cbcc4650d6f8c6cea41fce",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2592845,
+    "sha256": "d22e77d9cf386144d8ec7964be1bfe4ca5d15d4396a74d7c20cc8ccd00aa5665",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-D-SH02-v01.png",
+    "raw_original_sha256": "d22e77d9cf386144d8ec7964be1bfe4ca5d15d4396a74d7c20cc8ccd00aa5665",
+    "raw_library_file_id": "libfile_85fef9124e1c81919d4ad24a6dd3a725"
+  },
+  {
+    "id": "S03E04-D-SH03",
+    "episode": "S03E04",
+    "part": "S03E04-D",
+    "order": 15,
+    "within_part": 3,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-D-SH03-v01.png",
+    "story_use": "The prison gates open and parents reunite with sons",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. In the shadowed sandstone Mathura prison corridor, stone gate open to radiant warm dawn, mature Devaki and Vasudeva embrace their youthful sons Krishna and Balarama in a restrained tearful family reunion. No chains on the boys, no injuries, four distinct people only. The transition from tyranny to relief is shown through lighting and open gateway.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/devaki/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/vasudeva/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "devaki",
+      "vasudeva",
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "f76aeccbc12c09d55ae7e16457b58d0891e800aa68cbcc4650d6f8c6cea41fce",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2711398,
+    "sha256": "eba4b8da9557719f0bb7f11ec65587c7fb74434cd081edf2164d83c3dbab978b",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-D-SH03-v01.png",
+    "raw_original_sha256": "eba4b8da9557719f0bb7f11ec65587c7fb74434cd081edf2164d83c3dbab978b",
+    "raw_library_file_id": "libfile_8bf7df0ffe148191b2294bda0847db75"
+  },
+  {
+    "id": "S03E04-D-SH04",
+    "episode": "S03E04",
+    "part": "S03E04-D",
+    "order": 16,
+    "within_part": 4,
+    "folder": "seasons/season-03/episodes/episode-04",
+    "asset": "seasons/season-03/episodes/episode-04/production/assets/S03E04-D-SH04-v01.png",
+    "story_use": "Nanda's farewell leaves Krishna in Mathura",
+    "prompt": "Create ONE original 9:16 tall portrait cinematic photoreal image for the Malayalam Kathaneram Hindu mythology anthology; a single coherent frame, not a collage. Use provided character sheets only as face/identity and wardrobe guidance; no reference sheet layout, text, labels, logos, watermarks, modern objects, actor likenesses, gore or injury. Ancient Mathura and pastoral Vrindavan, physically plausible natural skin, cotton, sandstone, terracotta, vegetation, horses and wooden chariot; restrained gold, natural light, distinct expressive faces readable at phone size, lower 18% and top corners kept clear for captions and branding. Krishna and Balarama are age-matched youthful adolescent pastoral brothers, not adult warriors: Krishna naturally muted deep blue-brown skin, youthful oval face, curly black hair, yellow woven silk and modest peacock-feather accent; Balarama warm brown skin, broader youthful face, dark wavy hair, white and blue garments. Neither automatically carries divine weapons or crowns. Akrura mature brown-skinned Yadava envoy, short dark beard, tied dark hair, muted blue and pale-gold practical travel cloth. Repeat the same gold-trimmed wooden two-horse chariot with pale sandstone/gold wheels in all journey scenes. At Mathura city gate in soft late sunset, weathered pastoral elder Nanda embraces youthful Krishna goodbye, Balarama beside them with sorrowful eyes, familiar rural cart with oxen waiting toward distant return road. Mathura architecture behind them; warm sunlight, bittersweet familial separation, duty and devotion. No other identifiable characters.",
+    "references": [
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/nanda/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/krishna/previews/review-sheet-v1.png",
+      "/home/mrrobot/D/HINDU MYTHOLOGY/characters/balarama/previews/review-sheet-v1.png"
+    ],
+    "cast_slugs": [
+      "nanda",
+      "krishna",
+      "balarama"
+    ],
+    "status": "generated",
+    "narration_sha256": "f76aeccbc12c09d55ae7e16457b58d0891e800aa68cbcc4650d6f8c6cea41fce",
+    "generated_from": "built-in image_gen; verified Library transfer",
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 2973083,
+    "sha256": "f013f68316f54acf02651fd9665b83a55cae90e7ca2c482fa720cdcd0aa5ebbc",
+    "review": "visually inspected for matching character identity, portrait composition and story beat; final editorial approval pending",
+    "tool": "built-in image_gen",
+    "raw_original": "seasons/season-03/episodes/episode-04/production/source/recovered-library/S03E04-D-SH04-v01.png",
+    "raw_original_sha256": "f013f68316f54acf02651fd9665b83a55cae90e7ca2c482fa720cdcd0aa5ebbc",
+    "raw_library_file_id": "libfile_d6e74940a1808191a6e77e20fabf8c93"
+  }
+]

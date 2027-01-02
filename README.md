@@ -1,3 +1,5 @@
+**Episodes 6–12 image-only delivery:** [Review all 42 selected stills](seasons/season-01/IMAGE_REVIEW_EP06-12.html) · [Image order and prompt indexes](seasons/season-01/IMAGE_DELIVERY_EP06-12.md). Missing images and versioned corrections are saved; no new video or audio was created in this continuation.
+
 # കഥാനേരം — Hindu mythology production library
 
 **Series trailer:** [Watch the narrated Shorts trailer](trailers/series-launch/exports/Kathaneram-series-trailer-narrated.mp4) · [Review and download assets](trailers/series-launch/REVIEW.html) · [Expression-tagged trailer narration](trailers/series-launch/source/AUDIO_TAGGED.txt). Includes the user’s supplied narration; not published.
@@ -8,7 +10,7 @@
 
 **Character render delivery: 154/154 subjects now have actual preview images.** [Open the complete offline gallery](characters/REVIEW.html) or [Markdown gallery](characters/REVIEW.md). Exact prompts and generation logs are saved beside each image.
 
-**Current writing state: Season 1 (v0.1, 12 episodes, untouched) + Seasons 2–8 deep storytelling multipart (v0.3: 68 episodes, 236 named parts, 38,736 Malayalam words, no short-runtime cap).** Previous short drafts remain preserved in [archive/pre-detail-rewrite](archive/pre-detail-rewrite/) (v0.1 + old root `season2–6.md`) and [archive/pre-v03-deep-rewrite](archive/pre-v03-deep-rewrite/) (v0.2). No script is finalised or marked production-ready.
+**Current writing state: Season 1 (v0.2 hooks & cliffhangers, 12 episodes, 1,161 words; recorded v0.1 preserved) + Seasons 2–8 deep storytelling multipart with hooks & cliffhangers (v0.3 QA-fixed: 68 episodes, 250 named parts, 50,469 Malayalam words, no short-runtime cap).** Total series spoken text: **51,630 words**. Previous drafts remain preserved in [archive/pre-detail-rewrite](archive/pre-detail-rewrite/) (v0.1 + old root `season2–6.md`), [archive/pre-v03-deep-rewrite](archive/pre-v03-deep-rewrite/) (v0.2), [archive/pre-continuation-detail](archive/pre-continuation-detail/) (pre-expansion S03/S04), [archive/pre-hook-cliffhanger](archive/pre-hook-cliffhanger/) (pre-hook/cliffhanger scripts for all 8 seasons), and [archive/pre-qa-fixes](archive/pre-qa-fixes/) (pre-QA-fix S02–S08 snapshot). No script is finalised or marked production-ready.
 
 - [Series story and production bible](planning/SERIES_BIBLE.md) — how the whole series flows and what each season does.
 - [All 80 episode packages](planning/WRITING_DASHBOARD.md) — scripts, cast, source questions and production documents.
@@ -20,14 +22,14 @@
 
 | Season | Subject | Episodes / parts | Writing status |
 | --- | --- | --- | --- |
-| [01](seasons/season-01/README.md) | മഹാഭാരതം | 12 (v0.1) | Untouched v0.1 packages; separate batch production |
-| [02](seasons/season-02/README.md) | ശിവകഥകൾ | 8 (27 parts) | v0.3 deep storytelling (4,350w); review open |
-| [03](seasons/season-03/README.md) | കൃഷ്ണകഥകൾ | 8 (30 parts) | v0.3 deep storytelling (4,673w); review open |
-| [04](seasons/season-04/README.md) | രാമായണം | 17 (59 parts) | v0.3 deep storytelling (10,207w); review open |
-| [05](seasons/season-05/README.md) | ദേവീകഥകൾ | 8 (28 parts) | v0.3 deep storytelling (5,360w); review open |
-| [06](seasons/season-06/README.md) | ഗണേശനും കാർത്തികേയനും | 9 (28 parts) | v0.3 deep storytelling (4,031w); review open |
-| [07](seasons/season-07/README.md) | വിഷ്ണുകഥകൾ | 10 (36 parts) | v0.3 deep storytelling (5,389w); review open |
-| [08](seasons/season-08/README.md) | ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും | 8 (28 parts) | v0.3 deep storytelling (4,726w); review open |
+| [01](seasons/season-01/README.md) | മഹാഭാരതം | 12 (v0.2 hooks) | v0.2 hooks & cliffhangers (1,161w); recorded v0.1 preserved |
+| [02](seasons/season-02/README.md) | ശിവകഥകൾ | 8 (27 parts) | v0.3 + hooks & QA fixes (5,311w); review open |
+| [03](seasons/season-03/README.md) | കൃഷ്ണകഥകൾ | 8 (43 parts) | v0.3 + hooks & QA fixes (8,250w); review open |
+| [04](seasons/season-04/README.md) | രാമായണം | 17 (60 parts) | v0.3 + hooks & QA fixes (12,730w); review open |
+| [05](seasons/season-05/README.md) | ദേവീകഥകൾ | 8 (28 parts) | v0.3 + hooks & QA fixes (6,464w); review open |
+| [06](seasons/season-06/README.md) | ഗണേശനും കാർത്തികേയനും | 9 (28 parts) | v0.3 + hooks & QA fixes (5,123w); review open |
+| [07](seasons/season-07/README.md) | വിഷ്ണുകഥകൾ | 10 (36 parts) | v0.3 + hooks & QA fixes (6,801w); review open |
+| [08](seasons/season-08/README.md) | ഉപകഥകളും പ്രാദേശിക പാരമ്പര്യങ്ങളും | 8 (28 parts) | v0.3 + hooks & QA fixes (5,790w); review open |
 
 Every episode has a story/world treatment, complete Malayalam script, AI Studio expression sheet, clean narration, scene cast and states, shot list, image prompts, animation directions, caption text, thumbnail/publishing copy, source record and backlog. Open an episode README for navigation. Audio and shot timings are estimates until an actual voice is recorded.
 

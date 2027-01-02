@@ -6,10 +6,10 @@ All 4 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S03E01-A` | മഥുരയിലെ തടവിൽനിന്ന് ഗോകുലത്തിലേക്ക് | `storytelling` | 192 | 83–113s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S03E01-B` | പൂതനയ്ക്ക് തുറന്ന വീടിന്റെ വാതിൽ | `tense` | 185 | 80–108s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S03E01-C` | ഭയത്തിനുള്ളിൽ വളർന്ന ബാല്യം | `reflective` | 200 | 86–116s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
-| `S03E01-D` | മണ്ണുതിന്ന പ്രപഞ്ചവും വൃന്ദാവനയാത്രയും | `warm` | 191 | 83–112s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
+| `S03E01-A` | മഥുരയിലെ തടവിൽനിന്ന് ഗോകുലത്തിലേക്ക് | `tense` | 238 | 103–140s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S03E01-B` | പൂതനയ്ക്ക് തുറന്ന വീടിന്റെ വാതിൽ | `whispering` | 236 | 102–138s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S03E01-C` | ഭയത്തിനുള്ളിൽ വളർന്ന ബാല്യം | `curious` | 254 | 110–148s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S03E01-D` | മണ്ണുതിന്ന പ്രപഞ്ചവും വൃന്ദാവനയാത്രയും | `reverent` | 243 | 106–143s | [part-d.md](parts/part-d.md) | [PART_D_TAGGED.txt](parts/PART_D_TAGGED.txt) |
 
 ## Recording tip
 

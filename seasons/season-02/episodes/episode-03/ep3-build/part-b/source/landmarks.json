@@ -1,0 +1,47 @@
+{
+  "coordinate_verification_note": "Coordinates derived from HSV/luminance segmentation and connected-component centroids (image preview rendering omitted in this session); warp masks are dynamically driven by actual pixel color masks to prevent warping stone, sky, or anatomy.",
+  "B-SH01": {
+    "description": "Halahala crimson-purple cloud billowing above Mandara/Vasuki while devas (left) & asuras (right) retreat",
+    "smoke_plume_box": [0.05, 0.02, 0.99, 0.44],
+    "ocean_wave_band": [0.46, 0.88],
+    "retreat_zones": {
+      "devas_left": [0.22, 0.64, 0.20, 0.16],
+      "asuras_right": [0.80, 0.63, 0.18, 0.15]
+    },
+    "plume_core": {"u": 0.56, "v": 0.24, "rx": 0.34, "ry": 0.18}
+  },
+  "B-SH02": {
+    "description": "Snowy Kailasa doorway; Shiva & Parvati center listening gravely to kneeling devas and asuras",
+    "sky_band": [0.0, 0.32],
+    "breath_zones": {
+      "shiva_center": [0.44, 0.44, 0.12, 0.12],
+      "parvati_right": [0.70, 0.43, 0.11, 0.12],
+      "devas_plead": [0.22, 0.63, 0.14, 0.11],
+      "asuras_plead": [0.79, 0.63, 0.14, 0.11]
+    },
+    "crimson_cloth_band": [0.28, 0.72]
+  },
+  "B-SH03": {
+    "description": "Quiet Kailasa snow-rock terrace two-shot; Shiva (left, pre-blue throat) and Parvati (right, crimson saree)",
+    "sky_band": [0.0, 0.28],
+    "breath_zones": {
+      "shiva_torso": [0.24, 0.48, 0.13, 0.14],
+      "parvati_torso": [0.82, 0.49, 0.13, 0.14]
+    },
+    "hair_zones": {
+      "shiva_hair": [0.22, 0.32, 0.09, 0.08],
+      "parvati_hair": [0.87, 0.35, 0.08, 0.08]
+    },
+    "crimson_cloth_band": [0.42, 0.76]
+  },
+  "B-SH04": {
+    "description": "Symbolic divine miracle: Shiva (left) holds condensed purple-black cloud orb above open palm; Parvati (right) witness",
+    "sky_band": [0.0, 0.24],
+    "violet_orb": {"u": 0.540, "v": 0.304, "rx": 0.095, "ry": 0.052, "bbox": [0.44, 0.25, 0.64, 0.36]},
+    "breath_zones": {
+      "shiva_torso": [0.30, 0.48, 0.14, 0.14],
+      "parvati_torso": [0.85, 0.49, 0.13, 0.14]
+    },
+    "crimson_cloth_band": [0.38, 0.72]
+  }
+}

@@ -1,4 +1,6 @@
-# S01E05 — story, world and continuity
+# S01E05 — story, world and continuity (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 A true statement about an elephant is deliberately used to mislead a father about his son; hold the ethical cost with the military outcome.
 
@@ -46,7 +48,7 @@ Staging: Bow rests on the chariot floor; seated Drona; Dhrishtadyumna approaches
 
 ### 6. S01E05-SH06
 
-ഒരു സത്യത്തിന്റെ പകുതി, മറ്റൊരാളുടെ മുഴുവൻ വിശ്വാസം തകർത്തു. യഥാർത്ഥ അശ്വത്ഥാമാവ് ജീവനോടെയുണ്ടായിരുന്നു. ഇനി ആ മകന്റെ പ്രതികാരം എന്തായി മാറി?
+ഒരു സത്യത്തിന്റെ പകുതി, മറ്റൊരാളുടെ മുഴുവൻ വിശ്വാസം തകർത്തു. പക്ഷേ യഥാർത്ഥ അശ്വത്ഥാമാവ് അപ്പോഴും ജീവനോടെയുണ്ടായിരുന്നു... ഉറങ്ങിക്കിടന്ന പാളയത്തിലേക്ക് ആ രാത്രിയിൽ അവൻ നിശ്ശബ്ദമായി കടന്നത് എന്തിനായിരുന്നു?
 
 Staging: Empty teacher’s seat; drifting dust gives way to a distant camp lamp, no new face.
 
@@ -54,8 +56,4 @@ Staging: Empty teacher’s seat; drifting dust gives way to a distant camp lamp,
 
 No invented conch drowning the second phrase unless the selected edition supports it. Narrate that the elephant qualification was not clearly heard. Dhrishtadyumna kills Drona, not Bhima.
 
-The current episode reaches its own consequence before the next-story invitation. A teaser does not authorise an extra unplanned character render. Source changes and time jumps must remain explicit. Do not infer calendar chronology from release number.
-
-## Editorial exclusions
-
-The short centres the six events above. Other biographical details, war subplots or theological interpretations remain outside this cut unless a later revision expands the runtime. Any optional role in CAST.md may be omitted without deleting the spoken contextual reference.
+The current episode delivers its emotional payoff and ends on a curiosity-gap cliffhanger bridge into the next episode. Source changes and time jumps remain explicit.

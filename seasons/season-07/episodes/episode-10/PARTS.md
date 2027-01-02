@@ -6,9 +6,9 @@ All 3 parts are designed to be recorded and released either as connected sub-epi
 
 | Part | Malayalam title | Lead tone | Words | Provisional range | Sheet | Raw tagged |
 | --- | --- | --- | --- | --- | --- | --- |
-| `S07E10-A` | യുഗചക്രവും കലിയുഗത്തിന്റെ പുരാണചിത്രവും | `storytelling` | 109 | 47–64s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
-| `S07E10-B` | ശംഭലഗ്രാമവും വിഷ്ണുയശസ്സും | `reflective` | 96 | 42–57s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
-| `S07E10-C` | പുനഃസ്ഥാപനവും നമ്മുടെ ഉത്തരവാദിത്തവും | `warm` | 122 | 53–72s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
+| `S07E10-A` | യുഗചക്രവും കലിയുഗത്തിന്റെ പുരാണചിത്രവും | `solemn` | 151 | 65–88s | [part-a.md](parts/part-a.md) | [PART_A_TAGGED.txt](parts/PART_A_TAGGED.txt) |
+| `S07E10-B` | ശംഭലഗ്രാമവും വിഷ്ണുയശസ്സും | `curious` | 139 | 60–81s | [part-b.md](parts/part-b.md) | [PART_B_TAGGED.txt](parts/PART_B_TAGGED.txt) |
+| `S07E10-C` | പുനഃസ്ഥാപനവും നമ്മുടെ ഉത്തരവാദിത്തവും | `thoughtful` | 186 | 81–109s | [part-c.md](parts/part-c.md) | [PART_C_TAGGED.txt](parts/PART_C_TAGGED.txt) |
 
 ## Recording tip
 

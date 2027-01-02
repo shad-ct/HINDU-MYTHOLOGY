@@ -18,18 +18,18 @@ Proposed base title: **ചെറിയ മീൻ നൽകിയ വലിയ �
 
 - Preserved episode ID: `S07E01` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **718 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/README.md), 7.89×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **312–422s total** (5.2–7.0 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **866 words** (up from **91 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-07/episodes/episode-01/README.md), 9.52×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **375–507s total** (6.2–8.4 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S07E01-A | [ഹയഗ്രീവനും പ്രളയത്തിന്റെ നിശ്ശബ്ദമുന്നറിയിപ്പും](parts/part-a.md) | 179 | 78–105s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S07E01-B | [കൈക്കുമ്പിളിൽനിന്ന് കടലിന്റെ അനന്തതയിലേക്ക്](parts/part-b.md) | 180 | 78–106s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S07E01-C | [ഏഴ് ദിനങ്ങളുടെ മുന്നറിയിപ്പും പടകും](parts/part-c.md) | 186 | 81–109s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S07E01-D | [കൊടുങ്കാറ്റിലെ ആത്മജ്ഞാനവും വേദങ്ങളുടെ മടക്കവും](parts/part-d.md) | 173 | 75–102s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S07E01-A | [ഹയഗ്രീവനും പ്രളയത്തിന്റെ നിശ്ശബ്ദമുന്നറിയിപ്പും](parts/part-a.md) | 216 | 94–126s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S07E01-B | [കൈക്കുമ്പിളിൽനിന്ന് കടലിന്റെ അനന്തതയിലേക്ക്](parts/part-b.md) | 217 | 94–127s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S07E01-C | [ഏഴ് ദിനങ്ങളുടെ മുന്നറിയിപ്പും പടകും](parts/part-c.md) | 225 | 97–132s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S07E01-D | [കൊടുങ്കാറ്റിലെ ആത്മജ്ഞാനവും വേദങ്ങളുടെ മടക്കവും](parts/part-d.md) | 208 | 90–122s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

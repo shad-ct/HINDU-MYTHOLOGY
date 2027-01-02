@@ -9,23 +9,23 @@ Preserved v0.1 six-scene image prompts for continuity reference: [../../../../ar
 ## S04E05-A — ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E05-A (ജടായുവിന്റെ പോരാട്ടം — ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: storytelling. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E05-A (ജടായുവിന്റെ പോരാട്ടം — ദണ്ഡകാരണ്യത്തിലെ മുനിമാരും പഞ്ചവടിയും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: thoughtful. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E05-B — ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E05-B (ജടായുവിന്റെ പോരാട്ടം — ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E05-B (ജടായുവിന്റെ പോരാട്ടം — ശൂർപ്പണഖയും ഖരദൂഷണന്മാരുടെ പടയും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: solemn. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E05-C — മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E05-C (ജടായുവിന്റെ പോരാട്ടം — മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E05-C (ജടായുവിന്റെ പോരാട്ടം — മാരീചന്റെ സ്വർണമാനും സീതയുടെ അപഹരണവും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: whispering. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```
 
 ## S04E05-D — ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും (primary keyframe brief)
 
 ```text
-Create portrait 9:16 cinematic stills for S04E05-D (ജടായുവിന്റെ പോരാട്ടം — ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: tense. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
+Create portrait 9:16 cinematic stills for S04E05-D (ജടായുവിന്റെ പോരാട്ടം — ജടായുവിന്റെ അവസാന പോരാട്ടവും സാക്ഷ്യവും). World: Forest sky route during Sita’s abduction, broken branches, then ground-level clearing where Rama and Lakshmana find Jatayu. Tone: firm. Story context (translate into discrete non-graphic shots after audio lock): match all registered CH/EXP faces and introduce any newly named v0.3 characters only after design review. Natural lighting, cohesive geography, modest attire, zero baked-in text, zero actor likenesses, zero gore. Keep lower frame clear for Malayalam captions.
 ```

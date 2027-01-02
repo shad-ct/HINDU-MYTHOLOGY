@@ -1,6 +1,8 @@
-# S01E07 — Malayalam caption draft
+# S01E07 — Malayalam caption draft (v0.2 hooks & cliffhangers)
 
-These are text chunks in reading order, not timed subtitle files. After approved audio exists, align each chunk to actual speech. Maximum four whitespace-separated words per proposed screen; check Malayalam grapheme rendering and line breaks on a phone. Do not split a word to force layout.
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
+
+These are text chunks in reading order, not timed subtitle files. Align to actual speech after recording. Maximum four whitespace-separated words per proposed screen.
 
 ## S01E07-SH01
 
@@ -40,10 +42,12 @@ These are text chunks in reading order, not timed subtitle files. After approved
 
 ## S01E07-SH06
 
-- ആ നീതിബോധത്തിൽ പ്രസന്നനായ യക്ഷൻ
-- നാലുപേരെയും തിരികെ നൽകി. അദ്ദേഹം
-- ധർമ്മദേവനായിരുന്നു. അടുത്തത്, എല്ലാം നഷ്ടപ്പെട്ട
-- നളനെ കണ്ടെത്താൻ ദമയന്തി ഒരുക്കിയ
-- പദ്ധതി.
+- ആ നീതിബോധത്തിൽ പ്രസന്നനായ ധർമ്മദേവൻ
+- നാലുപേരെയും തിരികെ നൽകി. പക്ഷേ
+- വിധിയോട് യുദ്ധം ചെയ്യേണ്ടി വന്നത്
+- യുധിഷ്ഠിരൻ മാത്രമല്ല... രൂപം മാറിപ്പോയ
+- നളനെ കണ്ടുപിടിക്കാൻ, സ്വന്തം വിവാഹത്തിന്റെ
+- വാർത്ത പരത്തിയ ദമയന്തിയുടെ രഹസ്യതന്ത്രം
+- എത്ര വലിയ പരീക്ഷയായിരുന്നു?
 
-Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. Keep captions off faces and away from app controls. No SRT timestamps are fabricated.
+Use a legible Malayalam font with complete conjunct support, high contrast and a restrained shadow. No SRT timestamps are fabricated.

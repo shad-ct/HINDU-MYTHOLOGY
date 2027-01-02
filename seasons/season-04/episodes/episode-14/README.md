@@ -18,18 +18,18 @@ Proposed base title: **തെറ്റ് അറിഞ്ഞിട്ടും �
 
 - Preserved episode ID: `S04E14` (linked to the original roadmap and character registry)
 - Named sub-episode parts: **4 parts** (`Part A`–`Part D`)
-- Spoken Malayalam words: **729 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-14/README.md), 8.68×)
-- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **316–429s total** (5.3–7.2 min) at 105–140 wpm before measured audio
+- Spoken Malayalam words: **889 words** (up from **84 words** in [v0.1](../../../../archive/pre-detail-rewrite/seasons/season-04/episodes/episode-14/README.md), 10.58×)
+- Runtime policy: **No 1-minute or 2-minute cap** for Season 2 onward; provisional planning range **386–522s total** (6.4–8.7 min) at 105–140 wpm before measured audio
 - Production order: **Audio before video** — send the tagged Malayalam script for a part (or whole episode) first, record in Google AI Studio, then time visuals and captions to the supplied recording.
 
 ## Parts overview
 
 | Part ID | Sub-episode title | Words | Provisional speech | AI Studio copy |
 | --- | --- | --- | --- | --- |
-| S04E14-A | [ആദ്യപോരുകളും നാഗപാശവും ഗരുഡന്റെ വരവും](parts/part-a.md) | 180 | 78–106s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
-| S04E14-B | [കുംഭകർണ്ണന്റെ ഉണർവ്വും ധർമവും ബന്ധുത്വവും](parts/part-b.md) | 186 | 81–109s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
-| S04E14-C | [രാവണന്റെ തകർച്ചയും അതികായന്റെ യുദ്ധവും](parts/part-c.md) | 176 | 76–104s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
-| S04E14-D | [ഇന്ദ്രജിത്തിന്റെ മായായുദ്ധവും ദ്രോണഗിരിയും നികുംഭിലയും](parts/part-d.md) | 187 | 81–110s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
+| S04E14-A | [ആദ്യപോരുകളും നാഗപാശവും ഗരുഡന്റെ വരവും](parts/part-a.md) | 222 | 97–131s | [Tagged TXT](parts/PART_A_TAGGED.txt) |
+| S04E14-B | [കുംഭകർണന്റെ ഉണർവ്വും ധർമവും ബന്ധുത്വവും](parts/part-b.md) | 220 | 95–129s | [Tagged TXT](parts/PART_B_TAGGED.txt) |
+| S04E14-C | [രാവണന്റെ തകർച്ചയും അതികായന്റെ യുദ്ധവും](parts/part-c.md) | 212 | 92–124s | [Tagged TXT](parts/PART_C_TAGGED.txt) |
+| S04E14-D | [ഇന്ദ്രജിത്തിന്റെ മായായുദ്ധവും ദ്രോണഗിരിയും നികുംഭിലയും](parts/part-d.md) | 235 | 102–138s | [Tagged TXT](parts/PART_D_TAGGED.txt) |
 
 ## Immediate research / tradition issue
 

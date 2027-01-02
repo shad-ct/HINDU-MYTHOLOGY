@@ -102,7 +102,7 @@ Research/continuity issue: Say the tradition aloud. Do not claim Morvi parentage
 
 ## Production identity
 
-One warm Malayalam narrator; English staging instructions; realistic cinematic portrait imagery; optional quiet ambience-only mix. Resolve each scene’s faces, age, form and props before motion. All narration and scene imagery in this bible are proposals until reviewed.
+One warm Malayalam narrator; English staging instructions; realistic cinematic portrait imagery; quiet ducked melodic background music (no white-noise ambient beds) + sparse CC0 one-shot SFX per [POST_PRODUCTION_STANDARD.md](../../planning/POST_PRODUCTION_STANDARD.md) (for future builds / S02E02+). Resolve each scene’s faces, age, form and props before motion. All narration and scene imagery in this bible are proposals until reviewed.
 
 ## Source method
 

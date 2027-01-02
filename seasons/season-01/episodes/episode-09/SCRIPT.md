@@ -1,8 +1,10 @@
-# S01E09 — complete Malayalam voice-over
+# S01E09 — complete Malayalam voice-over (v0.2 hooks & cliffhangers)
+
+> **Note:** Existing `.wav`/`.mp4` files in this episode folder were recorded from the archived v0.1 script, preserved verbatim at [AUDIO_TAGGED_RECORDED_V01.txt](AUDIO_TAGGED_RECORDED_V01.txt) and in `archive/pre-hook-cliffhanger/`. Below is the upgraded hook & cliffhanger script (v0.2).
 
 **One narrator, narration-led.** English cues are direction; all spoken lines below are Malayalam. Character quotations are paraphrased through narration, not represented as verbatim scripture.
 
-Provisional board length: 53s. Native-language polish, pronunciation audition and measured TTS timing remain open.
+Provisional board length: 56s (98 words). Native-language polish, pronunciation audition and measured TTS timing remain open.
 
 ## S01E09-SH01 · 00–08s (estimate)
 
@@ -44,10 +46,10 @@ Performance: precise, no comic gotcha.
 
 ഒടുവിൽ സത്യവാനിൽനിന്ന് തനിക്ക് സന്താനങ്ങൾ വേണമെന്നും അപേക്ഷിച്ചു. ആ വരം സഫലമാകാൻ സത്യവാൻ ജീവിക്കണം. അവളുടെ ഉറച്ച നിലപാടും വിവേകവും യമൻ അംഗീകരിച്ചു.
 
-## S01E09-SH06 · 43–53s (estimate)
+## S01E09-SH06 · 43–56s (estimate)
 
-Performance: relieved, tender closure.
+Performance: relieved closure, sharp mystery hook.
 
-മലയാളം ഭാവനിർദേശം: സ്നേഹത്തോടെ, സ്വാഭാവികമായ മൃദുസ്വരത്തിൽ; വികാരം അടക്കിപ്പിടിച്ച്.
+മലയാളം ഭാവനിർദേശം: ആകാംക്ഷയോടെ, വ്യക്തമായ ഉച്ചാരണത്തിൽ; വേഗം അമിതമായി കൂട്ടരുത്.
 
-സത്യവാന്റെ ജീവൻ തിരികെ ലഭിച്ചു. സാവിത്രി അവന്റെ അടുത്തെത്തി. വാക്കുകൾ മാറ്റിയ വിധിയുടെ കഥ ഇവിടെ പൂർത്തിയാകുന്നു. അടുത്തത്, അംബയുടെ തീരാത്ത നീതിയന്വേഷണം.
+സത്യവാന്റെ ജീവൻ തിരികെ ലഭിച്ചു; വാക്കുകൾ മരണത്തിന്റെ വിധി തിരുത്തി. പക്ഷേ ചില പ്രാർത്ഥനകൾ സ്നേഹത്തിനല്ല, നീതിക്കുവേണ്ടിയാണ്... ആരെയും ഭയക്കാത്ത ഭീഷ്മർ ഒരൊറ്റ യോദ്ധാവിനു മുന്നിൽ വില്ല് താഴ്ത്തിയതിനു പിന്നിലെ ഭീകരരഹസ്യം എന്തായിരുന്നു?

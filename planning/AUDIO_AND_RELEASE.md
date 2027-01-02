@@ -32,7 +32,7 @@ Audition text, newly written for this project:
 
 Keep a clean Malayalam script and a directed script separately. Cues are not guaranteed machine commands across models; if spoken aloud, remove inline cues and put delivery instructions in the direction field. Generate a pronunciation test before a full episode. Measure actual speech duration before locking shots. Do not speed speech to rescue an overlong script.
 
-No music, speech, sound effects or video generated in character development. Future music must be original or appropriately licensed; do not reconstruct recognisable film or devotional-song themes.
+No music, speech, sound effects or video generated in character development. For **S02E02 and future episode edits**, keep AI Studio narration recordings music-free, then score each scene using the **user-approved 4-track epic Mixkit library** (`#21`, `#127`, `#587`, `#614` — 12 labeled situational cues in [MUSIC_LIBRARY.md](MUSIC_LIBRARY.md), `2.0–2.5 s` crossfades, `-35.0 LUFS` pre-duck, strongly sidechain-ducked beneath narration — **no synthetic white/pink/brown-noise beds, wind-hiss loops, or excluded tracks `#184`/`#205`/`#525`**) plus optional sparse CC0 one-shot SFX in pauses per [POST_PRODUCTION_STANDARD.md](POST_PRODUCTION_STANDARD.md). Never reconstruct recognisable film or devotional-song themes.
 
 ## Relative schedule
 
