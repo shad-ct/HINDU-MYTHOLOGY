@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo": "shad-ct/HINDU-MYTHOLOGY",
-  "updated_at": "2026-12-31T20:05:47+05:30",
+  "updated_at": "2027-01-02T14:16:12+05:30",
   "releases": {
     "trailer-series-launch": {
       "title": "Series Launch Trailer — കഥാനേരം",
@@ -3219,6 +3219,2777 @@
           "size": 2487554,
           "sha256": "b770cd415890df483251b1dfa970caf61d1e4bb639af4ca7b177c45989b94720",
           "stored_in": "s01-wip-ep06-ep12-media.tar",
+          "group": "media"
+        }
+      ]
+    },
+    "s02ep01-a": {
+      "title": "S02E01 Part A — മൃകണ്ഡുവിന്റെ പ്രാർത്ഥന",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep01-a",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T13:31:17+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-01/ep1-build/part-a"
+      ],
+      "finish_glob": [
+        "s02ep01-a*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep01-a-cover.jpg",
+          "size": 667504,
+          "sha256": "c2f1d836126b803026c741a56b4ea59c9b4c2bde6369e6e83935ef4967e0f5e5",
+          "remote_digest": "sha256:c2f1d836126b803026c741a56b4ea59c9b4c2bde6369e6e83935ef4967e0f5e5",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-a/s02ep01-a-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep01-a-cover.jpg"
+        },
+        {
+          "name": "s02ep01-a-media.tar",
+          "size": 606003200,
+          "sha256": "9bcf2c2f9e83be3e6926f27c44361b3d4bd9965dde063b81e84146097ef6bf2c",
+          "remote_digest": "sha256:9bcf2c2f9e83be3e6926f27c44361b3d4bd9965dde063b81e84146097ef6bf2c",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-a/s02ep01-a-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep01-a.mp4",
+          "size": 117654874,
+          "sha256": "440bb3f6b68a0072071c7452d16de2ba7ea374a8b3fadc03299b17a53125e65a",
+          "remote_digest": "sha256:440bb3f6b68a0072071c7452d16de2ba7ea374a8b3fadc03299b17a53125e65a",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-a/s02ep01-a.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep01-a.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/assets/branding-overlay.png",
+          "size": 47640,
+          "sha256": "648c802c6bf8fdb19179ded7c61201beb61b0dc998fbd93b608e59833aa6e27a",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/audio/S02E01-A-ambience-bed.wav",
+          "size": 31584044,
+          "sha256": "2866db5442193cdddc63f0f7230f5e1ee78798431db76ebfcfcb879cad9306bd",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/audio/S02E01-A-mix.wav",
+          "size": 31584078,
+          "sha256": "e4803114feea9133b3c5df463b4d8357e53a7e822f53c25f8e435c514de08a27",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/audio/S02E01-A-narration-48k.wav",
+          "size": 15633644,
+          "sha256": "e807b6146b57c1417019cc745d8b0c566cf68e770f6c7c17ced45545338ec858",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/audio/S02E01-A-sfx-stem.wav",
+          "size": 31584044,
+          "sha256": "3eceba0a1770e37805f445d722be75d9d60eced7d47b0489f459f07799e13f81",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/audio/recordings/S02E01-A-narration-original.wav",
+          "size": 7816844,
+          "sha256": "a431acc114f6fc59ecd216945aaa61d0217a3382d733874d554e414542ae4e1b",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/exports/S02E01-A-captioned.mp4",
+          "size": 117654874,
+          "sha256": "440bb3f6b68a0072071c7452d16de2ba7ea374a8b3fadc03299b17a53125e65a",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/exports/S02E01-A-clean.mp4",
+          "size": 115828539,
+          "sha256": "c95cd8f0f148b61f604457daf0f1cb31e6e9d486d546d80cb9fc72f147ff052e",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/exports/S02E01-A-cover.jpg",
+          "size": 667504,
+          "sha256": "c2f1d836126b803026c741a56b4ea59c9b4c2bde6369e6e83935ef4967e0f5e5",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/exports/S02E01-A-picture-master.mp4",
+          "size": 224056104,
+          "sha256": "7b7d3489a833460056a01214db068d4dfbe0f6e1c79ef4ad3daf013836491e98",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/contact-sheet.jpg",
+          "size": 661076,
+          "sha256": "cbe6f34492ed378a71ae785e3349fd787a146a72234658fb6808d80510bf612c",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-01_A01.png",
+          "size": 2392438,
+          "sha256": "9307722ba95d0a4f2e0247436f985fd79bc56d19eb584571caebd737eff50c58",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-02_A02.png",
+          "size": 2357296,
+          "sha256": "f1778a12936cd38c54bdf19815730d33c83576f33f88e586b80c2a3482cb14f2",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-03_A03.png",
+          "size": 2314308,
+          "sha256": "c9d34a7709b3a022aa467d13d1e41eccb8ad1ff1b7cdffdb91083f3d19131f7e",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-04_A04.png",
+          "size": 2243385,
+          "sha256": "7f688d898adce17b34a4dc76a1850b2c4fba0a712ae6c703822f626da863a114",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-05_A05.png",
+          "size": 2555635,
+          "sha256": "e9ebe1aa77053b104999ceb5e1191737e0ff136853183f9e33a0842fcc5a5955",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-06_A06.png",
+          "size": 2541785,
+          "sha256": "6c1a823bf4ba765c6f2b3819b3e5b6c144fd974500a1453ea4f5a9e857662670",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-07_A07.png",
+          "size": 2384941,
+          "sha256": "def82c63b65f26189ddb42612623f93f2be48608ff6e42462c8284110285cf9b",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-08_A08.png",
+          "size": 2371790,
+          "sha256": "813e1ca81b603f2debe0a967ba5fe88593d105668ddeab3774b84586ad114332",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-09_A09.png",
+          "size": 2427167,
+          "sha256": "1ca748c38916ce7579718d38208f16a9b60a8eb2c9b0b8a0a4d511100e3bfd1a",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-10_A10.png",
+          "size": 2342383,
+          "sha256": "66da02bd3331d0d7508322f99aa369679803f4c5942cd4ecc992c6c8e01dd49e",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-11_A11.png",
+          "size": 2323359,
+          "sha256": "496d5c6be6cde820e495970d1c7d67f535a981474ac0e344835b4231ed7ba9e6",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-tr_divine_flash_A05.png",
+          "size": 1303613,
+          "sha256": "5d317401f34f2f8469a4ecd3b7bb04cae806a455ee96c5484c7625510116ab64",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/qa-tr_wind_sweep_A09.png",
+          "size": 1201753,
+          "sha256": "e88eb201a8199ed3a53a17bb009d9c49563a922d42ab2f2778b9c6734cc9855f",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/sfx-proof/01_A_C01_open_bell.png",
+          "size": 13785,
+          "sha256": "8f9f3481e509f183a4e7310bf067a6f0a4efe39f64c75e37b98939f2b381833b",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/sfx-proof/02_A_C06_shiva_impact.png",
+          "size": 14330,
+          "sha256": "ce20dd54e1edf4c1ccbd28020b7ffd2b106a38d294868e2b192f8fdff0934a69",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/sfx-proof/03_A_C09_wind_stops.png",
+          "size": 13341,
+          "sha256": "9cb3c594497ba1a6929fe22d88e294a0946f0f1e419c215311979b9762b4fd8c",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/sfx-proof/04_A_C12_birth_chime.png",
+          "size": 14025,
+          "sha256": "fb866776a81fd0ec3c6d3f30899c435bc297910bbf9bd3bd6de5c3da373235f2",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-a/review/sfx-proof/05_A_C14_shadow_dip.png",
+          "size": 12548,
+          "sha256": "84fbd76a7059665f823635069fecf8580d31b5684c13747c08ae359f264a72e0",
+          "stored_in": "s02ep01-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep01-a-cover.jpg",
+          "size": 667504,
+          "sha256": "c2f1d836126b803026c741a56b4ea59c9b4c2bde6369e6e83935ef4967e0f5e5",
+          "stored_in": "s02ep01-a-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep01-a.mp4",
+          "size": 117654874,
+          "sha256": "440bb3f6b68a0072071c7452d16de2ba7ea374a8b3fadc03299b17a53125e65a",
+          "stored_in": "s02ep01-a.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep01-b": {
+      "title": "S02E01 Part B — യമന്റെ വരവ്",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep01-b",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T13:36:20+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-01/ep1-build/part-b"
+      ],
+      "finish_glob": [
+        "s02ep01-b*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep01-b-cover.jpg",
+          "size": 558125,
+          "sha256": "f8c3a1e8cfff392976aa5909eae722de1bb461c36f0fa434b62cac829804482b",
+          "remote_digest": "sha256:f8c3a1e8cfff392976aa5909eae722de1bb461c36f0fa434b62cac829804482b",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-b/s02ep01-b-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep01-b-cover.jpg"
+        },
+        {
+          "name": "s02ep01-b-media.tar",
+          "size": 516679680,
+          "sha256": "a9e92c0cb9710bbc08bb842bb68205d672389d01abb4aa4f2809ea940b8a80d8",
+          "remote_digest": "sha256:a9e92c0cb9710bbc08bb842bb68205d672389d01abb4aa4f2809ea940b8a80d8",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-b/s02ep01-b-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep01-b.mp4",
+          "size": 98610921,
+          "sha256": "9bda7958ce78291a183b953c1edeb8d5a8f00db24e897b5125ea7a8539e85b45",
+          "remote_digest": "sha256:9bda7958ce78291a183b953c1edeb8d5a8f00db24e897b5125ea7a8539e85b45",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-b/s02ep01-b.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep01-b.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/assets/branding-overlay.png",
+          "size": 38696,
+          "sha256": "8f0cfa4342ba25480dd37bea654ab26eccff2fa4e65cddbe242c500a8b24049c",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/audio/S02E01-B-ambience-bed.wav",
+          "size": 27984044,
+          "sha256": "2ff4e14a31e9041d9d8846623d3fd2d19b43cf4454512a6f3b3f054dbef6468c",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/audio/S02E01-B-mix.wav",
+          "size": 27984078,
+          "sha256": "e1efb0e11898ae9a16a8808a90497fba3b4ce8a1d32ead382fcff1f719db2228",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/audio/S02E01-B-narration-48k.wav",
+          "size": 13831724,
+          "sha256": "4f585b95981578f9f0602610ea86c3cd441d9cb1835c519e625d7942de965889",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/audio/S02E01-B-sfx-stem.wav",
+          "size": 27984044,
+          "sha256": "d58a5bdfb2e9376ef9959f35ccf30fb987d7f19e7c06e39875e47362dc7e6f0d",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/audio/recordings/S02E01-B-narration-original.wav",
+          "size": 6915884,
+          "sha256": "73044d0e3a50bb90a7077d0e6eafee65e664b0ba00ab30067dbf1021a2a1ebf7",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/exports/S02E01-B-captioned.mp4",
+          "size": 98610921,
+          "sha256": "9bda7958ce78291a183b953c1edeb8d5a8f00db24e897b5125ea7a8539e85b45",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/exports/S02E01-B-clean.mp4",
+          "size": 96563119,
+          "sha256": "a33c77c565bd528a36d67785e77872e113d0eedf1033d3cd1b6a10bdd2f002a0",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/exports/S02E01-B-cover.jpg",
+          "size": 558125,
+          "sha256": "f8c3a1e8cfff392976aa5909eae722de1bb461c36f0fa434b62cac829804482b",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/exports/S02E01-B-picture-master.mp4",
+          "size": 187072943,
+          "sha256": "e922ebc21baa9bbb5c4f7670dd812e7f8731bf4b3ca3eac68f7f571368a77ee6",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/contact-sheet.jpg",
+          "size": 618879,
+          "sha256": "9544476af457894cdda3838b2b893f8fef59f09dbbc98171f23ebe286bc169ad",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-01_B01.png",
+          "size": 2411861,
+          "sha256": "087104e44f22b843e4f8bee0a6d460305dcec7ddf3f363950a6f177c30c3ade7",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-02_B02.png",
+          "size": 2344858,
+          "sha256": "90d410b3f727cea798c5a2fb80f1c1327c71c1127f2c4c5bf6a245c39da3864e",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-03_B03.png",
+          "size": 2400302,
+          "sha256": "c405ea69c47caf44eda5abef205508446abf1fc6735c56a71773b42fc1df299c",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-04_B04.png",
+          "size": 2473370,
+          "sha256": "c7ac90d3e1d9e07a8f9bebe35c607c678967f19a5dfcd8cdbbacfc054c332019",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-05_B05.png",
+          "size": 2387330,
+          "sha256": "06cd3c2ed42c03e6372770667cf702e52d40571db5c204acf91e92806ff58518",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-06_B06.png",
+          "size": 2193478,
+          "sha256": "83f8cb07535e3cdb53dac31707d0bd15fccd5bd175f614574c5fb6202d29d5e3",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-07_B07.png",
+          "size": 2105221,
+          "sha256": "6b028b9e3ad6de2cadc8c404bfe307eeb26ce5f711b3e007cdbe3dab38e0ebd2",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-08_B08.png",
+          "size": 1968006,
+          "sha256": "6727ecc3cff2095faa2303f7e09511426f71447d288e508d809c2af3b40128bc",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-09_B09.png",
+          "size": 2167869,
+          "sha256": "b3e7847b43410d2d786ce02d1b586642e9b67ba8c6e867a08afb9834b747fb95",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-10_B10.png",
+          "size": 2136583,
+          "sha256": "0587faf35f1f6214bba484e0288d83f6e6b5a63a80cf94bd1e1ca136a344ae07",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-11_B11.png",
+          "size": 2301555,
+          "sha256": "ee7b627e45665f2e15d2e75beb510328ed266ddbc645fe022b44b6381e8665fe",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-tr_mist_dissolve_B08.png",
+          "size": 1402966,
+          "sha256": "e9ad40b96766a28b663b08689f58e568432992ca7d83cd38850741aa2201b5e5",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/qa-tr_sharp_cut_B09.png",
+          "size": 2097158,
+          "sha256": "6b3297b6ab8dd36dac0c31c80ad77c08cd47b070f9dc0a3175c795a19cc5fad1",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/sfx-proof/01_B_C02_tear_breath.png",
+          "size": 14171,
+          "sha256": "f2ce5c2b04d2e5ff47e0bb8ef41aabb9d1fa013d7d640be7a71023e87008b0c0",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/sfx-proof/02_B_C06_shrine_bell.png",
+          "size": 12581,
+          "sha256": "c460ef052deb7212dfcf2bbd25a49e560f1224776b3a4a76caa1534681cd4a2f",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/sfx-proof/03_B_C08_cold_gust.png",
+          "size": 14275,
+          "sha256": "f9160f68e327a70d6843ab8dfb321c5b1fcdd53161966e5c7d02758cdd479334",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/sfx-proof/04_B_C10_yama_impact.png",
+          "size": 13144,
+          "sha256": "7bd7568c5726e5848afd9ba5157073697981239c8a1b7dfb9db0ad4899011b8f",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-b/review/sfx-proof/05_B_C15_cliff_riser.png",
+          "size": 10219,
+          "sha256": "f43defea7c5892a32808b141bb27b498f2777eaa7f6214c743d3b160d2f528ed",
+          "stored_in": "s02ep01-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep01-b-cover.jpg",
+          "size": 558125,
+          "sha256": "f8c3a1e8cfff392976aa5909eae722de1bb461c36f0fa434b62cac829804482b",
+          "stored_in": "s02ep01-b-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep01-b.mp4",
+          "size": 98610921,
+          "sha256": "9bda7958ce78291a183b953c1edeb8d5a8f00db24e897b5125ea7a8539e85b45",
+          "stored_in": "s02ep01-b.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep01-c": {
+      "title": "S02E01 Part C — കാലാന്തകന്റെ സംരക്ഷണം",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep01-c",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T13:43:10+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-01/ep1-build/part-c"
+      ],
+      "finish_glob": [
+        "s02ep01-c*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep01-c-cover.jpg",
+          "size": 680091,
+          "sha256": "07dac25cbb32a38ee1db16d9ff4f63ffe9e10eec7cece1d186a093477322fdf6",
+          "remote_digest": "sha256:07dac25cbb32a38ee1db16d9ff4f63ffe9e10eec7cece1d186a093477322fdf6",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-c/s02ep01-c-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep01-c-cover.jpg"
+        },
+        {
+          "name": "s02ep01-c-media.tar",
+          "size": 555735040,
+          "sha256": "45d8d7cf8973278cb718334e39815770d44ebf153729f080b7e764f8c4c7a139",
+          "remote_digest": "sha256:45d8d7cf8973278cb718334e39815770d44ebf153729f080b7e764f8c4c7a139",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-c/s02ep01-c-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep01-c.mp4",
+          "size": 110319807,
+          "sha256": "198fb82669c9d3e9dd2b3171b31746d9e2e6526dd19814eef9f0d81ce243d550",
+          "remote_digest": "sha256:198fb82669c9d3e9dd2b3171b31746d9e2e6526dd19814eef9f0d81ce243d550",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep01-c/s02ep01-c.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep01-c.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/assets/branding-overlay.png",
+          "size": 45154,
+          "sha256": "74836ae602ee42eae14db812ef156149377856fd19e903b095938e49dbe17fea",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/audio/S02E01-C-ambience-bed.wav",
+          "size": 28608044,
+          "sha256": "bf1b2e89d6e7e0794a89c29a2c7129ba0e8c65e8a26eb5460d5c5f4d5bc95ae7",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/audio/S02E01-C-mix.wav",
+          "size": 28608078,
+          "sha256": "e7d79040e4ecbbc6fbc53f0999078f4cc020cefb6dc13a69fe988ca80a56e2c6",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/audio/S02E01-C-narration-48k.wav",
+          "size": 14096684,
+          "sha256": "10037c0a06460c2d588f1138753234a2f277e4087c16e798bf03b8c2cc461346",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/audio/S02E01-C-sfx-stem.wav",
+          "size": 28608044,
+          "sha256": "4787ab9aad1ec6b2a1d2533440d09aebcbeab1a435d0d7ae0f4b1a3b1a88efac",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/audio/recordings/S02E01-C-narration-original.wav",
+          "size": 7048364,
+          "sha256": "ffb070a8606c44c9365ad06d48d156c656d27f051830a36d8f877d71ec7c5923",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/exports/S02E01-C-captioned.mp4",
+          "size": 110319807,
+          "sha256": "198fb82669c9d3e9dd2b3171b31746d9e2e6526dd19814eef9f0d81ce243d550",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/exports/S02E01-C-clean.mp4",
+          "size": 106957887,
+          "sha256": "3c139ca5cd1c56176d66703cabe232eab1c86db91920f09a19df1f99c2119b67",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/exports/S02E01-C-cover.jpg",
+          "size": 680091,
+          "sha256": "07dac25cbb32a38ee1db16d9ff4f63ffe9e10eec7cece1d186a093477322fdf6",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/exports/S02E01-C-picture-master.mp4",
+          "size": 202281533,
+          "sha256": "6bd7e99dff3f05859d6402964307f8e905bef62c1284e9e61842150784cfdb4a",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/contact-sheet.jpg",
+          "size": 610704,
+          "sha256": "0577edcd6c3d6d7eda960ea5abf7c4ce1f3e03ca14d82480871cf369a1dbc223",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-01_C01.png",
+          "size": 2235927,
+          "sha256": "89ca20cb1c04237439c03edb9c34353847c7cde55928e79487f8c0f1a8fe2c4c",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-02_C02.png",
+          "size": 2491758,
+          "sha256": "4d9ca5cd49c2642f6ad7accb475b558ed68eec31cac90110276bf0f0c149b07e",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-03_C03.png",
+          "size": 2511352,
+          "sha256": "27adb77733c0eece5b11b57e73928682a4f83d8bc7adb919f9399a0bd865e509",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-04_C04.png",
+          "size": 2512113,
+          "sha256": "3cab940c5878b2eac80ca8d930fa15d4a8d9a2045767fa6593a8b4b77a24f922",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-05_C05.png",
+          "size": 2516750,
+          "sha256": "048e60a19fbae4b2e31b802ae75377230dfd530ea53f9c0f4e2cec07781980d4",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-06_C06.png",
+          "size": 2508171,
+          "sha256": "12c19c8ae35d197ed8a00791d0b6be138250d24f3166ce75c975e55ef0f7d9c0",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-07_C07.png",
+          "size": 2401135,
+          "sha256": "50be7e32250bb6ce4fe716a79cdab7ffa51e0b9f486070c15950bd3ad53a5f21",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-08_C08.png",
+          "size": 2602867,
+          "sha256": "955c3f0a985d5110a7a8c366696062cf6fc87108e324bf739b50ff6db5fc727d",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-09_C09.png",
+          "size": 2659911,
+          "sha256": "dd7d05611e01d6322ab7cb0bf6bdb7e51d9fd31450f48539e1785065e943da45",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-10_C10.png",
+          "size": 2245906,
+          "sha256": "32d4d641f36b557961a0767dabd7ca878706a1454608114ce556c8e21c1215e2",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-tr_divine_flash_C03.png",
+          "size": 1387843,
+          "sha256": "6a13ad1008c48a78ab65caf141e81eb44d406c7cf7fb1b66f83ba5b946b85e75",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/qa-tr_mist_dissolve_C02.png",
+          "size": 1673862,
+          "sha256": "26843453350ee5613f23dc615fa46af0a6e6705e08053e6e54a2f9300c0d12cc",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/sfx-proof/01_C_C01_freeze_drop.png",
+          "size": 13897,
+          "sha256": "7bb81e497df12b411932404f099fd3ee21042559bbb6392dadf022d91cc54e38",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/sfx-proof/02_C_C02_floor_tremor.png",
+          "size": 12790,
+          "sha256": "dd0013d43e91bef8c8f245ed0195f77a5b3b81bf963afb64eff6fbdab70db881",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/sfx-proof/03_C_C04_lamp_flare.png",
+          "size": 12803,
+          "sha256": "c0ba1f57481ac88bf601a506aa5788e3edb117f9373325f3ee6c545e50b09e14",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/sfx-proof/04_C_C05_kalantaka_hit.png",
+          "size": 13406,
+          "sha256": "394545d30d9a89c5ecc36f15134c769647aab6aa05868b519c06f577e1e2503a",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/ep1-build/part-c/review/sfx-proof/05_C_C14_vrikasura_riser.png",
+          "size": 9845,
+          "sha256": "343917c7368d726a38d3bfd69d7a1fd063fd11ac827ccfdbdb95cdf6065db51c",
+          "stored_in": "s02ep01-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep01-c-cover.jpg",
+          "size": 680091,
+          "sha256": "07dac25cbb32a38ee1db16d9ff4f63ffe9e10eec7cece1d186a093477322fdf6",
+          "stored_in": "s02ep01-c-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep01-c.mp4",
+          "size": 110319807,
+          "sha256": "198fb82669c9d3e9dd2b3171b31746d9e2e6526dd19814eef9f0d81ce243d550",
+          "stored_in": "s02ep01-c.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep02-a": {
+      "title": "S02E02 Part A — കേദാരത്തിലെ തപസ്സ്",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep02-a",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T13:49:42+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-02/ep2-build/part-a"
+      ],
+      "finish_glob": [
+        "s02ep02-a*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep02-a-cover.jpg",
+          "size": 611779,
+          "sha256": "ce7209dea4c7b1bf747ac16bd3b1b27dd5b19fa885f6b4ae111e3d9e3b521197",
+          "remote_digest": "sha256:ce7209dea4c7b1bf747ac16bd3b1b27dd5b19fa885f6b4ae111e3d9e3b521197",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-a/s02ep02-a-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep02-a-cover.jpg"
+        },
+        {
+          "name": "s02ep02-a-media.tar",
+          "size": 584263680,
+          "sha256": "ffa1711fca20774d6b01800846625119700f1a5d07337d77bd6b1c8e700eea54",
+          "remote_digest": "sha256:ffa1711fca20774d6b01800846625119700f1a5d07337d77bd6b1c8e700eea54",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-a/s02ep02-a-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep02-a.mp4",
+          "size": 118026332,
+          "sha256": "5e19e97d003748a273f7f0d8c0e924418bafe3b7492d8fedc01b9d29e1bbac2c",
+          "remote_digest": "sha256:5e19e97d003748a273f7f0d8c0e924418bafe3b7492d8fedc01b9d29e1bbac2c",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-a/s02ep02-a.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep02-a.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/assets/branding-overlay.png",
+          "size": 44348,
+          "sha256": "ff0e6bb1c721d7c4d2586e0473e797924f9fc0c5c52921b5eb0986717f685735",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/audio/S02E02-A-mix.wav",
+          "size": 32160078,
+          "sha256": "8cecd3f6508453a3d22b7a92bb3979a2fe3a5f1574d8dc4feb63aa46d1bc37c0",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/audio/S02E02-A-narration-48k.wav",
+          "size": 15908204,
+          "sha256": "14521c5117df5aa488f070d44115468c03c91116b69b4a51331d3c1df7c2a77b",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/audio/S02E02-A-sfx-stem.wav",
+          "size": 32160044,
+          "sha256": "a8546cc6772fabb352bea50af1e645d9bb218d598c34aa13890a3cf177c700db",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/audio/recordings/S02E02-A-narration-original.wav",
+          "size": 7954124,
+          "sha256": "47fa536f6af7c83ba351683f6bc9efcc7da48f06433579d3b7ef8b622ae38a91",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/exports/S02E02-A-captioned.mp4",
+          "size": 118026332,
+          "sha256": "5e19e97d003748a273f7f0d8c0e924418bafe3b7492d8fedc01b9d29e1bbac2c",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/exports/S02E02-A-clean.mp4",
+          "size": 118598263,
+          "sha256": "a80032b016fe2de2b65d9a8e42987053455ee64f76d2fd9e33593631b92cd12b",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/exports/S02E02-A-cover.jpg",
+          "size": 611779,
+          "sha256": "ce7209dea4c7b1bf747ac16bd3b1b27dd5b19fa885f6b4ae111e3d9e3b521197",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/exports/S02E02-A-picture-master.mp4",
+          "size": 226914427,
+          "sha256": "df00a99f374e20e192bf8282e4f134b360406f51f6206b7d15f881a15d09874c",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/contact-sheet.jpg",
+          "size": 648064,
+          "sha256": "19b3ea5016a8981ea113291816090b04571c6eb496f2aa4bd7f9c9c3b16958e3",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/grids/grid-A-SH01.jpg",
+          "size": 467692,
+          "sha256": "73da624272109df4d637daf84ae9d30cf1a85581dfadf14a235eed0bae372db7",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/grids/grid-A-SH02.jpg",
+          "size": 388598,
+          "sha256": "4bced4c6120a1190fd567d73f82ae6b067620a255d853c59cf36911f594c343f",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/grids/grid-A-SH03.jpg",
+          "size": 416088,
+          "sha256": "62a1283673db09255a04b7543a5b4df86bd8e23fd002725c66d90d7b6b25a841",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/grids/grid-A-SH04.jpg",
+          "size": 465422,
+          "sha256": "71da430e1436e05136a7733ea890b5cb0e6e49d8c1ff1da4226b92b4393b64fb",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-01_A01.png",
+          "size": 2472598,
+          "sha256": "7ce62b80864874cb042dc349852227c7723db4c7f67f1f073c1e9b2d0554f092",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-02_A02.png",
+          "size": 2317176,
+          "sha256": "5e5df3abacfdc07accaffeec4d55f66c768e8a3c982182a368a2ec7eba1eabc2",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-03_A03.png",
+          "size": 2470027,
+          "sha256": "983be0d30e73fea30954aad3ef7e554520baa54aaaa480a4bef0fd0976d67f6d",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-04_A04.png",
+          "size": 2242004,
+          "sha256": "4f76192a44d64d32449c8ac0fcb204f9aab771c35dd303dec7793bb1d3f7f480",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-05_A05.png",
+          "size": 2068795,
+          "sha256": "4ca1ceefee423f86ef0c337fe6a37d4cf230fdd0a9f249a011c46b77d1cd119d",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-06_A06.png",
+          "size": 2017002,
+          "sha256": "a420fd062e6d2a6c6560ee6a61aa9d164ce6d6eb8a18154292fcea8e9b02129c",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-07_A07.png",
+          "size": 2190932,
+          "sha256": "1b3568d61170e37db7ad114ceb375fd75817d68e169be5f50d2cd80f57cf2a8a",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-08_A08.png",
+          "size": 2296914,
+          "sha256": "227c178c50584362077794072d934e9cc071562e68eecd0a20a5401a8ec93e54",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-09_A09.png",
+          "size": 2367018,
+          "sha256": "df3f7093407e180582bff4e051173d108a182b6057e1d9bbceff11ee04ea8fe3",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-10_A10.png",
+          "size": 2511757,
+          "sha256": "e28fd3207a3bac7ba042c859dd9108c500a4a3d4f59de53e0c1d909998d05a7a",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-11_A11.png",
+          "size": 2176684,
+          "sha256": "a0592994cdbc19f5aba8a6cba298cca412ceada7ab2c4aa7307b4eecc54aae6d",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-tr_divine_flash_A08.png",
+          "size": 1399322,
+          "sha256": "605301f060a940b334459da14804f600cb7aff653c7442e4aa4ce66d81985696",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-tr_shadow_dip_A10.png",
+          "size": 1720586,
+          "sha256": "64bad724606970243d2dea1b5fad818912436fc0f1198476a4a689f8f9fdcc20",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/qa-tr_wind_sweep_A05.png",
+          "size": 1109256,
+          "sha256": "9c987e5f0ee91bda32c472b2ccc153266fc8854660e9389f34e4e061deb30ab1",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/sfx-proof/01_A_C01_hook_bell.png",
+          "size": 14962,
+          "sha256": "d38e90feec9c489b52fddf4002ff868d13269996834113ca1139b020f230cd7c",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/sfx-proof/02_A_C02_kedara_step.png",
+          "size": 17702,
+          "sha256": "a3ba07e51c1ca5f03fe84e437bec6f53c6164af45461f6017acd3617f4e82050",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/sfx-proof/03_A_C03_shiva_bell.png",
+          "size": 16555,
+          "sha256": "d453fc020f91f284bc925e4f18af683fc9dc5a4d17ca74653f53056f8ef32e2a",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/sfx-proof/04_A_C04_boon_pause.png",
+          "size": 12708,
+          "sha256": "4c0e86cdaa1dafcffa096134edb5262e7f5d2728083bb971a07ff0597dd4027e",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-a/review/sfx-proof/05_A_C05_promise_seal.png",
+          "size": 14668,
+          "sha256": "8b3fa1f1a59e53e79ecc58544a1941c9aa50ba774c1b7738a3d86bc032c954af",
+          "stored_in": "s02ep02-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep02-a-cover.jpg",
+          "size": 611779,
+          "sha256": "ce7209dea4c7b1bf747ac16bd3b1b27dd5b19fa885f6b4ae111e3d9e3b521197",
+          "stored_in": "s02ep02-a-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep02-a.mp4",
+          "size": 118026332,
+          "sha256": "5e19e97d003748a273f7f0d8c0e924418bafe3b7492d8fedc01b9d29e1bbac2c",
+          "stored_in": "s02ep02-a.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep02-b": {
+      "title": "S02E02 Part B — വരദാതാവിനെ പിന്തുടർന്ന്",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep02-b",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T13:57:03+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-02/ep2-build/part-b"
+      ],
+      "finish_glob": [
+        "s02ep02-b*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep02-b-cover.jpg",
+          "size": 628737,
+          "sha256": "f118c4fb841835b6d5080ac61b97efd060a492ab56a9c7719c12c824a0c3d1ab",
+          "remote_digest": "sha256:f118c4fb841835b6d5080ac61b97efd060a492ab56a9c7719c12c824a0c3d1ab",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-b/s02ep02-b-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep02-b-cover.jpg"
+        },
+        {
+          "name": "s02ep02-b-media.tar",
+          "size": 566876160,
+          "sha256": "bb2bf9cbffc183944681043561eee1cc84fdfbc0187f5050a9458932a7d02cdc",
+          "remote_digest": "sha256:bb2bf9cbffc183944681043561eee1cc84fdfbc0187f5050a9458932a7d02cdc",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-b/s02ep02-b-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep02-b.mp4",
+          "size": 113858768,
+          "sha256": "9316bddf7e47ee8fc1833d5cd81f1e935b72cd178df2ba4856320bfb8f594b75",
+          "remote_digest": "sha256:9316bddf7e47ee8fc1833d5cd81f1e935b72cd178df2ba4856320bfb8f594b75",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-b/s02ep02-b.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep02-b.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/assets/branding-overlay.png",
+          "size": 45797,
+          "sha256": "7c7495ef0f32f6407635f9fece290b874655889224fbf526390807cec0be5801",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/audio/S02E02-B-mix.wav",
+          "size": 30376078,
+          "sha256": "4ad1cb94757abe9cb0663ec123b94cdd0e1e5fe2bf770a1b0c471c47d963d582",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/audio/S02E02-B-narration-48k.wav",
+          "size": 15043244,
+          "sha256": "33e616db1bc13d553ca9ff9fe8fa8f398641e90397ac04bf190526d83dea9ff5",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/audio/S02E02-B-sfx-stem.wav",
+          "size": 30376044,
+          "sha256": "786f07df2884d3f53bbc87b2f6c43b1849adb1cef9b2cadab7e51143151740b8",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/audio/recordings/S02E02-B-narration-original.wav",
+          "size": 7521644,
+          "sha256": "eba046d4336ebca8ad6e40b7f6bacced14f6dff759d87de5dcde76c730d03234",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/exports/S02E02-B-captioned.mp4",
+          "size": 113858768,
+          "sha256": "9316bddf7e47ee8fc1833d5cd81f1e935b72cd178df2ba4856320bfb8f594b75",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/exports/S02E02-B-clean.mp4",
+          "size": 113071323,
+          "sha256": "2174fa4fc39f68ea0840d02e767fe5cb4a9c17ffe05520dab8e27f1988a4d1b8",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/exports/S02E02-B-cover.jpg",
+          "size": 628737,
+          "sha256": "f118c4fb841835b6d5080ac61b97efd060a492ab56a9c7719c12c824a0c3d1ab",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/exports/S02E02-B-picture-master.mp4",
+          "size": 222874110,
+          "sha256": "bd2bf7fc47263e042ea808f279b56510c0a7556009d34261ff05872a92fde230",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/contact-sheet.jpg",
+          "size": 774338,
+          "sha256": "f3045c577f533bfb386051176dffad7e259c2bb41a90532dd1e8d7a7eb213852",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/grids/B-SH01-grid.jpg",
+          "size": 498148,
+          "sha256": "75acd410acef30feb1354f5612878ae788a810d6f0664f5063c55a0519ae602e",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/grids/B-SH02-grid.jpg",
+          "size": 446054,
+          "sha256": "da25336885a0b312492650fd90191a2cf01efdfe02b53c8677e55309fcc1188e",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/grids/B-SH03-grid.jpg",
+          "size": 486565,
+          "sha256": "3b35ce7ccb3286e017f2e60b85b45eb036c181d52454a81f6ca5eafd52e77e36",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/grids/B-SH04-grid.jpg",
+          "size": 501908,
+          "sha256": "f4ae708f0dec6d4eea03df9f20bcaafae742864670a13b591ee00fd77355ece8",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-01_B01.png",
+          "size": 2520531,
+          "sha256": "7bad103cbf2e8d5ac38216ec66dd4ccd0d41502617a7e76ef8b86dfb39a8d6b1",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-02_B02.png",
+          "size": 2531062,
+          "sha256": "d10ea247627ccd6e08be361dce18c9c9ac64f6ad4303056878c2165c325d6191",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-03_B03.png",
+          "size": 2413611,
+          "sha256": "f20c41f4cf3fe3029a5bd6630c8ef45818b1e666b8e7feb98eb88d5db62dd0c6",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-04_B04.png",
+          "size": 2491110,
+          "sha256": "2cc787afc6fa66706cbc9b0b4be700bb78d1d442e7426310a1c4ad3d75df81aa",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-05_B05.png",
+          "size": 2386127,
+          "sha256": "9dfd3ce951d04bf7f6b7a1431470d8da2b698fc15761bbecd103188052ac7eb3",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-06_B06.png",
+          "size": 2423581,
+          "sha256": "5ef3a134078d143844ab8c2edd8147c22a6f6fcac958e4b8d6df8c1dab52a8b5",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-07_B07.png",
+          "size": 2717232,
+          "sha256": "a901480000f2b39ad029a6424b2acf52103e23ba842e5a8dbe2177066c2495d1",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-08_B08.png",
+          "size": 2567056,
+          "sha256": "144ac3514f85b026be6243545cafc06600bd1d7c39aa08a8cc7bcf0d2d011b46",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-09_B09.png",
+          "size": 2631437,
+          "sha256": "3c6e09dc1bc8abed6c9b91ee406a42c8ad7fb6e8fa0229661eff73412903c999",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-10_B10.png",
+          "size": 2600682,
+          "sha256": "06cfcda7e2408b910c952b90e1b1db5a951fe32f0579cb0e7c8fbbc9bd046902",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-11_B11.png",
+          "size": 2509938,
+          "sha256": "dd8464f57bad7b0e08b5c4c21259b45a1b312cdd31b2872850d28225a632e72c",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/qa-12_B12.png",
+          "size": 2444707,
+          "sha256": "81e9b6df5a16f85c2d29be10ff8005c68fb6cc53ef5ddfe9a2c8edb7bf49cdbe",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/sfx-proof/01_B_SFX01_palm_realize.png",
+          "size": 13328,
+          "sha256": "9f1f3bf52557a0a34e858f8fb198e24cf5995ed93759095e56d1d2c06b9c4c7b",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/sfx-proof/02_B_SFX02_approach_pulse.png",
+          "size": 14597,
+          "sha256": "c766ffbeed0d395a982aef555e9671132c95194dc36ec14c740aeb73443debec",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/sfx-proof/03_B_SFX03_pursuit_onset.png",
+          "size": 13540,
+          "sha256": "f6100be36f8579324a3cae50bc86b3c5e69e77a89a8036c0dc460634854e0a5f",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/sfx-proof/04_B_SFX04_vishnu_chime.png",
+          "size": 13891,
+          "sha256": "76128c8249cdfa0503a19c98265bbd1a8116caa1249140a662995d012aaa201e",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-b/review/sfx-proof/05_B_SFX05_cliffhanger_riser.png",
+          "size": 13431,
+          "sha256": "99c91279bbb9f432db03ee35b8efa9e21b580db89270d70d72a5ca47680db5e0",
+          "stored_in": "s02ep02-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep02-b-cover.jpg",
+          "size": 628737,
+          "sha256": "f118c4fb841835b6d5080ac61b97efd060a492ab56a9c7719c12c824a0c3d1ab",
+          "stored_in": "s02ep02-b-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep02-b.mp4",
+          "size": 113858768,
+          "sha256": "9316bddf7e47ee8fc1833d5cd81f1e935b72cd178df2ba4856320bfb8f594b75",
+          "stored_in": "s02ep02-b.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep02-c": {
+      "title": "S02E02 Part C — ഒരു സംശയത്തിന്റെ ശക്തി",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep02-c",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T14:01:40+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-02/ep2-build/part-c"
+      ],
+      "finish_glob": [
+        "s02ep02-c*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep02-c-cover.jpg",
+          "size": 767774,
+          "sha256": "a5d3751ef279094333c5133f42013f70c3993ecc5ca094f4d345696478c7d927",
+          "remote_digest": "sha256:a5d3751ef279094333c5133f42013f70c3993ecc5ca094f4d345696478c7d927",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-c/s02ep02-c-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep02-c-cover.jpg"
+        },
+        {
+          "name": "s02ep02-c-media.tar",
+          "size": 586956800,
+          "sha256": "0cc49c21b2e2494d02ccd87a0c0aae22dec770012147d3b45034a273ae69182d",
+          "remote_digest": "sha256:0cc49c21b2e2494d02ccd87a0c0aae22dec770012147d3b45034a273ae69182d",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-c/s02ep02-c-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep02-c.mp4",
+          "size": 119327896,
+          "sha256": "626cbad66ab304b7cbb60cc39c11f18ec415f94e3a99642f0f152171b452b5fc",
+          "remote_digest": "sha256:626cbad66ab304b7cbb60cc39c11f18ec415f94e3a99642f0f152171b452b5fc",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep02-c/s02ep02-c.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep02-c.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/assets/branding-overlay.png",
+          "size": 46917,
+          "sha256": "1efe915f39ce123e3b0315e7ee927f2294349f832785b0f3737bc904a756d619",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/audio/S02E02-C-mix.wav",
+          "size": 32800014,
+          "sha256": "8436d1ffda737a8a21d22bf12400bc7e3769ade933988b8a067b2dedd3eda1d3",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/audio/S02E02-C-narration-48k.wav",
+          "size": 16246124,
+          "sha256": "c161e63e511ac918da13b14ad312675af25daf36927e609470bb8eb23f1af180",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/audio/S02E02-C-sfx-stem.wav",
+          "size": 32799980,
+          "sha256": "e3c806483f119ced09e375e2ffa21136d93050b42d9dfe51ce76e27b9df9253d",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/audio/recordings/S02E02-C-narration-original.wav",
+          "size": 8123084,
+          "sha256": "2757903527a637fdabe9d34fbadb6f0bacf9a268705c41e650ce81779ffe2b44",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/exports/S02E02-C-captioned.mp4",
+          "size": 119327896,
+          "sha256": "626cbad66ab304b7cbb60cc39c11f18ec415f94e3a99642f0f152171b452b5fc",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/exports/S02E02-C-clean.mp4",
+          "size": 117796893,
+          "sha256": "cc3090ee05613392db03a85809ba3c52f18002c633f6de8c1c41e253d788191c",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/exports/S02E02-C-cover.jpg",
+          "size": 767774,
+          "sha256": "a5d3751ef279094333c5133f42013f70c3993ecc5ca094f4d345696478c7d927",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/exports/S02E02-C-picture-master.mp4",
+          "size": 224232018,
+          "sha256": "ec4d968dbabe7fe33f49ebd6caefb8862648aa94a386e70d18a54e00e7f3e34e",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/contact-sheet.jpg",
+          "size": 772886,
+          "sha256": "8d5501d2178cdc7a4606a30f550b7453c5b87dc85e9e78df60c296e14e6a3d7f",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/grids/C-SH01-grid.jpg",
+          "size": 457669,
+          "sha256": "8bd8ca727c0f95d8baedb6b29752b43178d705e876395368fdb5f750fa6fb970",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/grids/C-SH02-grid.jpg",
+          "size": 450814,
+          "sha256": "86ea8a5a5097a6d343346804ed70805e5138e71a61ac44d9f2ce41bb8aa8e086",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/grids/C-SH03-grid.jpg",
+          "size": 546351,
+          "sha256": "5ee8bba6e2d9ed79c8d2d0bb54ead5111b801b990fa38d5871199c5eb1642ddf",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/grids/C-SH04-grid.jpg",
+          "size": 573091,
+          "sha256": "86cc755272bf0de562ffa3c3f876f0652de7227c94dde1d1aaa735ddf598ab82",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/grids/pre_C08_empty.jpg",
+          "size": 569137,
+          "sha256": "eaa03bc20d3282c547f5a0a878f647eef887e28242311c38af04287a630b8070",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/grids/pre_C10_reveal.jpg",
+          "size": 578101,
+          "sha256": "d6a0c5784f0c7a85622ec4eb13049ec15fe3770702a139db6845af61cc43f1ce",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/grids/pre_C13_halahala.jpg",
+          "size": 426329,
+          "sha256": "afcfc368a252de76e754ba3438e1bf11a27f50aa1414c4d33f48217e2ebc9244",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-01_C01.png",
+          "size": 2332076,
+          "sha256": "a999b01d1dfafa395bbc84d9795fe1183049bfd0338d85b6b27e916ecd904886",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-02_C02.png",
+          "size": 2350041,
+          "sha256": "055c39ee361b9fcb505ed554179f8f8137d862db79567a11c0fa3c11892256f1",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-03_C03.png",
+          "size": 2344341,
+          "sha256": "0036d5e53523fe56219d2aa58eecf881aac80fea4df42c14b7a3581df5f8dff6",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-04_C04.png",
+          "size": 2189142,
+          "sha256": "3336ec321d6eeffaeb84c03d0a9dc58adc55bde83d81fb2dba37a5d208933dbf",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-05_C05.png",
+          "size": 2085332,
+          "sha256": "b6d0ba4b97aed94fe3d422452afe49ba1b45ea629f5016485bd8ef467514c785",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-06_C06.png",
+          "size": 1990418,
+          "sha256": "7b4631fd9e19e135bb9ba965a73856c18353237e0f0635ed0abc3f18184fa88f",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-07_C07.png",
+          "size": 1750340,
+          "sha256": "785118d8a6be820bebee96c8238506d61be527350c03fa90f5b16aa389fa0f4d",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-08_C08.png",
+          "size": 2626060,
+          "sha256": "c714721de093e5cba774ab9355437d13a3bb8e79577ff9490b3e6ce2ffbd09b0",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-09_C09.png",
+          "size": 2590055,
+          "sha256": "c6532829dbd1fdf9978400ad30e28795f97ac167eb41cfe9cc03ecebb806b6e0",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-10_C10.png",
+          "size": 2761889,
+          "sha256": "48bdd65a1bd9b67478249886834e7f67705929258fa089318ac3857afc74d2e3",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-11_C11.png",
+          "size": 2782155,
+          "sha256": "4204913e7abecb7c4ae26cf6581c963e20593cba5c74c857ab3d0a3caecada31",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-12_C12.png",
+          "size": 2464407,
+          "sha256": "b6f4def1e511ca789876cb44167a2c029f2ab7c9302295876b86805979e5db57",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/qa-13_C13.png",
+          "size": 2039895,
+          "sha256": "db74acdea0a417dac9485b50faf8b07234aff13a7d7490fa0a71e25836d0d0c9",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/sfx-proof/01_C_C01_seed_drop.png",
+          "size": 13077,
+          "sha256": "e2a548e940d026105e20b5b50dda3c6ee585152c7795c3b0d542083ded1cda79",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/sfx-proof/02_C_C02_brink_silence_drop.png",
+          "size": 13646,
+          "sha256": "74ea41633125cf79aee7e69dd3fa8239d35da81714ed1450bb68a2051d270478",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/sfx-proof/03_C_C03_vishnu_reveal_chime.png",
+          "size": 11888,
+          "sha256": "b46671f11de2bf3af799be3e3863e43ef6b6968839ca011f63595ed2d0fe186a",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/sfx-proof/04_C_C04_halahala_teaser_hit.png",
+          "size": 12439,
+          "sha256": "6ce7bd434d2a6bc9df8210e5128598bf785e0442e314e5a84c5e34935cfce208",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/ep2-build/part-c/review/sfx-proof/05_C_C05_whisper_cliff_rise.png",
+          "size": 13117,
+          "sha256": "603d35b976d44ffd8edebcfda6576cddd4a7470462ee91acf3eab1eee93e2c60",
+          "stored_in": "s02ep02-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep02-c-cover.jpg",
+          "size": 767774,
+          "sha256": "a5d3751ef279094333c5133f42013f70c3993ecc5ca094f4d345696478c7d927",
+          "stored_in": "s02ep02-c-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep02-c.mp4",
+          "size": 119327896,
+          "sha256": "626cbad66ab304b7cbb60cc39c11f18ec415f94e3a99642f0f152171b452b5fc",
+          "stored_in": "s02ep02-c.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep03-a": {
+      "title": "S02E03 Part A — കടലിലെ ഒരുമ",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep03-a",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T14:06:42+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-03/ep3-build/part-a"
+      ],
+      "finish_glob": [
+        "s02ep03-a*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep03-a-cover.jpg",
+          "size": 663812,
+          "sha256": "01d5396c7eba3cf51999f19aabec300187a6a6aad18b33e277777fcc00ba9314",
+          "remote_digest": "sha256:01d5396c7eba3cf51999f19aabec300187a6a6aad18b33e277777fcc00ba9314",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-a/s02ep03-a-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep03-a-cover.jpg"
+        },
+        {
+          "name": "s02ep03-a-media.tar",
+          "size": 618874880,
+          "sha256": "e9a12948822dab83d7566c6517de2f1f3ca8eca1fd24028e4e2a55697e287a21",
+          "remote_digest": "sha256:e9a12948822dab83d7566c6517de2f1f3ca8eca1fd24028e4e2a55697e287a21",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-a/s02ep03-a-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep03-a.mp4",
+          "size": 126725223,
+          "sha256": "41856519b7a5ef2cb09efcc8b6037b3e9480aaf45271910ec828f766455a9485",
+          "remote_digest": "sha256:41856519b7a5ef2cb09efcc8b6037b3e9480aaf45271910ec828f766455a9485",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-a/s02ep03-a.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep03-a.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/assets/branding-overlay.png",
+          "size": 39546,
+          "sha256": "e05d232c1d55d68e2cce965b31d6f759a63ad32f738175c6cf0e7313fcacf805",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/audio/S02E03-A-mix.wav",
+          "size": 32448078,
+          "sha256": "c09c8ce40664dfb7534d514a43e111e6369ddc76fbf0b8fb09ff83a516c4982c",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/audio/S02E03-A-narration-48k.wav",
+          "size": 16037804,
+          "sha256": "8c4432cb9c045a6744bbe4c1b671e1ad1c133bb5afbb908dd971eed08086a780",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/audio/S02E03-A-sfx-stem.wav",
+          "size": 32448044,
+          "sha256": "1fb0b291b55cb139743774eac2719633e1430dbad6e6ec9a94926fe3a0db6863",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/audio/recordings/S02E03-A-narration-original.wav",
+          "size": 8018924,
+          "sha256": "58ef001bca35569bcc33b7981ca02669c2f967b8811c24363a610f0b4d2a06b7",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/exports/S02E03-A-captioned.mp4",
+          "size": 126725223,
+          "sha256": "41856519b7a5ef2cb09efcc8b6037b3e9480aaf45271910ec828f766455a9485",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/exports/S02E03-A-clean.mp4",
+          "size": 124629001,
+          "sha256": "e60f94278c7d0121391b6f3a498248a9d5bd904c96c7cab929999b2bd3007073",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/exports/S02E03-A-cover.jpg",
+          "size": 663812,
+          "sha256": "01d5396c7eba3cf51999f19aabec300187a6a6aad18b33e277777fcc00ba9314",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/exports/S02E03-A-picture-master.mp4",
+          "size": 240811044,
+          "sha256": "8c9727a9ba92ec32b81ed03a1b385a7b0c4916afb4ad8306b503ff5a343b8715",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/contact-sheet.jpg",
+          "size": 743934,
+          "sha256": "3540bef25ef758a51cae604e91bd83e88da1cefeaeae1efe671ace59a792e863",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/grid-SH01.jpg",
+          "size": 488591,
+          "sha256": "f977d9950914f622f2c96cd8f842deee535779121e468a41762fec54da5d77f5",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/grid-SH02.jpg",
+          "size": 513762,
+          "sha256": "c9f0cb48b3d8ab2b3c507508c6b0febe996efb0aef24879fb067c09692467a35",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/grid-SH03.jpg",
+          "size": 609267,
+          "sha256": "48af0d800dc420be6d4a49a22324a305e88f0c927247b9d205766279a261953a",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/grid-SH04.jpg",
+          "size": 474749,
+          "sha256": "e19ccb8fc510ce0d6ea845c1fca775227f666f0525a622cb5eb11a1c4ec3edf3",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-01_A01.png",
+          "size": 2447858,
+          "sha256": "f41356bde2adfcac78dbb35463c632916ac4837230ff461933d3da52359d7812",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-02_A02.png",
+          "size": 2362972,
+          "sha256": "5b20119a65080043305a96ae505acc4d07975f6b086823174073df6983ba1a45",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-03_A03.png",
+          "size": 2397729,
+          "sha256": "ab3f63f94e32c2bb9d88156f23d2516f028f0f6b14c255b0d352de45912291a4",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-04_A04.png",
+          "size": 2249556,
+          "sha256": "1b119260e9d1d86bc0dce0dd4d1dc68f25b4a31f37e6b5ed2d757376fe097f6b",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-05_A05.png",
+          "size": 2195961,
+          "sha256": "3c55f9563826795ec4c26eca7a37759d828145f411fa598ff4d9dfc54c368204",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-06_A06.png",
+          "size": 2626117,
+          "sha256": "2d3630ac16814821b50dd01a870130cf7418a1a18a603d25c373bef28d6945aa",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-07_A07.png",
+          "size": 2598781,
+          "sha256": "96a21c420c24e4e4d2e2b924dc8656e2238f63914c0adb12ce75243849337a01",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-08_A08.png",
+          "size": 2642744,
+          "sha256": "cf1fedd894114c6950c65ed1d271e8ae4702ce4bff96f0c744ceccdabe4c3429",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-09_A09.png",
+          "size": 2494365,
+          "sha256": "d19b203066d99e1bbd07b100251f361fd74390f6396a669d7a346aa4487638d9",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-10_A10.png",
+          "size": 2257482,
+          "sha256": "d940b3c6443206b19ca15ca3be471b99024d624b22085f8b55b28cb078171967",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-11_A11.png",
+          "size": 2315449,
+          "sha256": "e0c2d30947e12350bd623b36d5de9832b702a00cb8d308e2b9fd387bba0dc415",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-12_A12.png",
+          "size": 2099246,
+          "sha256": "d725d90a2c65607b5525b8773ece3522ff22649cf1c11a93a1a263e5ee0438d2",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-tr_mist_dissolve_A06.png",
+          "size": 2012446,
+          "sha256": "afcc230042172760a75ad4f9767821a43d152523f712e548351519a6407c33b2",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-tr_mist_dissolve_A10.png",
+          "size": 1918244,
+          "sha256": "8a316ba8b0c1d1b9e2a20b02d615d72b6dd53e71525ba4b2ec7771c0037a5963",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/qa-tr_wind_sweep_A08.png",
+          "size": 1461832,
+          "sha256": "fc4e14f7d98596347b2727bf40876f48ff20e340a5751faeee9b713a69d48187",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/sfx-proof/01_A_C01_hook_pulse.png",
+          "size": 15297,
+          "sha256": "26e9107b5a0a7ba652f2f3a9d076b46786c14ab1ccae540f5ad0d0bd3681ab39",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/sfx-proof/02_A_C02_curse_weight.png",
+          "size": 15909,
+          "sha256": "149d4ff82a846c5ad2d7a09e5fe7fcec021e45929f6878e474cbc967f99ef32a",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/sfx-proof/03_A_C03_vishnu_bell.png",
+          "size": 15031,
+          "sha256": "c49bce74198502ac646fdf6b53d3cfc1b72d0fd67483975986cdec4ca5f1452c",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/sfx-proof/04_A_C04_kurma_bell.png",
+          "size": 14821,
+          "sha256": "4fd22e08a266965127038a381d580ca6503fed2375e80f9836c05aae98c00331",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-a/review/sfx-proof/05_A_C05_abyss_cliffhanger.png",
+          "size": 16382,
+          "sha256": "9bfe5c07cd26c7612e5242741817cb7c5be7bce5d62d459ab83d29cce99dcf36",
+          "stored_in": "s02ep03-a-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep03-a-cover.jpg",
+          "size": 663812,
+          "sha256": "01d5396c7eba3cf51999f19aabec300187a6a6aad18b33e277777fcc00ba9314",
+          "stored_in": "s02ep03-a-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep03-a.mp4",
+          "size": 126725223,
+          "sha256": "41856519b7a5ef2cb09efcc8b6037b3e9480aaf45271910ec828f766455a9485",
+          "stored_in": "s02ep03-a.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep03-b": {
+      "title": "S02E03 Part B — ഹാലാഹലത്തിന്റെ കാർമേഘം",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep03-b",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T14:10:25+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-03/ep3-build/part-b"
+      ],
+      "finish_glob": [
+        "s02ep03-b*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep03-b-cover.jpg",
+          "size": 753234,
+          "sha256": "d1d0863bd5b7f7079eef6b0c352fa674bad821c9ed0e6a8dfaa41974897bcc5a",
+          "remote_digest": "sha256:d1d0863bd5b7f7079eef6b0c352fa674bad821c9ed0e6a8dfaa41974897bcc5a",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-b/s02ep03-b-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep03-b-cover.jpg"
+        },
+        {
+          "name": "s02ep03-b-media.tar",
+          "size": 575016960,
+          "sha256": "257a2b6a0faa6ddcabd6ae7772cde81501fc30cbca3fe8b744a7530b73e8df1c",
+          "remote_digest": "sha256:257a2b6a0faa6ddcabd6ae7772cde81501fc30cbca3fe8b744a7530b73e8df1c",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-b/s02ep03-b-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep03-b.mp4",
+          "size": 118790070,
+          "sha256": "cf247de8d3ad7bc177dc60a5fc938f12ff9af0f8650283d8d8c21a4cdd013a6a",
+          "remote_digest": "sha256:cf247de8d3ad7bc177dc60a5fc938f12ff9af0f8650283d8d8c21a4cdd013a6a",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-b/s02ep03-b.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep03-b.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/assets/branding-overlay.png",
+          "size": 47545,
+          "sha256": "22f838efdf76d807819c85527e047b3f2ca77c8e337acc368c3f6684af3ef9b7",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/audio/S02E03-B-mix.wav",
+          "size": 29376078,
+          "sha256": "f9357a4ee2d4ad9d14766930ec3215fdeed0994e95de75446634dede0d59be7e",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/audio/S02E03-B-narration-48k.wav",
+          "size": 14541164,
+          "sha256": "d78daa6d57d03e7c65b869849f72986daef8d798cd97813f8a737aa823d50b0c",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/audio/S02E03-B-sfx-stem.wav",
+          "size": 29376044,
+          "sha256": "6e8c6bd3978e8d675e8d8e05c8b016af153ca4c6171f0fa517c16d8f9de4940b",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/audio/recordings/S02E03-B-narration-original.wav",
+          "size": 7270604,
+          "sha256": "67f79de3137cdf660990426402d813e54e6435be420a079eee929310143cebcf",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/exports/S02E03-B-captioned.mp4",
+          "size": 118790070,
+          "sha256": "cf247de8d3ad7bc177dc60a5fc938f12ff9af0f8650283d8d8c21a4cdd013a6a",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/exports/S02E03-B-clean.mp4",
+          "size": 116499866,
+          "sha256": "94cce89b674ff658eb878d588b5da9bd0d04dffa26cc2f5e40044fca7252c085",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/exports/S02E03-B-cover.jpg",
+          "size": 753234,
+          "sha256": "d1d0863bd5b7f7079eef6b0c352fa674bad821c9ed0e6a8dfaa41974897bcc5a",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/exports/S02E03-B-picture-master.mp4",
+          "size": 223189132,
+          "sha256": "1d251c6df5e39c2565ff0837c163d543eb8ba61f925a91661e8492da6c7b0732",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/contact-sheet.jpg",
+          "size": 847499,
+          "sha256": "52b59016d8b5aeca7b6b28bc7125daeff987f552d2786eddf1bc36ec85cc2f27",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/grid-B-SH01.jpg",
+          "size": 388829,
+          "sha256": "6548bce8f48cd37cfd94df1909a681ae79968a1844a46bd010697a5720a758e1",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/grid-B-SH02.jpg",
+          "size": 451614,
+          "sha256": "0637cd5f93ea36c08cdf806badddb134bb2c6602d90bdb0d53746c38f65d0899",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/grid-B-SH03.jpg",
+          "size": 411324,
+          "sha256": "cfccbd8de282789ba54ceccc25213b10d88746f93620bb665b3791ba686ebbba",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/grid-B-SH04.jpg",
+          "size": 451904,
+          "sha256": "60556eb6d1a900162fefc20b620a128aa7f8994d713e442c5b339f9c8c5fc3b8",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-01_B01.png",
+          "size": 2429119,
+          "sha256": "885d1627bd654218c3da65486df981b0c11826404acfcee1855b91810ab0ba8e",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-02_B02.png",
+          "size": 2382992,
+          "sha256": "be1994c5cff35d6e8d584c340bec4a49d4aabaaa35846f558ebd56b21f4772a7",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-03_B03.png",
+          "size": 2388605,
+          "sha256": "b9c95e98321f6178905320d23566721c7751d7f48d956159aa23667ecad56849",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-04_B04.png",
+          "size": 2361750,
+          "sha256": "812c2ffe646febdc98e13fd3e534139feaf0451bd325fa32aadea4aacaf153b2",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-05_B05.png",
+          "size": 2764771,
+          "sha256": "0451b69948c582159d1a2d877509766f3b9ed81e1d3fffbacf1c8d737c433a80",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-06_B06.png",
+          "size": 2608401,
+          "sha256": "db54962a8ad938c2f8e529295d757584ae7a4e20aed5ed51306f192567d93a91",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-07_B07.png",
+          "size": 2426362,
+          "sha256": "32950c4be5867f711ac29f7fed67e753c86730550a565ecbafee766c70750429",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-08_B08.png",
+          "size": 2364081,
+          "sha256": "e467b35f44411a09926bf12b8fccb8d1adb3713f8a082be989e44719a3b45ee6",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-09_B09.png",
+          "size": 2479973,
+          "sha256": "f8908293b1baee5768a968615610c0507312eee09954913ff904b70395ede399",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-10_B10.png",
+          "size": 2670571,
+          "sha256": "508556cdc6fd6f274039502aef8026357c8200b09debc0f5018a083593b8ae91",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-11_B11.png",
+          "size": 2622271,
+          "sha256": "de2638957a296229e98ff53f7d1f744d76475c8619f856f8a3dcfb4898585f9f",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-12_B12.png",
+          "size": 2645430,
+          "sha256": "9608594d124ab5e5754452d4f3750a2b16d1d1e8a25b2ed82d34a3718f99f495",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/qa-13_B13.png",
+          "size": 2351222,
+          "sha256": "f7a348e67573361a0c9b0935220926dfa39be1dd308c85d6b8db7ffe4b98acf7",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/sfx-proof/01_B_SFX01_halahala_eruption.png",
+          "size": 14257,
+          "sha256": "97e98f9f82f03bece5ff605069edc37473691bc45a154cd7adb67c09995a272e",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/sfx-proof/02_B_SFX02_halahala_doom.png",
+          "size": 13357,
+          "sha256": "26cd4e05e7ecb8732468b0fdb834a6d037f4f7331f296626ea2a74d559d930e6",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/sfx-proof/03_B_SFX03_kailasa_sanctuary.png",
+          "size": 13046,
+          "sha256": "49497f26a4a898cc29cbb19fac2139157f311580eb165362dbf158791826a16c",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/sfx-proof/04_B_SFX04_cosmic_acceptance.png",
+          "size": 14274,
+          "sha256": "798b80b0ca3d36ec7fe70172ca6dabd0eaf90c3628c6bd03be735e4a3da1f38a",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-b/review/sfx-proof/05_B_SFX05_cliffhanger_riser.png",
+          "size": 13478,
+          "sha256": "fdf4e7d09cee397dce072f1fa9f4fbeed12c9d7e3d12e6c5af82ec2a95ffb551",
+          "stored_in": "s02ep03-b-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep03-b-cover.jpg",
+          "size": 753234,
+          "sha256": "d1d0863bd5b7f7079eef6b0c352fa674bad821c9ed0e6a8dfaa41974897bcc5a",
+          "stored_in": "s02ep03-b-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep03-b.mp4",
+          "size": 118790070,
+          "sha256": "cf247de8d3ad7bc177dc60a5fc938f12ff9af0f8650283d8d8c21a4cdd013a6a",
+          "stored_in": "s02ep03-b.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02ep03-c": {
+      "title": "S02E03 Part C — അമൃതത്തിലേക്കുള്ള പാലം",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02ep03-c",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T14:14:22+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-03/ep3-build/part-c"
+      ],
+      "finish_glob": [
+        "s02ep03-c*"
+      ],
+      "assets": [
+        {
+          "name": "s02ep03-c-cover.jpg",
+          "size": 851544,
+          "sha256": "e419a8aae2a04ed1d16b4e92c6ab7bbcce28af881d88db04d40b3e7ea91aac67",
+          "remote_digest": "sha256:e419a8aae2a04ed1d16b4e92c6ab7bbcce28af881d88db04d40b3e7ea91aac67",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-c/s02ep03-c-cover.jpg",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep03-c-cover.jpg"
+        },
+        {
+          "name": "s02ep03-c-media.tar",
+          "size": 614860800,
+          "sha256": "35f831157867f73c7fffba4dd220fb88b1cf073d8ec51e24b4d9ca07260ad3b1",
+          "remote_digest": "sha256:35f831157867f73c7fffba4dd220fb88b1cf073d8ec51e24b4d9ca07260ad3b1",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-c/s02ep03-c-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        },
+        {
+          "name": "s02ep03-c.mp4",
+          "size": 132003379,
+          "sha256": "f3dff7ad9ce065bf02fca487d3df42933cbbcad728fb1e7abaef833edf2d9ad3",
+          "remote_digest": "sha256:f3dff7ad9ce065bf02fca487d3df42933cbbcad728fb1e7abaef833edf2d9ad3",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02ep03-c/s02ep03-c.mp4",
+          "kind": "finish_copy",
+          "source_path": "finish/s02ep03-c.mp4"
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/assets/branding-overlay.png",
+          "size": 47761,
+          "sha256": "4717060c72070665ca4c3e6b21bfbc4d90a86b3292d61d3d723ff4bdfbce316f",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/audio/S02E03-C-mix.wav",
+          "size": 28800078,
+          "sha256": "7926a6b03fac8894d11e051bf8a2ed773ce820cf8e20a93108a5defbd8e09bdb",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/audio/S02E03-C-narration-48k.wav",
+          "size": 14201324,
+          "sha256": "d61c637c38e1832a197a31c61e5df38dc03194fd78bff8a26306b33daa8b60d6",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/audio/S02E03-C-sfx-stem.wav",
+          "size": 28800044,
+          "sha256": "399b1a964833bfdf2620fd281ba31dee1d936deea76d52c6596701cd44749ce7",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/audio/recordings/S02E03-C-narration-original.wav",
+          "size": 7100684,
+          "sha256": "825d04dcd8a4115035cdd9303b85cc920ae44eb93c5896dccec80a567ac75ff4",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/exports/S02E03-C-captioned.mp4",
+          "size": 132003379,
+          "sha256": "f3dff7ad9ce065bf02fca487d3df42933cbbcad728fb1e7abaef833edf2d9ad3",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/exports/S02E03-C-clean.mp4",
+          "size": 128782251,
+          "sha256": "4995c38d1226f5a8f8337299e437ada97ac8c0c28944388f1197de81196d4586",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/exports/S02E03-C-cover.jpg",
+          "size": 851544,
+          "sha256": "e419a8aae2a04ed1d16b4e92c6ab7bbcce28af881d88db04d40b3e7ea91aac67",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/exports/S02E03-C-picture-master.mp4",
+          "size": 234937703,
+          "sha256": "35d156abfd8827f22e093e3960d3b51b3a0de9d4fe5c04612b3c62a0c79c2246",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/contact-sheet.jpg",
+          "size": 922968,
+          "sha256": "cb1e82497076b226fe383de00c01695f7b8082b46f23f16347f16870fd36b469",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/grids/grid-C-SH01.jpg",
+          "size": 622724,
+          "sha256": "6eaa086cbb6f53c6db71f7c7279f25f4b148dcc1937d2606f5b1b8515c351921",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/grids/grid-C-SH02.jpg",
+          "size": 746200,
+          "sha256": "a5b36db87249cf8481dcbfae2ec79d415222678168a4d63b157a193164bfaa2c",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/grids/grid-C-SH03.jpg",
+          "size": 743199,
+          "sha256": "81905a563848e08fd25e6febd609f9ffd5155b4e2be9b4743874db3a8dd78caf",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/grids/grid-C-SH04.jpg",
+          "size": 704876,
+          "sha256": "a8793fe7a47833707019f055fe114f7d0f369dfac8ac0ee7b6187e03cfb05bad",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-01_S01.png",
+          "size": 2516339,
+          "sha256": "34b6858ffb22056bb04f8c6f2a48b92d5762de38c97dfa849d432684e3353d9a",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-02_S02.png",
+          "size": 2503303,
+          "sha256": "4bdac6004fc83ceb22f426f0b50803e663cb06fef8c765c162feeacb81c56a3a",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-03_S03.png",
+          "size": 2508849,
+          "sha256": "035e2d1c9a6cb68ff9a5e6eab1399fb5741830c79847e3e89255b9de2a3f59b3",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-04_S04.png",
+          "size": 2586458,
+          "sha256": "530df83130f10ab5247595a247de18b55b01e9e6a14da1fbbb40748f4918afbe",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-05_S05.png",
+          "size": 2963252,
+          "sha256": "c5a53fb0e373ed5e0d84d8cbc54c032798c5d258b5a15a5bf90ef60a3962f8af",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-06_S06.png",
+          "size": 2965504,
+          "sha256": "10e9d2c900e80e053f20787ec6daabada674c049488d80031a62f9b451c9c9ee",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-07_S07.png",
+          "size": 2905773,
+          "sha256": "fd8d8b1a2a1868bdab61c978d481f7dc4d0037fc75960c7315d343f7e13e5ea3",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-08_S08.png",
+          "size": 3036696,
+          "sha256": "d1d4d6087afb724d7a818d6801a3ad5bcce01f38ae4b303541461d172ab95139",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-09_S09.png",
+          "size": 2908743,
+          "sha256": "c875c701c33abe1c59532e3632c1c25648f1cae3f717e287ac76c621b033e539",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-10_S10.png",
+          "size": 2885616,
+          "sha256": "9eb8caf9caa0c8c41e6d6e36e84ee4b223afd0dab17bb28eeabc426e68a1773d",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-11_S11.png",
+          "size": 2957128,
+          "sha256": "81e939d2f2ecdb2870500ae54595e5dec23dc4fb9e364573659baae7bc4cebe9",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-12_S12.png",
+          "size": 2430632,
+          "sha256": "4c2715ed361e45c9e10f0804393c2323e2730026a560a145743f6250c8e734da",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/qa-13_S13.png",
+          "size": 2300033,
+          "sha256": "be204d062b9df40f65d88f684f5238dba9df63008bad5108e5e453bd796015ea",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/sfx-proof/01_dawn_stars_chime.png",
+          "size": 13007,
+          "sha256": "566f146b79a38ad13bbbc37a9c4c67be79675f360aacabb61820b690054c1379",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/sfx-proof/02_treasures_emerge_pulse.png",
+          "size": 13926,
+          "sha256": "e6d7b3fda57e9f3cb4b9fc145a1e3c421323ba1e8bc1be198adf1e9119a6f829",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/sfx-proof/03_lakshmi_shimmer_chime.png",
+          "size": 13410,
+          "sha256": "fb4b368fbd2a6ca6d265680971d9b4915194854c0e97f05c418c49e5700f24d4",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/sfx-proof/04_dhanvantari_sacred_bell.png",
+          "size": 13759,
+          "sha256": "0bdf3d4c34fd2c3da53e0fa50a14ebe5c926ec41947effe792b17b0a59ae761d",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/ep3-build/part-c/review/sfx-proof/05_ganga_teaser_rumble.png",
+          "size": 12586,
+          "sha256": "a3b343d7857f06afe1fe9340cb7a5a8a6888bc2e815b1463fd1710d22798a12a",
+          "stored_in": "s02ep03-c-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "finish/s02ep03-c-cover.jpg",
+          "size": 851544,
+          "sha256": "e419a8aae2a04ed1d16b4e92c6ab7bbcce28af881d88db04d40b3e7ea91aac67",
+          "stored_in": "s02ep03-c-cover.jpg",
+          "group": "finish"
+        },
+        {
+          "path": "finish/s02ep03-c.mp4",
+          "size": 132003379,
+          "sha256": "f3dff7ad9ce065bf02fca487d3df42933cbbcad728fb1e7abaef833edf2d9ad3",
+          "stored_in": "s02ep03-c.mp4",
+          "group": "finish"
+        }
+      ]
+    },
+    "s02-ep01-03-stills": {
+      "title": "S02E01–E03 Production Stills",
+      "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/tag/s02-ep01-03-stills",
+      "commit": "192db8b2b49f8be7d2102688fdbeb662239028e6",
+      "verified_at": "2027-01-02T14:16:12+05:30",
+      "dirs": [
+        "seasons/season-02/episodes/episode-01/production",
+        "seasons/season-02/episodes/episode-02/production",
+        "seasons/season-02/episodes/episode-03/production"
+      ],
+      "finish_glob": [],
+      "assets": [
+        {
+          "name": "s02-ep01-03-stills-media.tar",
+          "size": 101795840,
+          "sha256": "46259ac65bd91191a3539edaea0b8133d8fed91916b0070a3111e22cc5ff3f55",
+          "remote_digest": "sha256:46259ac65bd91191a3539edaea0b8133d8fed91916b0070a3111e22cc5ff3f55",
+          "url": "https://github.com/shad-ct/HINDU-MYTHOLOGY/releases/download/s02-ep01-03-stills/s02-ep01-03-stills-media.tar",
+          "kind": "media_tar",
+          "source_path": ""
+        }
+      ],
+      "files": [
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH01-v01.png",
+          "size": 2566784,
+          "sha256": "6d67113e06b130cd546660562e1b34ce1d2597b39c8b3b19ff062a5590d25141",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH02-v01.png",
+          "size": 2699872,
+          "sha256": "ac649dcff01881e32fc3121b495ec1e54d259ea24d380c2fd271416fb14c44ee",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH03-v01.png",
+          "size": 2723493,
+          "sha256": "e4843249af4d7786cabeca33dcde1ebd6cb18ecdfdbb4c903429fd1d2c4411f1",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-A-SH04-v01.png",
+          "size": 2767226,
+          "sha256": "24ffd60f68ce3c29fe558545baa731a07de82541fa490083916ec6430310604c",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH01-v01.png",
+          "size": 2761815,
+          "sha256": "15d79d358dc9a97eea9a18a501976b7078e4c36c0b789ce51ef93dd7818e7fc1",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH02-v01.png",
+          "size": 2421630,
+          "sha256": "d29522de3978c3f31b2a59dbc7ed55a67002795c86e9cfea9499314882f55cdf",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH03-v01.png",
+          "size": 2534302,
+          "sha256": "52eb2e614858aae4454ff897571ea4698d62c69c4a1b017f56738fbce180e365",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-B-SH04-v01.png",
+          "size": 2634684,
+          "sha256": "4d06f4e5627934a71081d3ce91c5b627955d7f2a6c32032ff9b8e15f8148664e",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH01-v01.png",
+          "size": 2646730,
+          "sha256": "dddfe2267771186450d6062914dc4e30390a58a34741fff8e5dffe0d31b6d337",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH02-v01.png",
+          "size": 2657035,
+          "sha256": "0610176a3c138c265f2bc70afc8a89039fba991e87870484288594444463a2df",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH03-v01.png",
+          "size": 2463498,
+          "sha256": "bc36afe1417df88ddc092af1749f74b89a614c7caefe1c6f3c0e05a4c4a0abc0",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-01/production/assets/S02E01-C-SH04-v01.png",
+          "size": 2854074,
+          "sha256": "cfc6174cf96696166a192a249fe190b915079a1589408d4ff2565d1aff76dd03",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH01-v01.png",
+          "size": 2911730,
+          "sha256": "edec64ac98cda5e2ed5d804633a5c7a966215b458e670e8b92d82473f20f817c",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH02-v01.png",
+          "size": 2498123,
+          "sha256": "fd91e4d9b64da20dd4828cae10a54b3d0f282bc0d38495c7d3208b04c7d9a542",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH03-v01.png",
+          "size": 2576906,
+          "sha256": "032d8ec4b564805b544ff07c0ffe9d29d2248fbd349b5b89f97f93c2ea0b7b11",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-A-SH04-v01.png",
+          "size": 2798671,
+          "sha256": "8b6b428477cf2fd16b24f77f404e8b9271e747087e14dd531cf78cdc50042b10",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH01-v01.png",
+          "size": 2983412,
+          "sha256": "4a50676ef41d075cd30df351cf4ba45968d77bfa333bc71442d2d157832fe07b",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH02-v01.png",
+          "size": 2650012,
+          "sha256": "c1ba3c0d042f3fa97cfb9e222cf25e5443e753a1a783eeeaae018fcaae0497b6",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH03-v01.png",
+          "size": 2816154,
+          "sha256": "b7ea50167e084e226948c2abf52255ccc3fd0d327650f975a952d6f413dc4ca8",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-B-SH04-v01.png",
+          "size": 2969566,
+          "sha256": "b36d6b9596dc4d51d1d82f919b4a78b5274e7cb86922fbde221023e77e963614",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH01-v01.png",
+          "size": 2567726,
+          "sha256": "a646547e04d2830dfe3cff6c70cbe4911f4aca7cafa2a1d67795d35b00a8deba",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH02-v01.png",
+          "size": 2646880,
+          "sha256": "4b6158ffb48c8de8e6b19b84f8fc0222755b3e1975080038c4509cac6407dec4",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH03-v01.png",
+          "size": 2885626,
+          "sha256": "3823df5e90f3f28745ae47ac582526d4079b6eb69ea5abc2cff2f6c5c81c0c22",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-02/production/assets/S02E02-C-SH04-v01.png",
+          "size": 3003848,
+          "sha256": "84e684b3ec0b489516ffd3d073cb56a13cf88a7ba754d49dc7c082480fc8545a",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH01-v01.png",
+          "size": 2769206,
+          "sha256": "41551df70e29635172082dc51bdc460a3c10155ce5b43623c04e1d218bf5c677",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH02-v01.png",
+          "size": 2864260,
+          "sha256": "25537c0513692c58a78c62b142f024def0b91fad898b0ac2db2258c48151fa16",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH03-v01.png",
+          "size": 3290694,
+          "sha256": "7c14a2b4a00dd25a85570c6c7f41753801fd69fda35eeac81b3fd734f61659a2",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-A-SH04-v01.png",
+          "size": 2612416,
+          "sha256": "1ab8d9aada1beb5e2edc557bb0aa16b0aefe516a6a388fd38ef9c7e26af0a9c8",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH01-v01.png",
+          "size": 2808217,
+          "sha256": "a103c573c3d84718bf747b71805c27b22d08c731ac1be1f62d52e2e6c2f7bb1d",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH02-v01.png",
+          "size": 3177272,
+          "sha256": "b07b2c692009001ebf0ab71f0045301b4868f5f3d143aa1c0298378ac04e1eae",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH03-v01.png",
+          "size": 2993527,
+          "sha256": "7453f64a30c6f350d003cae4432791a11537c3230b5d60485680c227e436e142",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-B-SH04-v01.png",
+          "size": 3112347,
+          "sha256": "23903c04597ab9b62b0f9bb977f04d7583524c2e5502f9cf11555e6b33d0b161",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH01-v01.png",
+          "size": 2974404,
+          "sha256": "5a7463d392492425ed67d49652e2707e299d419c2892fd386c7cec2760cd7416",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH02-v01.png",
+          "size": 3241663,
+          "sha256": "7a9f8dc364b1da0223a239a1932c6a8bf3dfdd2ab0874bf03f4fed1185f8612b",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH03-v01.png",
+          "size": 3468921,
+          "sha256": "26ae7ec298501caf2b35e882b13c792b7755984bc705131280ada25b33bd7fb1",
+          "stored_in": "s02-ep01-03-stills-media.tar",
+          "group": "media"
+        },
+        {
+          "path": "seasons/season-02/episodes/episode-03/production/assets/S02E03-C-SH04-v01.png",
+          "size": 3372907,
+          "sha256": "2eab248376a2454e567dbeebd262c00ab9d5c4d08b8db3bfe7f65899f62444b0",
+          "stored_in": "s02-ep01-03-stills-media.tar",
           "group": "media"
         }
       ]
